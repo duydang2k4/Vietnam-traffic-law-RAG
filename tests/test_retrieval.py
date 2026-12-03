@@ -17,7 +17,7 @@ try:
 except ImportError:
     RETRIEVAL_AVAILABLE = False
 
-from legal_extractor.retrieval import (HybridIndex, _encode, build_index, load_chunk_records,
+from scripts.legal_extractor.retrieval import (HybridIndex, _encode, build_index, load_chunk_records,
                                        load_encoder_for_index, load_index, main, reciprocal_rank_fusion, tokenize)
 
 
@@ -146,8 +146,8 @@ class IndexIntegrationTests(unittest.TestCase):
     def test_query_encoder_uses_index_revision_and_precision(self):
         self.build()
         index = load_index(self.output)
-        with patch("legal_extractor.retrieval._device_and_precision", return_value=("cpu", "float32")), \
-             patch("legal_extractor.retrieval._load_encoder", return_value=self.encoder) as load:
+        with patch("scripts.legal_extractor.retrieval._device_and_precision", return_value=("cpu", "float32")), \
+             patch("scripts.legal_extractor.retrieval._load_encoder", return_value=self.encoder) as load:
             self.assertIs(load_encoder_for_index(index), self.encoder)
         load.assert_called_once_with("fake-model", "fake-revision", "cpu", False, "float32")
 

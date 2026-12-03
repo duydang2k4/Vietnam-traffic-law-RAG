@@ -34,13 +34,13 @@ Ví dụ: `các điểm a, b khoản 1 và khoản 2 Điều 1` được gắn v
 Yêu cầu Python 3.10 trở lên. Bộ đọc và Gemini REST dùng thư viện chuẩn Python, không cần cài thư viện hoặc tạo môi trường ảo.
 
 ```powershell
-python -m legal_extractor
+python -m scripts.legal_extractor
 ```
 
 Đổi đường dẫn nguồn hoặc đích:
 
 ```powershell
-python -m legal_extractor --input data/raw --output data/extracted
+python -m scripts.legal_extractor --input data/raw --output data/extracted
 ```
 
 Nguồn mặc định chỉ tìm các tệp `*.docx` trực tiếp trong thư mục, bỏ qua tệp khóa `~$…`. Từng tệp được xử lý độc lập; nếu một tệp lỗi, các tệp còn lại vẫn tiếp tục và `manifest.json` ghi lại lỗi. Lệnh trả mã khác 0 khi có tệp lỗi.
@@ -68,7 +68,7 @@ Copy-Item .env.example .env
 Chạy lệnh sau tại thư mục gốc của dự án. Nếu đã đặt biến môi trường `GEMINI_API_KEY`, giá trị đó được ưu tiên hơn `.env`.
 
 ```powershell
-python -m legal_extractor --gemini --gemini-model gemini-3.5-flash-lite --gemini-rpm 2 --gemini-max-requests 20
+python -m scripts.legal_extractor --gemini --gemini-model gemini-3.5-flash-lite --gemini-rpm 2 --gemini-max-requests 20
 ```
 
 `gemini-3.5-flash-lite` là giá trị mặc định có Free tier theo [bảng giá Gemini](https://ai.google.dev/gemini-api/docs/pricing), nhưng model khả dụng và quota thực tế phụ thuộc project và có thể thay đổi. Kiểm tra lại trước khi chạy; project có bật thanh toán có thể phát sinh chi phí theo cấu hình tài khoản. `--gemini-rpm` chỉ giãn cách request của **một tiến trình**, mặc định 2 request/phút; `--gemini-max-requests` giới hạn số lần gọi của một lượt chạy, mặc định 20 và tính cả retry. Đây là giới hạn tự đặt, không phải cam kết quota Google. Google áp quota theo project với các giới hạn RPM, TPM và RPD; các ứng dụng/key khác cùng project cũng dùng chung quota. Xem [tài liệu rate limits](https://ai.google.dev/gemini-api/docs/rate-limits).
@@ -83,10 +83,10 @@ Regex vẫn là nguồn quyết định `span` và `target_ids`. Gemini chỉ đ
 
 ```powershell
 # Trong lúc trích xuất
-python -m legal_extractor --gemini-verify --gemini-max-requests 30
+python -m scripts.legal_extractor --gemini-verify --gemini-max-requests 30
 # Hoặc trên kết quả đã trích xuất; --dry-run chỉ đếm đoạn và request
-python -m legal_extractor.verify --input data/extracted --dry-run
-python -m legal_extractor.verify --input data/extracted --gemini-max-requests 30
+python -m scripts.legal_extractor.verify --input data/extracted --dry-run
+python -m scripts.legal_extractor.verify --input data/extracted --gemini-max-requests 30
 ```
 
 - **Chấm mù:** Gemini không được thấy đích regex đã gán, mà tự xác định đích của từng cụm theo nhãn (Điều/khoản/điểm, Chương/Mục). Ở lần thử đầu, khi cho xem đích của regex, mô hình có xu hướng đồng ý theo và bỏ sót lỗi.
@@ -123,7 +123,7 @@ Bước tùy chọn này vận dụng ba ý tưởng của [StrucChunk](https://
 Sau khi đã trích xuất, chạy:
 
 ```powershell
-python -m legal_extractor.strucchunk --input data/extracted --output data/strucchunks
+python -m scripts.strucchunk --input data/extracted --output data/strucchunks
 ```
 
 Lệnh chạy cục bộ với thư viện chuẩn, không gọi Gemini hay tải model. Kết quả gồm `manifest.json` và một `<tên_tệp>/chunks.json` cho mỗi tài liệu. Đầu ra đặt ở thư mục riêng; lệnh từ chối ghi vào chính thư mục đầu vào. Có thể điều chỉnh `--chunk-size 512`, `--overlap 0.15`, `--max-cross-refs 3` và `--excerpt-chars 200`; đặt `--max-cross-refs 0` để tạo bộ so sánh không thêm trích đoạn đích. Cờ `--context-variants` (mặc định tắt) bật các bản ngữ cảnh bổ sung mô tả bên dưới.
@@ -155,16 +155,16 @@ Model mặc định là `BAAI/bge-m3` tại revision `5617a9f61b028005a4858fdac8
 
 ```powershell
 # Toàn bộ văn bản đã chunk; các tệp phụ lục riêng được bỏ qua
-python -m legal_extractor.retrieval build --input data/strucchunks --index data/retrieval_index
+python -m scripts.legal_extractor.retrieval build --input data/strucchunks --index data/retrieval_index
 
 # Hoặc chỉ lập chỉ mục một văn bản
-python -m legal_extractor.retrieval build --input data/strucchunks/luat_36_2024_qh15_v1/chunks.json --index data/retrieval_index/luat_36
+python -m scripts.legal_extractor.retrieval build --input data/strucchunks/luat_36_2024_qh15_v1/chunks.json --index data/retrieval_index/luat_36
 
 # Nếu đã có index Luật 36, dùng lại các vector giống hệt khi lập index toàn bộ
-python -m legal_extractor.retrieval build --input data/strucchunks --index data/retrieval_index --reuse-index data/retrieval_index/luat_36
+python -m scripts.legal_extractor.retrieval build --input data/strucchunks --index data/retrieval_index --reuse-index data/retrieval_index/luat_36
 
 # Tìm kiếm; dùng --mode bm25 hoặc --mode dense để so sánh từng nhánh
-python -m legal_extractor.retrieval search --index data/retrieval_index/luat_36 --query "quy tắc giao thông tại nơi đường giao nhau" --top-k 5
+python -m scripts.legal_extractor.retrieval search --index data/retrieval_index/luat_36 --query "quy tắc giao thông tại nơi đường giao nhau" --top-k 5
 ```
 
 `--json` trả các chunk khớp kèm `source_segments`, `references`, `cross_reference_context` và điểm/rank của từng nhánh. Mặc định mỗi nhánh xét `2 × top-k` chunk nguồn; `--candidate-k` và `--rrf-k` cho phép thay đổi. Nếu các bản ngữ cảnh có cùng `source_chunk_id`, mỗi nhánh gộp chúng trước RRF; kết quả giữ cả hai bản khớp tốt nhất nếu BM25 và dense chọn khác nhau. Tuy vậy, nếu index có các bản ngữ cảnh lặp, thống kê tần suất của BM25 vẫn chịu ảnh hưởng bởi sự lặp đó.
@@ -173,7 +173,7 @@ Trong ứng dụng Python, có thể nạp model một lần để tìm nhiều 
 
 ```python
 from pathlib import Path
-from legal_extractor.retrieval import load_encoder_for_index, load_index
+from scripts.legal_extractor.retrieval import load_encoder_for_index, load_index
 
 index = load_index(Path("data/retrieval_index"))
 encoder = load_encoder_for_index(index)
@@ -196,23 +196,23 @@ BGE-M3 có giới hạn token riêng; chương trình kiểm tra tokenizer thự
 
 ```powershell
 python data/evaluation/build_reference_questions.py
-python -m legal_extractor.evaluate --output data/evaluation/report_v2.json
+python -m scripts.legal_extractor.evaluate --output data/evaluation/report_v2.json
 ```
 
 Báo cáo tách `cross_chunk` (đích nằm ở chunk khác nguồn, 49 câu) với `same_chunk` (71 câu, tìm được nguồn là có đích). Nên dùng `cross_chunk` làm chỉ số chính. `targets_all@k` đúng khi mọi đích có ít nhất một đoạn trong top-k; `articles_all@k` là mức lỏng hơn theo điều. Mỗi chế độ được đo hai lần: `plain` và `expanded` (tính cả `--expand-references 3`). Vì phần mở rộng dùng chính các dẫn chiếu đã sinh ra nhãn, mức tăng của `expanded` là giới hạn trên khi bộ phân giải đúng, không phải số đo độc lập.
 
 ### So sánh cách chia chunk
 
-Baseline như bài báo: cắt cố định 500 ký tự, không overlap, không breadcrumb, trên đúng các đoạn thuộc điều mà StrucChunk dùng (`legal_extractor/baseline_chunk.py`). Thêm một cấu hình StrucChunk không có trích đoạn dẫn chiếu để tách đóng góp của từng phần.
+Baseline như bài báo: cắt cố định 500 ký tự, không overlap, không breadcrumb, trên đúng các đoạn thuộc điều mà StrucChunk dùng (`scripts/legal_extractor/baseline_chunk.py`). Thêm một cấu hình StrucChunk không có trích đoạn dẫn chiếu để tách đóng góp của từng phần.
 
 ```powershell
-python -m legal_extractor.baseline_chunk --output data/baselines/fixed500
-python -m legal_extractor.strucchunk --input data/extracted --output data/baselines/strucchunk_noref --max-cross-refs 0
-python -m legal_extractor.retrieval build --input data/baselines/fixed500 --index data/retrieval_index/fixed500
-python -m legal_extractor.retrieval build --input data/baselines/strucchunk_noref --index data/retrieval_index/strucchunk_noref
-python -m legal_extractor.evaluate --index data/retrieval_index/fixed500 --expand-references 0 --output data/evaluation/chunking_comparison/fixed500.json
-python -m legal_extractor.evaluate --index data/retrieval_index/strucchunk_noref --expand-references 0 --output data/evaluation/chunking_comparison/strucchunk_noref.json
-python -m legal_extractor.evaluate --index data/retrieval_index --expand-references 3 --output data/evaluation/chunking_comparison/strucchunk.json
+python -m scripts.legal_extractor.baseline_chunk --output data/baselines/fixed500
+python -m scripts.strucchunk --input data/extracted --output data/baselines/strucchunk_noref --max-cross-refs 0
+python -m scripts.legal_extractor.retrieval build --input data/baselines/fixed500 --index data/retrieval_index/fixed500
+python -m scripts.legal_extractor.retrieval build --input data/baselines/strucchunk_noref --index data/retrieval_index/strucchunk_noref
+python -m scripts.legal_extractor.evaluate --index data/retrieval_index/fixed500 --expand-references 0 --output data/evaluation/chunking_comparison/fixed500.json
+python -m scripts.legal_extractor.evaluate --index data/retrieval_index/strucchunk_noref --expand-references 0 --output data/evaluation/chunking_comparison/strucchunk_noref.json
+python -m scripts.legal_extractor.evaluate --index data/retrieval_index --expand-references 3 --output data/evaluation/chunking_comparison/strucchunk.json
 ```
 
 Kết quả hybrid trên 120 câu, dạng `question_no_quote`:

@@ -18,7 +18,7 @@ import uuid
 from datetime import datetime, timezone
 from pathlib import Path
 
-from .strucchunk import is_context_eligible
+from ..strucchunk import is_context_eligible
 
 
 DEFAULT_MODEL = "BAAI/bge-m3"

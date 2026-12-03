@@ -14,7 +14,7 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from .docx_reader import displayed_text, iter_paragraphs
+from ..legal_extractor.docx_reader import displayed_text, iter_paragraphs
 
 
 LABELS = {"part": "Phần", "chapter": "Chương", "section": "Mục",
@@ -385,7 +385,7 @@ class StructureChunker:
 
 
 def main(argv=None) -> int:
-    from .__main__ import configure_console, write_json
+    from ..legal_extractor.__main__ import configure_console, write_json
 
     configure_console()
     parser = argparse.ArgumentParser(description="Tạo chunk theo điều và bổ sung trích đoạn dẫn chiếu nội bộ.")

@@ -10,7 +10,7 @@ with ``review_required`` and never overwrites the rule result. References to
 annexes and other documents are out of scope.
 
 Run on existing extraction output:
-    python -m legal_extractor.verify --input data/extracted [--dry-run]
+    python -m scripts.legal_extractor.verify --input data/extracted [--dry-run]
 """
 from __future__ import annotations
 

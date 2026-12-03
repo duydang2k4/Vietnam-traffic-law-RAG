@@ -5,9 +5,9 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from legal_extractor.references import extract_references
-from legal_extractor.structure import build_structure
-from legal_extractor.strucchunk import StructureChunker, main
+from scripts.legal_extractor.references import extract_references
+from scripts.legal_extractor.structure import build_structure
+from scripts.strucchunk import StructureChunker, main
 
 
 def document(lines: list[str]) -> dict:

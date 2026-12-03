@@ -13,7 +13,7 @@ import json
 import sys
 from pathlib import Path
 
-from .strucchunk import StructureChunker
+from ..strucchunk import StructureChunker
 
 
 def fixed_chunks(document: dict, size: int = 500) -> dict:

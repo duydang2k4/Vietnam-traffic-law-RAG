@@ -14,13 +14,13 @@ from urllib.error import HTTPError
 from xml.sax.saxutils import escape
 from zipfile import ZipFile
 
-from legal_extractor.docx_reader import read_docx
-from legal_extractor.gemini import GeminiResolver, valid_response_shape
-from legal_extractor.references import extract_references
-from legal_extractor.structure import build_structure
-from legal_extractor.verify import SCHEMA as verify_schema
-from legal_extractor.verify import select_paragraphs, valid_verification, verify_references
-from legal_extractor.__main__ import gemini_api_key, main
+from scripts.legal_extractor.docx_reader import read_docx
+from scripts.legal_extractor.gemini import GeminiResolver, valid_response_shape
+from scripts.legal_extractor.references import extract_references
+from scripts.legal_extractor.structure import build_structure
+from scripts.legal_extractor.verify import SCHEMA as verify_schema
+from scripts.legal_extractor.verify import select_paragraphs, valid_verification, verify_references
+from scripts.legal_extractor.__main__ import gemini_api_key, main
 
 
 def synthetic(lines: list[str]) -> tuple[dict, dict, list[dict]]:
@@ -331,7 +331,7 @@ class GeminiValidationTests(unittest.TestCase):
         key = hashlib.sha256((self.resolver.model + "\n" + prompt).encode("utf-8")).hexdigest()
         result = {"decision": "not_reference", "target_ids": [], "evidence": "test"}
         self.resolver.cache[key] = result
-        with patch("legal_extractor.gemini.urlopen") as request:
+        with patch("scripts.legal_extractor.gemini.urlopen") as request:
             self.assertEqual(self.resolver._call(prompt), result)
         request.assert_not_called()
         self.assertEqual(self.resolver.cache_hits, 1)
@@ -339,7 +339,7 @@ class GeminiValidationTests(unittest.TestCase):
 
     def test_429_stops_without_unbounded_retry(self):
         error = HTTPError("https://example.invalid", 429, "quota", {}, None)
-        with patch("legal_extractor.gemini.urlopen", side_effect=error) as request:
+        with patch("scripts.legal_extractor.gemini.urlopen", side_effect=error) as request:
             self.assertIsNone(self.resolver._call("test"))
             self.assertIsNone(self.resolver._call("test again"))
         self.assertEqual(request.call_count, 1)
@@ -475,7 +475,7 @@ class VerificationTests(unittest.TestCase):
                                            "content": {"parts": [{"text": '{"items": ['}]}}]}).encode()
         response = MagicMock()
         response.__enter__.return_value = io.BytesIO(body)
-        with patch("legal_extractor.gemini.urlopen", return_value=response):
+        with patch("scripts.legal_extractor.gemini.urlopen", return_value=response):
             self.assertIsNone(self.client._call("x", verify_schema, valid_verification, 8192))
         self.assertIsNone(self.client.stopped_reason)
         self.assertEqual(self.client.invalid_responses, 1)

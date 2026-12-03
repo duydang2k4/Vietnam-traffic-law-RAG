@@ -2,8 +2,8 @@ from __future__ import annotations
 
 import unittest
 
-from legal_extractor.evaluate import score_question
-from legal_extractor.retrieval import HybridIndex
+from scripts.legal_extractor.evaluate import score_question
+from scripts.legal_extractor.retrieval import HybridIndex
 
 SOURCE = {"filename": "vb.docx"}
 
