@@ -1,0 +1,161 @@
+{
+  "method": "strucchunk-inspired",
+  "documents": [
+    {
+      "source": "luat_35_2024_qh15_v1.docx",
+      "output": "luat_35_2024_qh15_v1/chunks.json",
+      "input_document_sha256": "486219bec15cfc34e82640bb2c7572abb40faeaa3d70084e0df0e97e8ef586d0",
+      "articles": 86,
+      "chunks": 110,
+      "source_chunks": 110,
+      "extra_context_views": 0,
+      "chunks_with_context": 0,
+      "context_excerpts": 0,
+      "chunks_over_1_5_limit": 0,
+      "target_occurrences": {
+        "already_in_source": 93,
+        "not_in_context": 73
+      },
+      "reference_occurrences": {
+        "resolved": 125,
+        "ambiguous": 9
+      }
+    },
+    {
+      "source": "luat_36_2024_qh15_v1.docx",
+      "output": "luat_36_2024_qh15_v1/chunks.json",
+      "input_document_sha256": "be2723829d2d24ca4af77f1368b1fab7fb938276baa2bb638936773f4b1c582e",
+      "articles": 89,
+      "chunks": 114,
+      "source_chunks": 114,
+      "extra_context_views": 0,
+      "chunks_with_context": 0,
+      "context_excerpts": 0,
+      "chunks_over_1_5_limit": 0,
+      "target_occurrences": {
+        "already_in_source": 80,
+        "not_in_context": 98
+      },
+      "reference_occurrences": {
+        "resolved": 120
+      }
+    },
+    {
+      "source": "nghi_dinh_151_2024_nd_cp.docx",
+      "output": "nghi_dinh_151_2024_nd_cp/chunks.json",
+      "input_document_sha256": "929468ff962e29ba7908e46e384e83dec0ceb5adc4eb4f10de19f234bb8071f0",
+      "articles": 39,
+      "chunks": 55,
+      "source_chunks": 55,
+      "extra_context_views": 0,
+      "chunks_with_context": 0,
+      "context_excerpts": 0,
+      "chunks_over_1_5_limit": 0,
+      "target_occurrences": {
+        "already_in_source": 30,
+        "not_in_context": 82
+      },
+      "reference_occurrences": {
+        "ambiguous": 17,
+        "resolved": 90,
+        "external": 7
+      }
+    },
+    {
+      "source": "nghi_dinh_168_2024_nd_cp.docx",
+      "output": "nghi_dinh_168_2024_nd_cp/chunks.json",
+      "input_document_sha256": "fd6c2b295f0da561961675902a1a46b99c242934f2d29f7d7b75bba0b77e580a",
+      "articles": 55,
+      "chunks": 190,
+      "source_chunks": 190,
+      "extra_context_views": 0,
+      "chunks_with_context": 0,
+      "context_excerpts": 0,
+      "chunks_over_1_5_limit": 0,
+      "target_occurrences": {
+        "already_in_source": 84,
+        "not_in_context": 1382
+      },
+      "reference_occurrences": {
+        "resolved": 863,
+        "external": 18,
+        "unresolved": 2,
+        "ambiguous": 138
+      }
+    },
+    {
+      "source": "nghi_dinh_94_2026_nd_cp.docx",
+      "output": "nghi_dinh_94_2026_nd_cp/chunks.json",
+      "input_document_sha256": "af36a5c1e017a2f1e4ae561747ab79224de08dedfb2d027b0e81751bcf3196af",
+      "articles": 43,
+      "chunks": 54,
+      "source_chunks": 54,
+      "extra_context_views": 0,
+      "chunks_with_context": 0,
+      "context_excerpts": 0,
+      "chunks_over_1_5_limit": 0,
+      "target_occurrences": {
+        "not_in_context": 48,
+        "already_in_source": 36
+      },
+      "reference_occurrences": {
+        "resolved": 89,
+        "external": 6
+      }
+    },
+    {
+      "source": "thong_tu_38_2024_tt_bgtvt.docx",
+      "output": "thong_tu_38_2024_tt_bgtvt/chunks.json",
+      "input_document_sha256": "5b590e18111c6ee5e5001d70e67733a088985b2e021694b083c0019e024e796d",
+      "articles": 12,
+      "chunks": 12,
+      "source_chunks": 12,
+      "extra_context_views": 0,
+      "chunks_with_context": 0,
+      "context_excerpts": 0,
+      "chunks_over_1_5_limit": 0,
+      "target_occurrences": {
+        "not_in_context": 6,
+        "already_in_source": 5
+      },
+      "reference_occurrences": {
+        "external": 3,
+        "resolved": 7
+      }
+    },
+    {
+      "source": "thong_tu_65_2024_tt_bca.docx",
+      "output": "thong_tu_65_2024_tt_bca/chunks.json",
+      "input_document_sha256": "37a6aec3fb93705d2a680c5a1c272566e84dd8bfc166c95417c4447092a42a85",
+      "articles": 11,
+      "chunks": 15,
+      "source_chunks": 15,
+      "extra_context_views": 0,
+      "chunks_with_context": 0,
+      "context_excerpts": 0,
+      "chunks_over_1_5_limit": 0,
+      "target_occurrences": {
+        "already_in_source": 3,
+        "not_in_context": 9
+      },
+      "reference_occurrences": {
+        "resolved": 7
+      }
+    },
+    {
+      "source": "thong_tu_65_2024_tt_bca_phu_luc.docx",
+      "output": "thong_tu_65_2024_tt_bca_phu_luc/chunks.json",
+      "input_document_sha256": "af304e9100d414e4caabf2f6da9a5ebe6f65cceac317ced39dca0ecb81c05721",
+      "articles": 0,
+      "chunks": 0,
+      "source_chunks": 0,
+      "extra_context_views": 0,
+      "chunks_with_context": 0,
+      "context_excerpts": 0,
+      "chunks_over_1_5_limit": 0,
+      "target_occurrences": {},
+      "reference_occurrences": {}
+    }
+  ],
+  "errors": []
+}

@@ -182,7 +182,49 @@ result = index.search("Nhường đường tại nơi giao nhau", encoder=encode
 
 Mỗi lần lập chỉ mục tạo một generation mới và chỉ cập nhật `current.json` sau khi ghi xong. Index ghi hash của các tệp chunk đầu vào và các thành phần index; khi chunk thay đổi, tìm kiếm yêu cầu lập lại index. `--allow-stale` chỉ dành cho trường hợp chủ ý dùng bản snapshot cũ. `--reuse-index` chỉ dùng lại vector khi nguyên văn chunk, model, revision, độ chính xác và giới hạn token khớp; thống kê `reused_embeddings` ghi số vector được dùng lại. Index được lưu dưới `data/retrieval_index/` và không đưa vào Git.
 
-BGE-M3 có giới hạn token riêng; chương trình kiểm tra tokenizer thực tế và báo lỗi nếu một chunk vượt giới hạn, thay vì âm thầm cắt. Đầu ra tìm kiếm là các đoạn và metadata để đối chiếu nguồn, chưa phải câu trả lời pháp lý hay xác nhận hiệu lực. Chưa có bộ câu hỏi và đáp án chuẩn tiếng Việt để đo Recall/MRR hay khẳng định mức cải thiện tìm kiếm.
+BGE-M3 có giới hạn token riêng; chương trình kiểm tra tokenizer thực tế và báo lỗi nếu một chunk vượt giới hạn, thay vì âm thầm cắt. Đầu ra tìm kiếm là các đoạn và metadata để đối chiếu nguồn, chưa phải câu trả lời pháp lý hay xác nhận hiệu lực.
+
+`--expand-references N` gắn thêm cho mỗi kết quả tối đa N chunk đầy đủ của các khoản/điểm mà chunk đó dẫn chiếu (cùng văn bản, một bước, cùng điều kiện như trích đoạn: `resolved`, nội bộ, không bị đánh dấu rà soát). Khác trích đoạn 200 ký tự, phần này trả nguyên chunk đích; đích đã nằm trong chính chunk được bỏ qua. Thứ hạng không thay đổi. Mặc định là 0 (tắt), giống bài báo.
+
+## Đánh giá trên bộ câu hỏi dẫn chiếu
+
+`data/evaluation/build_reference_questions.py` sinh `reference_questions_v2.json` (120 câu; `v1` được giữ nguyên). So với v1, mỗi câu có thêm:
+
+- `question_no_quote`: cùng ý hỏi nhưng không chép nguyên văn đoạn nguồn. Đây là câu theo mẫu, không phải câu người dùng viết.
+- Nhãn không phụ thuộc cách chia chunk: theo đoạn (`gold_source_block_ids`, `gold_evidence[].block_ids`) và theo điều (`gold_target_articles`, chỉ gồm điều đích, không gồm điều nguồn).
+- `label_check`: đối chiếu số điều/khoản/điểm trong cụm dẫn chiếu (kể cả số điều chung `article_context`) với nhãn. Phép kiểm tra này chỉ bắt lỗi số hiệu; nhãn vẫn đến từ bộ phân giải của dự án và vẫn cần chuyên gia rà.
+
+```powershell
+python data/evaluation/build_reference_questions.py
+python -m legal_extractor.evaluate --output data/evaluation/report_v2.json
+```
+
+Báo cáo tách `cross_chunk` (đích nằm ở chunk khác nguồn, 49 câu) với `same_chunk` (71 câu, tìm được nguồn là có đích). Nên dùng `cross_chunk` làm chỉ số chính. `targets_all@k` đúng khi mọi đích có ít nhất một đoạn trong top-k; `articles_all@k` là mức lỏng hơn theo điều. Mỗi chế độ được đo hai lần: `plain` và `expanded` (tính cả `--expand-references 3`). Vì phần mở rộng dùng chính các dẫn chiếu đã sinh ra nhãn, mức tăng của `expanded` là giới hạn trên khi bộ phân giải đúng, không phải số đo độc lập.
+
+### So sánh cách chia chunk
+
+Baseline như bài báo: cắt cố định 500 ký tự, không overlap, không breadcrumb, trên đúng các đoạn thuộc điều mà StrucChunk dùng (`legal_extractor/baseline_chunk.py`). Thêm một cấu hình StrucChunk không có trích đoạn dẫn chiếu để tách đóng góp của từng phần.
+
+```powershell
+python -m legal_extractor.baseline_chunk --output data/baselines/fixed500
+python -m legal_extractor.strucchunk --input data/extracted --output data/baselines/strucchunk_noref --max-cross-refs 0
+python -m legal_extractor.retrieval build --input data/baselines/fixed500 --index data/retrieval_index/fixed500
+python -m legal_extractor.retrieval build --input data/baselines/strucchunk_noref --index data/retrieval_index/strucchunk_noref
+python -m legal_extractor.evaluate --index data/retrieval_index/fixed500 --expand-references 0 --output data/evaluation/chunking_comparison/fixed500.json
+python -m legal_extractor.evaluate --index data/retrieval_index/strucchunk_noref --expand-references 0 --output data/evaluation/chunking_comparison/strucchunk_noref.json
+python -m legal_extractor.evaluate --index data/retrieval_index --expand-references 3 --output data/evaluation/chunking_comparison/strucchunk.json
+```
+
+Kết quả hybrid trên 120 câu, dạng `question_no_quote`:
+
+| Cấu hình | Chunk | Nguồn @1 | Đủ đích @5 | Đủ đích @10 |
+|---|---|---|---|---|
+| Cố định 500 ký tự | 1459 | 0,26 | 0,45 | 0,55 |
+| StrucChunk, không trích đoạn | 639 | 0,78 | 0,78 | 0,88 |
+| StrucChunk đầy đủ | 639 | 0,73 | 0,77 | 0,85 |
+| StrucChunk đầy đủ + `--expand-references 3` | 639 | 0,83 | 0,97 | 0,97 |
+
+Chia theo điều kèm breadcrumb cải thiện rõ so với cắt cố định. Trích đoạn 200 ký tự không cải thiện trên bộ này (chênh lệch nằm trong vài câu). Mở rộng dẫn chiếu tăng mạnh nhưng là giới hạn trên như đã nêu. Chunk cố định ngắn hơn nên top-k của baseline chứa ít văn bản hơn; đây là cách so sánh của bài báo, không cân bằng theo số ký tự. Nhãn chưa được chuyên gia rà.
 
 ## Kết quả và cách đọc
 

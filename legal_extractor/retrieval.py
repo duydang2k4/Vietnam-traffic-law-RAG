@@ -18,6 +18,8 @@ import uuid
 from datetime import datetime, timezone
 from pathlib import Path
 
+from .strucchunk import is_context_eligible
+
 
 DEFAULT_MODEL = "BAAI/bge-m3"
 DEFAULT_REVISION = "5617a9f61b028005a4858fdac845db406aefb181"
@@ -301,11 +303,67 @@ def reciprocal_rank_fusion(bm25: list[dict], dense: list[dict], k: int = 60) -> 
 class HybridIndex:
     def __init__(self, records: list[dict], sparse, dense, metadata: dict):
         self.records, self.sparse, self.dense, self.metadata = records, sparse, dense, metadata
+        self._node_records = None
+
+    def _records_by_node(self) -> dict:
+        """Map (source file, structure node) to the base chunks holding its paragraphs."""
+        if self._node_records is None:
+            mapping = {}
+            for index, record in enumerate(self.records):
+                if record["chunk"].get("context_variant_index", 0):
+                    continue
+                filename = record["source"]["filename"]
+                for segment in record["chunk"].get("source_segments", []):
+                    parts = (segment.get("source_node_id") or "").split("/")
+                    for depth in range(1, len(parts) + 1):
+                        if not parts[0]:
+                            break
+                        bucket = mapping.setdefault((filename, "/".join(parts[:depth])), [])
+                        if not bucket or bucket[-1] != index:
+                            bucket.append(index)
+            self._node_records = mapping
+        return self._node_records
+
+    def reference_expansions(self, record_index: int, limit: int) -> list[dict]:
+        """Full chunks of the provisions a retrieved chunk cites (one hop, same document).
+
+        Uses the same citations that StrucChunk may summarise in 200-character
+        excerpts, but returns the target chunks themselves. Targets already
+        inside the retrieved chunk are skipped. Ranking is not changed.
+        """
+        if limit < 1:
+            return []
+        record = self.records[record_index]
+        chunk = record["chunk"]
+        own_group = chunk.get("source_chunk_id", chunk["id"])
+        filename = record["source"]["filename"]
+        mapping = self._records_by_node()
+        result, seen = [], set()
+        for ref in chunk.get("references", []):
+            if not is_context_eligible(ref):
+                continue
+            for target in ref.get("target_ids", []):
+                if target in seen:
+                    continue
+                seen.add(target)
+                indices = mapping.get((filename, target), [])
+                groups = [self.records[i]["chunk"].get("source_chunk_id", self.records[i]["chunk"]["id"])
+                          for i in indices]
+                if not indices or own_group in groups:
+                    continue
+                result.append({"target_node_id": target, "reference_id": ref["id"], "reference_text": ref["text"],
+                               "chunk_ids": [self.records[i]["chunk"]["id"] for i in indices],
+                               "chunks": [self.records[i]["chunk"] for i in indices]})
+                if len(result) == limit:
+                    return result
+        return result
 
     def search(self, query: str, *, top_k: int = 5, candidate_k: int | None = None,
-               rrf_k: int = 60, mode: str = "hybrid", encoder=None) -> dict:
+               rrf_k: int = 60, mode: str = "hybrid", encoder=None, expand_references: int = 0) -> dict:
         if not query.strip() or top_k < 1 or rrf_k < 1 or mode not in {"bm25", "dense", "hybrid"}:
             raise ValueError("Câu hỏi, top-k, rrf-k hoặc chế độ tìm kiếm không hợp lệ.")
+        if expand_references < 0:
+            raise ValueError("expand-references phải >= 0.")
         if candidate_k is None:
             candidate_k = top_k * 2
         if candidate_k < top_k:
@@ -350,10 +408,21 @@ class HybridIndex:
                                                        "chunk": record["chunk"], "retrievers": []})
                 match["retrievers"].append(method)
                 scores[method] = {"rank": rank["rank"], "score": rank["score"], "chunk_id": chunk_id}
+            expansions = []
+            if expand_references:
+                seen_targets = set()
+                for method in ("bm25", "dense"):
+                    if method in item:
+                        for expansion in self.reference_expansions(item[method]["record_index"], expand_references):
+                            if expansion["target_node_id"] not in seen_targets and len(expansions) < expand_references:
+                                seen_targets.add(expansion["target_node_id"])
+                                expansions.append(expansion)
             results.append({"rank": position, "source_chunk_id": item["group"], "score": item["score"],
-                            "scores": scores, "matches": list(matches.values())})
+                            "scores": scores, "matches": list(matches.values()),
+                            "reference_expansions": expansions})
         return {"query": query, "method": mode, "top_k": top_k, "candidate_k": candidate_k,
-                "rrf_k": rrf_k if mode == "hybrid" else None, "results": results}
+                "rrf_k": rrf_k if mode == "hybrid" else None, "expand_references": expand_references,
+                "results": results}
 
 
 def load_encoder_for_index(index: HybridIndex, *, device: str = "auto", allow_download: bool = False):
@@ -389,6 +458,8 @@ def main(argv=None) -> int:
     search.add_argument("--device", choices=("cpu", "cuda", "auto"), default="auto")
     search.add_argument("--download-model", action="store_true")
     search.add_argument("--allow-stale", action="store_true")
+    search.add_argument("--expand-references", type=int, default=0,
+                        help="Gắn thêm tối đa N chunk đích của dẫn chiếu nội bộ cho mỗi kết quả (0 = tắt).")
     search.add_argument("--json", action="store_true", help="Trả toàn bộ metadata và nguồn dưới dạng JSON.")
     args = parser.parse_args(argv)
     try:
@@ -400,12 +471,17 @@ def main(argv=None) -> int:
                                                      "reused_embeddings", "skipped_annexes", "embedding")},
                              ensure_ascii=True, indent=2))
         else:
+            # Validate cheap arguments before loading the model.
+            if (not args.query.strip() or args.top_k < 1 or args.rrf_k < 1 or args.expand_references < 0
+                    or (args.candidate_k is not None and args.candidate_k < args.top_k)):
+                raise ValueError("Câu hỏi, top-k, candidate-k, rrf-k hoặc expand-references không hợp lệ.")
             index = load_index(args.index, allow_stale=args.allow_stale)
             encoder = None
             if args.mode in {"hybrid", "dense"}:
                 encoder = load_encoder_for_index(index, device=args.device, allow_download=args.download_model)
             result = index.search(args.query, top_k=args.top_k, candidate_k=args.candidate_k,
-                                  rrf_k=args.rrf_k, mode=args.mode, encoder=encoder)
+                                  rrf_k=args.rrf_k, mode=args.mode, encoder=encoder,
+                                  expand_references=args.expand_references)
             if args.json:
                 # Escaped JSON stays valid when Windows redirects stdout using
                 # a legacy code page; JSON readers recover the Unicode text.
@@ -417,6 +493,11 @@ def main(argv=None) -> int:
                         print(f"   [{', '.join(match['retrievers'])}] {match['chunk']['breadcrumb']}")
                         print(match["chunk"]["text"])
                         print()
+                    for expansion in hit["reference_expansions"]:
+                        print(f"   [dẫn chiếu “{expansion['reference_text']}” → {expansion['target_node_id']}]")
+                        for chunk in expansion["chunks"]:
+                            print(chunk["text"])
+                            print()
         return 0
     except (OSError, ValueError, KeyError, TypeError, RuntimeError) as exc:
         print(f"LỖI: {exc}", file=sys.stderr)

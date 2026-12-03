@@ -1,0 +1,1014 @@
+{
+  "schema_version": "1.0",
+  "method": "strucchunk-inspired",
+  "source": {
+    "filename": "thong_tu_38_2024_tt_bgtvt.docx",
+    "sha256": "0245c4498bfd156fc7bb073f4eb04a87b436c0c64929e4c310bcb6ac6cfbf67f",
+    "format": "docx",
+    "role": "document"
+  },
+  "input_schema_version": "0.1",
+  "input_extractor_version": "0.2.3",
+  "config": {
+    "chunk_size": 512,
+    "token_estimate": "ceil(characters/4)",
+    "overlap": 0.15,
+    "max_cross_refs": 0,
+    "excerpt_chars": 200,
+    "context_variants": false,
+    "breadcrumb_title_chars": 80
+  },
+  "summary": {
+    "articles": 12,
+    "chunks": 12,
+    "source_chunks": 12,
+    "extra_context_views": 0,
+    "chunks_with_context": 0,
+    "context_excerpts": 0,
+    "chunks_over_1_5_limit": 0,
+    "target_occurrences": {
+      "not_in_context": 6,
+      "already_in_source": 5
+    },
+    "reference_occurrences": {
+      "external": 3,
+      "resolved": 7
+    }
+  },
+  "chunks": [
+    {
+      "article_node_id": "article:1",
+      "article_number": "1",
+      "breadcrumb": "THÔNG TƯ 38/2024/TT-BGTVT > Chương I: QUY ĐỊNH CHUNG > Điều 1: Phạm vi điều chỉnh",
+      "start_node_id": "article:1",
+      "start_location": "",
+      "text": "[THÔNG TƯ 38/2024/TT-BGTVT > Chương I: QUY ĐỊNH CHUNG > Điều 1: Phạm vi điều chỉnh]\nĐiều 1. Phạm vi điều chỉnh\n\tThông tư này quy định về tốc độ thiết kế của đường bộ; tốc độ khai thác và khoảng cách an toàn của xe cơ giới, xe máy chuyên dùng khi tham gia giao thông trên đường bộ, trừ xe ưu tiên đang đi làm nhiệm vụ theo quy định của pháp luật.",
+      "source_segments": [
+        {
+          "block_id": "b000011",
+          "start": 0,
+          "end": 26,
+          "source_node_id": "article:1"
+        },
+        {
+          "block_id": "b000012",
+          "start": 0,
+          "end": 234,
+          "source_node_id": "article:1"
+        }
+      ],
+      "references": [],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "estimated_tokens": 87,
+      "chunk_index": 0,
+      "id": "thong_tu_38_2024_tt_bgtvt.docx::article:1::0000",
+      "source_chunk_id": "thong_tu_38_2024_tt_bgtvt.docx::article:1::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:2",
+      "article_number": "2",
+      "breadcrumb": "THÔNG TƯ 38/2024/TT-BGTVT > Chương I: QUY ĐỊNH CHUNG > Điều 2: Đối tượng áp dụng",
+      "start_node_id": "article:2",
+      "start_location": "",
+      "text": "[THÔNG TƯ 38/2024/TT-BGTVT > Chương I: QUY ĐỊNH CHUNG > Điều 2: Đối tượng áp dụng]\nĐiều 2. Đối tượng áp dụng\n\tThông tư này áp dụng đối với người lái xe, người điều khiển xe máy chuyên dùng và tổ chức, cá nhân liên quan đến quản lý và thực hiện các quy định về tốc độ thiết kế, tốc độ khai thác của đường bộ và khoảng cách an toàn của xe cơ giới, xe máy chuyên dùng khi tham gia giao thông trên đường bộ.",
+      "source_segments": [
+        {
+          "block_id": "b000013",
+          "start": 0,
+          "end": 25,
+          "source_node_id": "article:2"
+        },
+        {
+          "block_id": "b000014",
+          "start": 0,
+          "end": 294,
+          "source_node_id": "article:2"
+        }
+      ],
+      "references": [],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "estimated_tokens": 101,
+      "chunk_index": 0,
+      "id": "thong_tu_38_2024_tt_bgtvt.docx::article:2::0000",
+      "source_chunk_id": "thong_tu_38_2024_tt_bgtvt.docx::article:2::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:3",
+      "article_number": "3",
+      "breadcrumb": "THÔNG TƯ 38/2024/TT-BGTVT > Chương I: QUY ĐỊNH CHUNG > Điều 3: Giải thích từ ngữ",
+      "start_node_id": "article:3",
+      "start_location": "",
+      "text": "[THÔNG TƯ 38/2024/TT-BGTVT > Chương I: QUY ĐỊNH CHUNG > Điều 3: Giải thích từ ngữ]\nĐiều 3. Giải thích từ ngữ\nTrong Thông tư này, các từ ngữ dưới đây được hiểu như sau:\n1. \tĐường bộ trong khu đông dân cư là đoạn đường bộ nằm trong khu vực nội thành phố, nội thị xã, nội thị trấn và những đoạn đường có đông dân cư sinh sống sát dọc theo đường, được xác định bằng biển báo “Bắt đầu khu đông dân cư” và biển báo “Hết khu đông dân cư”.\n2. \tĐường đôi là đường có chiều đi và chiều về được phân biệt bằng dải phân cách giữa.\n3. \tĐường một chiều là đường chỉ cho đi một chiều.\n4. \tĐường hai chiều là đường dùng chung cho cả chiều đi và về trên cùng một phần đường xe chạy mà không có dải phân cách giữa.\n5. \tTrọng tải là khối lượng hàng hóa chuyên chở cho phép, được ghi trên Giấy chứng nhận an toàn kỹ thuật và bảo vệ môi trường của phương tiện giao thông cơ giới đường bộ, Giấy chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường xe cơ giới nhập khẩu hoặc Giấy chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường kiểu loại ô tô sản xuất, lắp ráp.\n6. \tTốc độ khai thác tối đa là giá trị tốc độ lớn nhất cho phép phương tiện tham gia giao thông trên đường bộ bảo đảm an toàn giao thông và khai thác hiệu quả tuyến đường.\n7. \tTốc độ khai thác tối thiểu là giá trị tốc độ nhỏ nhất cho phép phương tiện tham gia giao thông trên đường bộ bảo đảm an toàn giao thông và khai thác hiệu quả tuyến đường.\n8. \tKhoảng cách an toàn là cự ly tối thiểu giữa phương tiện phía sau với phương tiện đang di chuyển liền trước, cùng làn đường, bảo đảm tránh xảy ra va chạm trong trường hợp phương tiện phía trước đột ngột giảm tốc độ hoặc dừng lại.\n9. \tTốc độ lưu hành là giá trị tốc độ của phương tiện tại thời điểm tham gia giao thông trên đường bộ.",
+      "source_segments": [
+        {
+          "block_id": "b000015",
+          "start": 0,
+          "end": 25,
+          "source_node_id": "article:3"
+        },
+        {
+          "block_id": "b000016",
+          "start": 0,
+          "end": 58,
+          "source_node_id": "article:3"
+        },
+        {
+          "block_id": "b000017",
+          "start": 0,
+          "end": 260,
+          "source_node_id": "article:3/clause:1"
+        },
+        {
+          "block_id": "b000018",
+          "start": 0,
+          "end": 83,
+          "source_node_id": "article:3/clause:2"
+        },
+        {
+          "block_id": "b000019",
+          "start": 0,
+          "end": 47,
+          "source_node_id": "article:3/clause:3"
+        },
+        {
+          "block_id": "b000020",
+          "start": 0,
+          "end": 123,
+          "source_node_id": "article:3/clause:4"
+        },
+        {
+          "block_id": "b000021",
+          "start": 0,
+          "end": 357,
+          "source_node_id": "article:3/clause:5"
+        },
+        {
+          "block_id": "b000022",
+          "start": 0,
+          "end": 168,
+          "source_node_id": "article:3/clause:6"
+        },
+        {
+          "block_id": "b000023",
+          "start": 0,
+          "end": 171,
+          "source_node_id": "article:3/clause:7"
+        },
+        {
+          "block_id": "b000024",
+          "start": 0,
+          "end": 229,
+          "source_node_id": "article:3/clause:8"
+        },
+        {
+          "block_id": "b000025",
+          "start": 0,
+          "end": 99,
+          "source_node_id": "article:3/clause:9"
+        }
+      ],
+      "references": [],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "estimated_tokens": 435,
+      "chunk_index": 0,
+      "id": "thong_tu_38_2024_tt_bgtvt.docx::article:3::0000",
+      "source_chunk_id": "thong_tu_38_2024_tt_bgtvt.docx::article:3::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:4",
+      "article_number": "4",
+      "breadcrumb": "THÔNG TƯ 38/2024/TT-BGTVT > Chương I: QUY ĐỊNH CHUNG > Điều 4: Nguyên tắc chấp hành quy định về tốc độ khai thác và khoảng cách an toàn khi điề…",
+      "start_node_id": "article:4",
+      "start_location": "",
+      "text": "[THÔNG TƯ 38/2024/TT-BGTVT > Chương I: QUY ĐỊNH CHUNG > Điều 4: Nguyên tắc chấp hành quy định về tốc độ khai thác và khoảng cách an toàn khi điề…]\n\tĐiều 4. Nguyên tắc chấp hành quy định về tốc độ khai thác và khoảng cách an toàn khi điều khiển phương tiện trên đường bộ\n1. \tKhi tham gia giao thông trên đường bộ, người lái xe, người điều khiển xe máy chuyên dùng phải chấp hành quy định về tốc độ khai thác và khoảng cách an toàn theo quy định tại Điều 12 Luật Trật tự, an toàn giao thông đường bộ.\n2. \tTại những đoạn đường không bố trí biển báo tốc độ khai thác tối đa, không bố trí biển báo khoảng cách an toàn giữa hai xe, người điều khiển phương tiện tham gia giao thông phải thực hiện theo quy định tại Điều 6, Điều 7, Điều 8 và Điều 11 Thông tư này.",
+      "source_segments": [
+        {
+          "block_id": "b000026",
+          "start": 0,
+          "end": 122,
+          "source_node_id": "article:4"
+        },
+        {
+          "block_id": "b000027",
+          "start": 0,
+          "end": 225,
+          "source_node_id": "article:4/clause:1"
+        },
+        {
+          "block_id": "b000028",
+          "start": 0,
+          "end": 253,
+          "source_node_id": "article:4/clause:2"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000001",
+          "source_node_id": "article:4/clause:1",
+          "source_block_id": "b000027",
+          "span": {
+            "start": 175,
+            "end": 182
+          },
+          "text": "Điều 12",
+          "scope": "external",
+          "status": "external",
+          "target_ids": [],
+          "reason": "explicit_other_document"
+        },
+        {
+          "id": "ref:000002",
+          "source_node_id": "article:4/clause:2",
+          "source_block_id": "b000028",
+          "span": {
+            "start": 206,
+            "end": 239
+          },
+          "text": "Điều 6, Điều 7, Điều 8 và Điều 11",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:6",
+            "article:7",
+            "article:8",
+            "article:11"
+          ],
+          "reason": "targets_exist_in_same_document"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 4,
+      "estimated_tokens": 189,
+      "chunk_index": 0,
+      "id": "thong_tu_38_2024_tt_bgtvt.docx::article:4::0000",
+      "source_chunk_id": "thong_tu_38_2024_tt_bgtvt.docx::article:4::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:5",
+      "article_number": "5",
+      "breadcrumb": "THÔNG TƯ 38/2024/TT-BGTVT > Chương II: TỐC ĐỘ THIẾT KẾ CỦA ĐƯỜNG BỘ; TỐC ĐỘ KHAI THÁC CỦA ĐƯỜNG BỘ, KHOẢNG CÁCH AN TOÀN… > Điều 5: Tốc độ thiết kế của đường bộ",
+      "start_node_id": "article:5",
+      "start_location": "",
+      "text": "[THÔNG TƯ 38/2024/TT-BGTVT > Chương II: TỐC ĐỘ THIẾT KẾ CỦA ĐƯỜNG BỘ; TỐC ĐỘ KHAI THÁC CỦA ĐƯỜNG BỘ, KHOẢNG CÁCH AN TOÀN… > Điều 5: Tốc độ thiết kế của đường bộ]\n\tĐiều 5. Tốc độ thiết kế của đường bộ\n1. \tTốc độ thiết kế của đường bộ là giá trị vận tốc được dùng để tính toán các chỉ tiêu kỹ thuật của đường bộ. Tốc độ thiết kế của đường bộ được xác định trong giai đoạn đầu tư xây dựng, nâng cấp, cải tạo đường bộ nhằm bảo đảm cho phương tiện di chuyển an toàn; được quyết định theo cấp kỹ thuật của đường bộ và điều kiện địa hình.\n2. \tTốc độ thiết kế đường bộ cao tốc là giá trị vận tốc được dùng để tính toán các chỉ tiêu kỹ thuật của đường bộ cao tốc, được xác định theo cấp đường cao tốc. Khi thiết kế đường bộ cao tốc có thể áp dụng tốc độ thiết kế khác nhau theo từng đoạn nhưng phải bảo đảm các yêu cầu về chiều dài đoạn chuyển tiếp và tốc độ thiết kế trung gian giữa các đoạn. Tốc độ thiết kế đường bộ cao tốc được xác định theo Quy chuẩn kỹ thuật quốc gia về đường bộ cao tốc QCVN 115:2024/BGTVT.\n3. \tTốc độ thiết kế đường bộ được xác định theo Tiêu chuẩn quốc gia TCVN 4054: 2005 Đường ô tô - Yêu cầu thiết kế.\n4. \tTốc độ thiết kế đường bộ trong phạm vi đô thị được xác định theo Quy chuẩn kỹ thuật quốc gia về hệ thống công trình hạ tầng kỹ thuật QCVN 07-4:2023/BXD.\n5. Tốc độ thiết kế đường giao thông nông thôn được xác định theo Tiêu chuẩn quốc gia TCVN 10380:2014 Đường giao thông nông thôn - Yêu cầu thiết kế.",
+      "source_segments": [
+        {
+          "block_id": "b000031",
+          "start": 0,
+          "end": 37,
+          "source_node_id": "article:5"
+        },
+        {
+          "block_id": "b000032",
+          "start": 0,
+          "end": 328,
+          "source_node_id": "article:5/clause:1"
+        },
+        {
+          "block_id": "b000033",
+          "start": 0,
+          "end": 470,
+          "source_node_id": "article:5/clause:2"
+        },
+        {
+          "block_id": "b000034",
+          "start": 0,
+          "end": 111,
+          "source_node_id": "article:5/clause:3"
+        },
+        {
+          "block_id": "b000035",
+          "start": 0,
+          "end": 153,
+          "source_node_id": "article:5/clause:4"
+        },
+        {
+          "block_id": "b000036",
+          "start": 0,
+          "end": 147,
+          "source_node_id": "article:5/clause:5"
+        }
+      ],
+      "references": [],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "estimated_tokens": 357,
+      "chunk_index": 0,
+      "id": "thong_tu_38_2024_tt_bgtvt.docx::article:5::0000",
+      "source_chunk_id": "thong_tu_38_2024_tt_bgtvt.docx::article:5::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:6",
+      "article_number": "6",
+      "breadcrumb": "THÔNG TƯ 38/2024/TT-BGTVT > Chương II: TỐC ĐỘ THIẾT KẾ CỦA ĐƯỜNG BỘ; TỐC ĐỘ KHAI THÁC CỦA ĐƯỜNG BỘ, KHOẢNG CÁCH AN TOÀN… > Điều 6: Tốc độ khai thác tối đa cho phép xe cơ giới tham gia giao thông trên đường bộ (t…",
+      "start_node_id": "article:6",
+      "start_location": "",
+      "text": "[THÔNG TƯ 38/2024/TT-BGTVT > Chương II: TỐC ĐỘ THIẾT KẾ CỦA ĐƯỜNG BỘ; TỐC ĐỘ KHAI THÁC CỦA ĐƯỜNG BỘ, KHOẢNG CÁCH AN TOÀN… > Điều 6: Tốc độ khai thác tối đa cho phép xe cơ giới tham gia giao thông trên đường bộ (t…]\nĐiều 6. Tốc độ khai thác tối đa cho phép xe cơ giới tham gia giao thông trên đường bộ (trừ đường cao tốc)\n1. \tTốc độ khai thác tối đa cho phép xe cơ giới tham gia giao thông trên đường bộ trong khu vực đông dân cư\n\tBảng 1\nLoại xe cơ giới đường bộ\nTốc độ khai thác tối đa (km/h)\nĐường đôi; đường một chiều có từ hai làn xe cơ giới trở lên\nĐường hai chiều; đường một chiều có một làn xe cơ giới\nCác loại xe cơ giới, trừ các xe được quy định tại Điều 7 và Điều 8 Thông tư này\n60\n50\n2. \tTốc độ khai thác tối đa cho phép xe cơ giới tham gia giao thông trên đường bộ ngoài khu vực đông dân cư\n\tBảng 2\nLoại xe cơ giới đường bộ\nTốc độ khai thác tối đa (km/h)\nĐường đôi; đường một chiều có từ hai làn xe cơ giới trở lên\nĐường hai chiều; đường một chiều có một làn xe cơ giới\nXe ô tô chở người đến 28 chỗ không kể chỗ của người lái xe (trừ xe buýt); ô tô tải có trọng tải không lớn hơn 3,5 tấn\n90\n80\nXe ô tô chở người trên 28 chỗ không kể chỗ người lái xe (trừ xe buýt); ô tô tải có trọng tải trên 3,5 tấn (trừ ô tô xi téc) \n80\n70\nXe buýt; ô tô đầu kéo kéo sơ mi rơ moóc (trừ ô tô đầu kéo kéo sơ mi rơ moóc xi téc); xe mô tô; ô tô chuyên dùng (trừ ô tô trộn vữa, ô tô trộn bê tông lưu động)\n70\n60\nÔ tô kéo rơ moóc; ô tô kéo xe khác; ô tô trộn vữa, ô tô trộn bê tông lưu động, ô tô xi téc, ô tô đầu kéo kéo sơ mi rơ moóc xi téc, ô tô kéo theo rơ moóc xi téc\n60\n50",
+      "source_segments": [
+        {
+          "block_id": "b000037",
+          "start": 0,
+          "end": 105,
+          "source_node_id": "article:6"
+        },
+        {
+          "block_id": "b000038",
+          "start": 0,
+          "end": 104,
+          "source_node_id": "article:6/clause:1"
+        },
+        {
+          "block_id": "b000039",
+          "start": 0,
+          "end": 7,
+          "source_node_id": "article:6/clause:1"
+        },
+        {
+          "block_id": "b000040/r0/c0/p0",
+          "start": 0,
+          "end": 24,
+          "source_node_id": "article:6/clause:1"
+        },
+        {
+          "block_id": "b000040/r0/c1/p0",
+          "start": 0,
+          "end": 30,
+          "source_node_id": "article:6/clause:1"
+        },
+        {
+          "block_id": "b000040/r1/c1/p0",
+          "start": 0,
+          "end": 59,
+          "source_node_id": "article:6/clause:1"
+        },
+        {
+          "block_id": "b000040/r1/c2/p0",
+          "start": 0,
+          "end": 54,
+          "source_node_id": "article:6/clause:1"
+        },
+        {
+          "block_id": "b000040/r2/c0/p0",
+          "start": 0,
+          "end": 79,
+          "source_node_id": "article:6/clause:1"
+        },
+        {
+          "block_id": "b000040/r2/c1/p0",
+          "start": 0,
+          "end": 2,
+          "source_node_id": "article:6/clause:1"
+        },
+        {
+          "block_id": "b000040/r2/c2/p0",
+          "start": 0,
+          "end": 2,
+          "source_node_id": "article:6/clause:1"
+        },
+        {
+          "block_id": "b000041",
+          "start": 0,
+          "end": 104,
+          "source_node_id": "article:6/clause:2"
+        },
+        {
+          "block_id": "b000042",
+          "start": 0,
+          "end": 7,
+          "source_node_id": "article:6/clause:2"
+        },
+        {
+          "block_id": "b000043/r0/c0/p0",
+          "start": 0,
+          "end": 24,
+          "source_node_id": "article:6/clause:2"
+        },
+        {
+          "block_id": "b000043/r0/c1/p0",
+          "start": 0,
+          "end": 30,
+          "source_node_id": "article:6/clause:2"
+        },
+        {
+          "block_id": "b000043/r1/c1/p0",
+          "start": 0,
+          "end": 59,
+          "source_node_id": "article:6/clause:2"
+        },
+        {
+          "block_id": "b000043/r1/c2/p0",
+          "start": 0,
+          "end": 54,
+          "source_node_id": "article:6/clause:2"
+        },
+        {
+          "block_id": "b000043/r2/c0/p0",
+          "start": 0,
+          "end": 117,
+          "source_node_id": "article:6/clause:2"
+        },
+        {
+          "block_id": "b000043/r2/c1/p0",
+          "start": 0,
+          "end": 2,
+          "source_node_id": "article:6/clause:2"
+        },
+        {
+          "block_id": "b000043/r2/c2/p0",
+          "start": 0,
+          "end": 2,
+          "source_node_id": "article:6/clause:2"
+        },
+        {
+          "block_id": "b000043/r3/c0/p0",
+          "start": 0,
+          "end": 124,
+          "source_node_id": "article:6/clause:2"
+        },
+        {
+          "block_id": "b000043/r3/c1/p0",
+          "start": 0,
+          "end": 2,
+          "source_node_id": "article:6/clause:2"
+        },
+        {
+          "block_id": "b000043/r3/c2/p0",
+          "start": 0,
+          "end": 2,
+          "source_node_id": "article:6/clause:2"
+        },
+        {
+          "block_id": "b000043/r4/c0/p0",
+          "start": 0,
+          "end": 159,
+          "source_node_id": "article:6/clause:2"
+        },
+        {
+          "block_id": "b000043/r4/c1/p0",
+          "start": 0,
+          "end": 2,
+          "source_node_id": "article:6/clause:2"
+        },
+        {
+          "block_id": "b000043/r4/c2/p0",
+          "start": 0,
+          "end": 2,
+          "source_node_id": "article:6/clause:2"
+        },
+        {
+          "block_id": "b000043/r5/c0/p0",
+          "start": 0,
+          "end": 159,
+          "source_node_id": "article:6/clause:2"
+        },
+        {
+          "block_id": "b000043/r5/c1/p0",
+          "start": 0,
+          "end": 2,
+          "source_node_id": "article:6/clause:2"
+        },
+        {
+          "block_id": "b000043/r5/c2/p0",
+          "start": 0,
+          "end": 2,
+          "source_node_id": "article:6/clause:2"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000003",
+          "source_node_id": "article:6/clause:1",
+          "source_block_id": "b000040/r2/c0/p0",
+          "span": {
+            "start": 50,
+            "end": 66
+          },
+          "text": "Điều 7 và Điều 8",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:7",
+            "article:8"
+          ],
+          "reason": "targets_exist_in_same_document"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 2,
+      "estimated_tokens": 392,
+      "chunk_index": 0,
+      "id": "thong_tu_38_2024_tt_bgtvt.docx::article:6::0000",
+      "source_chunk_id": "thong_tu_38_2024_tt_bgtvt.docx::article:6::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:7",
+      "article_number": "7",
+      "breadcrumb": "THÔNG TƯ 38/2024/TT-BGTVT > Chương II: TỐC ĐỘ THIẾT KẾ CỦA ĐƯỜNG BỘ; TỐC ĐỘ KHAI THÁC CỦA ĐƯỜNG BỘ, KHOẢNG CÁCH AN TOÀN… > Điều 7: Tốc độ khai thác tối đa cho phép đối với xe máy chuyên dùng, xe gắn máy và các l…",
+      "start_node_id": "article:7",
+      "start_location": "",
+      "text": "[THÔNG TƯ 38/2024/TT-BGTVT > Chương II: TỐC ĐỘ THIẾT KẾ CỦA ĐƯỜNG BỘ; TỐC ĐỘ KHAI THÁC CỦA ĐƯỜNG BỘ, KHOẢNG CÁCH AN TOÀN… > Điều 7: Tốc độ khai thác tối đa cho phép đối với xe máy chuyên dùng, xe gắn máy và các l…]\n\tĐiều 7. Tốc độ khai thác tối đa cho phép đối với xe máy chuyên dùng, xe gắn máy và các loại xe tương tự tham gia giao thông trên đường bộ (trừ đường cao tốc)\n\tXe máy chuyên dùng, xe gắn máy và các loại xe tương tự khi tham gia giao thông, tốc độ khai thác tối đa là 40 km/h.",
+      "source_segments": [
+        {
+          "block_id": "b000044",
+          "start": 0,
+          "end": 158,
+          "source_node_id": "article:7"
+        },
+        {
+          "block_id": "b000045",
+          "start": 0,
+          "end": 116,
+          "source_node_id": "article:7"
+        }
+      ],
+      "references": [],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "estimated_tokens": 123,
+      "chunk_index": 0,
+      "id": "thong_tu_38_2024_tt_bgtvt.docx::article:7::0000",
+      "source_chunk_id": "thong_tu_38_2024_tt_bgtvt.docx::article:7::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:8",
+      "article_number": "8",
+      "breadcrumb": "THÔNG TƯ 38/2024/TT-BGTVT > Chương II: TỐC ĐỘ THIẾT KẾ CỦA ĐƯỜNG BỘ; TỐC ĐỘ KHAI THÁC CỦA ĐƯỜNG BỘ, KHOẢNG CÁCH AN TOÀN… > Điều 8: Tốc độ khai thác tối đa cho phép đối với xe chở người bốn bánh có gắn động cơ, x…",
+      "start_node_id": "article:8",
+      "start_location": "",
+      "text": "[THÔNG TƯ 38/2024/TT-BGTVT > Chương II: TỐC ĐỘ THIẾT KẾ CỦA ĐƯỜNG BỘ; TỐC ĐỘ KHAI THÁC CỦA ĐƯỜNG BỘ, KHOẢNG CÁCH AN TOÀN… > Điều 8: Tốc độ khai thác tối đa cho phép đối với xe chở người bốn bánh có gắn động cơ, x…]\n\t\tĐiều 8. Tốc độ khai thác tối đa cho phép đối với xe chở người bốn bánh có gắn động cơ, xe chở hàng bốn bánh có gắn động cơ tham gia giao thông trên đường bộ (trừ đường cao tốc)\n1. \tXe chở người bốn bánh có gắn động cơ khi tham gia giao thông trong phạm vi và thời gian cho phép hoạt động, tốc độ khai thác tối đa là 30 km/h.\n2. \tXe chở hàng bốn bánh có gắn động cơ khi tham gia giao thông trong phạm vi và thời gian cho phép hoạt động, tốc độ khai thác tối đa là 50 km/h.",
+      "source_segments": [
+        {
+          "block_id": "b000046",
+          "start": 0,
+          "end": 178,
+          "source_node_id": "article:8"
+        },
+        {
+          "block_id": "b000047",
+          "start": 0,
+          "end": 144,
+          "source_node_id": "article:8/clause:1"
+        },
+        {
+          "block_id": "b000048",
+          "start": 0,
+          "end": 143,
+          "source_node_id": "article:8/clause:2"
+        }
+      ],
+      "references": [],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "estimated_tokens": 172,
+      "chunk_index": 0,
+      "id": "thong_tu_38_2024_tt_bgtvt.docx::article:8::0000",
+      "source_chunk_id": "thong_tu_38_2024_tt_bgtvt.docx::article:8::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:9",
+      "article_number": "9",
+      "breadcrumb": "THÔNG TƯ 38/2024/TT-BGTVT > Chương II: TỐC ĐỘ THIẾT KẾ CỦA ĐƯỜNG BỘ; TỐC ĐỘ KHAI THÁC CỦA ĐƯỜNG BỘ, KHOẢNG CÁCH AN TOÀN… > Điều 9: Tốc độ khai thác tối đa, tốc độ khai thác tối thiểu cho phép đối với các loại xe…",
+      "start_node_id": "article:9",
+      "start_location": "",
+      "text": "[THÔNG TƯ 38/2024/TT-BGTVT > Chương II: TỐC ĐỘ THIẾT KẾ CỦA ĐƯỜNG BỘ; TỐC ĐỘ KHAI THÁC CỦA ĐƯỜNG BỘ, KHOẢNG CÁCH AN TOÀN… > Điều 9: Tốc độ khai thác tối đa, tốc độ khai thác tối thiểu cho phép đối với các loại xe…]\n\tĐiều 9. Tốc độ khai thác tối đa, tốc độ khai thác tối thiểu cho phép đối với các loại xe cơ giới, xe máy chuyên dùng trên đường cao tốc\n1. \t\tĐường cao tốc phải được đặt biển báo tốc độ khai thác tối đa, tốc độ khai thác tối thiểu.\n2. \t\tTốc độ khai thác tối đa cho phép trên đường cao tốc là 120 km/h.\n3. \t\tTốc độ khai thác tối thiểu cho phép trên đường cao tốc là 60 km/h. Trường hợp đường cao tốc có tốc độ thiết kế 60 km/h thì tốc độ khai thác tối thiểu thực hiện theo phương án tổ chức giao thông được cấp có thẩm quyền phê duyệt.\n4. \t\tTrị số tốc độ khai thác tối đa, tối thiểu cho phép trên đường cao tốc, kể cả các đường nhánh ra, vào đường cao tốc được xác định trong phương án tổ chức giao thông được cấp có thẩm quyền phê duyệt.",
+      "source_segments": [
+        {
+          "block_id": "b000049",
+          "start": 0,
+          "end": 136,
+          "source_node_id": "article:9"
+        },
+        {
+          "block_id": "b000050",
+          "start": 0,
+          "end": 91,
+          "source_node_id": "article:9/clause:1"
+        },
+        {
+          "block_id": "b000051",
+          "start": 0,
+          "end": 66,
+          "source_node_id": "article:9/clause:2"
+        },
+        {
+          "block_id": "b000052",
+          "start": 0,
+          "end": 229,
+          "source_node_id": "article:9/clause:3"
+        },
+        {
+          "block_id": "b000053",
+          "start": 0,
+          "end": 199,
+          "source_node_id": "article:9/clause:4"
+        }
+      ],
+      "references": [],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "estimated_tokens": 238,
+      "chunk_index": 0,
+      "id": "thong_tu_38_2024_tt_bgtvt.docx::article:9::0000",
+      "source_chunk_id": "thong_tu_38_2024_tt_bgtvt.docx::article:9::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:10",
+      "article_number": "10",
+      "breadcrumb": "THÔNG TƯ 38/2024/TT-BGTVT > Chương II: TỐC ĐỘ THIẾT KẾ CỦA ĐƯỜNG BỘ; TỐC ĐỘ KHAI THÁC CỦA ĐƯỜNG BỘ, KHOẢNG CÁCH AN TOÀN… > Điều 10: Đặt biển báo tốc độ khai thác",
+      "start_node_id": "article:10",
+      "start_location": "",
+      "text": "[THÔNG TƯ 38/2024/TT-BGTVT > Chương II: TỐC ĐỘ THIẾT KẾ CỦA ĐƯỜNG BỘ; TỐC ĐỘ KHAI THÁC CỦA ĐƯỜNG BỘ, KHOẢNG CÁCH AN TOÀN… > Điều 10: Đặt biển báo tốc độ khai thác]\n\t\tĐiều 10. Đặt biển báo tốc độ khai thác\n1. \t\tViệc đặt biển báo tốc độ khai thác thực hiện theo quy định của pháp luật về báo hiệu đường bộ và phải căn cứ vào điều kiện thực tế của đoạn tuyến, tuyến đường về: kết cấu hạ tầng giao thông đường bộ, lưu lượng, loại phương tiện và thời gian trong ngày.\n2. \t\tCơ quan có thẩm quyền quy định tại khoản 3 Điều này quyết định đặt biển báo hiệu các trường hợp dưới đây:\na) \tĐối với đường đôi, đặt biển báo tốc độ khai thác tối đa riêng cho từng chiều đường;\nb) \tĐặt biển báo tốc độ khai thác tối đa cho một khoảng thời gian trong ngày (biển phụ, biển điện tử);\nc) \tĐặt biển báo tốc độ khai thác tối đa riêng đối với các loại phương tiện có nguy cơ mất an toàn giao thông cao;\nd) \tĐặt biển báo tốc độ khai thác trong trường hợp quy định tại khoản 4 Điều này.\n3. \tCơ quan có thẩm quyền quyết định đặt biển báo đối với các trường hợp quy định tại khoản 2 Điều này, bao gồm:\n\ta) Cục Đường bộ Việt Nam, Cục Đường Cao tốc Việt Nam đối với đường cao tốc được Bộ Giao thông vận tải giao quản lý;\n\tb) Cục Đường bộ Việt Nam đối với đường cao tốc do doanh nghiệp được Nhà nước giao quản lý, vận hành, khai thác; hệ thống quốc lộ và đường khác thuộc phạm vi quản lý của Bộ Giao thông vận tải;\n\tc) Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương đối với đường cao tốc, quốc lộ, đường tỉnh, đường huyện, đường xã, đường thôn, đường đô thị và đường chuyên dùng có hoạt động giao thông công cộng thuộc phạm vi quản lý.\n4. \tCơ quan quản lý đường bộ có thẩm quyền quy định tại khoản 3 Điều này chủ trì, phối hợp với lực lượng cảnh sát giao thông trên tuyến, Ủy ban nhân dân cấp huyện nơi có đoạn đường cần đặt biển báo tốc độ cho phép để xem xét, quyết định tốc độ khai thác cho phép và tổ chức thực hiện đặt biển báo tốc độ trong các trường hợp sau:\na) \tĐường bộ đang khai thác nằm trong khu vực đông dân cư có điều kiện bất lợi (đường một chiều hoặc đường hai chiều có tổng bề rộng phần xe chạy nhỏ hơn 3,0 m và tập trung công trình hạ tầng liên tiếp, sát mép phần xe chạy, tầm nhìn hạn chế).\nb) \tĐường bộ đang khai thác nằm ngoài khu vực đông dân cư thuộc các đoạn đường cấp IV, cấp V, cấp VI và các đoạn đường theo cấp kỹ thuật quy định tại điểm d khoản 2 Điều 10 Luật Đường bộ, có điều kiện bất lợi, tiềm ẩn nguy cơ xảy ra mất an toàn giao thông (bán kính đường cong nhỏ, đường cong liên tiếp, độ dốc dọc lớn, tầm nhìn hạn chế).\nc) \tĐường bộ đang khai thác được lực lượng cảnh sát giao thông hoặc cơ quan chức năng của địa phương có ý kiến đề nghị xem xét điều chỉnh tốc độ khai thác.",
+      "source_segments": [
+        {
+          "block_id": "b000054",
+          "start": 0,
+          "end": 40,
+          "source_node_id": "article:10"
+        },
+        {
+          "block_id": "b000055",
+          "start": 0,
+          "end": 254,
+          "source_node_id": "article:10/clause:1"
+        },
+        {
+          "block_id": "b000056",
+          "start": 0,
+          "end": 107,
+          "source_node_id": "article:10/clause:2"
+        },
+        {
+          "block_id": "b000057",
+          "start": 0,
+          "end": 84,
+          "source_node_id": "article:10/clause:2/point:a"
+        },
+        {
+          "block_id": "b000058",
+          "start": 0,
+          "end": 99,
+          "source_node_id": "article:10/clause:2/point:b"
+        },
+        {
+          "block_id": "b000059",
+          "start": 0,
+          "end": 111,
+          "source_node_id": "article:10/clause:2/point:c"
+        },
+        {
+          "block_id": "b000060",
+          "start": 0,
+          "end": 78,
+          "source_node_id": "article:10/clause:2/point:d"
+        },
+        {
+          "block_id": "b000061",
+          "start": 0,
+          "end": 109,
+          "source_node_id": "article:10/clause:3"
+        },
+        {
+          "block_id": "b000062",
+          "start": 0,
+          "end": 116,
+          "source_node_id": "article:10/clause:3/point:a"
+        },
+        {
+          "block_id": "b000063",
+          "start": 0,
+          "end": 192,
+          "source_node_id": "article:10/clause:3/point:b"
+        },
+        {
+          "block_id": "b000064",
+          "start": 0,
+          "end": 227,
+          "source_node_id": "article:10/clause:3/point:c"
+        },
+        {
+          "block_id": "b000065",
+          "start": 0,
+          "end": 326,
+          "source_node_id": "article:10/clause:4"
+        },
+        {
+          "block_id": "b000066",
+          "start": 0,
+          "end": 240,
+          "source_node_id": "article:10/clause:4/point:a"
+        },
+        {
+          "block_id": "b000067",
+          "start": 0,
+          "end": 335,
+          "source_node_id": "article:10/clause:4/point:b"
+        },
+        {
+          "block_id": "b000068",
+          "start": 0,
+          "end": 152,
+          "source_node_id": "article:10/clause:4/point:c"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000004",
+          "source_node_id": "article:10/clause:2",
+          "source_block_id": "b000056",
+          "span": {
+            "start": 37,
+            "end": 53
+          },
+          "text": "khoản 3 Điều này",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:10/clause:3"
+          ],
+          "reason": "targets_exist_in_same_document"
+        },
+        {
+          "id": "ref:000005",
+          "source_node_id": "article:10/clause:2/point:d",
+          "source_block_id": "b000060",
+          "span": {
+            "start": 61,
+            "end": 77
+          },
+          "text": "khoản 4 Điều này",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:10/clause:4"
+          ],
+          "reason": "targets_exist_in_same_document"
+        },
+        {
+          "id": "ref:000006",
+          "source_node_id": "article:10/clause:3",
+          "source_block_id": "b000061",
+          "span": {
+            "start": 83,
+            "end": 99
+          },
+          "text": "khoản 2 Điều này",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:10/clause:2"
+          ],
+          "reason": "targets_exist_in_same_document"
+        },
+        {
+          "id": "ref:000007",
+          "source_node_id": "article:10/clause:4",
+          "source_block_id": "b000065",
+          "span": {
+            "start": 53,
+            "end": 69
+          },
+          "text": "khoản 3 Điều này",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:10/clause:3"
+          ],
+          "reason": "targets_exist_in_same_document"
+        },
+        {
+          "id": "ref:000008",
+          "source_node_id": "article:10/clause:4/point:b",
+          "source_block_id": "b000067",
+          "span": {
+            "start": 147,
+            "end": 169
+          },
+          "text": "điểm d khoản 2 Điều 10",
+          "scope": "external",
+          "status": "external",
+          "target_ids": [],
+          "reason": "explicit_other_document"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "estimated_tokens": 671,
+      "chunk_index": 0,
+      "id": "thong_tu_38_2024_tt_bgtvt.docx::article:10::0000",
+      "source_chunk_id": "thong_tu_38_2024_tt_bgtvt.docx::article:10::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:11",
+      "article_number": "11",
+      "breadcrumb": "THÔNG TƯ 38/2024/TT-BGTVT > Chương II: TỐC ĐỘ THIẾT KẾ CỦA ĐƯỜNG BỘ; TỐC ĐỘ KHAI THÁC CỦA ĐƯỜNG BỘ, KHOẢNG CÁCH AN TOÀN… > Điều 11: Khoảng cách an toàn giữa hai xe khi tham gia giao thông trên đường bộ",
+      "start_node_id": "article:11",
+      "start_location": "",
+      "text": "[THÔNG TƯ 38/2024/TT-BGTVT > Chương II: TỐC ĐỘ THIẾT KẾ CỦA ĐƯỜNG BỘ; TỐC ĐỘ KHAI THÁC CỦA ĐƯỜNG BỘ, KHOẢNG CÁCH AN TOÀN… > Điều 11: Khoảng cách an toàn giữa hai xe khi tham gia giao thông trên đường bộ]\n\tĐiều 11. Khoảng cách an toàn giữa hai xe khi tham gia giao thông trên đường bộ\n1. \tKhi điều khiển phương tiện tham gia giao thông trên đường bộ, người lái xe, người điều khiển xe máy chuyên dùng phải giữ một khoảng cách an toàn đối với xe chạy liền trước cùng làn hoặc cùng phần đường, cùng chiều xe của mình; ở nơi có biển báo \"Cự ly tối thiểu giữa hai xe\" phải giữ khoảng cách không nhỏ hơn trị số ghi trên biển báo.\n2. \tKhoảng cách an toàn giữa hai xe khi tham gia giao thông trên đường\na) \tTrong điều kiện mặt đường khô ráo, không có sương mù, mặt đường không trơn trượt, địa hình bằng phẳng, đường thẳng, tầm nhìn bảo đảm, khoảng cách an toàn ứng với mỗi tốc độ được quy định như sau:\n\tBảng 3\nTốc độ lưu hành (V km/h)\nKhoảng cách an toàn (m)\nV = 60\n35\n60 < V ≤ 80\n55\n80 < V ≤ 100\n70\n100 < V ≤ 120\n100\nKhi điều khiển xe chạy với tốc độ dưới 60 km/h, người lái xe, người điều khiển xe máy chuyên dùng phải chủ động giữ khoảng cách an toàn phù hợp với xe chạy liền trước xe của mình; khoảng cách này tùy thuộc vào mật độ phương tiện, tình hình giao thông thực tế để đảm bảo an toàn giao thông.\nb) \tTrong điều kiện trời mưa, có sương mù, mặt đường trơn trượt, đường có địa hình quanh co, đèo dốc, tầm nhìn hạn chế, người lái xe phải điều chỉnh khoảng cách an toàn lớn hơn trị số ghi trên biển báo hoặc trị số được quy định tại điểm a khoản này.",
+      "source_segments": [
+        {
+          "block_id": "b000069",
+          "start": 0,
+          "end": 79,
+          "source_node_id": "article:11"
+        },
+        {
+          "block_id": "b000070",
+          "start": 0,
+          "end": 336,
+          "source_node_id": "article:11/clause:1"
+        },
+        {
+          "block_id": "b000071",
+          "start": 0,
+          "end": 67,
+          "source_node_id": "article:11/clause:2"
+        },
+        {
+          "block_id": "b000072",
+          "start": 0,
+          "end": 196,
+          "source_node_id": "article:11/clause:2/point:a"
+        },
+        {
+          "block_id": "b000073",
+          "start": 0,
+          "end": 7,
+          "source_node_id": "article:11/clause:2/point:a"
+        },
+        {
+          "block_id": "b000074/r0/c0/p0",
+          "start": 0,
+          "end": 24,
+          "source_node_id": "article:11/clause:2/point:a"
+        },
+        {
+          "block_id": "b000074/r0/c1/p0",
+          "start": 0,
+          "end": 23,
+          "source_node_id": "article:11/clause:2/point:a"
+        },
+        {
+          "block_id": "b000074/r1/c0/p0",
+          "start": 0,
+          "end": 6,
+          "source_node_id": "article:11/clause:2/point:a"
+        },
+        {
+          "block_id": "b000074/r1/c1/p0",
+          "start": 0,
+          "end": 2,
+          "source_node_id": "article:11/clause:2/point:a"
+        },
+        {
+          "block_id": "b000074/r2/c0/p0",
+          "start": 0,
+          "end": 11,
+          "source_node_id": "article:11/clause:2/point:a"
+        },
+        {
+          "block_id": "b000074/r2/c1/p0",
+          "start": 0,
+          "end": 2,
+          "source_node_id": "article:11/clause:2/point:a"
+        },
+        {
+          "block_id": "b000074/r3/c0/p0",
+          "start": 0,
+          "end": 12,
+          "source_node_id": "article:11/clause:2/point:a"
+        },
+        {
+          "block_id": "b000074/r3/c1/p0",
+          "start": 0,
+          "end": 2,
+          "source_node_id": "article:11/clause:2/point:a"
+        },
+        {
+          "block_id": "b000074/r4/c0/p0",
+          "start": 0,
+          "end": 13,
+          "source_node_id": "article:11/clause:2/point:a"
+        },
+        {
+          "block_id": "b000074/r4/c1/p0",
+          "start": 0,
+          "end": 3,
+          "source_node_id": "article:11/clause:2/point:a"
+        },
+        {
+          "block_id": "b000075",
+          "start": 0,
+          "end": 289,
+          "source_node_id": "article:11/clause:2/point:a"
+        },
+        {
+          "block_id": "b000076",
+          "start": 0,
+          "end": 246,
+          "source_node_id": "article:11/clause:2/point:b"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000009",
+          "source_node_id": "article:11/clause:2/point:b",
+          "source_block_id": "b000076",
+          "span": {
+            "start": 229,
+            "end": 245
+          },
+          "text": "điểm a khoản này",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:11/clause:2/point:a"
+          ],
+          "reason": "targets_exist_in_same_document"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "estimated_tokens": 388,
+      "chunk_index": 0,
+      "id": "thong_tu_38_2024_tt_bgtvt.docx::article:11::0000",
+      "source_chunk_id": "thong_tu_38_2024_tt_bgtvt.docx::article:11::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:12",
+      "article_number": "12",
+      "breadcrumb": "THÔNG TƯ 38/2024/TT-BGTVT > Chương III: HIỆU LỰC THI HÀNH > Điều 12: Hiệu lực thi hành",
+      "start_node_id": "article:12",
+      "start_location": "",
+      "text": "[THÔNG TƯ 38/2024/TT-BGTVT > Chương III: HIỆU LỰC THI HÀNH > Điều 12: Hiệu lực thi hành]\nĐiều 12. Hiệu lực thi hành\n1. \tThông tư này có hiệu lực kể từ ngày 01 tháng 01 năm 2025 và thay thế Thông tư số 31/2019/TT-BGTVT ngày 29 tháng 8 năm 2019 của Bộ trưởng Bộ Giao thông vận tải quy định về tốc độ và khoảng cách an toàn của xe cơ giới, xe máy chuyên dùng tham gia giao thông đường bộ, thay thế Điều 15 Thông tư số 06/2023/TT-BGTVT ngày 12 tháng 5 năm 2023 của Bộ trưởng Bộ Giao thông vận tải sửa đổi, bổ sung một số điều của các Thông tư liên quan đến quản lý, khai thác, sử dụng, bảo trì và bảo vệ đường bộ.\n2. \tTrường hợp các văn bản quy phạm được dẫn chiếu tại Thông tư này được sửa đổi, bổ sung hoặc thay thế thì áp dụng các văn bản sửa đổi, bổ sung hoặc thay thế./.",
+      "source_segments": [
+        {
+          "block_id": "b000079",
+          "start": 0,
+          "end": 26,
+          "source_node_id": "article:12"
+        },
+        {
+          "block_id": "b000080",
+          "start": 0,
+          "end": 490,
+          "source_node_id": "article:12/clause:1"
+        },
+        {
+          "block_id": "b000081",
+          "start": 0,
+          "end": 158,
+          "source_node_id": "article:12/clause:2"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000010",
+          "source_node_id": "article:12/clause:1",
+          "source_block_id": "b000080",
+          "span": {
+            "start": 276,
+            "end": 283
+          },
+          "text": "Điều 15",
+          "scope": "external",
+          "status": "external",
+          "target_ids": [],
+          "reason": "explicit_other_document"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "estimated_tokens": 193,
+      "chunk_index": 0,
+      "id": "thong_tu_38_2024_tt_bgtvt.docx::article:12::0000",
+      "source_chunk_id": "thong_tu_38_2024_tt_bgtvt.docx::article:12::0000",
+      "context_variant_index": 0
+    }
+  ],
+  "input_document_sha256": "5b590e18111c6ee5e5001d70e67733a088985b2e021694b083c0019e024e796d"
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "method": "strucchunk-inspired",
+  "source": {
+    "filename": "thong_tu_65_2024_tt_bca_phu_luc.docx",
+    "sha256": "27a0b9573befda7d284e8ef6a8c1d1eac653e615ca703bd1f9f31350850b4672",
+    "format": "docx",
+    "role": "annex",
+    "recognized_by": "filename_suffix",
+    "parent_filename": "thong_tu_65_2024_tt_bca.docx"
+  },
+  "input_schema_version": "0.1",
+  "input_extractor_version": "0.2.3",
+  "config": {
+    "chunk_size": 512,
+    "token_estimate": "ceil(characters/4)",
+    "overlap": 0.15,
+    "max_cross_refs": 0,
+    "excerpt_chars": 200,
+    "context_variants": false,
+    "breadcrumb_title_chars": 80
+  },
+  "summary": {
+    "articles": 0,
+    "chunks": 0,
+    "source_chunks": 0,
+    "extra_context_views": 0,
+    "chunks_with_context": 0,
+    "context_excerpts": 0,
+    "chunks_over_1_5_limit": 0,
+    "target_occurrences": {},
+    "reference_occurrences": {}
+  },
+  "chunks": [],
+  "input_document_sha256": "af304e9100d414e4caabf2f6da9a5ebe6f65cceac317ced39dca0ecb81c05721"
+}

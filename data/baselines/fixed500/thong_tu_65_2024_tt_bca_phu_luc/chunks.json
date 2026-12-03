@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "method": "fixed-500-chars",
+  "source": {
+    "filename": "thong_tu_65_2024_tt_bca_phu_luc.docx",
+    "sha256": "27a0b9573befda7d284e8ef6a8c1d1eac653e615ca703bd1f9f31350850b4672",
+    "format": "docx",
+    "role": "annex",
+    "recognized_by": "filename_suffix",
+    "parent_filename": "thong_tu_65_2024_tt_bca.docx"
+  },
+  "config": {
+    "size": 500,
+    "overlap": 0
+  },
+  "summary": {
+    "chunks": 0
+  },
+  "chunks": [],
+  "input_document_sha256": "af304e9100d414e4caabf2f6da9a5ebe6f65cceac317ced39dca0ecb81c05721"
+}

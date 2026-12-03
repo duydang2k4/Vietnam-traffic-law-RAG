@@ -25,6 +25,14 @@ REVIEW_OUTCOMES = {"disputed", "disputed_unmapped", "disputed_not_reference", "l
 BREADCRUMB_TITLE_CHARS = 80
 
 
+def is_context_eligible(ref: dict) -> bool:
+    """A resolved internal citation that no review step has questioned."""
+    verification = ref.get("verification") or {}
+    return (ref["status"] == "resolved" and ref["scope"] in INTERNAL_SCOPES
+            and not verification.get("review_required", False)
+            and verification.get("outcome") not in REVIEW_OUTCOMES)
+
+
 class StructureChunker:
     """Create article-based chunks with one-hop, source-linked context."""
 
@@ -173,10 +181,7 @@ class StructureChunker:
         return result
 
     def _is_eligible(self, ref: dict) -> bool:
-        verification = ref.get("verification", {})
-        return (ref["status"] == "resolved" and ref["scope"] in INTERNAL_SCOPES
-                and not verification.get("review_required", False)
-                and verification.get("outcome") not in REVIEW_OUTCOMES)
+        return is_context_eligible(ref)
 
     def _target_is_present(self, target_id: str, segments: list[dict]) -> bool:
         paragraphs = self.node_paragraphs[target_id]
