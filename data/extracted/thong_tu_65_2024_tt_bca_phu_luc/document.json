@@ -1,0 +1,1785 @@
+{
+  "schema_version": "0.1",
+  "extractor_version": "0.2.3",
+  "metadata": {
+    "number": null,
+    "number_evidence": null,
+    "type": null
+  },
+  "source": {
+    "filename": "thong_tu_65_2024_tt_bca_phu_luc.docx",
+    "sha256": "27a0b9573befda7d284e8ef6a8c1d1eac653e615ca703bd1f9f31350850b4672",
+    "format": "docx",
+    "role": "annex",
+    "recognized_by": "filename_suffix",
+    "parent_filename": "thong_tu_65_2024_tt_bca.docx"
+  },
+  "blocks": [
+    {
+      "id": "b000000",
+      "type": "table",
+      "rows": [
+        {
+          "index": 0,
+          "grid_before": 0,
+          "cells": [
+            {
+              "id": "b000000/r0/c0",
+              "grid_column": 0,
+              "grid_span": 2,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000000/r0/c0/p0",
+                  "type": "paragraph",
+                  "text": "PHỤ LỤC",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r0/c0/p1",
+                  "type": "paragraph",
+                  "text": "Biểu mẫu sử dụng trong kiểm tra kiến thức pháp luật về trật tự, ",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r0/c0/p2",
+                  "type": "paragraph",
+                  "text": "an toàn giao thông đường bộ để được phục hồi điểm giấy phép lái xe",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r0/c0/p3",
+                  "type": "paragraph",
+                  "text": "(Kèm theo Thông tư số 65/2024/TT-BCA ngày 12 tháng 11 năm 2024 của ",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r0/c0/p4",
+                  "type": "paragraph",
+                  "text": "Bộ trưởng Bộ Công an quy định kiểm tra kiến thức pháp luật về trật tự, ",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r0/c0/p5",
+                  "type": "paragraph",
+                  "text": "an toàn giao thông đường bộ để được phục hồi điểm giấy phép lái xe)",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r0/c0/p6",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r0/c0/p7",
+                  "type": "paragraph",
+                  "text": "                                                                                                                Mẫu số 01",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r0/c0/p8",
+                  "type": "paragraph",
+                  "text": "                                                                   ",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "grid_before": 0,
+          "cells": [
+            {
+              "id": "b000000/r1/c0",
+              "grid_column": 0,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000000/r1/c0/p0",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r1/c0/p1",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r1/c0/p2",
+                  "type": "paragraph",
+                  "text": "Ảnh chân dung",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r1/c0/p3",
+                  "type": "paragraph",
+                  "text": " 3 cm x 4 cm (chụp không quá 06 tháng)",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r1/c0/p4",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000000/r1/c1",
+              "grid_column": 1,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000000/r1/c1/p0",
+                  "type": "paragraph",
+                  "text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\n",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r1/c1/p1",
+                  "type": "paragraph",
+                  "text": "ĐƠN ĐỀ NGHỊ KIỂM TRA KIẾN THỨC PHÁP LUẬT",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r1/c1/p2",
+                  "type": "paragraph",
+                  "text": "VỀ TRẬT TỰ, AN TOÀN GIAO THÔNG ĐƯỜNG BỘ",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "grid_before": 0,
+          "cells": [
+            {
+              "id": "b000000/r2/c0",
+              "grid_column": 0,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000000/r2/c0/p0",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000000/r2/c1",
+              "grid_column": 1,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000000/r2/c1/p0",
+                  "type": "paragraph",
+                  "text": "Kính gửi: …………………………….",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r2/c1/p1",
+                  "type": "paragraph",
+                  "text": "Tên tôi là: ......................................................................................",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r2/c1/p2",
+                  "type": "paragraph",
+                  "text": "Sinh ngày: ………………….…………………….........................",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r2/c1/p3",
+                  "type": "paragraph",
+                  "text": "Dân tộc:………………………..Quốc tịch:……………………..",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r2/c1/p4",
+                  "type": "paragraph",
+                  "text": "Số định danh cá nhân/Số thẻ thường trú/Số thẻ tạm trú:…………",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r2/c1/p5",
+                  "type": "paragraph",
+                  "text": "Nơi thường trú       Nơi tạm trú       Nơi ở hiện tại ……………….",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r2/c1/p6",
+                  "type": "paragraph",
+                  "text": "……………………………………………………………………",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r2/c1/p7",
+                  "type": "paragraph",
+                  "text": "……………………………………………………………………",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r2/c1/p8",
+                  "type": "paragraph",
+                  "text": "Giấy phép lái xe số…….. hạng……ngày cấp……...tại…………",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r2/c1/p9",
+                  "type": "paragraph",
+                  "text": "Đã bị trừ hết điểm từ ngày……………………………………………",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r2/c1/p10",
+                  "type": "paragraph",
+                  "text": "Số điện thoại liên hệ:…………………Địa chỉ email:…………..",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r2/c1/p11",
+                  "type": "paragraph",
+                  "text": "Ngày đăng ký kiểm tra:…………………………………………..",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r2/c1/p12",
+                  "type": "paragraph",
+                  "text": "Đăng ký người phiên dịch:        Có                  Không           ",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r2/c1/p13",
+                  "type": "paragraph",
+                  "text": "Tôi xin cam đoan những nội dung trên là đúng sự thật và chịu trách nhiệm trước pháp luật.",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r2/c1/p14",
+                  "type": "paragraph",
+                  "text": "                                        ………, ngày ….. tháng …. năm….\n                                                NGƯỜI LÀM ĐƠN \n                                              (Ký, ghi rõ họ và tên)",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b000001",
+      "type": "paragraph",
+      "text": "",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000002",
+      "type": "paragraph",
+      "text": "",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000003",
+      "type": "paragraph",
+      "text": "",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000004",
+      "type": "paragraph",
+      "text": "                                                                                                                ",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000005",
+      "type": "paragraph",
+      "text": "                                                                                                              Mẫu số 02",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000006",
+      "type": "table",
+      "rows": [
+        {
+          "index": 0,
+          "grid_before": 0,
+          "cells": [
+            {
+              "id": "b000006/r0/c0",
+              "grid_column": 0,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000006/r0/c0/p0",
+                  "type": "paragraph",
+                  "text": "\t……..(1)…….",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000006/r0/c0/p1",
+                  "type": "paragraph",
+                  "text": "\t  …(2)…..",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000006/r0/c1",
+              "grid_column": 1,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000006/r0/c1/p0",
+                  "type": "paragraph",
+                  "text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000006/r0/c1/p1",
+                  "type": "paragraph",
+                  "text": "Độc lập - Tự do - Hạnh phúc",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b000007",
+      "type": "paragraph",
+      "text": "",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000008",
+      "type": "paragraph",
+      "text": "BIÊN BẢN KIỂM TRA KIẾN THỨC PHÁP LUẬT",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000009",
+      "type": "paragraph",
+      "text": "VỀ TRẬT TỰ, AN TOÀN GIAO THÔNG ĐƯỜNG BỘ",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000010",
+      "type": "paragraph",
+      "text": "",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000011",
+      "type": "paragraph",
+      "text": "Họ và tên: ……………………………………………………………………….",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000012",
+      "type": "paragraph",
+      "text": "\tSinh ngày:…………. …………………................................................................",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000013",
+      "type": "paragraph",
+      "text": "Số định danh cá nhân/Số thẻ thường trú/Số thẻ tạm trú:…………………………",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000014",
+      "type": "paragraph",
+      "text": "Giấy phép lái xe số…….. hạng……ngày cấp……...tại………………………….",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000015",
+      "type": "paragraph",
+      "text": "Đã bị trừ hết điểm từ ngày:……………………………………………………….",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000016",
+      "type": "paragraph",
+      "text": "",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000017",
+      "type": "paragraph",
+      "text": "I. KẾT QUẢ KIỂM TRA LÝ THUYẾT KIẾN THỨC PHÁP LUẬT",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000018",
+      "type": "paragraph",
+      "text": "Ngày kiểm tra:……………………… Lần thứ:………………………………",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000019",
+      "type": "table",
+      "rows": [
+        {
+          "index": 0,
+          "grid_before": 0,
+          "cells": [
+            {
+              "id": "b000019/r0/c0",
+              "grid_column": 0,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000019/r0/c0/p0",
+                  "type": "paragraph",
+                  "text": "Số điểm tối đa",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000019/r0/c1",
+              "grid_column": 1,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000019/r0/c1/p0",
+                  "type": "paragraph",
+                  "text": "Số điểm đạt được",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000019/r0/c2",
+              "grid_column": 2,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000019/r0/c2/p0",
+                  "type": "paragraph",
+                  "text": "Kết luận ",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000019/r0/c3",
+              "grid_column": 3,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000019/r0/c3/p0",
+                  "type": "paragraph",
+                  "text": "Cán bộ kiểm tra ký và ghi rõ họ tên",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "grid_before": 0,
+          "cells": [
+            {
+              "id": "b000019/r1/c0",
+              "grid_column": 0,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000019/r1/c0/p0",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000019/r1/c1",
+              "grid_column": 1,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000019/r1/c1/p0",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000019/r1/c2",
+              "grid_column": 2,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000019/r1/c2/p0",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000019/r1/c3",
+              "grid_column": 3,
+              "grid_span": 1,
+              "vertical_merge": "restart",
+              "blocks": [
+                {
+                  "id": "b000019/r1/c3/p0",
+                  "type": "paragraph",
+                  "text": "(CB1)                     (CB2)",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "grid_before": 0,
+          "cells": [
+            {
+              "id": "b000019/r2/c0",
+              "grid_column": 0,
+              "grid_span": 3,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000019/r2/c0/p0",
+                  "type": "paragraph",
+                  "text": "Người dự kiểm tra, người ",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000019/r2/c0/p1",
+                  "type": "paragraph",
+                  "text": "phiên dịch (nếu có) ký tên (điểm chỉ)",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000019/r2/c0/p2",
+                  "type": "paragraph",
+                  "text": "                   ",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000019/r2/c0/p3",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000019/r2/c0/p4",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000019/r2/c1",
+              "grid_column": 3,
+              "grid_span": 1,
+              "vertical_merge": "continue",
+              "blocks": [
+                {
+                  "id": "b000019/r2/c1/p0",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b000020",
+      "type": "paragraph",
+      "text": "",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000021",
+      "type": "paragraph",
+      "text": "II. KẾT QUẢ KIỂM TRA KIẾN THỨC PHÁP LUẬT THEO MÔ PHỎNG ",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000022",
+      "type": "paragraph",
+      "text": "Ngày kiểm tra:………………………………. Lần thứ:…………………………",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000023",
+      "type": "table",
+      "rows": [
+        {
+          "index": 0,
+          "grid_before": 0,
+          "cells": [
+            {
+              "id": "b000023/r0/c0",
+              "grid_column": 0,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000023/r0/c0/p0",
+                  "type": "paragraph",
+                  "text": "Số điểm tối đa",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000023/r0/c1",
+              "grid_column": 1,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000023/r0/c1/p0",
+                  "type": "paragraph",
+                  "text": "Số điểm đạt được",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000023/r0/c2",
+              "grid_column": 2,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000023/r0/c2/p0",
+                  "type": "paragraph",
+                  "text": "Kết luận ",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000023/r0/c3",
+              "grid_column": 3,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000023/r0/c3/p0",
+                  "type": "paragraph",
+                  "text": "Cán bộ kiểm tra ký và ghi rõ họ tên",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "grid_before": 0,
+          "cells": [
+            {
+              "id": "b000023/r1/c0",
+              "grid_column": 0,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000023/r1/c0/p0",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000023/r1/c1",
+              "grid_column": 1,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000023/r1/c1/p0",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000023/r1/c2",
+              "grid_column": 2,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000023/r1/c2/p0",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000023/r1/c3",
+              "grid_column": 3,
+              "grid_span": 1,
+              "vertical_merge": "restart",
+              "blocks": [
+                {
+                  "id": "b000023/r1/c3/p0",
+                  "type": "paragraph",
+                  "text": "(CB1)                     (CB2)",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "grid_before": 0,
+          "cells": [
+            {
+              "id": "b000023/r2/c0",
+              "grid_column": 0,
+              "grid_span": 3,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000023/r2/c0/p0",
+                  "type": "paragraph",
+                  "text": "Người dự kiểm tra, người ",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000023/r2/c0/p1",
+                  "type": "paragraph",
+                  "text": "phiên dịch (nếu có) ký tên (điểm chỉ)",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000023/r2/c0/p2",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000023/r2/c1",
+              "grid_column": 3,
+              "grid_span": 1,
+              "vertical_merge": "continue",
+              "blocks": [
+                {
+                  "id": "b000023/r2/c1/p0",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b000024",
+      "type": "paragraph",
+      "text": "\tKết quả: Đạt                Không đạt",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000025",
+      "type": "paragraph",
+      "text": "\t",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000026",
+      "type": "paragraph",
+      "text": "\tIII. XÁC NHẬN KẾT QUẢ KIỂM TRA",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000027",
+      "type": "paragraph",
+      "text": "\t…….(2)…… xác nhận ông/bà ……… có kết quả kiểm tra: ………… (4)………",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000028",
+      "type": "table",
+      "rows": [
+        {
+          "index": 0,
+          "grid_before": 0,
+          "cells": [
+            {
+              "id": "b000028/r0/c0",
+              "grid_column": 0,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000028/r0/c0/p0",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000028/r0/c1",
+              "grid_column": 1,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000028/r0/c1/p0",
+                  "type": "paragraph",
+                  "text": "…..(3)….., ngày……tháng……năm….",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000028/r0/c1/p1",
+                  "type": "paragraph",
+                  "text": "THỦ TRƯỞNG ĐƠN VỊ",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000028/r0/c1/p2",
+                  "type": "paragraph",
+                  "text": "(Ký tên, đóng dấu)",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000028/r0/c1/p3",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b000029",
+      "type": "paragraph",
+      "text": "Ghi chú: ",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000030",
+      "type": "paragraph",
+      "text": "(1) Tên cơ quan chủ quản.",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000031",
+      "type": "paragraph",
+      "text": "(2) Tên cơ quan có thẩm quyền kiểm tra.",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000032",
+      "type": "paragraph",
+      "text": "(3) Tên tỉnh, thành phố trực thuộc trung ương.",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000033",
+      "type": "paragraph",
+      "text": "(4) Ghi rõ đạt yêu cầu được phục hồi điểm giấy phép lái xe kể từ ngày ……; trường hợp không đạt yêu cầu thì ghi rõ không đạt.",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    }
+  ],
+  "assets": [],
+  "notes": {
+    "footnotes": [],
+    "endnotes": []
+  },
+  "warnings": [],
+  "structure": {
+    "nodes": [
+      {
+        "id": "document",
+        "kind": "document",
+        "number": null,
+        "title": "",
+        "parent_id": null,
+        "heading_block_id": null,
+        "block_ids": []
+      },
+      {
+        "id": "preamble",
+        "kind": "preamble",
+        "number": null,
+        "title": "",
+        "parent_id": "document",
+        "heading_block_id": null,
+        "block_ids": []
+      },
+      {
+        "id": "annex:file",
+        "kind": "annex",
+        "number": null,
+        "title": "Biểu mẫu sử dụng trong kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ để được phục hồi điểm giấy phép lái xe",
+        "parent_id": "document",
+        "heading_block_id": "b000000/r0/c0/p0",
+        "block_ids": [
+          "b000000",
+          "b000001",
+          "b000002",
+          "b000003",
+          "b000004",
+          "b000005",
+          "b000006",
+          "b000007",
+          "b000008",
+          "b000009",
+          "b000010",
+          "b000011",
+          "b000012",
+          "b000013",
+          "b000014",
+          "b000015",
+          "b000016",
+          "b000017",
+          "b000018",
+          "b000019",
+          "b000020",
+          "b000021",
+          "b000022",
+          "b000023",
+          "b000024",
+          "b000025",
+          "b000026",
+          "b000027",
+          "b000028",
+          "b000029",
+          "b000030",
+          "b000031",
+          "b000032",
+          "b000033"
+        ],
+        "categories": [
+          "form"
+        ],
+        "sections": [
+          {
+            "block_id": "b000017",
+            "text": "I. KẾT QUẢ KIỂM TRA LÝ THUYẾT KIẾN THỨC PHÁP LUẬT"
+          },
+          {
+            "block_id": "b000021",
+            "text": "II. KẾT QUẢ KIỂM TRA KIẾN THỨC PHÁP LUẬT THEO MÔ PHỎNG"
+          },
+          {
+            "block_id": "b000026",
+            "text": "III. XÁC NHẬN KẾT QUẢ KIỂM TRA"
+          }
+        ],
+        "forms": [
+          {
+            "block_id": "b000000/r0/c0/p7",
+            "text": "Mẫu số 01"
+          },
+          {
+            "block_id": "b000005",
+            "text": "Mẫu số 02"
+          }
+        ],
+        "form_groups": [
+          {
+            "heading_block_id": "b000000/r0/c0/p7",
+            "title": "Mẫu số 01",
+            "block_ids": [
+              "b000000",
+              "b000001",
+              "b000002",
+              "b000003",
+              "b000004"
+            ]
+          },
+          {
+            "heading_block_id": "b000005",
+            "title": "Mẫu số 02",
+            "block_ids": [
+              "b000005",
+              "b000006",
+              "b000007",
+              "b000008",
+              "b000009",
+              "b000010",
+              "b000011",
+              "b000012",
+              "b000013",
+              "b000014",
+              "b000015",
+              "b000016",
+              "b000017",
+              "b000018",
+              "b000019",
+              "b000020",
+              "b000021",
+              "b000022",
+              "b000023",
+              "b000024",
+              "b000025",
+              "b000026",
+              "b000027",
+              "b000028",
+              "b000029",
+              "b000030",
+              "b000031",
+              "b000032",
+              "b000033"
+            ]
+          }
+        ],
+        "tables": [
+          {
+            "block_id": "b000000",
+            "preceding_paragraph_id": null,
+            "rows": 3,
+            "role_candidate": "form",
+            "header_cell_candidates": [
+              "b000000/r0/c0"
+            ]
+          },
+          {
+            "block_id": "b000006",
+            "preceding_paragraph_id": "b000005",
+            "rows": 1,
+            "role_candidate": "form",
+            "header_cell_candidates": [
+              "b000006/r0/c0",
+              "b000006/r0/c1"
+            ]
+          },
+          {
+            "block_id": "b000019",
+            "preceding_paragraph_id": "b000018",
+            "rows": 3,
+            "role_candidate": "form",
+            "header_cell_candidates": [
+              "b000019/r0/c0",
+              "b000019/r0/c1",
+              "b000019/r0/c2",
+              "b000019/r0/c3"
+            ]
+          },
+          {
+            "block_id": "b000023",
+            "preceding_paragraph_id": "b000022",
+            "rows": 3,
+            "role_candidate": "form",
+            "header_cell_candidates": [
+              "b000023/r0/c0",
+              "b000023/r0/c1",
+              "b000023/r0/c2",
+              "b000023/r0/c3"
+            ]
+          },
+          {
+            "block_id": "b000028",
+            "preceding_paragraph_id": "b000027",
+            "rows": 1,
+            "role_candidate": "form",
+            "header_cell_candidates": [
+              "b000028/r0/c0",
+              "b000028/r0/c1"
+            ]
+          }
+        ],
+        "field_candidates": [
+          {
+            "block_id": "b000000/r2/c1/p0",
+            "text": "Kính gửi: ……………………………."
+          },
+          {
+            "block_id": "b000000/r2/c1/p1",
+            "text": "Tên tôi là: ......................................................................................"
+          },
+          {
+            "block_id": "b000000/r2/c1/p2",
+            "text": "Sinh ngày: ………………….……………………........................."
+          },
+          {
+            "block_id": "b000000/r2/c1/p3",
+            "text": "Dân tộc:………………………..Quốc tịch:…………………….."
+          },
+          {
+            "block_id": "b000000/r2/c1/p4",
+            "text": "Số định danh cá nhân/Số thẻ thường trú/Số thẻ tạm trú:…………"
+          },
+          {
+            "block_id": "b000000/r2/c1/p5",
+            "text": "Nơi thường trú       Nơi tạm trú       Nơi ở hiện tại ………………."
+          },
+          {
+            "block_id": "b000000/r2/c1/p6",
+            "text": "……………………………………………………………………"
+          },
+          {
+            "block_id": "b000000/r2/c1/p7",
+            "text": "……………………………………………………………………"
+          },
+          {
+            "block_id": "b000000/r2/c1/p8",
+            "text": "Giấy phép lái xe số…….. hạng……ngày cấp……...tại…………"
+          },
+          {
+            "block_id": "b000000/r2/c1/p9",
+            "text": "Đã bị trừ hết điểm từ ngày……………………………………………"
+          },
+          {
+            "block_id": "b000000/r2/c1/p10",
+            "text": "Số điện thoại liên hệ:…………………Địa chỉ email:………….."
+          },
+          {
+            "block_id": "b000000/r2/c1/p11",
+            "text": "Ngày đăng ký kiểm tra:………………………………………….."
+          },
+          {
+            "block_id": "b000000/r2/c1/p14",
+            "text": "………, ngày ….. tháng …. năm….\n                                                NGƯỜI LÀM ĐƠN \n                                              (Ký, ghi rõ họ và tên)"
+          },
+          {
+            "block_id": "b000006/r0/c0/p0",
+            "text": "……..(1)……."
+          },
+          {
+            "block_id": "b000006/r0/c0/p1",
+            "text": "…(2)….."
+          },
+          {
+            "block_id": "b000011",
+            "text": "Họ và tên: ………………………………………………………………………."
+          },
+          {
+            "block_id": "b000012",
+            "text": "Sinh ngày:…………. …………………................................................................"
+          },
+          {
+            "block_id": "b000013",
+            "text": "Số định danh cá nhân/Số thẻ thường trú/Số thẻ tạm trú:…………………………"
+          },
+          {
+            "block_id": "b000014",
+            "text": "Giấy phép lái xe số…….. hạng……ngày cấp……...tại…………………………."
+          },
+          {
+            "block_id": "b000015",
+            "text": "Đã bị trừ hết điểm từ ngày:………………………………………………………."
+          },
+          {
+            "block_id": "b000018",
+            "text": "Ngày kiểm tra:……………………… Lần thứ:………………………………"
+          },
+          {
+            "block_id": "b000022",
+            "text": "Ngày kiểm tra:………………………………. Lần thứ:…………………………"
+          },
+          {
+            "block_id": "b000027",
+            "text": "…….(2)…… xác nhận ông/bà ……… có kết quả kiểm tra: ………… (4)………"
+          },
+          {
+            "block_id": "b000028/r0/c1/p0",
+            "text": "…..(3)….., ngày……tháng……năm…."
+          },
+          {
+            "block_id": "b000030",
+            "text": "(1) Tên cơ quan chủ quản."
+          },
+          {
+            "block_id": "b000031",
+            "text": "(2) Tên cơ quan có thẩm quyền kiểm tra."
+          },
+          {
+            "block_id": "b000032",
+            "text": "(3) Tên tỉnh, thành phố trực thuộc trung ương."
+          },
+          {
+            "block_id": "b000033",
+            "text": "(4) Ghi rõ đạt yêu cầu được phục hồi điểm giấy phép lái xe kể từ ngày ……; trường hợp không đạt yêu cầu thì ghi rõ không đạt."
+          }
+        ],
+        "conditions": [
+          {
+            "block_id": "b000000/r2/c1/p9",
+            "text": "Đã bị trừ hết điểm từ ngày……………………………………………"
+          },
+          {
+            "block_id": "b000015",
+            "text": "Đã bị trừ hết điểm từ ngày:………………………………………………………."
+          },
+          {
+            "block_id": "b000019/r2/c0/p1",
+            "text": "phiên dịch (nếu có) ký tên (điểm chỉ)"
+          },
+          {
+            "block_id": "b000023/r2/c0/p1",
+            "text": "phiên dịch (nếu có) ký tên (điểm chỉ)"
+          },
+          {
+            "block_id": "b000033",
+            "text": "(4) Ghi rõ đạt yêu cầu được phục hồi điểm giấy phép lái xe kể từ ngày ……; trường hợp không đạt yêu cầu thì ghi rõ không đạt."
+          }
+        ],
+        "notes": [
+          {
+            "block_id": "b000029",
+            "text": "Ghi chú:"
+          }
+        ],
+        "technical_measurements": [],
+        "catalog_items": []
+      }
+    ],
+    "block_owners": {
+      "b000000": "annex:file",
+      "b000000/r0/c0/p0": "annex:file",
+      "b000000/r0/c0/p1": "annex:file",
+      "b000000/r0/c0/p2": "annex:file",
+      "b000000/r0/c0/p3": "annex:file",
+      "b000000/r0/c0/p4": "annex:file",
+      "b000000/r0/c0/p5": "annex:file",
+      "b000000/r0/c0/p6": "annex:file",
+      "b000000/r0/c0/p7": "annex:file",
+      "b000000/r0/c0/p8": "annex:file",
+      "b000000/r1/c0/p0": "annex:file",
+      "b000000/r1/c0/p1": "annex:file",
+      "b000000/r1/c0/p2": "annex:file",
+      "b000000/r1/c0/p3": "annex:file",
+      "b000000/r1/c0/p4": "annex:file",
+      "b000000/r1/c1/p0": "annex:file",
+      "b000000/r1/c1/p1": "annex:file",
+      "b000000/r1/c1/p2": "annex:file",
+      "b000000/r2/c0/p0": "annex:file",
+      "b000000/r2/c1/p0": "annex:file",
+      "b000000/r2/c1/p1": "annex:file",
+      "b000000/r2/c1/p2": "annex:file",
+      "b000000/r2/c1/p3": "annex:file",
+      "b000000/r2/c1/p4": "annex:file",
+      "b000000/r2/c1/p5": "annex:file",
+      "b000000/r2/c1/p6": "annex:file",
+      "b000000/r2/c1/p7": "annex:file",
+      "b000000/r2/c1/p8": "annex:file",
+      "b000000/r2/c1/p9": "annex:file",
+      "b000000/r2/c1/p10": "annex:file",
+      "b000000/r2/c1/p11": "annex:file",
+      "b000000/r2/c1/p12": "annex:file",
+      "b000000/r2/c1/p13": "annex:file",
+      "b000000/r2/c1/p14": "annex:file",
+      "b000001": "annex:file",
+      "b000002": "annex:file",
+      "b000003": "annex:file",
+      "b000004": "annex:file",
+      "b000005": "annex:file",
+      "b000006": "annex:file",
+      "b000006/r0/c0/p0": "annex:file",
+      "b000006/r0/c0/p1": "annex:file",
+      "b000006/r0/c1/p0": "annex:file",
+      "b000006/r0/c1/p1": "annex:file",
+      "b000007": "annex:file",
+      "b000008": "annex:file",
+      "b000009": "annex:file",
+      "b000010": "annex:file",
+      "b000011": "annex:file",
+      "b000012": "annex:file",
+      "b000013": "annex:file",
+      "b000014": "annex:file",
+      "b000015": "annex:file",
+      "b000016": "annex:file",
+      "b000017": "annex:file",
+      "b000018": "annex:file",
+      "b000019": "annex:file",
+      "b000019/r0/c0/p0": "annex:file",
+      "b000019/r0/c1/p0": "annex:file",
+      "b000019/r0/c2/p0": "annex:file",
+      "b000019/r0/c3/p0": "annex:file",
+      "b000019/r1/c0/p0": "annex:file",
+      "b000019/r1/c1/p0": "annex:file",
+      "b000019/r1/c2/p0": "annex:file",
+      "b000019/r1/c3/p0": "annex:file",
+      "b000019/r2/c0/p0": "annex:file",
+      "b000019/r2/c0/p1": "annex:file",
+      "b000019/r2/c0/p2": "annex:file",
+      "b000019/r2/c0/p3": "annex:file",
+      "b000019/r2/c0/p4": "annex:file",
+      "b000019/r2/c1/p0": "annex:file",
+      "b000020": "annex:file",
+      "b000021": "annex:file",
+      "b000022": "annex:file",
+      "b000023": "annex:file",
+      "b000023/r0/c0/p0": "annex:file",
+      "b000023/r0/c1/p0": "annex:file",
+      "b000023/r0/c2/p0": "annex:file",
+      "b000023/r0/c3/p0": "annex:file",
+      "b000023/r1/c0/p0": "annex:file",
+      "b000023/r1/c1/p0": "annex:file",
+      "b000023/r1/c2/p0": "annex:file",
+      "b000023/r1/c3/p0": "annex:file",
+      "b000023/r2/c0/p0": "annex:file",
+      "b000023/r2/c0/p1": "annex:file",
+      "b000023/r2/c0/p2": "annex:file",
+      "b000023/r2/c1/p0": "annex:file",
+      "b000024": "annex:file",
+      "b000025": "annex:file",
+      "b000026": "annex:file",
+      "b000027": "annex:file",
+      "b000028": "annex:file",
+      "b000028/r0/c0/p0": "annex:file",
+      "b000028/r0/c1/p0": "annex:file",
+      "b000028/r0/c1/p1": "annex:file",
+      "b000028/r0/c1/p2": "annex:file",
+      "b000028/r0/c1/p3": "annex:file",
+      "b000029": "annex:file",
+      "b000030": "annex:file",
+      "b000031": "annex:file",
+      "b000032": "annex:file",
+      "b000033": "annex:file"
+    },
+    "warnings": []
+  },
+  "references": [],
+  "summary": {
+    "blocks": 34,
+    "articles": 0,
+    "annexes": 1,
+    "related_annex_files": 0,
+    "references": 0,
+    "reference_status": {},
+    "verification": {
+      "paragraphs": 0,
+      "references": 0,
+      "batches": 0,
+      "outcomes": {},
+      "missed": 0
+    }
+  },
+  "verification_missed": []
+}

@@ -1,0 +1,2568 @@
+{
+  "schema_version": "0.1",
+  "extractor_version": "0.2.3",
+  "metadata": {
+    "number": "65/2024/TT-BCA",
+    "number_evidence": "b000000/r1/c0/p0",
+    "type": "THÔNG TƯ"
+  },
+  "source": {
+    "filename": "thong_tu_65_2024_tt_bca.docx",
+    "sha256": "e6d9fb029579212f8f0e9fb06d786ca9dfe30e2c26fd4bf37b9cd0e64b6ed0bd",
+    "format": "docx",
+    "role": "document",
+    "annex_filenames": [
+      "thong_tu_65_2024_tt_bca_phu_luc.docx"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "b000000",
+      "type": "table",
+      "rows": [
+        {
+          "index": 0,
+          "grid_before": 0,
+          "cells": [
+            {
+              "id": "b000000/r0/c0",
+              "grid_column": 0,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000000/r0/c0/p0",
+                  "type": "paragraph",
+                  "text": "BỘ CÔNG AN \n",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000000/r0/c1",
+              "grid_column": 1,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000000/r0/c1/p0",
+                  "type": "paragraph",
+                  "text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nĐộc lập - Tự do - Hạnh phúc\n",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "grid_before": 0,
+          "cells": [
+            {
+              "id": "b000000/r1/c0",
+              "grid_column": 0,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000000/r1/c0/p0",
+                  "type": "paragraph",
+                  "text": "Số: 65/2024/TT-BCA",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r1/c0/p1",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000000/r1/c1",
+              "grid_column": 1,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000000/r1/c1/p0",
+                  "type": "paragraph",
+                  "text": "          Hà Nội, ngày 12 tháng 11 năm 2024",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b000001",
+      "type": "paragraph",
+      "text": "THÔNG TƯ",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000002",
+      "type": "paragraph",
+      "text": "Quy định kiểm tra kiến thức pháp luật về trật tự, an toàn",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000003",
+      "type": "paragraph",
+      "text": " giao thông đường bộ để được phục hồi điểm giấy phép lái xe ",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000004",
+      "type": "paragraph",
+      "text": "",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000005",
+      "type": "paragraph",
+      "text": "",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000006",
+      "type": "paragraph",
+      "text": "Căn cứ Luật Trật tự, an toàn giao thông đường bộ ngày 27 tháng 6 năm 2024;",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000007",
+      "type": "paragraph",
+      "text": "Căn cứ Nghị định số 01/2018/NĐ-CP ngày 06 tháng 8 năm 2018 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Công an;",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000008",
+      "type": "paragraph",
+      "text": "Theo đề nghị của Cục trưởng Cục Cảnh sát giao thông;",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000009",
+      "type": "paragraph",
+      "text": "Bộ trưởng Bộ Công an ban hành Thông tư quy định kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ để được phục hồi điểm giấy phép lái xe.",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000010",
+      "type": "paragraph",
+      "text": "Chương I",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000011",
+      "type": "paragraph",
+      "text": "QUY ĐỊNH CHUNG",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000012",
+      "type": "paragraph",
+      "text": "",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000013",
+      "type": "paragraph",
+      "text": "Điều 1. Phạm vi điều chỉnh",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000014",
+      "type": "paragraph",
+      "text": "Thông tư này quy định kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ đối với người có giấy phép lái xe bị trừ hết điểm để được phục hồi điểm giấy phép lái xe.",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000015",
+      "type": "paragraph",
+      "text": "Điều 2. Đối tượng áp dụng",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000016",
+      "type": "paragraph",
+      "text": "1. Sĩ quan, hạ sĩ quan Công an nhân dân (sau đây gọi chung là cán bộ) thực hiện nhiệm vụ kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ.",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000017",
+      "type": "paragraph",
+      "text": "2. Công an các đơn vị, địa phương. ",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000018",
+      "type": "paragraph",
+      "text": "3. Người có giấy phép lái xe bị trừ hết điểm.",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000019",
+      "type": "paragraph",
+      "text": "4. Cơ quan, tổ chức, cá nhân có liên quan đến kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ.",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000020",
+      "type": "paragraph",
+      "text": "",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000021",
+      "type": "paragraph",
+      "text": "Chương II",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000022",
+      "type": "paragraph",
+      "text": "QUY ĐỊNH CỤ THỂ",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000023",
+      "type": "paragraph",
+      "text": "",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000024",
+      "type": "paragraph",
+      "text": "Điều 3. Người được tham gia kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000025",
+      "type": "paragraph",
+      "text": "Người được tham gia kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ là người có giấy phép lái xe bị trừ hết điểm.",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000026",
+      "type": "paragraph",
+      "text": "Điều 4. Cơ quan có thẩm quyền kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000027",
+      "type": "paragraph",
+      "text": "Cơ quan có thẩm quyền kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ:",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000028",
+      "type": "paragraph",
+      "text": "1. Cục Cảnh sát giao thông.",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000029",
+      "type": "paragraph",
+      "text": "2. Phòng Cảnh sát giao thông Công an tỉnh, thành phố trực thuộc trung ương.",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000030",
+      "type": "paragraph",
+      "text": "Điều 5. Bảo đảm điều kiện tổ chức kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000031",
+      "type": "paragraph",
+      "text": "1. Bảo đảm về cơ sở vật chất, thiết bị thuộc quyền sử dụng của cơ quan có thẩm quyền kiểm tra:",
+      "style": "CommentText",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000032",
+      "type": "paragraph",
+      "text": "a) Có phòng kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ, được trang bị máy tính, máy in dùng cho cán bộ thực hiện nhiệm vụ kiểm tra và cơ sở vật chất, thiết bị cần thiết trực tiếp phục vụ việc kiểm tra; máy tính để người dự kiểm tra sử dụng có kết nối mạng WAN Bộ Công an đến máy chủ đặt tại Cục Cảnh sát giao thông;",
+      "style": "CommentText",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000033",
+      "type": "paragraph",
+      "text": "Máy chủ có cài đặt phần mềm kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ được Bộ Công an phê duyệt được kết nối với máy tính tại các điểm kiểm tra và phải bảo đảm an ninh, an toàn dữ liệu các máy tính sử dụng để phục vụ kiểm tra, lưu trữ nhật ký kết nối, chỉnh sửa dữ liệu.",
+      "style": "CommentText",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000034",
+      "type": "paragraph",
+      "text": "b) Có hệ thống camera giám sát được toàn bộ hình ảnh phòng kiểm tra, có thiết bị lưu trữ dữ liệu hình ảnh camera. Hệ thống camera giám sát phải đảm bảo tính bảo mật, ngăn chặn các truy cập trái phép từ bên ngoài;",
+      "style": "NormalWeb",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000035",
+      "type": "paragraph",
+      "text": "c) Trường hợp máy tính tại nơi kiểm tra chưa có kết nối mạng WAN theo quy định tại điểm a khoản 1 Điều này thì cơ quan có thẩm quyền kiểm tra sử dụng thiết bị có chức năng lưu trữ thông tin bảo đảm an ninh, an toàn để lưu trữ thông tin của người dự kiểm tra phục vụ việc tổ chức kiểm tra.",
+      "style": "CommentText",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000036",
+      "type": "paragraph",
+      "text": "2. Cán bộ được giao nhiệm vụ kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ phải có giấy phép lái xe mô tô hạng A và giấy phép lái xe ô tô, được Cục Cảnh sát giao thông tổ chức tập huấn, cấp thẻ Sát hạch viên.",
+      "style": "NormalWeb",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000037",
+      "type": "paragraph",
+      "text": "Điều 6. Nội dung, phương pháp, thời gian, kết cấu bài kiểm tra, kết quả kiểm tra đạt yêu cầu",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000038",
+      "type": "paragraph",
+      "text": "1. Nội dung kiểm tra, bao gồm:",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000039",
+      "type": "paragraph",
+      "text": "a) Kiểm tra lý thuyết kiến thức pháp luật về trật tự, an toàn giao thông đường bộ được thực hiện theo câu hỏi sát hạch lý thuyết để cấp giấy phép lái xe theo quy định của Bộ trưởng Bộ Giao thông vận tải (sau đây viết gọn là kiểm tra lý thuyết kiến thức pháp luật);",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000040",
+      "type": "paragraph",
+      "text": "b) Kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ theo mô phỏng các tình huống giao thông trên máy tính theo quy định của Bộ trưởng Bộ Giao thông vận tải (sau đây viết gọn là kiểm tra kiến thức pháp luật theo mô phỏng).",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000041",
+      "type": "paragraph",
+      "text": "2. Phương pháp kiểm tra:",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000042",
+      "type": "paragraph",
+      "text": "a) Đối với kiểm tra lý thuyết kiến thức pháp luật, người dự kiểm tra thực hiện bài kiểm tra trắc nghiệm trên máy tính theo phần mềm kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ;",
+      "style": "CommentText",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000043",
+      "type": "paragraph",
+      "text": "b) Đối với kiểm tra kiến thức pháp luật theo mô phỏng, người dự kiểm tra xử lý các tình huống giao thông theo mô phỏng trên máy tính.",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000044",
+      "type": "paragraph",
+      "text": "3. Thời gian, kết cấu bài kiểm tra và kết quả kiểm tra lý thuyết kiến thức pháp luật đạt yêu cầu:",
+      "style": "NormalWeb",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000045",
+      "type": "paragraph",
+      "text": "a) Người dự kiểm tra có giấy phép lái xe hạng A1 làm bài kiểm tra trong thời gian 19 phút. Kết cấu bài kiểm tra gồm 25 câu hỏi trắc nghiệm, mỗi câu hỏi được tính 01 điểm, trong đó có 01 câu hỏi được tính là điểm liệt. Kết quả từ 21/25 điểm trở lên là đạt yêu cầu. Trường hợp kết quả từ 21/25 điểm trở lên nhưng trả lời sai vào câu hỏi được tính là điểm liệt thì không đạt yêu cầu;",
+      "style": "NormalWeb",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000046",
+      "type": "paragraph",
+      "text": "b) Người dự kiểm tra có giấy phép lái xe hạng A, B1 làm bài kiểm tra trong thời gian 19 phút. Kết cấu bài kiểm tra gồm 25 câu hỏi trắc nghiệm, mỗi câu hỏi được tính 01 điểm, trong đó có 01 câu hỏi được tính là điểm liệt. Kết quả đạt từ 23/25 điểm trở lên là đạt yêu cầu. Trường hợp kết quả từ 23/25 điểm trở lên nhưng trả lời sai vào câu hỏi được tính là điểm liệt thì không đạt yêu cầu;",
+      "style": "NormalWeb",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000047",
+      "type": "paragraph",
+      "text": "c) Người dự kiểm tra có giấy phép lái xe hạng B làm bài kiểm tra trong thời gian 20 phút. Kết cấu bài kiểm tra gồm 30 câu hỏi trắc nghiệm, mỗi câu hỏi được tính 01 điểm, trong đó có 01 câu hỏi được tính là điểm liệt. Kết quả đạt từ 27/30 điểm trở lên là đạt yêu cầu. Trường hợp kết quả từ 27/30 điểm trở lên nhưng trả lời sai vào câu hỏi được tính là điểm liệt thì không đạt yêu cầu;",
+      "style": "NormalWeb",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000048",
+      "type": "paragraph",
+      "text": "d) Người dự kiểm tra có giấy phép lái xe hạng C1 làm bài kiểm tra trong thời gian 22 phút. Kết cấu bài kiểm tra gồm 35 câu hỏi trắc nghiệm, mỗi câu hỏi được tính 01 điểm, trong đó có 01 câu hỏi được tính là điểm liệt. Kết quả đạt từ 32/35 điểm trở lên là đạt yêu cầu. Trường hợp kết quả từ 32/35 điểm trở lên nhưng trả lời sai vào câu hỏi được tính là điểm liệt thì không đạt yêu cầu;",
+      "style": "NormalWeb",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000049",
+      "type": "paragraph",
+      "text": "đ) Người dự kiểm tra có giấy phép lái xe hạng C làm bài kiểm tra trong thời gian 24 phút. Kết cấu bài kiểm tra gồm 40 câu hỏi trắc nghiệm, mỗi câu hỏi được tính 01 điểm, trong đó có 01 câu hỏi được tính là điểm liệt. Kết quả đạt từ 36/40 điểm trở lên là đạt yêu cầu. Trường hợp kết quả từ 36/40 điểm trở lên nhưng trả lời sai vào câu hỏi được tính là điểm liệt thì không đạt yêu cầu;",
+      "style": "NormalWeb",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000050",
+      "type": "paragraph",
+      "text": "e) Người dự kiểm tra có giấy phép lái xe hạng D1, D2, D, BE, C1E, CE, D1E, D2E, DE làm bài kiểm tra trong thời gian 26 phút. Kết cấu bài kiểm tra gồm 45 câu hỏi trắc nghiệm, mỗi câu hỏi được tính 01 điểm, trong đó có 01 câu hỏi được tính là điểm liệt. Kết quả đạt từ 41/45 điểm trở lên là đạt yêu cầu. Trường hợp kết quả từ 41/45 điểm trở lên nhưng trả lời sai vào câu hỏi được tính là điểm liệt thì không đạt yêu cầu. ",
+      "style": "NormalWeb",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000051",
+      "type": "paragraph",
+      "text": "4. Thời gian, kết cấu bài kiểm tra và kết quả kiểm tra kiến thức pháp luật theo mô phỏng đạt yêu cầu:",
+      "style": "NormalWeb",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000052",
+      "type": "paragraph",
+      "text": "Thời gian kiểm tra không quá 10 phút. Bài kiểm tra được thiết kế dưới dạng 10 câu hỏi mô phỏng các tình huống giao thông, mỗi câu hỏi là 01 tình huống tiềm ẩn nguy cơ mất an toàn giao thông, mỗi câu hỏi có số điểm tối đa là 05 điểm và số điểm tối thiểu là 0 điểm. Số điểm đạt được của người dự kiểm tra tương ứng với thời điểm nhận biết và xác định tình huống tiềm ẩn nguy cơ mất an toàn giao thông thông qua việc tương tác với máy tính có cài đặt phần mềm mô phỏng. Người dự kiểm tra đạt từ 35/50 điểm trở lên là đạt yêu cầu.",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000053",
+      "type": "paragraph",
+      "text": "5. Kết quả kiểm tra đạt yêu cầu được phục hồi điểm giấy phép lái xe:",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000054",
+      "type": "paragraph",
+      "text": "a) Đối với trường hợp người có giấy phép lái xe mô tô bị trừ hết điểm: được phục hồi điểm giấy phép lái xe khi có kết quả kiểm tra lý thuyết kiến thức pháp luật đạt yêu cầu quy định tại điểm a, điểm b khoản 3 Điều này;",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000055",
+      "type": "paragraph",
+      "text": "b) Đối với trường hợp người có giấy phép lái xe ô tô bị trừ hết điểm: được phục hồi điểm giấy phép lái xe khi có kết quả kiểm tra đạt yêu cầu đối với cả 02 nội dung là kiểm tra lý thuyết kiến thức pháp luật và kiểm tra kiến thức pháp luật theo mô phỏng quy định tại các điểm c, d, đ, e khoản 3 và khoản 4 Điều này. ",
+      "style": "NormalWeb",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000056",
+      "type": "paragraph",
+      "text": "Người có kết quả kiểm tra lý thuyết kiến thức pháp luật không đạt yêu cầu thì không được kiểm tra kiến thức pháp luật theo mô phỏng. ",
+      "style": "NormalWeb",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000057",
+      "type": "paragraph",
+      "text": "Người có kết quả kiểm tra lý thuyết kiến thức pháp luật đạt yêu cầu nhưng có kết quả kiểm tra kiến thức pháp luật theo mô phỏng không đạt yêu cầu thì được bảo lưu kết quả kiểm tra lý thuyết kiến thức pháp luật trong thời gian 01 năm, kể từ ngày kiểm tra có kết quả đạt yêu cầu. ",
+      "style": "NormalWeb",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000058",
+      "type": "paragraph",
+      "text": "Người dự kiểm tra có kết quả kiểm tra không đạt yêu cầu có thể đăng ký kiểm tra lại sau 07 ngày làm việc, kể từ ngày kết thúc kiểm tra trước đó.",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000059",
+      "type": "paragraph",
+      "text": "Điều 7. Đăng ký, tổ chức kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000060",
+      "type": "paragraph",
+      "text": "1. Hồ sơ đăng ký kiểm tra:",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000061",
+      "type": "paragraph",
+      "text": "a) Đơn đề nghị kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ theo mẫu số 01 Phụ lục kèm theo Thông tư này;",
+      "style": "NormalWeb",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000062",
+      "type": "paragraph",
+      "text": "b) Giấy khám sức khoẻ của người lái xe do cơ sở y tế có thẩm quyền cấp còn giá trị sử dụng.",
+      "style": "NormalWeb",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000063",
+      "type": "paragraph",
+      "text": "2. Thời gian tổ chức và nộp hồ sơ đăng ký kiểm tra:",
+      "style": "NormalWeb",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000064",
+      "type": "paragraph",
+      "text": "a) Thời gian tổ chức kiểm tra được cơ quan có thẩm quyền kiểm tra thông báo công khai trên Cổng thông tin điện tử thuộc phạm vi quản lý;",
+      "style": "NormalWeb",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000065",
+      "type": "paragraph",
+      "text": "b) Hồ sơ đăng ký kiểm tra nộp cơ quan có thẩm quyền kiểm tra trước ngày đăng ký kiểm tra một trong các hình thức sau: trực tuyến tại Cổng dịch vụ công quốc gia, Cổng dịch vụ công Bộ Công an, qua Ứng dụng định danh quốc gia; qua dịch vụ bưu chính; trực tiếp.",
+      "style": "NormalWeb",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000066",
+      "type": "paragraph",
+      "text": "Trường hợp nộp hồ sơ trực tuyến, người đăng ký kiểm tra thực hiện kê khai đầy đủ thông tin, đính kèm hồ sơ quy định tại khoản 1 Điều này và đăng ký ngày kiểm tra, lựa chọn cơ quan có thẩm quyền kiểm tra. ",
+      "style": "NormalWeb",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000067",
+      "type": "paragraph",
+      "text": "Trường hợp nộp hồ sơ trực tiếp, cơ quan tiếp nhận hồ sơ phân công cán bộ kiểm tra hồ sơ, viết giấy hẹn ghi rõ thời gian, địa điểm tổ chức kiểm tra. ",
+      "style": "NormalWeb",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000068",
+      "type": "paragraph",
+      "text": "3. Người đăng ký kiểm tra có thể nộp hồ sơ cho cơ quan có thẩm quyền kiểm tra quy định tại Điều 4 Thông tư này tại nơi thường trú, tạm trú, nơi ở hiện tại. ",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000069",
+      "type": "paragraph",
+      "text": "Người có kết quả kiểm tra không đạt yêu cầu có thể đăng ký kiểm tra lại tại cơ quan có thẩm quyền đã tổ chức kiểm tra trước đó hoặc lựa chọn cơ quan có thẩm quyền kiểm tra để đề nghị kiểm tra lại. Trường hợp đề nghị kiểm tra lại, nếu giấy khám sức khỏe còn giá trị sử dụng thì người đăng ký kiểm tra chỉ gửi đơn đề nghị kiểm tra. ",
+      "style": "NormalWeb",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000070",
+      "type": "paragraph",
+      "text": "4. Thông báo thời gian tổ chức kiểm tra:",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000071",
+      "type": "paragraph",
+      "text": "a) Trước ngày kiểm tra ít nhất 02 ngày làm việc sau khi nhận đủ hồ sơ hợp lệ, cơ quan có thẩm quyền kiểm tra thông báo cho người đã đăng ký kiểm tra trước đó về thời gian, địa điểm kiểm tra qua địa chỉ email hoặc tin nhắn điện thoại ghi trong đơn đề nghị;",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000072",
+      "type": "paragraph",
+      "text": "b) Trường hợp thay đổi thời gian, địa điểm kiểm tra đã thông báo trước đó thì cơ quan có thẩm quyền kiểm tra phải thông báo cho người đã đăng ký kiểm tra trước đó qua địa chỉ email hoặc tin nhắn điện thoại ghi trong đơn đề nghị về thời gian, địa điểm kiểm tra.",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000073",
+      "type": "paragraph",
+      "text": "5. Người dự kiểm tra có mặt theo đúng thời gian, địa điểm đã được cơ quan có thẩm quyền kiểm tra thông báo và sử dụng một trong các loại giấy tờ: thẻ căn cước, thẻ căn cước công dân; giấy phép lái xe; giấy chứng nhận căn cước (đối với người gốc Việt Nam chưa xác định được quốc tịch); thẻ thường trú, thẻ tạm trú (đối với người nước ngoài) để cơ quan có thẩm quyền kiểm tra đối chiếu thông tin với thông tin trong đơn đề nghị. ",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000074",
+      "type": "paragraph",
+      "text": "Trường hợp thông tin của người dự kiểm tra có trong căn cước điện tử, hệ thống định danh và xác thực điện tử qua Ứng dụng định danh quốc gia thì khai thác, sử dụng để đối chiếu với thông tin của người dự kiểm tra trong đơn đề nghị.",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000075",
+      "type": "paragraph",
+      "text": "6. Người dự kiểm tra thực hiện đăng nhập vào phần mềm kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ và thực hiện nội dung kiểm tra theo hướng dẫn của cán bộ kiểm tra. Người dự kiểm tra phải chấp hành nội quy tại nơi tổ chức kiểm tra.",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000076",
+      "type": "paragraph",
+      "text": "Người dự kiểm tra là người nước ngoài, người dân tộc thiểu số không biết đọc, biết viết tiếng Việt khi đến kiểm tra sử dụng người phiên dịch do cơ quan có thẩm quyền kiểm tra thuê người phiên dịch. Khi thực hiện nội dung kiểm tra, người phiên dịch phải dịch đúng, đủ câu hỏi trong phần mềm, giải thích, hướng dẫn đầy đủ cách thức kiểm tra để người dự kiểm tra thực hiện.",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000077",
+      "type": "paragraph",
+      "text": "7. Kết thúc thời gian kiểm tra, người dự kiểm tra ký biên bản theo mẫu số 02 Phụ lục kèm theo Thông tư này. Trường hợp người dự kiểm tra là người nước ngoài, người dân tộc thiểu số có người phiên dịch thì người dự kiểm tra và người phiên dịch ký tên hoặc điểm chỉ tại vị trí ký tên trong biên bản kiểm tra. ",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000078",
+      "type": "paragraph",
+      "text": "Biên bản kiểm tra được lập thành 02 bản, 01 bản lưu trữ tại cơ quan có thẩm quyền kiểm tra, 01 bản giao cho người dự kiểm tra.",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000079",
+      "type": "paragraph",
+      "text": "Điều 8. Trách nhiệm của cơ quan có thẩm quyền kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000080",
+      "type": "paragraph",
+      "text": "1. Bảo đảm điều kiện tổ chức kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ theo quy định tại Điều 5 Thông tư này.",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000081",
+      "type": "paragraph",
+      "text": "2. Đăng tải công khai tài liệu ôn luyện kiến thức pháp luật về trật tự, an toàn giao thông đường bộ trên Cổng thông tin điện tử thuộc phạm vi quản lý.",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000082",
+      "type": "paragraph",
+      "text": "3. Phân công cán bộ tiếp nhận hồ sơ đăng ký kiểm tra và cán bộ thực hiện nhiệm vụ kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ. ",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000083",
+      "type": "paragraph",
+      "text": "4. Định kỳ trước ngày 25 của tháng, cơ quan có thẩm quyền kiểm tra thông báo công khai trên Cổng thông tin điện tử thuộc phạm vi quản lý về dự kiến ngày tổ chức kiểm tra của tháng tiếp theo để người đăng ký kiểm tra lựa chọn và đăng ký ngày kiểm tra trong mẫu số 01 Phụ lục kèm theo Thông tư này. ",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000084",
+      "type": "paragraph",
+      "text": "5. Tổ chức kiểm tra ít nhất 02 lần trong 01 tuần và thông báo công khai ngày kiểm tra trên Cổng thông tin điện tử thuộc phạm vi quản lý. ",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000085",
+      "type": "paragraph",
+      "text": "6. Phổ biến, hướng dẫn quy trình thực hiện cho người dự kiểm tra khi tổ chức kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ. ",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000086",
+      "type": "paragraph",
+      "text": "7. Thông báo kết quả kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ của người dự kiểm tra cho cơ quan của người có thẩm quyền trừ điểm giấy phép lái xe và cơ quan quản lý giấy phép lái xe khi chưa được kết nối, chia sẻ dữ liệu.",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000087",
+      "type": "paragraph",
+      "text": "8. Lưu trữ tại cơ quan có thẩm quyền kiểm tra: dữ liệu hình ảnh camera giám sát phòng kiểm tra trong thời hạn ít nhất 02 năm; hồ sơ đăng ký kiểm tra, biên bản kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ dưới hình thức giấy và dữ liệu điện tử trên phần mềm trong thời hạn ít nhất 05 năm.",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000088",
+      "type": "paragraph",
+      "text": "Điều 9. Kinh phí tổ chức kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ ",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000089",
+      "type": "paragraph",
+      "text": "Kinh phí tổ chức kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ được bố trí từ khoản thu tiền xử phạt vi phạm hành chính về trật tự, an toàn giao thông đường bộ và tiền đấu giá biển số xe sau khi nộp vào ngân sách nhà nước, được quản lý, sử dụng theo quy định của pháp luật. ",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000090",
+      "type": "paragraph",
+      "text": "Chương III",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000091",
+      "type": "paragraph",
+      "text": "ĐIỀU KHOẢN THI HÀNH",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000092",
+      "type": "paragraph",
+      "text": "",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000093",
+      "type": "paragraph",
+      "text": "Điều 10. Hiệu lực thi hành",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000094",
+      "type": "paragraph",
+      "text": "Thông tư này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2025.",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000095",
+      "type": "paragraph",
+      "text": "Điều 11. Trách nhiệm thi hành",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000096",
+      "type": "paragraph",
+      "text": "1. Cục trưởng Cục Cảnh sát giao thông có trách nhiệm:",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000097",
+      "type": "paragraph",
+      "text": "a) Chỉ đạo, kiểm tra, đôn đốc việc thực hiện Thông tư này;",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000098",
+      "type": "paragraph",
+      "text": "b) Tổ chức nghiên cứu việc xây dựng, quản trị, duy trì, nâng cấp phần mềm kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ, báo cáo lãnh đạo Bộ Công an;",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000099",
+      "type": "paragraph",
+      "text": "c) Tổ chức nghiên cứu, ứng dụng khoa học và công nghệ, quản lý công tác kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ;",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000100",
+      "type": "paragraph",
+      "text": "d) Hướng dẫn thống nhất nội quy tại nơi tổ chức kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ.",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000101",
+      "type": "paragraph",
+      "text": "2. Giám đốc Công an tỉnh, thành phố trực thuộc trung ương có trách nhiệm:",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000102",
+      "type": "paragraph",
+      "text": "a) Định kỳ 06 tháng, 01 năm hoặc đột xuất báo cáo về Bộ Công an (qua Cục Cảnh sát giao thông) kết quả thực hiện kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ thuộc phạm vi quản lý;",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000103",
+      "type": "paragraph",
+      "text": "b) Tổ chức kiểm tra lưu động kiến thức pháp luật về trật tự, an toàn giao thông đường bộ khi bảo đảm điều kiện tổ chức kiểm tra quy định tại Điều 5 Thông tư này.",
+      "style": "NormalWeb",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000104",
+      "type": "paragraph",
+      "text": "3. Thủ trưởng các đơn vị thuộc cơ quan Bộ, Giám đốc Công an tỉnh, thành phố trực thuộc trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này.",
+      "style": "NormalWeb",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000105",
+      "type": "paragraph",
+      "text": "Trong quá trình thực hiện Thông tư, nếu có khó khăn, vướng mắc, Công an các đơn vị, địa phương, tổ chức, cá nhân có liên quan báo cáo về Bộ Công an (qua Cục Cảnh sát giao thông) để kịp thời hướng dẫn./.",
+      "style": "NormalWeb",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000106",
+      "type": "paragraph",
+      "text": "",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000107",
+      "type": "table",
+      "rows": [
+        {
+          "index": 0,
+          "grid_before": 0,
+          "cells": [
+            {
+              "id": "b000107/r0/c0",
+              "grid_column": 0,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000107/r0/c0/p0",
+                  "type": "paragraph",
+                  "text": "Nơi nhận:\n- Các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ;",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000107/r0/c0/p1",
+                  "type": "paragraph",
+                  "text": "- Các đồng chí Thứ trưởng Bộ Công an;",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000107/r0/c0/p2",
+                  "type": "paragraph",
+                  "text": "- UBND các tỉnh, thành phố trực thuộc trung ương;",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000107/r0/c0/p3",
+                  "type": "paragraph",
+                  "text": "- Các đơn vị thuộc cơ quan Bộ;\n- Công an các tỉnh, thành phố trực thuộc trung ương;",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000107/r0/c0/p4",
+                  "type": "paragraph",
+                  "text": "- Cục Kiểm tra văn bản QPPL - Bộ Tư pháp;",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000107/r0/c0/p5",
+                  "type": "paragraph",
+                  "text": "- Công báo;",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000107/r0/c0/p6",
+                  "type": "paragraph",
+                  "text": "- Cổng thông tin điện tử: Chính phủ, Bộ Công an;\n- Lưu: VT, V03, C08.",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000107/r0/c0/p7",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000107/r0/c0/p8",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000107/r0/c1",
+              "grid_column": 1,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000107/r0/c1/p0",
+                  "type": "paragraph",
+                  "text": "BỘ TRƯỞNG \n\n",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000107/r0/c1/p1",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000107/r0/c1/p2",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000107/r0/c1/p3",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000107/r0/c1/p4",
+                  "type": "paragraph",
+                  "text": "Đại tướng Lương Tam Quang",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b000108",
+      "type": "paragraph",
+      "text": "",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000109",
+      "type": "paragraph",
+      "text": "",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000110",
+      "type": "paragraph",
+      "text": "",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000111",
+      "type": "paragraph",
+      "text": "",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000112",
+      "type": "paragraph",
+      "text": "",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000113",
+      "type": "paragraph",
+      "text": "",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    }
+  ],
+  "assets": [],
+  "notes": {
+    "footnotes": [],
+    "endnotes": []
+  },
+  "warnings": [],
+  "structure": {
+    "nodes": [
+      {
+        "id": "document",
+        "kind": "document",
+        "number": null,
+        "title": "",
+        "parent_id": null,
+        "heading_block_id": null,
+        "block_ids": []
+      },
+      {
+        "id": "preamble",
+        "kind": "preamble",
+        "number": null,
+        "title": "",
+        "parent_id": "document",
+        "heading_block_id": null,
+        "block_ids": [
+          "b000000",
+          "b000001",
+          "b000002",
+          "b000003",
+          "b000004",
+          "b000005",
+          "b000006",
+          "b000007",
+          "b000008",
+          "b000009"
+        ]
+      },
+      {
+        "id": "document/chapter:I",
+        "kind": "chapter",
+        "number": "I",
+        "title": "QUY ĐỊNH CHUNG",
+        "parent_id": "document",
+        "heading_block_id": "b000010",
+        "block_ids": [
+          "b000010",
+          "b000011",
+          "b000012"
+        ]
+      },
+      {
+        "id": "article:1",
+        "kind": "article",
+        "number": "1",
+        "title": "Phạm vi điều chỉnh",
+        "parent_id": "document/chapter:I",
+        "heading_block_id": "b000013",
+        "block_ids": [
+          "b000013",
+          "b000014"
+        ]
+      },
+      {
+        "id": "article:2",
+        "kind": "article",
+        "number": "2",
+        "title": "Đối tượng áp dụng",
+        "parent_id": "document/chapter:I",
+        "heading_block_id": "b000015",
+        "block_ids": [
+          "b000015"
+        ]
+      },
+      {
+        "id": "article:2/clause:1",
+        "kind": "clause",
+        "number": "1",
+        "title": "",
+        "parent_id": "article:2",
+        "heading_block_id": "b000016",
+        "block_ids": [
+          "b000016"
+        ]
+      },
+      {
+        "id": "article:2/clause:2",
+        "kind": "clause",
+        "number": "2",
+        "title": "",
+        "parent_id": "article:2",
+        "heading_block_id": "b000017",
+        "block_ids": [
+          "b000017"
+        ]
+      },
+      {
+        "id": "article:2/clause:3",
+        "kind": "clause",
+        "number": "3",
+        "title": "",
+        "parent_id": "article:2",
+        "heading_block_id": "b000018",
+        "block_ids": [
+          "b000018"
+        ]
+      },
+      {
+        "id": "article:2/clause:4",
+        "kind": "clause",
+        "number": "4",
+        "title": "",
+        "parent_id": "article:2",
+        "heading_block_id": "b000019",
+        "block_ids": [
+          "b000019",
+          "b000020"
+        ]
+      },
+      {
+        "id": "document/chapter:II",
+        "kind": "chapter",
+        "number": "II",
+        "title": "QUY ĐỊNH CỤ THỂ",
+        "parent_id": "document",
+        "heading_block_id": "b000021",
+        "block_ids": [
+          "b000021",
+          "b000022",
+          "b000023"
+        ]
+      },
+      {
+        "id": "article:3",
+        "kind": "article",
+        "number": "3",
+        "title": "Người được tham gia kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ",
+        "parent_id": "document/chapter:II",
+        "heading_block_id": "b000024",
+        "block_ids": [
+          "b000024",
+          "b000025"
+        ]
+      },
+      {
+        "id": "article:4",
+        "kind": "article",
+        "number": "4",
+        "title": "Cơ quan có thẩm quyền kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ",
+        "parent_id": "document/chapter:II",
+        "heading_block_id": "b000026",
+        "block_ids": [
+          "b000026",
+          "b000027"
+        ]
+      },
+      {
+        "id": "article:4/clause:1",
+        "kind": "clause",
+        "number": "1",
+        "title": "",
+        "parent_id": "article:4",
+        "heading_block_id": "b000028",
+        "block_ids": [
+          "b000028"
+        ]
+      },
+      {
+        "id": "article:4/clause:2",
+        "kind": "clause",
+        "number": "2",
+        "title": "",
+        "parent_id": "article:4",
+        "heading_block_id": "b000029",
+        "block_ids": [
+          "b000029"
+        ]
+      },
+      {
+        "id": "article:5",
+        "kind": "article",
+        "number": "5",
+        "title": "Bảo đảm điều kiện tổ chức kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ",
+        "parent_id": "document/chapter:II",
+        "heading_block_id": "b000030",
+        "block_ids": [
+          "b000030"
+        ]
+      },
+      {
+        "id": "article:5/clause:1",
+        "kind": "clause",
+        "number": "1",
+        "title": "",
+        "parent_id": "article:5",
+        "heading_block_id": "b000031",
+        "block_ids": [
+          "b000031"
+        ]
+      },
+      {
+        "id": "article:5/clause:1/point:a",
+        "kind": "point",
+        "number": "a",
+        "title": "",
+        "parent_id": "article:5/clause:1",
+        "heading_block_id": "b000032",
+        "block_ids": [
+          "b000032",
+          "b000033"
+        ]
+      },
+      {
+        "id": "article:5/clause:1/point:b",
+        "kind": "point",
+        "number": "b",
+        "title": "",
+        "parent_id": "article:5/clause:1",
+        "heading_block_id": "b000034",
+        "block_ids": [
+          "b000034"
+        ]
+      },
+      {
+        "id": "article:5/clause:1/point:c",
+        "kind": "point",
+        "number": "c",
+        "title": "",
+        "parent_id": "article:5/clause:1",
+        "heading_block_id": "b000035",
+        "block_ids": [
+          "b000035"
+        ]
+      },
+      {
+        "id": "article:5/clause:2",
+        "kind": "clause",
+        "number": "2",
+        "title": "",
+        "parent_id": "article:5",
+        "heading_block_id": "b000036",
+        "block_ids": [
+          "b000036"
+        ]
+      },
+      {
+        "id": "article:6",
+        "kind": "article",
+        "number": "6",
+        "title": "Nội dung, phương pháp, thời gian, kết cấu bài kiểm tra, kết quả kiểm tra đạt yêu cầu",
+        "parent_id": "document/chapter:II",
+        "heading_block_id": "b000037",
+        "block_ids": [
+          "b000037"
+        ]
+      },
+      {
+        "id": "article:6/clause:1",
+        "kind": "clause",
+        "number": "1",
+        "title": "",
+        "parent_id": "article:6",
+        "heading_block_id": "b000038",
+        "block_ids": [
+          "b000038"
+        ]
+      },
+      {
+        "id": "article:6/clause:1/point:a",
+        "kind": "point",
+        "number": "a",
+        "title": "",
+        "parent_id": "article:6/clause:1",
+        "heading_block_id": "b000039",
+        "block_ids": [
+          "b000039"
+        ]
+      },
+      {
+        "id": "article:6/clause:1/point:b",
+        "kind": "point",
+        "number": "b",
+        "title": "",
+        "parent_id": "article:6/clause:1",
+        "heading_block_id": "b000040",
+        "block_ids": [
+          "b000040"
+        ]
+      },
+      {
+        "id": "article:6/clause:2",
+        "kind": "clause",
+        "number": "2",
+        "title": "",
+        "parent_id": "article:6",
+        "heading_block_id": "b000041",
+        "block_ids": [
+          "b000041"
+        ]
+      },
+      {
+        "id": "article:6/clause:2/point:a",
+        "kind": "point",
+        "number": "a",
+        "title": "",
+        "parent_id": "article:6/clause:2",
+        "heading_block_id": "b000042",
+        "block_ids": [
+          "b000042"
+        ]
+      },
+      {
+        "id": "article:6/clause:2/point:b",
+        "kind": "point",
+        "number": "b",
+        "title": "",
+        "parent_id": "article:6/clause:2",
+        "heading_block_id": "b000043",
+        "block_ids": [
+          "b000043"
+        ]
+      },
+      {
+        "id": "article:6/clause:3",
+        "kind": "clause",
+        "number": "3",
+        "title": "",
+        "parent_id": "article:6",
+        "heading_block_id": "b000044",
+        "block_ids": [
+          "b000044"
+        ]
+      },
+      {
+        "id": "article:6/clause:3/point:a",
+        "kind": "point",
+        "number": "a",
+        "title": "",
+        "parent_id": "article:6/clause:3",
+        "heading_block_id": "b000045",
+        "block_ids": [
+          "b000045"
+        ]
+      },
+      {
+        "id": "article:6/clause:3/point:b",
+        "kind": "point",
+        "number": "b",
+        "title": "",
+        "parent_id": "article:6/clause:3",
+        "heading_block_id": "b000046",
+        "block_ids": [
+          "b000046"
+        ]
+      },
+      {
+        "id": "article:6/clause:3/point:c",
+        "kind": "point",
+        "number": "c",
+        "title": "",
+        "parent_id": "article:6/clause:3",
+        "heading_block_id": "b000047",
+        "block_ids": [
+          "b000047"
+        ]
+      },
+      {
+        "id": "article:6/clause:3/point:d",
+        "kind": "point",
+        "number": "d",
+        "title": "",
+        "parent_id": "article:6/clause:3",
+        "heading_block_id": "b000048",
+        "block_ids": [
+          "b000048"
+        ]
+      },
+      {
+        "id": "article:6/clause:3/point:đ",
+        "kind": "point",
+        "number": "đ",
+        "title": "",
+        "parent_id": "article:6/clause:3",
+        "heading_block_id": "b000049",
+        "block_ids": [
+          "b000049"
+        ]
+      },
+      {
+        "id": "article:6/clause:3/point:e",
+        "kind": "point",
+        "number": "e",
+        "title": "",
+        "parent_id": "article:6/clause:3",
+        "heading_block_id": "b000050",
+        "block_ids": [
+          "b000050"
+        ]
+      },
+      {
+        "id": "article:6/clause:4",
+        "kind": "clause",
+        "number": "4",
+        "title": "",
+        "parent_id": "article:6",
+        "heading_block_id": "b000051",
+        "block_ids": [
+          "b000051",
+          "b000052"
+        ]
+      },
+      {
+        "id": "article:6/clause:5",
+        "kind": "clause",
+        "number": "5",
+        "title": "",
+        "parent_id": "article:6",
+        "heading_block_id": "b000053",
+        "block_ids": [
+          "b000053"
+        ]
+      },
+      {
+        "id": "article:6/clause:5/point:a",
+        "kind": "point",
+        "number": "a",
+        "title": "",
+        "parent_id": "article:6/clause:5",
+        "heading_block_id": "b000054",
+        "block_ids": [
+          "b000054"
+        ]
+      },
+      {
+        "id": "article:6/clause:5/point:b",
+        "kind": "point",
+        "number": "b",
+        "title": "",
+        "parent_id": "article:6/clause:5",
+        "heading_block_id": "b000055",
+        "block_ids": [
+          "b000055",
+          "b000056",
+          "b000057",
+          "b000058"
+        ]
+      },
+      {
+        "id": "article:7",
+        "kind": "article",
+        "number": "7",
+        "title": "Đăng ký, tổ chức kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ",
+        "parent_id": "document/chapter:II",
+        "heading_block_id": "b000059",
+        "block_ids": [
+          "b000059"
+        ]
+      },
+      {
+        "id": "article:7/clause:1",
+        "kind": "clause",
+        "number": "1",
+        "title": "",
+        "parent_id": "article:7",
+        "heading_block_id": "b000060",
+        "block_ids": [
+          "b000060"
+        ]
+      },
+      {
+        "id": "article:7/clause:1/point:a",
+        "kind": "point",
+        "number": "a",
+        "title": "",
+        "parent_id": "article:7/clause:1",
+        "heading_block_id": "b000061",
+        "block_ids": [
+          "b000061"
+        ]
+      },
+      {
+        "id": "article:7/clause:1/point:b",
+        "kind": "point",
+        "number": "b",
+        "title": "",
+        "parent_id": "article:7/clause:1",
+        "heading_block_id": "b000062",
+        "block_ids": [
+          "b000062"
+        ]
+      },
+      {
+        "id": "article:7/clause:2",
+        "kind": "clause",
+        "number": "2",
+        "title": "",
+        "parent_id": "article:7",
+        "heading_block_id": "b000063",
+        "block_ids": [
+          "b000063"
+        ]
+      },
+      {
+        "id": "article:7/clause:2/point:a",
+        "kind": "point",
+        "number": "a",
+        "title": "",
+        "parent_id": "article:7/clause:2",
+        "heading_block_id": "b000064",
+        "block_ids": [
+          "b000064"
+        ]
+      },
+      {
+        "id": "article:7/clause:2/point:b",
+        "kind": "point",
+        "number": "b",
+        "title": "",
+        "parent_id": "article:7/clause:2",
+        "heading_block_id": "b000065",
+        "block_ids": [
+          "b000065",
+          "b000066",
+          "b000067"
+        ]
+      },
+      {
+        "id": "article:7/clause:3",
+        "kind": "clause",
+        "number": "3",
+        "title": "",
+        "parent_id": "article:7",
+        "heading_block_id": "b000068",
+        "block_ids": [
+          "b000068",
+          "b000069"
+        ]
+      },
+      {
+        "id": "article:7/clause:4",
+        "kind": "clause",
+        "number": "4",
+        "title": "",
+        "parent_id": "article:7",
+        "heading_block_id": "b000070",
+        "block_ids": [
+          "b000070"
+        ]
+      },
+      {
+        "id": "article:7/clause:4/point:a",
+        "kind": "point",
+        "number": "a",
+        "title": "",
+        "parent_id": "article:7/clause:4",
+        "heading_block_id": "b000071",
+        "block_ids": [
+          "b000071"
+        ]
+      },
+      {
+        "id": "article:7/clause:4/point:b",
+        "kind": "point",
+        "number": "b",
+        "title": "",
+        "parent_id": "article:7/clause:4",
+        "heading_block_id": "b000072",
+        "block_ids": [
+          "b000072"
+        ]
+      },
+      {
+        "id": "article:7/clause:5",
+        "kind": "clause",
+        "number": "5",
+        "title": "",
+        "parent_id": "article:7",
+        "heading_block_id": "b000073",
+        "block_ids": [
+          "b000073",
+          "b000074"
+        ]
+      },
+      {
+        "id": "article:7/clause:6",
+        "kind": "clause",
+        "number": "6",
+        "title": "",
+        "parent_id": "article:7",
+        "heading_block_id": "b000075",
+        "block_ids": [
+          "b000075",
+          "b000076"
+        ]
+      },
+      {
+        "id": "article:7/clause:7",
+        "kind": "clause",
+        "number": "7",
+        "title": "",
+        "parent_id": "article:7",
+        "heading_block_id": "b000077",
+        "block_ids": [
+          "b000077",
+          "b000078"
+        ]
+      },
+      {
+        "id": "article:8",
+        "kind": "article",
+        "number": "8",
+        "title": "Trách nhiệm của cơ quan có thẩm quyền kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ",
+        "parent_id": "document/chapter:II",
+        "heading_block_id": "b000079",
+        "block_ids": [
+          "b000079"
+        ]
+      },
+      {
+        "id": "article:8/clause:1",
+        "kind": "clause",
+        "number": "1",
+        "title": "",
+        "parent_id": "article:8",
+        "heading_block_id": "b000080",
+        "block_ids": [
+          "b000080"
+        ]
+      },
+      {
+        "id": "article:8/clause:2",
+        "kind": "clause",
+        "number": "2",
+        "title": "",
+        "parent_id": "article:8",
+        "heading_block_id": "b000081",
+        "block_ids": [
+          "b000081"
+        ]
+      },
+      {
+        "id": "article:8/clause:3",
+        "kind": "clause",
+        "number": "3",
+        "title": "",
+        "parent_id": "article:8",
+        "heading_block_id": "b000082",
+        "block_ids": [
+          "b000082"
+        ]
+      },
+      {
+        "id": "article:8/clause:4",
+        "kind": "clause",
+        "number": "4",
+        "title": "",
+        "parent_id": "article:8",
+        "heading_block_id": "b000083",
+        "block_ids": [
+          "b000083"
+        ]
+      },
+      {
+        "id": "article:8/clause:5",
+        "kind": "clause",
+        "number": "5",
+        "title": "",
+        "parent_id": "article:8",
+        "heading_block_id": "b000084",
+        "block_ids": [
+          "b000084"
+        ]
+      },
+      {
+        "id": "article:8/clause:6",
+        "kind": "clause",
+        "number": "6",
+        "title": "",
+        "parent_id": "article:8",
+        "heading_block_id": "b000085",
+        "block_ids": [
+          "b000085"
+        ]
+      },
+      {
+        "id": "article:8/clause:7",
+        "kind": "clause",
+        "number": "7",
+        "title": "",
+        "parent_id": "article:8",
+        "heading_block_id": "b000086",
+        "block_ids": [
+          "b000086"
+        ]
+      },
+      {
+        "id": "article:8/clause:8",
+        "kind": "clause",
+        "number": "8",
+        "title": "",
+        "parent_id": "article:8",
+        "heading_block_id": "b000087",
+        "block_ids": [
+          "b000087"
+        ]
+      },
+      {
+        "id": "article:9",
+        "kind": "article",
+        "number": "9",
+        "title": "Kinh phí tổ chức kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ",
+        "parent_id": "document/chapter:II",
+        "heading_block_id": "b000088",
+        "block_ids": [
+          "b000088",
+          "b000089"
+        ]
+      },
+      {
+        "id": "document/chapter:III",
+        "kind": "chapter",
+        "number": "III",
+        "title": "ĐIỀU KHOẢN THI HÀNH",
+        "parent_id": "document",
+        "heading_block_id": "b000090",
+        "block_ids": [
+          "b000090",
+          "b000091",
+          "b000092"
+        ]
+      },
+      {
+        "id": "article:10",
+        "kind": "article",
+        "number": "10",
+        "title": "Hiệu lực thi hành",
+        "parent_id": "document/chapter:III",
+        "heading_block_id": "b000093",
+        "block_ids": [
+          "b000093",
+          "b000094"
+        ]
+      },
+      {
+        "id": "article:11",
+        "kind": "article",
+        "number": "11",
+        "title": "Trách nhiệm thi hành",
+        "parent_id": "document/chapter:III",
+        "heading_block_id": "b000095",
+        "block_ids": [
+          "b000095"
+        ]
+      },
+      {
+        "id": "article:11/clause:1",
+        "kind": "clause",
+        "number": "1",
+        "title": "",
+        "parent_id": "article:11",
+        "heading_block_id": "b000096",
+        "block_ids": [
+          "b000096"
+        ]
+      },
+      {
+        "id": "article:11/clause:1/point:a",
+        "kind": "point",
+        "number": "a",
+        "title": "",
+        "parent_id": "article:11/clause:1",
+        "heading_block_id": "b000097",
+        "block_ids": [
+          "b000097"
+        ]
+      },
+      {
+        "id": "article:11/clause:1/point:b",
+        "kind": "point",
+        "number": "b",
+        "title": "",
+        "parent_id": "article:11/clause:1",
+        "heading_block_id": "b000098",
+        "block_ids": [
+          "b000098"
+        ]
+      },
+      {
+        "id": "article:11/clause:1/point:c",
+        "kind": "point",
+        "number": "c",
+        "title": "",
+        "parent_id": "article:11/clause:1",
+        "heading_block_id": "b000099",
+        "block_ids": [
+          "b000099"
+        ]
+      },
+      {
+        "id": "article:11/clause:1/point:d",
+        "kind": "point",
+        "number": "d",
+        "title": "",
+        "parent_id": "article:11/clause:1",
+        "heading_block_id": "b000100",
+        "block_ids": [
+          "b000100"
+        ]
+      },
+      {
+        "id": "article:11/clause:2",
+        "kind": "clause",
+        "number": "2",
+        "title": "",
+        "parent_id": "article:11",
+        "heading_block_id": "b000101",
+        "block_ids": [
+          "b000101"
+        ]
+      },
+      {
+        "id": "article:11/clause:2/point:a",
+        "kind": "point",
+        "number": "a",
+        "title": "",
+        "parent_id": "article:11/clause:2",
+        "heading_block_id": "b000102",
+        "block_ids": [
+          "b000102"
+        ]
+      },
+      {
+        "id": "article:11/clause:2/point:b",
+        "kind": "point",
+        "number": "b",
+        "title": "",
+        "parent_id": "article:11/clause:2",
+        "heading_block_id": "b000103",
+        "block_ids": [
+          "b000103"
+        ]
+      },
+      {
+        "id": "article:11/clause:3",
+        "kind": "clause",
+        "number": "3",
+        "title": "",
+        "parent_id": "article:11",
+        "heading_block_id": "b000104",
+        "block_ids": [
+          "b000104",
+          "b000105",
+          "b000106"
+        ]
+      },
+      {
+        "id": "closing",
+        "kind": "closing",
+        "number": null,
+        "title": "",
+        "parent_id": "document",
+        "heading_block_id": "b000107",
+        "block_ids": [
+          "b000107",
+          "b000108",
+          "b000109",
+          "b000110",
+          "b000111",
+          "b000112",
+          "b000113"
+        ]
+      }
+    ],
+    "block_owners": {
+      "b000000": "preamble",
+      "b000000/r0/c0/p0": "preamble",
+      "b000000/r0/c1/p0": "preamble",
+      "b000000/r1/c0/p0": "preamble",
+      "b000000/r1/c0/p1": "preamble",
+      "b000000/r1/c1/p0": "preamble",
+      "b000001": "preamble",
+      "b000002": "preamble",
+      "b000003": "preamble",
+      "b000004": "preamble",
+      "b000005": "preamble",
+      "b000006": "preamble",
+      "b000007": "preamble",
+      "b000008": "preamble",
+      "b000009": "preamble",
+      "b000010": "document/chapter:I",
+      "b000011": "document/chapter:I",
+      "b000012": "document/chapter:I",
+      "b000013": "article:1",
+      "b000014": "article:1",
+      "b000015": "article:2",
+      "b000016": "article:2/clause:1",
+      "b000017": "article:2/clause:2",
+      "b000018": "article:2/clause:3",
+      "b000019": "article:2/clause:4",
+      "b000020": "article:2/clause:4",
+      "b000021": "document/chapter:II",
+      "b000022": "document/chapter:II",
+      "b000023": "document/chapter:II",
+      "b000024": "article:3",
+      "b000025": "article:3",
+      "b000026": "article:4",
+      "b000027": "article:4",
+      "b000028": "article:4/clause:1",
+      "b000029": "article:4/clause:2",
+      "b000030": "article:5",
+      "b000031": "article:5/clause:1",
+      "b000032": "article:5/clause:1/point:a",
+      "b000033": "article:5/clause:1/point:a",
+      "b000034": "article:5/clause:1/point:b",
+      "b000035": "article:5/clause:1/point:c",
+      "b000036": "article:5/clause:2",
+      "b000037": "article:6",
+      "b000038": "article:6/clause:1",
+      "b000039": "article:6/clause:1/point:a",
+      "b000040": "article:6/clause:1/point:b",
+      "b000041": "article:6/clause:2",
+      "b000042": "article:6/clause:2/point:a",
+      "b000043": "article:6/clause:2/point:b",
+      "b000044": "article:6/clause:3",
+      "b000045": "article:6/clause:3/point:a",
+      "b000046": "article:6/clause:3/point:b",
+      "b000047": "article:6/clause:3/point:c",
+      "b000048": "article:6/clause:3/point:d",
+      "b000049": "article:6/clause:3/point:đ",
+      "b000050": "article:6/clause:3/point:e",
+      "b000051": "article:6/clause:4",
+      "b000052": "article:6/clause:4",
+      "b000053": "article:6/clause:5",
+      "b000054": "article:6/clause:5/point:a",
+      "b000055": "article:6/clause:5/point:b",
+      "b000056": "article:6/clause:5/point:b",
+      "b000057": "article:6/clause:5/point:b",
+      "b000058": "article:6/clause:5/point:b",
+      "b000059": "article:7",
+      "b000060": "article:7/clause:1",
+      "b000061": "article:7/clause:1/point:a",
+      "b000062": "article:7/clause:1/point:b",
+      "b000063": "article:7/clause:2",
+      "b000064": "article:7/clause:2/point:a",
+      "b000065": "article:7/clause:2/point:b",
+      "b000066": "article:7/clause:2/point:b",
+      "b000067": "article:7/clause:2/point:b",
+      "b000068": "article:7/clause:3",
+      "b000069": "article:7/clause:3",
+      "b000070": "article:7/clause:4",
+      "b000071": "article:7/clause:4/point:a",
+      "b000072": "article:7/clause:4/point:b",
+      "b000073": "article:7/clause:5",
+      "b000074": "article:7/clause:5",
+      "b000075": "article:7/clause:6",
+      "b000076": "article:7/clause:6",
+      "b000077": "article:7/clause:7",
+      "b000078": "article:7/clause:7",
+      "b000079": "article:8",
+      "b000080": "article:8/clause:1",
+      "b000081": "article:8/clause:2",
+      "b000082": "article:8/clause:3",
+      "b000083": "article:8/clause:4",
+      "b000084": "article:8/clause:5",
+      "b000085": "article:8/clause:6",
+      "b000086": "article:8/clause:7",
+      "b000087": "article:8/clause:8",
+      "b000088": "article:9",
+      "b000089": "article:9",
+      "b000090": "document/chapter:III",
+      "b000091": "document/chapter:III",
+      "b000092": "document/chapter:III",
+      "b000093": "article:10",
+      "b000094": "article:10",
+      "b000095": "article:11",
+      "b000096": "article:11/clause:1",
+      "b000097": "article:11/clause:1/point:a",
+      "b000098": "article:11/clause:1/point:b",
+      "b000099": "article:11/clause:1/point:c",
+      "b000100": "article:11/clause:1/point:d",
+      "b000101": "article:11/clause:2",
+      "b000102": "article:11/clause:2/point:a",
+      "b000103": "article:11/clause:2/point:b",
+      "b000104": "article:11/clause:3",
+      "b000105": "article:11/clause:3",
+      "b000106": "article:11/clause:3",
+      "b000107": "closing",
+      "b000107/r0/c0/p0": "closing",
+      "b000107/r0/c0/p1": "closing",
+      "b000107/r0/c0/p2": "closing",
+      "b000107/r0/c0/p3": "closing",
+      "b000107/r0/c0/p4": "closing",
+      "b000107/r0/c0/p5": "closing",
+      "b000107/r0/c0/p6": "closing",
+      "b000107/r0/c0/p7": "closing",
+      "b000107/r0/c0/p8": "closing",
+      "b000107/r0/c1/p0": "closing",
+      "b000107/r0/c1/p1": "closing",
+      "b000107/r0/c1/p2": "closing",
+      "b000107/r0/c1/p3": "closing",
+      "b000107/r0/c1/p4": "closing",
+      "b000108": "closing",
+      "b000109": "closing",
+      "b000110": "closing",
+      "b000111": "closing",
+      "b000112": "closing",
+      "b000113": "closing"
+    },
+    "warnings": []
+  },
+  "references": [
+    {
+      "id": "ref:000001",
+      "source_node_id": "article:5/clause:1/point:c",
+      "source_block_id": "b000035",
+      "span": {
+        "start": 83,
+        "end": 106
+      },
+      "text": "điểm a khoản 1 Điều này",
+      "scope": "internal_explicit",
+      "status": "resolved",
+      "method": "rule",
+      "target_ids": [
+        "article:5/clause:1/point:a"
+      ],
+      "candidate_ids": [],
+      "reason": "targets_exist_in_same_document"
+    },
+    {
+      "id": "ref:000002",
+      "source_node_id": "article:6/clause:5/point:a",
+      "source_block_id": "b000054",
+      "span": {
+        "start": 186,
+        "end": 217
+      },
+      "text": "điểm a, điểm b khoản 3 Điều này",
+      "scope": "internal_explicit",
+      "status": "resolved",
+      "method": "rule",
+      "target_ids": [
+        "article:6/clause:3/point:a",
+        "article:6/clause:3/point:b"
+      ],
+      "candidate_ids": [],
+      "reason": "targets_exist_in_same_document"
+    },
+    {
+      "id": "ref:000003",
+      "source_node_id": "article:6/clause:5/point:b",
+      "source_block_id": "b000055",
+      "span": {
+        "start": 266,
+        "end": 313
+      },
+      "text": "các điểm c, d, đ, e khoản 3 và khoản 4 Điều này",
+      "scope": "internal_explicit",
+      "status": "resolved",
+      "method": "rule",
+      "target_ids": [
+        "article:6/clause:3/point:c",
+        "article:6/clause:3/point:d",
+        "article:6/clause:3/point:đ",
+        "article:6/clause:3/point:e",
+        "article:6/clause:4"
+      ],
+      "candidate_ids": [],
+      "reason": "targets_exist_in_same_document"
+    },
+    {
+      "id": "ref:000004",
+      "source_node_id": "article:7/clause:2/point:b",
+      "source_block_id": "b000066",
+      "span": {
+        "start": 120,
+        "end": 136
+      },
+      "text": "khoản 1 Điều này",
+      "scope": "internal_explicit",
+      "status": "resolved",
+      "method": "rule",
+      "target_ids": [
+        "article:7/clause:1"
+      ],
+      "candidate_ids": [],
+      "reason": "targets_exist_in_same_document"
+    },
+    {
+      "id": "ref:000005",
+      "source_node_id": "article:7/clause:3",
+      "source_block_id": "b000068",
+      "span": {
+        "start": 91,
+        "end": 97
+      },
+      "text": "Điều 4",
+      "scope": "internal_explicit",
+      "status": "resolved",
+      "method": "rule",
+      "target_ids": [
+        "article:4"
+      ],
+      "candidate_ids": [],
+      "reason": "targets_exist_in_same_document"
+    },
+    {
+      "id": "ref:000006",
+      "source_node_id": "article:8/clause:1",
+      "source_block_id": "b000080",
+      "span": {
+        "start": 116,
+        "end": 122
+      },
+      "text": "Điều 5",
+      "scope": "internal_explicit",
+      "status": "resolved",
+      "method": "rule",
+      "target_ids": [
+        "article:5"
+      ],
+      "candidate_ids": [],
+      "reason": "targets_exist_in_same_document"
+    },
+    {
+      "id": "ref:000007",
+      "source_node_id": "article:11/clause:2/point:b",
+      "source_block_id": "b000103",
+      "span": {
+        "start": 141,
+        "end": 147
+      },
+      "text": "Điều 5",
+      "scope": "internal_explicit",
+      "status": "resolved",
+      "method": "rule",
+      "target_ids": [
+        "article:5"
+      ],
+      "candidate_ids": [],
+      "reason": "targets_exist_in_same_document"
+    }
+  ],
+  "summary": {
+    "blocks": 114,
+    "articles": 11,
+    "annexes": 0,
+    "related_annex_files": 1,
+    "references": 7,
+    "reference_status": {
+      "resolved": 7
+    },
+    "verification": {
+      "paragraphs": 0,
+      "references": 0,
+      "batches": 0,
+      "outcomes": {},
+      "missed": 0
+    }
+  },
+  "verification_missed": []
+}

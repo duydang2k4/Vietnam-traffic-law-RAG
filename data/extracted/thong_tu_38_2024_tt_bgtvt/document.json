@@ -1,0 +1,3164 @@
+{
+  "schema_version": "0.1",
+  "extractor_version": "0.2.3",
+  "metadata": {
+    "number": "38/2024/TT-BGTVT",
+    "number_evidence": "b000000/r0/c0/p2",
+    "type": "THÔNG TƯ"
+  },
+  "source": {
+    "filename": "thong_tu_38_2024_tt_bgtvt.docx",
+    "sha256": "0245c4498bfd156fc7bb073f4eb04a87b436c0c64929e4c310bcb6ac6cfbf67f",
+    "format": "docx",
+    "role": "document"
+  },
+  "blocks": [
+    {
+      "id": "b000000",
+      "type": "table",
+      "rows": [
+        {
+          "index": 0,
+          "grid_before": 0,
+          "cells": [
+            {
+              "id": "b000000/r0/c0",
+              "grid_column": 0,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000000/r0/c0/p0",
+                  "type": "paragraph",
+                  "text": "BỘ GIAO THÔNG VẬN TẢI",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r0/c0/p1",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r0/c0/p2",
+                  "type": "paragraph",
+                  "text": "Số: 38/2024/TT-BGTVT",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000000/r0/c1",
+              "grid_column": 1,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000000/r0/c1/p0",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000000/r0/c2",
+              "grid_column": 2,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000000/r0/c2/p0",
+                  "type": "paragraph",
+                  "text": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r0/c2/p1",
+                  "type": "paragraph",
+                  "text": "Độc lập - Tự do - Hạnh phúc",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000000/r0/c2/p2",
+                  "type": "paragraph",
+                  "text": "Hà Nội, Ngày 15 tháng 11 năm 2024",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b000001",
+      "type": "paragraph",
+      "text": "THÔNG TƯ",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000002",
+      "type": "paragraph",
+      "text": "Quy định về tốc độ và khoảng cách an toàn của xe cơ giới,",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000003",
+      "type": "paragraph",
+      "text": "xe máy chuyên dùng tham gia giao thông trên đường bộ",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000004",
+      "type": "paragraph",
+      "text": "Căn cứ Luật Trật tự, an toàn giao thông đường bộ ngày 27 tháng 6 năm 2024;",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000005",
+      "type": "paragraph",
+      "text": "Căn cứ Luật Đường bộ ngày 27 tháng 6 năm 2024;",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000006",
+      "type": "paragraph",
+      "text": "Căn cứ Nghị định số 56/2022/NĐ-CP ngày 24 tháng 8 năm 2022 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giao thông vận tải;",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000007",
+      "type": "paragraph",
+      "text": "Theo đề nghị của Vụ trưởng Vụ Kết cấu hạ tầng giao thông và Cục trưởng Cục Đường bộ Việt Nam;",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000008",
+      "type": "paragraph",
+      "text": "Bộ trưởng Bộ Giao thông vận tải ban hành Thông tư quy định về tốc độ và khoảng cách an toàn của xe cơ giới, xe máy chuyên dùng tham gia giao thông trên đường bộ.",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000009",
+      "type": "paragraph",
+      "text": "Chương I",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000010",
+      "type": "paragraph",
+      "text": "QUY ĐỊNH CHUNG",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000011",
+      "type": "paragraph",
+      "text": "Điều 1. Phạm vi điều chỉnh",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000012",
+      "type": "paragraph",
+      "text": "\tThông tư này quy định về tốc độ thiết kế của đường bộ; tốc độ khai thác và khoảng cách an toàn của xe cơ giới, xe máy chuyên dùng khi tham gia giao thông trên đường bộ, trừ xe ưu tiên đang đi làm nhiệm vụ theo quy định của pháp luật.",
+      "style": "ListParagraph",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000013",
+      "type": "paragraph",
+      "text": "Điều 2. Đối tượng áp dụng",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000014",
+      "type": "paragraph",
+      "text": "\tThông tư này áp dụng đối với người lái xe, người điều khiển xe máy chuyên dùng và tổ chức, cá nhân liên quan đến quản lý và thực hiện các quy định về tốc độ thiết kế, tốc độ khai thác của đường bộ và khoảng cách an toàn của xe cơ giới, xe máy chuyên dùng khi tham gia giao thông trên đường bộ.",
+      "style": "ListParagraph",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000015",
+      "type": "paragraph",
+      "text": "Điều 3. Giải thích từ ngữ",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000016",
+      "type": "paragraph",
+      "text": "Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau:",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000017",
+      "type": "paragraph",
+      "text": "\tĐường bộ trong khu đông dân cư là đoạn đường bộ nằm trong khu vực nội thành phố, nội thị xã, nội thị trấn và những đoạn đường có đông dân cư sinh sống sát dọc theo đường, được xác định bằng biển báo “Bắt đầu khu đông dân cư” và biển báo “Hết khu đông dân cư”.",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "1",
+        "level": 0,
+        "format": "decimal",
+        "label": "1."
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000018",
+      "type": "paragraph",
+      "text": "\tĐường đôi là đường có chiều đi và chiều về được phân biệt bằng dải phân cách giữa.",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "1",
+        "level": 0,
+        "format": "decimal",
+        "label": "2."
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000019",
+      "type": "paragraph",
+      "text": "\tĐường một chiều là đường chỉ cho đi một chiều.",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "1",
+        "level": 0,
+        "format": "decimal",
+        "label": "3."
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000020",
+      "type": "paragraph",
+      "text": "\tĐường hai chiều là đường dùng chung cho cả chiều đi và về trên cùng một phần đường xe chạy mà không có dải phân cách giữa.",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "1",
+        "level": 0,
+        "format": "decimal",
+        "label": "4."
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000021",
+      "type": "paragraph",
+      "text": "\tTrọng tải là khối lượng hàng hóa chuyên chở cho phép, được ghi trên Giấy chứng nhận an toàn kỹ thuật và bảo vệ môi trường của phương tiện giao thông cơ giới đường bộ, Giấy chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường xe cơ giới nhập khẩu hoặc Giấy chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường kiểu loại ô tô sản xuất, lắp ráp.",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "1",
+        "level": 0,
+        "format": "decimal",
+        "label": "5."
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000022",
+      "type": "paragraph",
+      "text": "\tTốc độ khai thác tối đa là giá trị tốc độ lớn nhất cho phép phương tiện tham gia giao thông trên đường bộ bảo đảm an toàn giao thông và khai thác hiệu quả tuyến đường.",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "1",
+        "level": 0,
+        "format": "decimal",
+        "label": "6."
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000023",
+      "type": "paragraph",
+      "text": "\tTốc độ khai thác tối thiểu là giá trị tốc độ nhỏ nhất cho phép phương tiện tham gia giao thông trên đường bộ bảo đảm an toàn giao thông và khai thác hiệu quả tuyến đường.",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "1",
+        "level": 0,
+        "format": "decimal",
+        "label": "7."
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000024",
+      "type": "paragraph",
+      "text": "\tKhoảng cách an toàn là cự ly tối thiểu giữa phương tiện phía sau với phương tiện đang di chuyển liền trước, cùng làn đường, bảo đảm tránh xảy ra va chạm trong trường hợp phương tiện phía trước đột ngột giảm tốc độ hoặc dừng lại.",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "1",
+        "level": 0,
+        "format": "decimal",
+        "label": "8."
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000025",
+      "type": "paragraph",
+      "text": "\tTốc độ lưu hành là giá trị tốc độ của phương tiện tại thời điểm tham gia giao thông trên đường bộ.",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "1",
+        "level": 0,
+        "format": "decimal",
+        "label": "9."
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000026",
+      "type": "paragraph",
+      "text": "\tĐiều 4. Nguyên tắc chấp hành quy định về tốc độ khai thác và khoảng cách an toàn khi điều khiển phương tiện trên đường bộ",
+      "style": "ListParagraph",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000027",
+      "type": "paragraph",
+      "text": "\tKhi tham gia giao thông trên đường bộ, người lái xe, người điều khiển xe máy chuyên dùng phải chấp hành quy định về tốc độ khai thác và khoảng cách an toàn theo quy định tại Điều 12 Luật Trật tự, an toàn giao thông đường bộ.",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "22",
+        "level": 0,
+        "format": "decimal",
+        "label": "1."
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000028",
+      "type": "paragraph",
+      "text": "\tTại những đoạn đường không bố trí biển báo tốc độ khai thác tối đa, không bố trí biển báo khoảng cách an toàn giữa hai xe, người điều khiển phương tiện tham gia giao thông phải thực hiện theo quy định tại Điều 6, Điều 7, Điều 8 và Điều 11 Thông tư này.",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "22",
+        "level": 0,
+        "format": "decimal",
+        "label": "2."
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000029",
+      "type": "paragraph",
+      "text": "Chương II",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000030",
+      "type": "paragraph",
+      "text": "TỐC ĐỘ THIẾT KẾ CỦA ĐƯỜNG BỘ; TỐC ĐỘ KHAI THÁC CỦA ĐƯỜNG BỘ, KHOẢNG CÁCH AN TOÀN CỦA XE CƠ GIỚI, XE MÁY CHUYÊN DÙNG THAM GIA GIAO THÔNG TRÊN ĐƯỜNG BỘ",
+      "style": "ListParagraph",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000031",
+      "type": "paragraph",
+      "text": "\tĐiều 5. Tốc độ thiết kế của đường bộ",
+      "style": "ListParagraph",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000032",
+      "type": "paragraph",
+      "text": "\tTốc độ thiết kế của đường bộ là giá trị vận tốc được dùng để tính toán các chỉ tiêu kỹ thuật của đường bộ. Tốc độ thiết kế của đường bộ được xác định trong giai đoạn đầu tư xây dựng, nâng cấp, cải tạo đường bộ nhằm bảo đảm cho phương tiện di chuyển an toàn; được quyết định theo cấp kỹ thuật của đường bộ và điều kiện địa hình.",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "12",
+        "level": 0,
+        "format": "decimal",
+        "label": "1."
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000033",
+      "type": "paragraph",
+      "text": "\tTốc độ thiết kế đường bộ cao tốc là giá trị vận tốc được dùng để tính toán các chỉ tiêu kỹ thuật của đường bộ cao tốc, được xác định theo cấp đường cao tốc. Khi thiết kế đường bộ cao tốc có thể áp dụng tốc độ thiết kế khác nhau theo từng đoạn nhưng phải bảo đảm các yêu cầu về chiều dài đoạn chuyển tiếp và tốc độ thiết kế trung gian giữa các đoạn. Tốc độ thiết kế đường bộ cao tốc được xác định theo Quy chuẩn kỹ thuật quốc gia về đường bộ cao tốc QCVN 115:2024/BGTVT.",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "12",
+        "level": 0,
+        "format": "decimal",
+        "label": "2."
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000034",
+      "type": "paragraph",
+      "text": "\tTốc độ thiết kế đường bộ được xác định theo Tiêu chuẩn quốc gia TCVN 4054: 2005 Đường ô tô - Yêu cầu thiết kế.",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "12",
+        "level": 0,
+        "format": "decimal",
+        "label": "3."
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000035",
+      "type": "paragraph",
+      "text": "\tTốc độ thiết kế đường bộ trong phạm vi đô thị được xác định theo Quy chuẩn kỹ thuật quốc gia về hệ thống công trình hạ tầng kỹ thuật QCVN 07-4:2023/BXD.",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "12",
+        "level": 0,
+        "format": "decimal",
+        "label": "4."
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000036",
+      "type": "paragraph",
+      "text": "5. Tốc độ thiết kế đường giao thông nông thôn được xác định theo Tiêu chuẩn quốc gia TCVN 10380:2014 Đường giao thông nông thôn - Yêu cầu thiết kế.",
+      "style": "ListParagraph",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000037",
+      "type": "paragraph",
+      "text": "Điều 6. Tốc độ khai thác tối đa cho phép xe cơ giới tham gia giao thông trên đường bộ (trừ đường cao tốc)",
+      "style": "ListParagraph",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000038",
+      "type": "paragraph",
+      "text": "\tTốc độ khai thác tối đa cho phép xe cơ giới tham gia giao thông trên đường bộ trong khu vực đông dân cư",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "10",
+        "level": 0,
+        "format": "decimal",
+        "label": "1."
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000039",
+      "type": "paragraph",
+      "text": "\tBảng 1",
+      "style": "ListParagraph",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000040",
+      "type": "table",
+      "rows": [
+        {
+          "index": 0,
+          "grid_before": 0,
+          "cells": [
+            {
+              "id": "b000040/r0/c0",
+              "grid_column": 0,
+              "grid_span": 1,
+              "vertical_merge": "restart",
+              "blocks": [
+                {
+                  "id": "b000040/r0/c0/p0",
+                  "type": "paragraph",
+                  "text": "Loại xe cơ giới đường bộ",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000040/r0/c1",
+              "grid_column": 1,
+              "grid_span": 2,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000040/r0/c1/p0",
+                  "type": "paragraph",
+                  "text": "Tốc độ khai thác tối đa (km/h)",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "grid_before": 0,
+          "cells": [
+            {
+              "id": "b000040/r1/c0",
+              "grid_column": 0,
+              "grid_span": 1,
+              "vertical_merge": "continue",
+              "blocks": [
+                {
+                  "id": "b000040/r1/c0/p0",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000040/r1/c1",
+              "grid_column": 1,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000040/r1/c1/p0",
+                  "type": "paragraph",
+                  "text": "Đường đôi; đường một chiều có từ hai làn xe cơ giới trở lên",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000040/r1/c2",
+              "grid_column": 2,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000040/r1/c2/p0",
+                  "type": "paragraph",
+                  "text": "Đường hai chiều; đường một chiều có một làn xe cơ giới",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "grid_before": 0,
+          "cells": [
+            {
+              "id": "b000040/r2/c0",
+              "grid_column": 0,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000040/r2/c0/p0",
+                  "type": "paragraph",
+                  "text": "Các loại xe cơ giới, trừ các xe được quy định tại Điều 7 và Điều 8 Thông tư này",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000040/r2/c1",
+              "grid_column": 1,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000040/r2/c1/p0",
+                  "type": "paragraph",
+                  "text": "60",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000040/r2/c2",
+              "grid_column": 2,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000040/r2/c2/p0",
+                  "type": "paragraph",
+                  "text": "50",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b000041",
+      "type": "paragraph",
+      "text": "\tTốc độ khai thác tối đa cho phép xe cơ giới tham gia giao thông trên đường bộ ngoài khu vực đông dân cư",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "10",
+        "level": 0,
+        "format": "decimal",
+        "label": "2."
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000042",
+      "type": "paragraph",
+      "text": "\tBảng 2",
+      "style": "ListParagraph",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000043",
+      "type": "table",
+      "rows": [
+        {
+          "index": 0,
+          "grid_before": 0,
+          "cells": [
+            {
+              "id": "b000043/r0/c0",
+              "grid_column": 0,
+              "grid_span": 1,
+              "vertical_merge": "restart",
+              "blocks": [
+                {
+                  "id": "b000043/r0/c0/p0",
+                  "type": "paragraph",
+                  "text": "Loại xe cơ giới đường bộ",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000043/r0/c1",
+              "grid_column": 1,
+              "grid_span": 2,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000043/r0/c1/p0",
+                  "type": "paragraph",
+                  "text": "Tốc độ khai thác tối đa (km/h)",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "grid_before": 0,
+          "cells": [
+            {
+              "id": "b000043/r1/c0",
+              "grid_column": 0,
+              "grid_span": 1,
+              "vertical_merge": "continue",
+              "blocks": [
+                {
+                  "id": "b000043/r1/c0/p0",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000043/r1/c1",
+              "grid_column": 1,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000043/r1/c1/p0",
+                  "type": "paragraph",
+                  "text": "Đường đôi; đường một chiều có từ hai làn xe cơ giới trở lên",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000043/r1/c2",
+              "grid_column": 2,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000043/r1/c2/p0",
+                  "type": "paragraph",
+                  "text": "Đường hai chiều; đường một chiều có một làn xe cơ giới",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "grid_before": 0,
+          "cells": [
+            {
+              "id": "b000043/r2/c0",
+              "grid_column": 0,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000043/r2/c0/p0",
+                  "type": "paragraph",
+                  "text": "Xe ô tô chở người đến 28 chỗ không kể chỗ của người lái xe (trừ xe buýt); ô tô tải có trọng tải không lớn hơn 3,5 tấn",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000043/r2/c1",
+              "grid_column": 1,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000043/r2/c1/p0",
+                  "type": "paragraph",
+                  "text": "90",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000043/r2/c2",
+              "grid_column": 2,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000043/r2/c2/p0",
+                  "type": "paragraph",
+                  "text": "80",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "grid_before": 0,
+          "cells": [
+            {
+              "id": "b000043/r3/c0",
+              "grid_column": 0,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000043/r3/c0/p0",
+                  "type": "paragraph",
+                  "text": "Xe ô tô chở người trên 28 chỗ không kể chỗ người lái xe (trừ xe buýt); ô tô tải có trọng tải trên 3,5 tấn (trừ ô tô xi téc) ",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000043/r3/c1",
+              "grid_column": 1,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000043/r3/c1/p0",
+                  "type": "paragraph",
+                  "text": "80",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000043/r3/c2",
+              "grid_column": 2,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000043/r3/c2/p0",
+                  "type": "paragraph",
+                  "text": "70",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "grid_before": 0,
+          "cells": [
+            {
+              "id": "b000043/r4/c0",
+              "grid_column": 0,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000043/r4/c0/p0",
+                  "type": "paragraph",
+                  "text": "Xe buýt; ô tô đầu kéo kéo sơ mi rơ moóc (trừ ô tô đầu kéo kéo sơ mi rơ moóc xi téc); xe mô tô; ô tô chuyên dùng (trừ ô tô trộn vữa, ô tô trộn bê tông lưu động)",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000043/r4/c1",
+              "grid_column": 1,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000043/r4/c1/p0",
+                  "type": "paragraph",
+                  "text": "70",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000043/r4/c2",
+              "grid_column": 2,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000043/r4/c2/p0",
+                  "type": "paragraph",
+                  "text": "60",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "grid_before": 0,
+          "cells": [
+            {
+              "id": "b000043/r5/c0",
+              "grid_column": 0,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000043/r5/c0/p0",
+                  "type": "paragraph",
+                  "text": "Ô tô kéo rơ moóc; ô tô kéo xe khác; ô tô trộn vữa, ô tô trộn bê tông lưu động, ô tô xi téc, ô tô đầu kéo kéo sơ mi rơ moóc xi téc, ô tô kéo theo rơ moóc xi téc",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000043/r5/c1",
+              "grid_column": 1,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000043/r5/c1/p0",
+                  "type": "paragraph",
+                  "text": "60",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000043/r5/c2",
+              "grid_column": 2,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000043/r5/c2/p0",
+                  "type": "paragraph",
+                  "text": "50",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b000044",
+      "type": "paragraph",
+      "text": "\tĐiều 7. Tốc độ khai thác tối đa cho phép đối với xe máy chuyên dùng, xe gắn máy và các loại xe tương tự tham gia giao thông trên đường bộ (trừ đường cao tốc)",
+      "style": "ListParagraph",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000045",
+      "type": "paragraph",
+      "text": "\tXe máy chuyên dùng, xe gắn máy và các loại xe tương tự khi tham gia giao thông, tốc độ khai thác tối đa là 40 km/h.",
+      "style": "ListParagraph",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000046",
+      "type": "paragraph",
+      "text": "\t\tĐiều 8. Tốc độ khai thác tối đa cho phép đối với xe chở người bốn bánh có gắn động cơ, xe chở hàng bốn bánh có gắn động cơ tham gia giao thông trên đường bộ (trừ đường cao tốc)",
+      "style": "ListParagraph",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000047",
+      "type": "paragraph",
+      "text": "\tXe chở người bốn bánh có gắn động cơ khi tham gia giao thông trong phạm vi và thời gian cho phép hoạt động, tốc độ khai thác tối đa là 30 km/h.",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "20",
+        "level": 0,
+        "format": "decimal",
+        "label": "1."
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000048",
+      "type": "paragraph",
+      "text": "\tXe chở hàng bốn bánh có gắn động cơ khi tham gia giao thông trong phạm vi và thời gian cho phép hoạt động, tốc độ khai thác tối đa là 50 km/h.",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "20",
+        "level": 0,
+        "format": "decimal",
+        "label": "2."
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000049",
+      "type": "paragraph",
+      "text": "\tĐiều 9. Tốc độ khai thác tối đa, tốc độ khai thác tối thiểu cho phép đối với các loại xe cơ giới, xe máy chuyên dùng trên đường cao tốc",
+      "style": "ListParagraph",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000050",
+      "type": "paragraph",
+      "text": "\t\tĐường cao tốc phải được đặt biển báo tốc độ khai thác tối đa, tốc độ khai thác tối thiểu.",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "4",
+        "level": 0,
+        "format": "decimal",
+        "label": "1."
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000051",
+      "type": "paragraph",
+      "text": "\t\tTốc độ khai thác tối đa cho phép trên đường cao tốc là 120 km/h.",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "4",
+        "level": 0,
+        "format": "decimal",
+        "label": "2."
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000052",
+      "type": "paragraph",
+      "text": "\t\tTốc độ khai thác tối thiểu cho phép trên đường cao tốc là 60 km/h. Trường hợp đường cao tốc có tốc độ thiết kế 60 km/h thì tốc độ khai thác tối thiểu thực hiện theo phương án tổ chức giao thông được cấp có thẩm quyền phê duyệt.",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "4",
+        "level": 0,
+        "format": "decimal",
+        "label": "3."
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000053",
+      "type": "paragraph",
+      "text": "\t\tTrị số tốc độ khai thác tối đa, tối thiểu cho phép trên đường cao tốc, kể cả các đường nhánh ra, vào đường cao tốc được xác định trong phương án tổ chức giao thông được cấp có thẩm quyền phê duyệt.",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "4",
+        "level": 0,
+        "format": "decimal",
+        "label": "4."
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000054",
+      "type": "paragraph",
+      "text": "\t\tĐiều 10. Đặt biển báo tốc độ khai thác",
+      "style": "ListParagraph",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000055",
+      "type": "paragraph",
+      "text": "\t\tViệc đặt biển báo tốc độ khai thác thực hiện theo quy định của pháp luật về báo hiệu đường bộ và phải căn cứ vào điều kiện thực tế của đoạn tuyến, tuyến đường về: kết cấu hạ tầng giao thông đường bộ, lưu lượng, loại phương tiện và thời gian trong ngày.",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "5",
+        "level": 0,
+        "format": "decimal",
+        "label": "1."
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000056",
+      "type": "paragraph",
+      "text": "\t\tCơ quan có thẩm quyền quy định tại khoản 3 Điều này quyết định đặt biển báo hiệu các trường hợp dưới đây:",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "5",
+        "level": 0,
+        "format": "decimal",
+        "label": "2."
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000057",
+      "type": "paragraph",
+      "text": "\tĐối với đường đôi, đặt biển báo tốc độ khai thác tối đa riêng cho từng chiều đường;",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "6",
+        "level": 0,
+        "format": "lowerLetter",
+        "label": "a)"
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000058",
+      "type": "paragraph",
+      "text": "\tĐặt biển báo tốc độ khai thác tối đa cho một khoảng thời gian trong ngày (biển phụ, biển điện tử);",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "6",
+        "level": 0,
+        "format": "lowerLetter",
+        "label": "b)"
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000059",
+      "type": "paragraph",
+      "text": "\tĐặt biển báo tốc độ khai thác tối đa riêng đối với các loại phương tiện có nguy cơ mất an toàn giao thông cao;",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "6",
+        "level": 0,
+        "format": "lowerLetter",
+        "label": "c)"
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000060",
+      "type": "paragraph",
+      "text": "\tĐặt biển báo tốc độ khai thác trong trường hợp quy định tại khoản 4 Điều này.",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "6",
+        "level": 0,
+        "format": "lowerLetter",
+        "label": "d)"
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000061",
+      "type": "paragraph",
+      "text": "\tCơ quan có thẩm quyền quyết định đặt biển báo đối với các trường hợp quy định tại khoản 2 Điều này, bao gồm:",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "5",
+        "level": 0,
+        "format": "decimal",
+        "label": "3."
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000062",
+      "type": "paragraph",
+      "text": "\ta) Cục Đường bộ Việt Nam, Cục Đường Cao tốc Việt Nam đối với đường cao tốc được Bộ Giao thông vận tải giao quản lý;",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000063",
+      "type": "paragraph",
+      "text": "\tb) Cục Đường bộ Việt Nam đối với đường cao tốc do doanh nghiệp được Nhà nước giao quản lý, vận hành, khai thác; hệ thống quốc lộ và đường khác thuộc phạm vi quản lý của Bộ Giao thông vận tải;",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000064",
+      "type": "paragraph",
+      "text": "\tc) Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương đối với đường cao tốc, quốc lộ, đường tỉnh, đường huyện, đường xã, đường thôn, đường đô thị và đường chuyên dùng có hoạt động giao thông công cộng thuộc phạm vi quản lý.",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000065",
+      "type": "paragraph",
+      "text": "\tCơ quan quản lý đường bộ có thẩm quyền quy định tại khoản 3 Điều này chủ trì, phối hợp với lực lượng cảnh sát giao thông trên tuyến, Ủy ban nhân dân cấp huyện nơi có đoạn đường cần đặt biển báo tốc độ cho phép để xem xét, quyết định tốc độ khai thác cho phép và tổ chức thực hiện đặt biển báo tốc độ trong các trường hợp sau:",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "5",
+        "level": 0,
+        "format": "decimal",
+        "label": "4."
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000066",
+      "type": "paragraph",
+      "text": "\tĐường bộ đang khai thác nằm trong khu vực đông dân cư có điều kiện bất lợi (đường một chiều hoặc đường hai chiều có tổng bề rộng phần xe chạy nhỏ hơn 3,0 m và tập trung công trình hạ tầng liên tiếp, sát mép phần xe chạy, tầm nhìn hạn chế).",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "23",
+        "level": 0,
+        "format": "lowerLetter",
+        "label": "a)"
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000067",
+      "type": "paragraph",
+      "text": "\tĐường bộ đang khai thác nằm ngoài khu vực đông dân cư thuộc các đoạn đường cấp IV, cấp V, cấp VI và các đoạn đường theo cấp kỹ thuật quy định tại điểm d khoản 2 Điều 10 Luật Đường bộ, có điều kiện bất lợi, tiềm ẩn nguy cơ xảy ra mất an toàn giao thông (bán kính đường cong nhỏ, đường cong liên tiếp, độ dốc dọc lớn, tầm nhìn hạn chế).",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "23",
+        "level": 0,
+        "format": "lowerLetter",
+        "label": "b)"
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000068",
+      "type": "paragraph",
+      "text": "\tĐường bộ đang khai thác được lực lượng cảnh sát giao thông hoặc cơ quan chức năng của địa phương có ý kiến đề nghị xem xét điều chỉnh tốc độ khai thác.",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "23",
+        "level": 0,
+        "format": "lowerLetter",
+        "label": "c)"
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000069",
+      "type": "paragraph",
+      "text": "\tĐiều 11. Khoảng cách an toàn giữa hai xe khi tham gia giao thông trên đường bộ",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000070",
+      "type": "paragraph",
+      "text": "\tKhi điều khiển phương tiện tham gia giao thông trên đường bộ, người lái xe, người điều khiển xe máy chuyên dùng phải giữ một khoảng cách an toàn đối với xe chạy liền trước cùng làn hoặc cùng phần đường, cùng chiều xe của mình; ở nơi có biển báo \"Cự ly tối thiểu giữa hai xe\" phải giữ khoảng cách không nhỏ hơn trị số ghi trên biển báo.",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "8",
+        "level": 0,
+        "format": "decimal",
+        "label": "1."
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000071",
+      "type": "paragraph",
+      "text": "\tKhoảng cách an toàn giữa hai xe khi tham gia giao thông trên đường",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "8",
+        "level": 0,
+        "format": "decimal",
+        "label": "2."
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000072",
+      "type": "paragraph",
+      "text": "\tTrong điều kiện mặt đường khô ráo, không có sương mù, mặt đường không trơn trượt, địa hình bằng phẳng, đường thẳng, tầm nhìn bảo đảm, khoảng cách an toàn ứng với mỗi tốc độ được quy định như sau:",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "9",
+        "level": 0,
+        "format": "lowerLetter",
+        "label": "a)"
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000073",
+      "type": "paragraph",
+      "text": "\tBảng 3",
+      "style": "ListParagraph",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000074",
+      "type": "table",
+      "rows": [
+        {
+          "index": 0,
+          "grid_before": 0,
+          "cells": [
+            {
+              "id": "b000074/r0/c0",
+              "grid_column": 0,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000074/r0/c0/p0",
+                  "type": "paragraph",
+                  "text": "Tốc độ lưu hành (V km/h)",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000074/r0/c1",
+              "grid_column": 1,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000074/r0/c1/p0",
+                  "type": "paragraph",
+                  "text": "Khoảng cách an toàn (m)",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "grid_before": 0,
+          "cells": [
+            {
+              "id": "b000074/r1/c0",
+              "grid_column": 0,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000074/r1/c0/p0",
+                  "type": "paragraph",
+                  "text": "V = 60",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000074/r1/c1",
+              "grid_column": 1,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000074/r1/c1/p0",
+                  "type": "paragraph",
+                  "text": "35",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "grid_before": 0,
+          "cells": [
+            {
+              "id": "b000074/r2/c0",
+              "grid_column": 0,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000074/r2/c0/p0",
+                  "type": "paragraph",
+                  "text": "60 < V ≤ 80",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000074/r2/c1",
+              "grid_column": 1,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000074/r2/c1/p0",
+                  "type": "paragraph",
+                  "text": "55",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "grid_before": 0,
+          "cells": [
+            {
+              "id": "b000074/r3/c0",
+              "grid_column": 0,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000074/r3/c0/p0",
+                  "type": "paragraph",
+                  "text": "80 < V ≤ 100",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000074/r3/c1",
+              "grid_column": 1,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000074/r3/c1/p0",
+                  "type": "paragraph",
+                  "text": "70",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "grid_before": 0,
+          "cells": [
+            {
+              "id": "b000074/r4/c0",
+              "grid_column": 0,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000074/r4/c0/p0",
+                  "type": "paragraph",
+                  "text": "100 < V ≤ 120",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000074/r4/c1",
+              "grid_column": 1,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000074/r4/c1/p0",
+                  "type": "paragraph",
+                  "text": "100",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b000075",
+      "type": "paragraph",
+      "text": "Khi điều khiển xe chạy với tốc độ dưới 60 km/h, người lái xe, người điều khiển xe máy chuyên dùng phải chủ động giữ khoảng cách an toàn phù hợp với xe chạy liền trước xe của mình; khoảng cách này tùy thuộc vào mật độ phương tiện, tình hình giao thông thực tế để đảm bảo an toàn giao thông.",
+      "style": "ListParagraph",
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000076",
+      "type": "paragraph",
+      "text": "\tTrong điều kiện trời mưa, có sương mù, mặt đường trơn trượt, đường có địa hình quanh co, đèo dốc, tầm nhìn hạn chế, người lái xe phải điều chỉnh khoảng cách an toàn lớn hơn trị số ghi trên biển báo hoặc trị số được quy định tại điểm a khoản này.",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "9",
+        "level": 0,
+        "format": "lowerLetter",
+        "label": "b)"
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000077",
+      "type": "paragraph",
+      "text": "Chương III",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000078",
+      "type": "paragraph",
+      "text": "\tHIỆU LỰC THI HÀNH",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000079",
+      "type": "paragraph",
+      "text": "Điều 12. Hiệu lực thi hành",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000080",
+      "type": "paragraph",
+      "text": "\tThông tư này có hiệu lực kể từ ngày 01 tháng 01 năm 2025 và thay thế Thông tư số 31/2019/TT-BGTVT ngày 29 tháng 8 năm 2019 của Bộ trưởng Bộ Giao thông vận tải quy định về tốc độ và khoảng cách an toàn của xe cơ giới, xe máy chuyên dùng tham gia giao thông đường bộ, thay thế Điều 15 Thông tư số 06/2023/TT-BGTVT ngày 12 tháng 5 năm 2023 của Bộ trưởng Bộ Giao thông vận tải sửa đổi, bổ sung một số điều của các Thông tư liên quan đến quản lý, khai thác, sử dụng, bảo trì và bảo vệ đường bộ.",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "16",
+        "level": 0,
+        "format": "decimal",
+        "label": "1."
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000081",
+      "type": "paragraph",
+      "text": "\tTrường hợp các văn bản quy phạm được dẫn chiếu tại Thông tư này được sửa đổi, bổ sung hoặc thay thế thì áp dụng các văn bản sửa đổi, bổ sung hoặc thay thế./.",
+      "style": "ListParagraph",
+      "numbering": {
+        "num_id": "16",
+        "level": 0,
+        "format": "decimal",
+        "label": "2."
+      },
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    },
+    {
+      "id": "b000082",
+      "type": "table",
+      "rows": [
+        {
+          "index": 0,
+          "grid_before": 0,
+          "cells": [
+            {
+              "id": "b000082/r0/c0",
+              "grid_column": 0,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000082/r0/c0/p0",
+                  "type": "paragraph",
+                  "text": "Nơi nhận:",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000082/r0/c0/p1",
+                  "type": "paragraph",
+                  "text": "- Các Thứ trưởng Bộ GTVT;",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000082/r0/c0/p2",
+                  "type": "paragraph",
+                  "text": "- Văn phòng Chính phủ;",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000082/r0/c0/p3",
+                  "type": "paragraph",
+                  "text": "- Tòa án nhân dân tối cao;",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000082/r0/c0/p4",
+                  "type": "paragraph",
+                  "text": "- Viện kiểm sát nhân dân tối cao;",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000082/r0/c0/p5",
+                  "type": "paragraph",
+                  "text": "- Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ;",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000082/r0/c0/p6",
+                  "type": "paragraph",
+                  "text": "- UBND các tỉnh, thành phố trực thuộc Trung ương;",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000082/r0/c0/p7",
+                  "type": "paragraph",
+                  "text": "- Cục Kiểm tra văn bản QPPL (Bộ Tư pháp);",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000082/r0/c0/p8",
+                  "type": "paragraph",
+                  "text": "- Công báo;",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000082/r0/c0/p9",
+                  "type": "paragraph",
+                  "text": "- Cổng Thông tin điện tử Chính phủ;",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000082/r0/c0/p10",
+                  "type": "paragraph",
+                  "text": "- Cổng Thông tin điện tử Bộ GTVT;",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000082/r0/c0/p11",
+                  "type": "paragraph",
+                  "text": "- Các cơ quan, đơn vị thuộc Bộ GTVT;  ",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000082/r0/c0/p12",
+                  "type": "paragraph",
+                  "text": "- Lưu VT, KCHT(10).",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000082/r0/c1",
+              "grid_column": 1,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000082/r0/c1/p0",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            },
+            {
+              "id": "b000082/r0/c2",
+              "grid_column": 2,
+              "grid_span": 1,
+              "vertical_merge": null,
+              "blocks": [
+                {
+                  "id": "b000082/r0/c2/p0",
+                  "type": "paragraph",
+                  "text": "BỘ TRƯỞNG",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000082/r0/c2/p1",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000082/r0/c2/p2",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000082/r0/c2/p3",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000082/r0/c2/p4",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000082/r0/c2/p5",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000082/r0/c2/p6",
+                  "type": "paragraph",
+                  "text": "",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                },
+                {
+                  "id": "b000082/r0/c2/p7",
+                  "type": "paragraph",
+                  "text": "Nguyễn Văn Thắng",
+                  "style": null,
+                  "numbering": null,
+                  "images": [],
+                  "footnote_ids": [],
+                  "endnote_ids": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b000083",
+      "type": "paragraph",
+      "text": "",
+      "style": null,
+      "numbering": null,
+      "images": [],
+      "footnote_ids": [],
+      "endnote_ids": []
+    }
+  ],
+  "assets": [],
+  "notes": {
+    "footnotes": [],
+    "endnotes": []
+  },
+  "warnings": [],
+  "structure": {
+    "nodes": [
+      {
+        "id": "document",
+        "kind": "document",
+        "number": null,
+        "title": "",
+        "parent_id": null,
+        "heading_block_id": null,
+        "block_ids": []
+      },
+      {
+        "id": "preamble",
+        "kind": "preamble",
+        "number": null,
+        "title": "",
+        "parent_id": "document",
+        "heading_block_id": null,
+        "block_ids": [
+          "b000000",
+          "b000001",
+          "b000002",
+          "b000003",
+          "b000004",
+          "b000005",
+          "b000006",
+          "b000007",
+          "b000008"
+        ]
+      },
+      {
+        "id": "document/chapter:I",
+        "kind": "chapter",
+        "number": "I",
+        "title": "QUY ĐỊNH CHUNG",
+        "parent_id": "document",
+        "heading_block_id": "b000009",
+        "block_ids": [
+          "b000009",
+          "b000010"
+        ]
+      },
+      {
+        "id": "article:1",
+        "kind": "article",
+        "number": "1",
+        "title": "Phạm vi điều chỉnh",
+        "parent_id": "document/chapter:I",
+        "heading_block_id": "b000011",
+        "block_ids": [
+          "b000011",
+          "b000012"
+        ]
+      },
+      {
+        "id": "article:2",
+        "kind": "article",
+        "number": "2",
+        "title": "Đối tượng áp dụng",
+        "parent_id": "document/chapter:I",
+        "heading_block_id": "b000013",
+        "block_ids": [
+          "b000013",
+          "b000014"
+        ]
+      },
+      {
+        "id": "article:3",
+        "kind": "article",
+        "number": "3",
+        "title": "Giải thích từ ngữ",
+        "parent_id": "document/chapter:I",
+        "heading_block_id": "b000015",
+        "block_ids": [
+          "b000015",
+          "b000016"
+        ]
+      },
+      {
+        "id": "article:3/clause:1",
+        "kind": "clause",
+        "number": "1",
+        "title": "",
+        "parent_id": "article:3",
+        "heading_block_id": "b000017",
+        "block_ids": [
+          "b000017"
+        ]
+      },
+      {
+        "id": "article:3/clause:2",
+        "kind": "clause",
+        "number": "2",
+        "title": "",
+        "parent_id": "article:3",
+        "heading_block_id": "b000018",
+        "block_ids": [
+          "b000018"
+        ]
+      },
+      {
+        "id": "article:3/clause:3",
+        "kind": "clause",
+        "number": "3",
+        "title": "",
+        "parent_id": "article:3",
+        "heading_block_id": "b000019",
+        "block_ids": [
+          "b000019"
+        ]
+      },
+      {
+        "id": "article:3/clause:4",
+        "kind": "clause",
+        "number": "4",
+        "title": "",
+        "parent_id": "article:3",
+        "heading_block_id": "b000020",
+        "block_ids": [
+          "b000020"
+        ]
+      },
+      {
+        "id": "article:3/clause:5",
+        "kind": "clause",
+        "number": "5",
+        "title": "",
+        "parent_id": "article:3",
+        "heading_block_id": "b000021",
+        "block_ids": [
+          "b000021"
+        ]
+      },
+      {
+        "id": "article:3/clause:6",
+        "kind": "clause",
+        "number": "6",
+        "title": "",
+        "parent_id": "article:3",
+        "heading_block_id": "b000022",
+        "block_ids": [
+          "b000022"
+        ]
+      },
+      {
+        "id": "article:3/clause:7",
+        "kind": "clause",
+        "number": "7",
+        "title": "",
+        "parent_id": "article:3",
+        "heading_block_id": "b000023",
+        "block_ids": [
+          "b000023"
+        ]
+      },
+      {
+        "id": "article:3/clause:8",
+        "kind": "clause",
+        "number": "8",
+        "title": "",
+        "parent_id": "article:3",
+        "heading_block_id": "b000024",
+        "block_ids": [
+          "b000024"
+        ]
+      },
+      {
+        "id": "article:3/clause:9",
+        "kind": "clause",
+        "number": "9",
+        "title": "",
+        "parent_id": "article:3",
+        "heading_block_id": "b000025",
+        "block_ids": [
+          "b000025"
+        ]
+      },
+      {
+        "id": "article:4",
+        "kind": "article",
+        "number": "4",
+        "title": "Nguyên tắc chấp hành quy định về tốc độ khai thác và khoảng cách an toàn khi điều khiển phương tiện trên đường bộ",
+        "parent_id": "document/chapter:I",
+        "heading_block_id": "b000026",
+        "block_ids": [
+          "b000026"
+        ]
+      },
+      {
+        "id": "article:4/clause:1",
+        "kind": "clause",
+        "number": "1",
+        "title": "",
+        "parent_id": "article:4",
+        "heading_block_id": "b000027",
+        "block_ids": [
+          "b000027"
+        ]
+      },
+      {
+        "id": "article:4/clause:2",
+        "kind": "clause",
+        "number": "2",
+        "title": "",
+        "parent_id": "article:4",
+        "heading_block_id": "b000028",
+        "block_ids": [
+          "b000028"
+        ]
+      },
+      {
+        "id": "document/chapter:II",
+        "kind": "chapter",
+        "number": "II",
+        "title": "TỐC ĐỘ THIẾT KẾ CỦA ĐƯỜNG BỘ; TỐC ĐỘ KHAI THÁC CỦA ĐƯỜNG BỘ, KHOẢNG CÁCH AN TOÀN CỦA XE CƠ GIỚI, XE MÁY CHUYÊN DÙNG THAM GIA GIAO THÔNG TRÊN ĐƯỜNG BỘ",
+        "parent_id": "document",
+        "heading_block_id": "b000029",
+        "block_ids": [
+          "b000029",
+          "b000030"
+        ]
+      },
+      {
+        "id": "article:5",
+        "kind": "article",
+        "number": "5",
+        "title": "Tốc độ thiết kế của đường bộ",
+        "parent_id": "document/chapter:II",
+        "heading_block_id": "b000031",
+        "block_ids": [
+          "b000031"
+        ]
+      },
+      {
+        "id": "article:5/clause:1",
+        "kind": "clause",
+        "number": "1",
+        "title": "",
+        "parent_id": "article:5",
+        "heading_block_id": "b000032",
+        "block_ids": [
+          "b000032"
+        ]
+      },
+      {
+        "id": "article:5/clause:2",
+        "kind": "clause",
+        "number": "2",
+        "title": "",
+        "parent_id": "article:5",
+        "heading_block_id": "b000033",
+        "block_ids": [
+          "b000033"
+        ]
+      },
+      {
+        "id": "article:5/clause:3",
+        "kind": "clause",
+        "number": "3",
+        "title": "",
+        "parent_id": "article:5",
+        "heading_block_id": "b000034",
+        "block_ids": [
+          "b000034"
+        ]
+      },
+      {
+        "id": "article:5/clause:4",
+        "kind": "clause",
+        "number": "4",
+        "title": "",
+        "parent_id": "article:5",
+        "heading_block_id": "b000035",
+        "block_ids": [
+          "b000035"
+        ]
+      },
+      {
+        "id": "article:5/clause:5",
+        "kind": "clause",
+        "number": "5",
+        "title": "",
+        "parent_id": "article:5",
+        "heading_block_id": "b000036",
+        "block_ids": [
+          "b000036"
+        ]
+      },
+      {
+        "id": "article:6",
+        "kind": "article",
+        "number": "6",
+        "title": "Tốc độ khai thác tối đa cho phép xe cơ giới tham gia giao thông trên đường bộ (trừ đường cao tốc)",
+        "parent_id": "document/chapter:II",
+        "heading_block_id": "b000037",
+        "block_ids": [
+          "b000037"
+        ]
+      },
+      {
+        "id": "article:6/clause:1",
+        "kind": "clause",
+        "number": "1",
+        "title": "",
+        "parent_id": "article:6",
+        "heading_block_id": "b000038",
+        "block_ids": [
+          "b000038",
+          "b000039",
+          "b000040"
+        ]
+      },
+      {
+        "id": "article:6/clause:2",
+        "kind": "clause",
+        "number": "2",
+        "title": "",
+        "parent_id": "article:6",
+        "heading_block_id": "b000041",
+        "block_ids": [
+          "b000041",
+          "b000042",
+          "b000043"
+        ]
+      },
+      {
+        "id": "article:7",
+        "kind": "article",
+        "number": "7",
+        "title": "Tốc độ khai thác tối đa cho phép đối với xe máy chuyên dùng, xe gắn máy và các loại xe tương tự tham gia giao thông trên đường bộ (trừ đường cao tốc)",
+        "parent_id": "document/chapter:II",
+        "heading_block_id": "b000044",
+        "block_ids": [
+          "b000044",
+          "b000045"
+        ]
+      },
+      {
+        "id": "article:8",
+        "kind": "article",
+        "number": "8",
+        "title": "Tốc độ khai thác tối đa cho phép đối với xe chở người bốn bánh có gắn động cơ, xe chở hàng bốn bánh có gắn động cơ tham gia giao thông trên đường bộ (trừ đường cao tốc)",
+        "parent_id": "document/chapter:II",
+        "heading_block_id": "b000046",
+        "block_ids": [
+          "b000046"
+        ]
+      },
+      {
+        "id": "article:8/clause:1",
+        "kind": "clause",
+        "number": "1",
+        "title": "",
+        "parent_id": "article:8",
+        "heading_block_id": "b000047",
+        "block_ids": [
+          "b000047"
+        ]
+      },
+      {
+        "id": "article:8/clause:2",
+        "kind": "clause",
+        "number": "2",
+        "title": "",
+        "parent_id": "article:8",
+        "heading_block_id": "b000048",
+        "block_ids": [
+          "b000048"
+        ]
+      },
+      {
+        "id": "article:9",
+        "kind": "article",
+        "number": "9",
+        "title": "Tốc độ khai thác tối đa, tốc độ khai thác tối thiểu cho phép đối với các loại xe cơ giới, xe máy chuyên dùng trên đường cao tốc",
+        "parent_id": "document/chapter:II",
+        "heading_block_id": "b000049",
+        "block_ids": [
+          "b000049"
+        ]
+      },
+      {
+        "id": "article:9/clause:1",
+        "kind": "clause",
+        "number": "1",
+        "title": "",
+        "parent_id": "article:9",
+        "heading_block_id": "b000050",
+        "block_ids": [
+          "b000050"
+        ]
+      },
+      {
+        "id": "article:9/clause:2",
+        "kind": "clause",
+        "number": "2",
+        "title": "",
+        "parent_id": "article:9",
+        "heading_block_id": "b000051",
+        "block_ids": [
+          "b000051"
+        ]
+      },
+      {
+        "id": "article:9/clause:3",
+        "kind": "clause",
+        "number": "3",
+        "title": "",
+        "parent_id": "article:9",
+        "heading_block_id": "b000052",
+        "block_ids": [
+          "b000052"
+        ]
+      },
+      {
+        "id": "article:9/clause:4",
+        "kind": "clause",
+        "number": "4",
+        "title": "",
+        "parent_id": "article:9",
+        "heading_block_id": "b000053",
+        "block_ids": [
+          "b000053"
+        ]
+      },
+      {
+        "id": "article:10",
+        "kind": "article",
+        "number": "10",
+        "title": "Đặt biển báo tốc độ khai thác",
+        "parent_id": "document/chapter:II",
+        "heading_block_id": "b000054",
+        "block_ids": [
+          "b000054"
+        ]
+      },
+      {
+        "id": "article:10/clause:1",
+        "kind": "clause",
+        "number": "1",
+        "title": "",
+        "parent_id": "article:10",
+        "heading_block_id": "b000055",
+        "block_ids": [
+          "b000055"
+        ]
+      },
+      {
+        "id": "article:10/clause:2",
+        "kind": "clause",
+        "number": "2",
+        "title": "",
+        "parent_id": "article:10",
+        "heading_block_id": "b000056",
+        "block_ids": [
+          "b000056"
+        ]
+      },
+      {
+        "id": "article:10/clause:2/point:a",
+        "kind": "point",
+        "number": "a",
+        "title": "",
+        "parent_id": "article:10/clause:2",
+        "heading_block_id": "b000057",
+        "block_ids": [
+          "b000057"
+        ]
+      },
+      {
+        "id": "article:10/clause:2/point:b",
+        "kind": "point",
+        "number": "b",
+        "title": "",
+        "parent_id": "article:10/clause:2",
+        "heading_block_id": "b000058",
+        "block_ids": [
+          "b000058"
+        ]
+      },
+      {
+        "id": "article:10/clause:2/point:c",
+        "kind": "point",
+        "number": "c",
+        "title": "",
+        "parent_id": "article:10/clause:2",
+        "heading_block_id": "b000059",
+        "block_ids": [
+          "b000059"
+        ]
+      },
+      {
+        "id": "article:10/clause:2/point:d",
+        "kind": "point",
+        "number": "d",
+        "title": "",
+        "parent_id": "article:10/clause:2",
+        "heading_block_id": "b000060",
+        "block_ids": [
+          "b000060"
+        ]
+      },
+      {
+        "id": "article:10/clause:3",
+        "kind": "clause",
+        "number": "3",
+        "title": "",
+        "parent_id": "article:10",
+        "heading_block_id": "b000061",
+        "block_ids": [
+          "b000061"
+        ]
+      },
+      {
+        "id": "article:10/clause:3/point:a",
+        "kind": "point",
+        "number": "a",
+        "title": "",
+        "parent_id": "article:10/clause:3",
+        "heading_block_id": "b000062",
+        "block_ids": [
+          "b000062"
+        ]
+      },
+      {
+        "id": "article:10/clause:3/point:b",
+        "kind": "point",
+        "number": "b",
+        "title": "",
+        "parent_id": "article:10/clause:3",
+        "heading_block_id": "b000063",
+        "block_ids": [
+          "b000063"
+        ]
+      },
+      {
+        "id": "article:10/clause:3/point:c",
+        "kind": "point",
+        "number": "c",
+        "title": "",
+        "parent_id": "article:10/clause:3",
+        "heading_block_id": "b000064",
+        "block_ids": [
+          "b000064"
+        ]
+      },
+      {
+        "id": "article:10/clause:4",
+        "kind": "clause",
+        "number": "4",
+        "title": "",
+        "parent_id": "article:10",
+        "heading_block_id": "b000065",
+        "block_ids": [
+          "b000065"
+        ]
+      },
+      {
+        "id": "article:10/clause:4/point:a",
+        "kind": "point",
+        "number": "a",
+        "title": "",
+        "parent_id": "article:10/clause:4",
+        "heading_block_id": "b000066",
+        "block_ids": [
+          "b000066"
+        ]
+      },
+      {
+        "id": "article:10/clause:4/point:b",
+        "kind": "point",
+        "number": "b",
+        "title": "",
+        "parent_id": "article:10/clause:4",
+        "heading_block_id": "b000067",
+        "block_ids": [
+          "b000067"
+        ]
+      },
+      {
+        "id": "article:10/clause:4/point:c",
+        "kind": "point",
+        "number": "c",
+        "title": "",
+        "parent_id": "article:10/clause:4",
+        "heading_block_id": "b000068",
+        "block_ids": [
+          "b000068"
+        ]
+      },
+      {
+        "id": "article:11",
+        "kind": "article",
+        "number": "11",
+        "title": "Khoảng cách an toàn giữa hai xe khi tham gia giao thông trên đường bộ",
+        "parent_id": "document/chapter:II",
+        "heading_block_id": "b000069",
+        "block_ids": [
+          "b000069"
+        ]
+      },
+      {
+        "id": "article:11/clause:1",
+        "kind": "clause",
+        "number": "1",
+        "title": "",
+        "parent_id": "article:11",
+        "heading_block_id": "b000070",
+        "block_ids": [
+          "b000070"
+        ]
+      },
+      {
+        "id": "article:11/clause:2",
+        "kind": "clause",
+        "number": "2",
+        "title": "",
+        "parent_id": "article:11",
+        "heading_block_id": "b000071",
+        "block_ids": [
+          "b000071"
+        ]
+      },
+      {
+        "id": "article:11/clause:2/point:a",
+        "kind": "point",
+        "number": "a",
+        "title": "",
+        "parent_id": "article:11/clause:2",
+        "heading_block_id": "b000072",
+        "block_ids": [
+          "b000072",
+          "b000073",
+          "b000074",
+          "b000075"
+        ]
+      },
+      {
+        "id": "article:11/clause:2/point:b",
+        "kind": "point",
+        "number": "b",
+        "title": "",
+        "parent_id": "article:11/clause:2",
+        "heading_block_id": "b000076",
+        "block_ids": [
+          "b000076"
+        ]
+      },
+      {
+        "id": "document/chapter:III",
+        "kind": "chapter",
+        "number": "III",
+        "title": "HIỆU LỰC THI HÀNH",
+        "parent_id": "document",
+        "heading_block_id": "b000077",
+        "block_ids": [
+          "b000077",
+          "b000078"
+        ]
+      },
+      {
+        "id": "article:12",
+        "kind": "article",
+        "number": "12",
+        "title": "Hiệu lực thi hành",
+        "parent_id": "document/chapter:III",
+        "heading_block_id": "b000079",
+        "block_ids": [
+          "b000079"
+        ]
+      },
+      {
+        "id": "article:12/clause:1",
+        "kind": "clause",
+        "number": "1",
+        "title": "",
+        "parent_id": "article:12",
+        "heading_block_id": "b000080",
+        "block_ids": [
+          "b000080"
+        ]
+      },
+      {
+        "id": "article:12/clause:2",
+        "kind": "clause",
+        "number": "2",
+        "title": "",
+        "parent_id": "article:12",
+        "heading_block_id": "b000081",
+        "block_ids": [
+          "b000081"
+        ]
+      },
+      {
+        "id": "closing",
+        "kind": "closing",
+        "number": null,
+        "title": "",
+        "parent_id": "document",
+        "heading_block_id": "b000082",
+        "block_ids": [
+          "b000082",
+          "b000083"
+        ]
+      }
+    ],
+    "block_owners": {
+      "b000000": "preamble",
+      "b000000/r0/c0/p0": "preamble",
+      "b000000/r0/c0/p1": "preamble",
+      "b000000/r0/c0/p2": "preamble",
+      "b000000/r0/c1/p0": "preamble",
+      "b000000/r0/c2/p0": "preamble",
+      "b000000/r0/c2/p1": "preamble",
+      "b000000/r0/c2/p2": "preamble",
+      "b000001": "preamble",
+      "b000002": "preamble",
+      "b000003": "preamble",
+      "b000004": "preamble",
+      "b000005": "preamble",
+      "b000006": "preamble",
+      "b000007": "preamble",
+      "b000008": "preamble",
+      "b000009": "document/chapter:I",
+      "b000010": "document/chapter:I",
+      "b000011": "article:1",
+      "b000012": "article:1",
+      "b000013": "article:2",
+      "b000014": "article:2",
+      "b000015": "article:3",
+      "b000016": "article:3",
+      "b000017": "article:3/clause:1",
+      "b000018": "article:3/clause:2",
+      "b000019": "article:3/clause:3",
+      "b000020": "article:3/clause:4",
+      "b000021": "article:3/clause:5",
+      "b000022": "article:3/clause:6",
+      "b000023": "article:3/clause:7",
+      "b000024": "article:3/clause:8",
+      "b000025": "article:3/clause:9",
+      "b000026": "article:4",
+      "b000027": "article:4/clause:1",
+      "b000028": "article:4/clause:2",
+      "b000029": "document/chapter:II",
+      "b000030": "document/chapter:II",
+      "b000031": "article:5",
+      "b000032": "article:5/clause:1",
+      "b000033": "article:5/clause:2",
+      "b000034": "article:5/clause:3",
+      "b000035": "article:5/clause:4",
+      "b000036": "article:5/clause:5",
+      "b000037": "article:6",
+      "b000038": "article:6/clause:1",
+      "b000039": "article:6/clause:1",
+      "b000040": "article:6/clause:1",
+      "b000040/r0/c0/p0": "article:6/clause:1",
+      "b000040/r0/c1/p0": "article:6/clause:1",
+      "b000040/r1/c0/p0": "article:6/clause:1",
+      "b000040/r1/c1/p0": "article:6/clause:1",
+      "b000040/r1/c2/p0": "article:6/clause:1",
+      "b000040/r2/c0/p0": "article:6/clause:1",
+      "b000040/r2/c1/p0": "article:6/clause:1",
+      "b000040/r2/c2/p0": "article:6/clause:1",
+      "b000041": "article:6/clause:2",
+      "b000042": "article:6/clause:2",
+      "b000043": "article:6/clause:2",
+      "b000043/r0/c0/p0": "article:6/clause:2",
+      "b000043/r0/c1/p0": "article:6/clause:2",
+      "b000043/r1/c0/p0": "article:6/clause:2",
+      "b000043/r1/c1/p0": "article:6/clause:2",
+      "b000043/r1/c2/p0": "article:6/clause:2",
+      "b000043/r2/c0/p0": "article:6/clause:2",
+      "b000043/r2/c1/p0": "article:6/clause:2",
+      "b000043/r2/c2/p0": "article:6/clause:2",
+      "b000043/r3/c0/p0": "article:6/clause:2",
+      "b000043/r3/c1/p0": "article:6/clause:2",
+      "b000043/r3/c2/p0": "article:6/clause:2",
+      "b000043/r4/c0/p0": "article:6/clause:2",
+      "b000043/r4/c1/p0": "article:6/clause:2",
+      "b000043/r4/c2/p0": "article:6/clause:2",
+      "b000043/r5/c0/p0": "article:6/clause:2",
+      "b000043/r5/c1/p0": "article:6/clause:2",
+      "b000043/r5/c2/p0": "article:6/clause:2",
+      "b000044": "article:7",
+      "b000045": "article:7",
+      "b000046": "article:8",
+      "b000047": "article:8/clause:1",
+      "b000048": "article:8/clause:2",
+      "b000049": "article:9",
+      "b000050": "article:9/clause:1",
+      "b000051": "article:9/clause:2",
+      "b000052": "article:9/clause:3",
+      "b000053": "article:9/clause:4",
+      "b000054": "article:10",
+      "b000055": "article:10/clause:1",
+      "b000056": "article:10/clause:2",
+      "b000057": "article:10/clause:2/point:a",
+      "b000058": "article:10/clause:2/point:b",
+      "b000059": "article:10/clause:2/point:c",
+      "b000060": "article:10/clause:2/point:d",
+      "b000061": "article:10/clause:3",
+      "b000062": "article:10/clause:3/point:a",
+      "b000063": "article:10/clause:3/point:b",
+      "b000064": "article:10/clause:3/point:c",
+      "b000065": "article:10/clause:4",
+      "b000066": "article:10/clause:4/point:a",
+      "b000067": "article:10/clause:4/point:b",
+      "b000068": "article:10/clause:4/point:c",
+      "b000069": "article:11",
+      "b000070": "article:11/clause:1",
+      "b000071": "article:11/clause:2",
+      "b000072": "article:11/clause:2/point:a",
+      "b000073": "article:11/clause:2/point:a",
+      "b000074": "article:11/clause:2/point:a",
+      "b000074/r0/c0/p0": "article:11/clause:2/point:a",
+      "b000074/r0/c1/p0": "article:11/clause:2/point:a",
+      "b000074/r1/c0/p0": "article:11/clause:2/point:a",
+      "b000074/r1/c1/p0": "article:11/clause:2/point:a",
+      "b000074/r2/c0/p0": "article:11/clause:2/point:a",
+      "b000074/r2/c1/p0": "article:11/clause:2/point:a",
+      "b000074/r3/c0/p0": "article:11/clause:2/point:a",
+      "b000074/r3/c1/p0": "article:11/clause:2/point:a",
+      "b000074/r4/c0/p0": "article:11/clause:2/point:a",
+      "b000074/r4/c1/p0": "article:11/clause:2/point:a",
+      "b000075": "article:11/clause:2/point:a",
+      "b000076": "article:11/clause:2/point:b",
+      "b000077": "document/chapter:III",
+      "b000078": "document/chapter:III",
+      "b000079": "article:12",
+      "b000080": "article:12/clause:1",
+      "b000081": "article:12/clause:2",
+      "b000082": "closing",
+      "b000082/r0/c0/p0": "closing",
+      "b000082/r0/c0/p1": "closing",
+      "b000082/r0/c0/p2": "closing",
+      "b000082/r0/c0/p3": "closing",
+      "b000082/r0/c0/p4": "closing",
+      "b000082/r0/c0/p5": "closing",
+      "b000082/r0/c0/p6": "closing",
+      "b000082/r0/c0/p7": "closing",
+      "b000082/r0/c0/p8": "closing",
+      "b000082/r0/c0/p9": "closing",
+      "b000082/r0/c0/p10": "closing",
+      "b000082/r0/c0/p11": "closing",
+      "b000082/r0/c0/p12": "closing",
+      "b000082/r0/c1/p0": "closing",
+      "b000082/r0/c2/p0": "closing",
+      "b000082/r0/c2/p1": "closing",
+      "b000082/r0/c2/p2": "closing",
+      "b000082/r0/c2/p3": "closing",
+      "b000082/r0/c2/p4": "closing",
+      "b000082/r0/c2/p5": "closing",
+      "b000082/r0/c2/p6": "closing",
+      "b000082/r0/c2/p7": "closing",
+      "b000083": "closing"
+    },
+    "warnings": []
+  },
+  "references": [
+    {
+      "id": "ref:000001",
+      "source_node_id": "article:4/clause:1",
+      "source_block_id": "b000027",
+      "span": {
+        "start": 175,
+        "end": 182
+      },
+      "text": "Điều 12",
+      "scope": "external",
+      "status": "external",
+      "method": "rule",
+      "target_ids": [],
+      "candidate_ids": [],
+      "reason": "explicit_other_document"
+    },
+    {
+      "id": "ref:000002",
+      "source_node_id": "article:4/clause:2",
+      "source_block_id": "b000028",
+      "span": {
+        "start": 206,
+        "end": 239
+      },
+      "text": "Điều 6, Điều 7, Điều 8 và Điều 11",
+      "scope": "internal_explicit",
+      "status": "resolved",
+      "method": "rule",
+      "target_ids": [
+        "article:6",
+        "article:7",
+        "article:8",
+        "article:11"
+      ],
+      "candidate_ids": [],
+      "reason": "targets_exist_in_same_document"
+    },
+    {
+      "id": "ref:000003",
+      "source_node_id": "article:6/clause:1",
+      "source_block_id": "b000040/r2/c0/p0",
+      "span": {
+        "start": 50,
+        "end": 66
+      },
+      "text": "Điều 7 và Điều 8",
+      "scope": "internal_explicit",
+      "status": "resolved",
+      "method": "rule",
+      "target_ids": [
+        "article:7",
+        "article:8"
+      ],
+      "candidate_ids": [],
+      "reason": "targets_exist_in_same_document"
+    },
+    {
+      "id": "ref:000004",
+      "source_node_id": "article:10/clause:2",
+      "source_block_id": "b000056",
+      "span": {
+        "start": 37,
+        "end": 53
+      },
+      "text": "khoản 3 Điều này",
+      "scope": "internal_explicit",
+      "status": "resolved",
+      "method": "rule",
+      "target_ids": [
+        "article:10/clause:3"
+      ],
+      "candidate_ids": [],
+      "reason": "targets_exist_in_same_document"
+    },
+    {
+      "id": "ref:000005",
+      "source_node_id": "article:10/clause:2/point:d",
+      "source_block_id": "b000060",
+      "span": {
+        "start": 61,
+        "end": 77
+      },
+      "text": "khoản 4 Điều này",
+      "scope": "internal_explicit",
+      "status": "resolved",
+      "method": "rule",
+      "target_ids": [
+        "article:10/clause:4"
+      ],
+      "candidate_ids": [],
+      "reason": "targets_exist_in_same_document"
+    },
+    {
+      "id": "ref:000006",
+      "source_node_id": "article:10/clause:3",
+      "source_block_id": "b000061",
+      "span": {
+        "start": 83,
+        "end": 99
+      },
+      "text": "khoản 2 Điều này",
+      "scope": "internal_explicit",
+      "status": "resolved",
+      "method": "rule",
+      "target_ids": [
+        "article:10/clause:2"
+      ],
+      "candidate_ids": [],
+      "reason": "targets_exist_in_same_document"
+    },
+    {
+      "id": "ref:000007",
+      "source_node_id": "article:10/clause:4",
+      "source_block_id": "b000065",
+      "span": {
+        "start": 53,
+        "end": 69
+      },
+      "text": "khoản 3 Điều này",
+      "scope": "internal_explicit",
+      "status": "resolved",
+      "method": "rule",
+      "target_ids": [
+        "article:10/clause:3"
+      ],
+      "candidate_ids": [],
+      "reason": "targets_exist_in_same_document"
+    },
+    {
+      "id": "ref:000008",
+      "source_node_id": "article:10/clause:4/point:b",
+      "source_block_id": "b000067",
+      "span": {
+        "start": 147,
+        "end": 169
+      },
+      "text": "điểm d khoản 2 Điều 10",
+      "scope": "external",
+      "status": "external",
+      "method": "rule",
+      "target_ids": [],
+      "candidate_ids": [],
+      "reason": "explicit_other_document"
+    },
+    {
+      "id": "ref:000009",
+      "source_node_id": "article:11/clause:2/point:b",
+      "source_block_id": "b000076",
+      "span": {
+        "start": 229,
+        "end": 245
+      },
+      "text": "điểm a khoản này",
+      "scope": "internal_explicit",
+      "status": "resolved",
+      "method": "rule",
+      "target_ids": [
+        "article:11/clause:2/point:a"
+      ],
+      "candidate_ids": [],
+      "reason": "targets_exist_in_same_document"
+    },
+    {
+      "id": "ref:000010",
+      "source_node_id": "article:12/clause:1",
+      "source_block_id": "b000080",
+      "span": {
+        "start": 276,
+        "end": 283
+      },
+      "text": "Điều 15",
+      "scope": "external",
+      "status": "external",
+      "method": "rule",
+      "target_ids": [],
+      "candidate_ids": [],
+      "reason": "explicit_other_document"
+    }
+  ],
+  "summary": {
+    "blocks": 84,
+    "articles": 12,
+    "annexes": 0,
+    "related_annex_files": 0,
+    "references": 10,
+    "reference_status": {
+      "external": 3,
+      "resolved": 7
+    },
+    "verification": {
+      "paragraphs": 0,
+      "references": 0,
+      "batches": 0,
+      "outcomes": {},
+      "missed": 0
+    }
+  },
+  "verification_missed": []
+}

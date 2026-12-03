@@ -1,0 +1,120 @@
+{
+  "extractor_version": "0.2.3",
+  "documents": [
+    {
+      "source": "luat_35_2024_qh15_v1.docx",
+      "output": "luat_35_2024_qh15_v1/document.json",
+      "source_role": "document",
+      "blocks": 940,
+      "articles": 86,
+      "annexes": 0,
+      "related_annex_files": 0,
+      "references": 129,
+      "reference_status": {
+        "resolved": 120,
+        "ambiguous": 9
+      }
+    },
+    {
+      "source": "luat_36_2024_qh15_v1.docx",
+      "output": "luat_36_2024_qh15_v1/document.json",
+      "source_role": "document",
+      "blocks": 1014,
+      "articles": 89,
+      "annexes": 0,
+      "related_annex_files": 0,
+      "references": 116,
+      "reference_status": {
+        "resolved": 116
+      }
+    },
+    {
+      "source": "nghi_dinh_151_2024_nd_cp.docx",
+      "output": "nghi_dinh_151_2024_nd_cp/document.json",
+      "source_role": "document",
+      "blocks": 789,
+      "articles": 39,
+      "annexes": 4,
+      "related_annex_files": 0,
+      "references": 114,
+      "reference_status": {
+        "ambiguous": 17,
+        "resolved": 89,
+        "external": 8
+      }
+    },
+    {
+      "source": "nghi_dinh_168_2024_nd_cp.docx",
+      "output": "nghi_dinh_168_2024_nd_cp/document.json",
+      "source_role": "document",
+      "blocks": 1370,
+      "articles": 55,
+      "annexes": 0,
+      "related_annex_files": 0,
+      "references": 950,
+      "reference_status": {
+        "resolved": 801,
+        "external": 16,
+        "unresolved": 2,
+        "ambiguous": 131
+      }
+    },
+    {
+      "source": "nghi_dinh_94_2026_nd_cp.docx",
+      "output": "nghi_dinh_94_2026_nd_cp/document.json",
+      "source_role": "document",
+      "blocks": 1549,
+      "articles": 43,
+      "annexes": 19,
+      "related_annex_files": 0,
+      "references": 95,
+      "reference_status": {
+        "resolved": 89,
+        "external": 6
+      }
+    },
+    {
+      "source": "thong_tu_38_2024_tt_bgtvt.docx",
+      "output": "thong_tu_38_2024_tt_bgtvt/document.json",
+      "source_role": "document",
+      "blocks": 84,
+      "articles": 12,
+      "annexes": 0,
+      "related_annex_files": 0,
+      "references": 10,
+      "reference_status": {
+        "external": 3,
+        "resolved": 7
+      }
+    },
+    {
+      "source": "thong_tu_65_2024_tt_bca.docx",
+      "output": "thong_tu_65_2024_tt_bca/document.json",
+      "source_role": "document",
+      "blocks": 114,
+      "articles": 11,
+      "annexes": 0,
+      "related_annex_files": 1,
+      "references": 7,
+      "reference_status": {
+        "resolved": 7
+      },
+      "annex_sources": [
+        "thong_tu_65_2024_tt_bca_phu_luc.docx"
+      ]
+    },
+    {
+      "source": "thong_tu_65_2024_tt_bca_phu_luc.docx",
+      "output": "thong_tu_65_2024_tt_bca_phu_luc/document.json",
+      "source_role": "annex",
+      "blocks": 34,
+      "articles": 0,
+      "annexes": 1,
+      "related_annex_files": 0,
+      "references": 0,
+      "reference_status": {},
+      "parent_source": "thong_tu_65_2024_tt_bca.docx"
+    }
+  ],
+  "errors": []
+}

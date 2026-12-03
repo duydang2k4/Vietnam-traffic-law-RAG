@@ -1,0 +1,80 @@
+{
+  "documents": {
+    "luat_35_2024_qh15_v1": {
+      "paragraphs": 3,
+      "references": 3,
+      "batches": 1,
+      "outcomes": {
+        "confirmed": 3
+      },
+      "missed": 0
+    },
+    "luat_36_2024_qh15_v1": {
+      "paragraphs": 3,
+      "references": 3,
+      "batches": 1,
+      "outcomes": {
+        "confirmed": 3
+      },
+      "missed": 0
+    },
+    "nghi_dinh_151_2024_nd_cp": {
+      "paragraphs": 5,
+      "references": 9,
+      "batches": 1,
+      "outcomes": {
+        "confirmed": 9
+      },
+      "missed": 0
+    },
+    "nghi_dinh_168_2024_nd_cp": {
+      "paragraphs": 129,
+      "references": 374,
+      "batches": 17,
+      "outcomes": {
+        "confirmed": 343,
+        "disputed_unmapped": 4,
+        "disputed": 2,
+        "invalid_evidence": 25
+      },
+      "missed": 0
+    },
+    "nghi_dinh_94_2026_nd_cp": {
+      "paragraphs": 4,
+      "references": 4,
+      "batches": 1,
+      "outcomes": {
+        "confirmed": 4
+      },
+      "missed": 0
+    },
+    "thong_tu_38_2024_tt_bgtvt": {
+      "paragraphs": 0,
+      "references": 0,
+      "batches": 0,
+      "outcomes": {},
+      "missed": 0
+    },
+    "thong_tu_65_2024_tt_bca": {
+      "paragraphs": 0,
+      "references": 0,
+      "batches": 0,
+      "outcomes": {},
+      "missed": 0
+    },
+    "thong_tu_65_2024_tt_bca_phu_luc": {
+      "paragraphs": 0,
+      "references": 0,
+      "batches": 0,
+      "outcomes": {},
+      "missed": 0
+    }
+  },
+  "gemini": {
+    "model": "gemini-3.5-flash-lite",
+    "requests": 0,
+    "cache_hits": 21,
+    "invalid_responses": 0,
+    "stop_reason": null
+  }
+}
