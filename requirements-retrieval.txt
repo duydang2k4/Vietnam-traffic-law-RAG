@@ -1,0 +1,4 @@
+# Optional search dependencies; extraction and chunking use the standard library.
+bm25s==0.3.17
+faiss-cpu==1.16.0
+sentence-transformers==6.3.0

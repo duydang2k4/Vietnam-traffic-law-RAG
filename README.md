@@ -1,6 +1,6 @@
 # Trích xuất văn bản pháp luật giao thông
 
-Bộ công cụ đọc các tệp DOCX trong `data/raw`, lưu nội dung theo thứ tự nguồn, dựng cấu trúc văn bản và tìm dẫn chiếu nội bộ. Phần này kết thúc ở dữ liệu trích xuất: **không chia chunk, không embedding, không xây dựng hệ thống RAG, không xác định hiệu lực hay hợp nhất văn bản**.
+Bộ công cụ đọc các tệp DOCX trong `data/raw`, lưu nội dung theo thứ tự nguồn, dựng cấu trúc văn bản và tìm dẫn chiếu nội bộ. Các lệnh riêng có thể tạo chunk theo cấu trúc, bổ sung ngữ cảnh dẫn chiếu và tìm kiếm hybrid BM25 + BGE-M3 + RRF. Dự án chưa sinh câu trả lời bằng LLM, xác định hiệu lực hay hợp nhất văn bản.
 
 ## Phân tích cấu trúc và dữ liệu
 
@@ -115,6 +115,74 @@ Cả 6 ca bị phản biện trên phiên bản hiện tại đều đã đượ
 - gọi Điều 56 của luật khác là dẫn chiếu nội bộ.
 
 Ngoài ra, khoảng 6% câu trả lời bị loại vì bằng chứng là cụm tự ghép, không có nguyên văn trong đoạn. Vì vậy cần hiểu kết quả theo hướng sau. Bước này phát hiện tốt lỗi gắn sai điều của regex, nên hữu ích khi thêm văn bản mới hoặc sửa quy tắc. Mọi `review_required: true` vẫn cần người đọc lại. Đây chưa phải số đo trên tập nhãn chuẩn độc lập: “đáp án” là kết quả regex đã sửa và rà tay.
+
+## Tạo chunk theo cấu trúc và dẫn chiếu
+
+Bước tùy chọn này vận dụng ba ý tưởng của [StrucChunk](https://arxiv.org/html/2610.26313v1) và [mã nguồn của tác giả](https://github.com/SinghSuryaDeep/legal-rag-strucchunk-1): ưu tiên giữ nguyên một điều, đặt đường dẫn cấu trúc trước nội dung, và thêm trích đoạn của đích dẫn chiếu trước khi lập chỉ mục. Đây là triển khai riêng cho dữ liệu DOCX và cấu trúc Điều/khoản/điểm của dự án; không sử dụng lại regex tiếng Anh trong repo gốc.
+
+Sau khi đã trích xuất, chạy:
+
+```powershell
+python -m legal_extractor.strucchunk --input data/extracted --output data/strucchunks
+```
+
+Lệnh chạy cục bộ với thư viện chuẩn, không gọi Gemini hay tải model. Kết quả gồm `manifest.json` và một `<tên_tệp>/chunks.json` cho mỗi tài liệu. Đầu ra đặt ở thư mục riêng; lệnh từ chối ghi vào chính thư mục đầu vào. Có thể điều chỉnh `--chunk-size 512`, `--overlap 0.15`, `--max-cross-refs 3` và `--excerpt-chars 200`; đặt `--max-cross-refs 0` để tạo bộ so sánh không thêm trích đoạn đích. Cờ `--context-variants` (mặc định tắt) bật các bản ngữ cảnh bổ sung mô tả bên dưới.
+
+- Mỗi chunk lấy nội dung từ một **điều** cùng các khoản/điểm bên trong; điều nhỏ được giữ nguyên nếu không vượt 1,5 lần kích thước cấu hình. Điều dài được tách theo đoạn, câu rồi khoảng trắng nếu cần, có thể lặp một phần đơn vị nguồn giữa các chunk. Cụm dẫn chiếu và số điều chung của danh sách không bị cắt giữa chừng; vì vậy trường hợp không thể tách an toàn có thể vượt ngưỡng. `chunks_over_1_5_limit` ghi lại số trường hợp đó.
+- Giới hạn là **ước lượng** `ceil(số ký tự/4)` theo cách tiếp cận trong bài báo, không phải số token của BGE-M3 hoặc model cụ thể. Đường dẫn cấu trúc hiển thị rút ngắn mỗi tiêu đề quá 80 ký tự; ID nút và nội dung gốc vẫn có thể đối chiếu trong `document.json`.
+- Mỗi chunk giữ `source_segments`, `references` và `article_node_id`. Mỗi segment có `block_id`, nút sở hữu và khoảng `[start, end)` trong văn bản đoạn nguồn; `source.sha256` là hash DOCX, còn `input_document_sha256` là hash chính xác của JSON đầu vào. Chunk bắt đầu giữa điều ghi thêm khoản/điểm bắt đầu để giữ ngữ cảnh; thông tin này không có nghĩa toàn bộ chunk chỉ thuộc khoản/điểm đó. Nếu số điều chung đứng ở phần khác của đoạn nguồn sau khi chia, `article_context` lưu và hiển thị lại số điều đó kèm vị trí gốc.
+- `cross_reference_context` chỉ thêm trích đoạn cho dẫn chiếu `resolved` có phạm vi nội bộ, đích tồn tại và không bị đánh dấu cần rà soát hoặc bị phản biện. Đích đã có đầy đủ trong chính chunk không bị lặp; cùng một đích chỉ thêm một lần, tối đa ba đích trên mỗi chunk theo mặc định. Như bài báo, các đích vượt giới hạn bị bỏ qua và được đếm vào `not_in_context`. Trong văn bản chunk, mỗi trích đoạn được gắn nhãn ngắn trong văn bản (ví dụ `Điều 6 khoản 3 điểm d`); đường dẫn cấu trúc đầy đủ của đích nằm trong trường `target_breadcrumb`. Khi bật `--context-variants`, công cụ tạo thêm các bản ngữ cảnh có cùng `source_chunk_id` và `source_segments`, nhưng `context_variant_index` khác nhau, để giữ các đích còn lại. Chế độ này lặp lại nội dung chunk (với Nghị định 168/2024: 359 bản bổ sung trên 248 chunk nguồn, có chunk xuất hiện tới 32 lần), nên ứng dụng tìm kiếm phải gom kết quả theo `source_chunk_id`, và thống kê BM25 sẽ khác với chế độ mặc định. Các dẫn chiếu khác vẫn nằm trong `references`, nhưng không tự động mở rộng. `invalid_evidence` nói về bằng chứng của Gemini; bản thân trạng thái này không biến đích do quy tắc xác định thành kết quả đã xác minh.
+- `summary.target_occurrences` đếm các cặp dẫn chiếu–đích đủ điều kiện theo từng chunk nguồn, sau khi gộp các bản ngữ cảnh: đích đã có nguyên nội dung trong chunk, đã được thêm trích đoạn, hoặc không có trong ngữ cảnh. Con số này có thể đếm lặp khi các chunk nguồn chồng lấn, không đo độ chính xác pháp lý hay tỷ lệ tìm kiếm đúng. `source_chunks` và `extra_context_views` cho biết số chunk nguồn và số bản ngữ cảnh bổ sung.
+- Trích đoạn đích tối đa 200 ký tự, là các lát nguyên văn có `source_segments` riêng, **không phải bản tóm tắt pháp lý đầy đủ**. Trường `truncated` và dấu `…` báo phần bị cắt. Nội dung bảng trong điều được lấy theo thứ tự đoạn trong ô, không diễn giải quan hệ hàng/cột. Phần đầu, phần ký và phụ lục vẫn có trong dữ liệu trích xuất, nhưng chưa tạo chunk trong bước tập trung vào các điều này.
+
+## Tìm kiếm BM25 + BGE-M3 + RRF
+
+Bước tìm kiếm tùy chọn dựa trên [StrucChunk](https://arxiv.org/html/2610.26313v1): BM25 bằng `bm25s`, vector BGE-M3 chuẩn hóa L2 với FAISS `IndexFlatIP`, và kết hợp hai danh sách bằng RRF với `k=60`. Khi hai kết quả có cùng điểm RRF (thường gặp khi hai nhánh chọn hạng 1 khác nhau), kết quả có hạng dense tốt hơn đứng trước, sau đó xét hạng BM25; thứ tự không phụ thuộc tên tệp. Tokenizer BM25 chuẩn hóa Unicode NFC, chuyển chữ thường và giữ dấu tiếng Việt, số điều cùng các nhãn một ký tự như điểm `a`, `đ`; không dùng danh sách stopword tiếng Anh. Cách tách này theo từ đơn giản, chưa phải bộ phân đoạn từ tiếng Việt chuyên dụng.
+
+Cài các thư viện tùy chọn trong môi trường Python của dự án:
+
+```powershell
+python -m pip install -r requirements-retrieval.txt
+```
+
+Để dùng NVIDIA GPU cần bản PyTorch có CUDA phù hợp với driver. Ví dụ với Python 3.13 và driver hỗ trợ CUDA 13.2:
+
+```powershell
+python -m pip install "torch==2.15.0+cu132" --index-url https://download.pytorch.org/whl/cu132
+```
+
+Model mặc định là `BAAI/bge-m3` tại revision `5617a9f61b028005a4858fdac845db406aefb181`. Các lệnh chỉ đọc cache model theo mặc định và đặt `HF_HUB_OFFLINE=1` (nếu biến này chưa được đặt) để không gửi request tới Hugging Face Hub; thêm `--download-model` khi cần tải lần đầu. Bước này có thể tải model dung lượng lớn. `--device auto` chọn CUDA nếu PyTorch nhận GPU, còn lại dùng CPU; `--precision auto` dùng FP16 trên CUDA và FP32 trên CPU. Có thể chỉ định `--device cpu` hoặc `--device cuda`, `--precision float32` hoặc `--precision float16`; với GPU 4 GB nên bắt đầu bằng `--batch-size 1`. Index ghi lại revision và độ chính xác để câu hỏi được mã hóa nhất quán.
+
+```powershell
+# Toàn bộ văn bản đã chunk; các tệp phụ lục riêng được bỏ qua
+python -m legal_extractor.retrieval build --input data/strucchunks --index data/retrieval_index
+
+# Hoặc chỉ lập chỉ mục một văn bản
+python -m legal_extractor.retrieval build --input data/strucchunks/luat_36_2024_qh15_v1/chunks.json --index data/retrieval_index/luat_36
+
+# Nếu đã có index Luật 36, dùng lại các vector giống hệt khi lập index toàn bộ
+python -m legal_extractor.retrieval build --input data/strucchunks --index data/retrieval_index --reuse-index data/retrieval_index/luat_36
+
+# Tìm kiếm; dùng --mode bm25 hoặc --mode dense để so sánh từng nhánh
+python -m legal_extractor.retrieval search --index data/retrieval_index/luat_36 --query "quy tắc giao thông tại nơi đường giao nhau" --top-k 5
+```
+
+`--json` trả các chunk khớp kèm `source_segments`, `references`, `cross_reference_context` và điểm/rank của từng nhánh. Mặc định mỗi nhánh xét `2 × top-k` chunk nguồn; `--candidate-k` và `--rrf-k` cho phép thay đổi. Nếu các bản ngữ cảnh có cùng `source_chunk_id`, mỗi nhánh gộp chúng trước RRF; kết quả giữ cả hai bản khớp tốt nhất nếu BM25 và dense chọn khác nhau. Tuy vậy, nếu index có các bản ngữ cảnh lặp, thống kê tần suất của BM25 vẫn chịu ảnh hưởng bởi sự lặp đó.
+
+Trong ứng dụng Python, có thể nạp model một lần để tìm nhiều câu hỏi:
+
+```python
+from pathlib import Path
+from legal_extractor.retrieval import load_encoder_for_index, load_index
+
+index = load_index(Path("data/retrieval_index"))
+encoder = load_encoder_for_index(index)
+result = index.search("Nhường đường tại nơi giao nhau", encoder=encoder, top_k=5)
+```
+
+Mỗi lần lập chỉ mục tạo một generation mới và chỉ cập nhật `current.json` sau khi ghi xong. Index ghi hash của các tệp chunk đầu vào và các thành phần index; khi chunk thay đổi, tìm kiếm yêu cầu lập lại index. `--allow-stale` chỉ dành cho trường hợp chủ ý dùng bản snapshot cũ. `--reuse-index` chỉ dùng lại vector khi nguyên văn chunk, model, revision, độ chính xác và giới hạn token khớp; thống kê `reused_embeddings` ghi số vector được dùng lại. Index được lưu dưới `data/retrieval_index/` và không đưa vào Git.
+
+BGE-M3 có giới hạn token riêng; chương trình kiểm tra tokenizer thực tế và báo lỗi nếu một chunk vượt giới hạn, thay vì âm thầm cắt. Đầu ra tìm kiếm là các đoạn và metadata để đối chiếu nguồn, chưa phải câu trả lời pháp lý hay xác nhận hiệu lực. Chưa có bộ câu hỏi và đáp án chuẩn tiếng Việt để đo Recall/MRR hay khẳng định mức cải thiện tìm kiếm.
 
 ## Kết quả và cách đọc
 
