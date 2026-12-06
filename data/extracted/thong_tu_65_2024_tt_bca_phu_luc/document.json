@@ -1772,14 +1772,6 @@
     "annexes": 1,
     "related_annex_files": 0,
     "references": 0,
-    "reference_status": {},
-    "verification": {
-      "paragraphs": 0,
-      "references": 0,
-      "batches": 0,
-      "outcomes": {},
-      "missed": 0
-    }
-  },
-  "verification_missed": []
+    "reference_status": {}
+  }
 }

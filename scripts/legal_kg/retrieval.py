@@ -204,7 +204,9 @@ def build_dense(path: Path, level: str, *, backend: str = "sentence-transformers
     generation = uuid.uuid4().hex
     tmp = path / f".dense-{level}-{generation}.faiss.tmp"
     target = path / f"dense-{level}-{generation}.faiss"
-    faiss.write_index(index, str(tmp))
+    # FAISS native fopen fails on non-ASCII Windows paths (e.g. "Đồ_án");
+    # serialize in memory and let Python write the Unicode path.
+    tmp.write_bytes(faiss.serialize_index(index).tobytes())
     tmp.replace(target)
     metadata = {"version": 1, "level": level, "backend": backend, "model": model,
                 "revision": revision, "trust_remote_code": trust_remote_code,
@@ -232,8 +234,8 @@ def load_dense(path: Path, level: str):
                        ("index_sha256", index_path)):
         if _digest(file) != metadata[name]:
             raise ValueError(f"Chỉ mục không khớp {file.name}; hãy index lại.")
-    _, faiss = _libraries()
-    index = faiss.read_index(str(index_path))
+    np, faiss = _libraries()
+    index = faiss.deserialize_index(np.frombuffer(index_path.read_bytes(), dtype=np.uint8))
     if index.ntotal != metadata["chunks"] or index.d != metadata["dimensions"]:
         raise ValueError("Kích thước chỉ mục không khớp metadata.")
     return index, metadata

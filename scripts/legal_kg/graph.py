@@ -1,6 +1,6 @@
 """Build a Vietnamese legal containment/citation graph from extractor output.
 
-Only resolved, undisputed in-document references become citation edges.  Sentence
+Only references the rules resolved within the same document become citation edges.  Sentence
 offsets always refer to the original paragraph text, not synthetic headings.
 """
 from __future__ import annotations
@@ -16,7 +16,6 @@ from ..legal_extractor.docx_reader import displayed_text, iter_paragraphs
 
 STRUCTURAL = {"document", "part", "chapter", "section", "subsection", "article", "clause", "point"}
 LEGAL = {"article", "clause", "point"}
-BAD_OUTCOMES = {"disputed", "disputed_unmapped", "disputed_not_reference", "llm_not_internal"}
 BOUNDARY = re.compile(r"[.!?](?:[”’\"']*)\s+(?=[A-ZÀ-ỸĐ])")
 ABBREVIATION = re.compile(r"(?:\b(?:TP|TS|ThS|GS|PGS|v\.v|v\.d|NĐ|TT|QH|Mr|Ms)|\b\d+)\.$", re.I)
 
@@ -26,11 +25,8 @@ def _sha256(path: Path) -> str:
 
 
 def _eligible(ref: dict) -> bool:
-    verification = ref.get("verification") or {}
     return (ref.get("status") == "resolved"
-            and ref.get("scope") in {"internal_explicit", "internal_inferred"}
-            and not verification.get("review_required", False)
-            and verification.get("outcome") not in BAD_OUTCOMES)
+            and ref.get("scope") in {"internal_explicit", "internal_inferred"})
 
 
 def sentence_spans(text: str, protected: list[tuple[int, int]] | None = None) -> list[tuple[int, int]]:

@@ -173,7 +173,7 @@ def build_index(input_path: Path, index_dir: Path, *, model: str = DEFAULT_MODEL
     texts = [r["chunk"]["text"] for r in records]
     reused = 0
     if reuse_index is not None:
-        old = load_index(reuse_index)
+        old = load_index(reuse_index, allow_stale=True)  # vectors are matched by text
         settings = old.metadata["embedding"]
         if (settings["model"] != model or settings["revision"] != revision or settings["precision"] != precision
                 or settings["max_seq_length"] != getattr(encoder, "max_seq_length", None)):

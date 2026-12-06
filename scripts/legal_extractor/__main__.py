@@ -15,7 +15,6 @@ from .docx_reader import iter_paragraphs, read_docx
 from .gemini import GeminiResolver
 from .references import extract_references
 from .structure import build_structure
-from .verify import verify_references
 
 ANNEX_FILE_SUFFIX = "_phu_luc"
 
@@ -53,8 +52,6 @@ def parse_args(argv=None):
     parser.add_argument("--input", type=Path, default=Path("data/raw"))
     parser.add_argument("--output", type=Path, default=Path("data/extracted"))
     parser.add_argument("--gemini", action="store_true", help="Chỉ gửi các dẫn chiếu mơ hồ có tập ứng viên giới hạn.")
-    parser.add_argument("--gemini-verify", action="store_true",
-                        help="Gửi các đoạn có dẫn chiếu nội bộ phải suy điều từ ngữ cảnh để Gemini kiểm tra chéo.")
     parser.add_argument("--gemini-model", default="gemini-3.5-flash-lite")
     parser.add_argument("--gemini-rpm", type=float, default=2.0, help="Tốc độ tối đa của tiến trình, không phải quota của project.")
     parser.add_argument("--gemini-max-requests", type=int, default=20, help="Ngân sách request mỗi lần chạy, kể cả retry.")
@@ -118,15 +115,14 @@ def main(argv=None) -> int:
         return 2
     parents, annexes = source_relationships(sources)
     resolver = None
-    if args.gemini or args.gemini_verify:
+    if args.gemini:
         try:
             api_key = gemini_api_key()
         except (OSError, UnicodeError):
             print("Không đọc được tệp .env; hãy kiểm tra quyền và mã hóa UTF-8.", file=sys.stderr)
             return 2
         if not api_key:
-            print("Thiếu GEMINI_API_KEY trong biến môi trường hoặc .env; bỏ --gemini/--gemini-verify để chạy cục bộ.",
-                  file=sys.stderr)
+            print("Thiếu GEMINI_API_KEY trong biến môi trường hoặc .env; bỏ --gemini để chạy cục bộ.", file=sys.stderr)
             return 2
         try:
             resolver = GeminiResolver(api_key, args.gemini_model, args.gemini_rpm,
@@ -152,15 +148,12 @@ def main(argv=None) -> int:
                 source_info["annex_filenames"] = [annex.name for annex in annexes[path]]
             structure = build_structure(doc)
             references = extract_references(doc, structure)
-            if resolver and args.gemini:
+            if resolver:
                 resolver.resolve(doc, structure, references)
-            verification = verify_references(doc, structure, references, resolver) if args.gemini_verify else None
             counts = {"blocks": len(doc["blocks"]), "articles": sum(x["kind"] == "article" for x in structure["nodes"]),
                       "annexes": sum(x["kind"] == "annex" for x in structure["nodes"]),
                       "related_annex_files": len(annexes.get(path, [])),
                       "references": len(references), "reference_status": dict(Counter(x["status"] for x in references))}
-            if verification is not None:
-                counts["verification"] = verification
             result = {"schema_version": "0.1", "extractor_version": __version__, "metadata": metadata(doc),
                       **doc, "structure": structure, "references": references, "summary": counts}
             write_json(out / "document.json", result)

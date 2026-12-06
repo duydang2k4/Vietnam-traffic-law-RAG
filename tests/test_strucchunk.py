@@ -68,9 +68,9 @@ class StructureChunkerTests(unittest.TestCase):
         self.assertNotIn(context["target_breadcrumb"], chunk["text"])
         self.assertIn("Điều 2: Đích hai", context["target_breadcrumb"])
 
-    def test_reviewed_disagreement_and_unresolved_links_do_not_expand(self):
+    def test_only_rule_resolved_internal_links_expand(self):
         refs = self.doc["references"]
-        refs[0]["verification"] = {"outcome": "disputed", "review_required": True}
+        refs[0]["scope"] = "external_context"
         refs[1]["status"] = "unresolved"
         refs[2]["status"] = "resolved_by_llm"
         chunk = next(c for c in StructureChunker(self.doc).chunk()["chunks"] if c["article_node_id"] == "article:1")

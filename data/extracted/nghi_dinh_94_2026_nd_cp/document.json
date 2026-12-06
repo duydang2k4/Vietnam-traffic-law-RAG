@@ -49289,19 +49289,7 @@
         "article:9/clause:2/point:c"
       ],
       "candidate_ids": [],
-      "reason": "targets_exist_in_same_document",
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm c khoản này",
-        "reason": "Cụm dẫn chiếu tới điểm a và điểm c của khoản 2 Điều 9, là đơn vị chứa đoạn này.",
-        "llm_target_ids": [
-          "article:9/clause:2/point:a",
-          "article:9/clause:2/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
-      }
+      "reason": "targets_exist_in_same_document"
     },
     {
       "id": "ref:000005",
@@ -50735,17 +50723,6 @@
           "start": 462,
           "end": 469
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm c khoản 1",
-        "reason": "Cụm dẫn chiếu tới điểm c khoản 1 Điều 20.",
-        "llm_target_ids": [
-          "article:20/clause:1/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -50855,17 +50832,6 @@
           "start": 208,
           "end": 215
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b khoản 1",
-        "reason": "Cụm dẫn chiếu tới điểm b khoản 1 Điều 10.",
-        "llm_target_ids": [
-          "article:10/clause:1/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -50955,18 +50921,7 @@
         "article:42/clause:5"
       ],
       "candidate_ids": [],
-      "reason": "targets_exist_in_same_document",
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản này",
-        "reason": "Cụm dẫn chiếu tới khoản 5 Điều 42 là đơn vị chứa đoạn.",
-        "llm_target_ids": [
-          "article:42/clause:5"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
-      }
+      "reason": "targets_exist_in_same_document"
     },
     {
       "id": "ref:000094",
@@ -51015,16 +50970,6 @@
     "reference_status": {
       "resolved": 89,
       "external": 6
-    },
-    "verification": {
-      "paragraphs": 4,
-      "references": 4,
-      "batches": 1,
-      "outcomes": {
-        "confirmed": 4
-      },
-      "missed": 0
     }
-  },
-  "verification_missed": []
+  }
 }

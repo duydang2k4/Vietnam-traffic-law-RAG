@@ -89,12 +89,10 @@ def main():
         candidates = []
         for r in doc['references']:
             targets = r.get('target_ids', [])
-            v = r.get('verification') or {}
             source = r.get('source_node_id', '')
             block = blocks.get(r.get('source_block_id'), {})
             text = (block.get('text') or '').strip()
             if (r.get('status') != 'resolved' or r.get('scope') not in ('internal_explicit', 'internal_inferred')
-                or v.get('review_required') or v.get('outcome') in ('disputed', 'disputed_unmapped', 'disputed_not_reference', 'llm_not_internal')
                 or not article(source) or not targets or any(t not in nodes or nodes[t]['kind'] not in ('clause', 'point') or not article(t) for t in targets)
                 or source in targets or not text or len(text) > 500 or r['text'] not in text
                 or 'phụ lục' in text.lower() or not chunks_for_blocks([r['source_block_id']])):

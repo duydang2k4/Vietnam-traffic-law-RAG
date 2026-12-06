@@ -91,9 +91,15 @@ class GraphTests(unittest.TestCase):
                 text = paragraphs[segment["block_id"]][segment["start"]:segment["end"]]
                 self.assertIn(text, chunk["text"])
 
-    def test_review_required_reference_does_not_create_an_edge(self):
+    def test_only_rule_resolution_decides_citation_edges(self):
+        # Leftover LLM review metadata must not drop a link the rules resolved.
         doc = json.loads(self.source.read_text(encoding="utf-8"))
-        doc["references"][1]["verification"] = {"review_required": True}
+        doc["references"][1]["verification"] = {"outcome": "disputed", "review_required": True}
+        self.source.write_text(json.dumps(doc, ensure_ascii=False), encoding="utf-8")
+        graph = Graph(build_graph(self.source))
+        chunk = next(c for c in build_corpus(graph, "sentence") if "Áp dụng điểm a" in c["text"])
+        self.assertNotEqual(expand(graph, chunk, "cited"), [])
+        doc["references"][1]["status"] = "ambiguous"
         self.source.write_text(json.dumps(doc, ensure_ascii=False), encoding="utf-8")
         graph = Graph(build_graph(self.source))
         chunk = next(c for c in build_corpus(graph, "sentence") if "Áp dụng điểm a" in c["text"])

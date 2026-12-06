@@ -18,8 +18,6 @@ from scripts.legal_extractor.docx_reader import read_docx
 from scripts.legal_extractor.gemini import GeminiResolver, valid_response_shape
 from scripts.legal_extractor.references import extract_references
 from scripts.legal_extractor.structure import build_structure
-from scripts.legal_extractor.verify import SCHEMA as verify_schema
-from scripts.legal_extractor.verify import select_paragraphs, valid_verification, verify_references
 from scripts.legal_extractor.__main__ import gemini_api_key, main
 
 
@@ -337,6 +335,17 @@ class GeminiValidationTests(unittest.TestCase):
         self.assertEqual(self.resolver.cache_hits, 1)
         self.assertEqual(self.resolver.requests, 0)
 
+    def test_truncated_answer_skips_item_without_stopping_run(self):
+        body = json.dumps({"candidates": [{"finishReason": "MAX_TOKENS",
+                                           "content": {"parts": [{"text": '{"decision": '}]}}]}).encode()
+        response = MagicMock()
+        response.__enter__.return_value = io.BytesIO(body)
+        with patch("scripts.legal_extractor.gemini.urlopen", return_value=response):
+            self.assertIsNone(self.resolver._call("x"))
+        self.assertIsNone(self.resolver.stopped_reason)
+        self.assertEqual(self.resolver.invalid_responses, 1)
+        self.assertEqual(self.resolver.cache, {})
+
     def test_429_stops_without_unbounded_retry(self):
         error = HTTPError("https://example.invalid", 429, "quota", {}, None)
         with patch("scripts.legal_extractor.gemini.urlopen", side_effect=error) as request:
@@ -353,133 +362,6 @@ class GeminiValidationTests(unittest.TestCase):
             self.assertEqual(gemini_api_key(env_file), "file-key")
         with patch.dict("os.environ", {"GEMINI_API_KEY": "environment-key"}, clear=True):
             self.assertEqual(gemini_api_key(env_file), "environment-key")
-
-
-class VerificationTests(unittest.TestCase):
-    LINES = ["Điều 1. Một", "1. K1", "a) A", "2. K2", "3. K3", "4. K4", "5. K5", "a) A", "b) B",
-             "Điều 2. Hai", "1. K1", "2. Trừ điểm b khoản 5, điểm a khoản 1 Điều 1; khoản 1 Điều 2."]
-
-    def setUp(self):
-        self.tmp = tempfile.TemporaryDirectory()
-        self.addCleanup(self.tmp.cleanup)
-        self.client = GeminiResolver("test-key", "test-model", 2, 3, Path(self.tmp.name) / "cache.json")
-        self.doc, self.structure, self.refs = synthetic(self.LINES)
-        self.ref = next(r for r in self.refs if r["text"] == "điểm b khoản 5")
-        self.prompts = []
-
-    def answer(self, response):
-        def fake(prompt, *args, **kwargs):
-            self.prompts.append(prompt)
-            return response
-        self.client._call = fake
-
-    @staticmethod
-    def target(article="", clause="", point="", chapter="", section=""):
-        return {"chapter": chapter, "section": section, "article": article, "clause": clause, "point": point}
-
-    def test_only_references_with_inferred_article_are_sent(self):
-        selected = select_paragraphs(self.doc, self.refs)
-        self.assertEqual([[r["text"] for r in refs] for _, refs in selected], [["điểm b khoản 5"]])
-        doc, _, refs = synthetic(["Điều 1. Một", "1. K1", "2. Theo khoản 1.", "3. Theo khoản 1 Điều 1."])
-        self.assertEqual(select_paragraphs(doc, refs), [])
-
-    def test_disagreement_is_mapped_to_existing_node_without_overwriting_rules(self):
-        self.ref["target_ids"] = ["article:2/clause:1"]  # simulate a wrong rule result
-        self.answer({"items": [{"ref_id": self.ref["id"], "verdict": "reference",
-                                "targets": [self.target("Điều 1", "5", "b")],
-                                "evidence": "Điều 1", "reason": "điều ở cuối danh sách"}], "missed": []})
-        summary = verify_references(self.doc, self.structure, self.refs, self.client)
-        record = self.ref["verification"]
-        self.assertEqual(record["outcome"], "disputed")
-        self.assertEqual(record["llm_target_ids"], ["article:1/clause:5/point:b"])
-        self.assertTrue(record["review_required"])
-        self.assertEqual(self.ref["target_ids"], ["article:2/clause:1"])
-        self.assertEqual(summary["outcomes"], {"disputed": 1})
-        self.assertNotIn("article:", self.prompts[0])  # blind: rule targets are not shown
-        self.assertIn('"phrases": [{"ref_id": "%s", "text": "điểm b khoản 5"}]' % self.ref["id"], self.prompts[0])
-        self.assertIn('"other_phrases": ["điểm a khoản 1 Điều 1", "khoản 1 Điều 2"]', self.prompts[0])
-        self.assertIn('"location": "khoản 2 Điều 2 (Hai)"', self.prompts[0])
-
-    def test_agreement_confirms(self):
-        self.answer({"items": [{"ref_id": self.ref["id"], "verdict": "reference",
-                                "targets": [self.target("1", "5", "b")], "evidence": "Điều 1", "reason": ""}],
-                     "missed": []})
-        verify_references(self.doc, self.structure, self.refs, self.client)
-        self.assertEqual(self.ref["verification"]["outcome"], "confirmed")
-        self.assertFalse(self.ref["verification"]["review_required"])
-
-    def test_invented_label_evidence_and_missing_answers_are_not_trusted(self):
-        self.answer({"items": [{"ref_id": self.ref["id"], "verdict": "reference",
-                                "targets": [self.target("99", "5", "b")], "evidence": "Điều 1", "reason": ""}],
-                     "missed": []})
-        verify_references(self.doc, self.structure, self.refs, self.client)
-        self.assertEqual(self.ref["verification"]["outcome"], "disputed_unmapped")
-        self.answer({"items": [{"ref_id": self.ref["id"], "verdict": "reference",
-                                "targets": [self.target("1", "5", "b")],
-                                "evidence": "không có trong đoạn", "reason": ""}], "missed": []})
-        verify_references(self.doc, self.structure, self.refs, self.client)
-        self.assertEqual(self.ref["verification"]["outcome"], "invalid_evidence")
-        self.answer({"items": [], "missed": []})
-        verify_references(self.doc, self.structure, self.refs, self.client)
-        self.assertEqual(self.ref["verification"]["outcome"], "no_answer")
-        self.answer(None)
-        verify_references(self.doc, self.structure, self.refs, self.client)
-        self.assertEqual(self.ref["verification"]["outcome"], "not_checked")
-
-    def test_not_reference_on_linked_and_unlinked_phrases(self):
-        self.answer({"items": [{"ref_id": self.ref["id"], "verdict": "not_reference", "targets": [],
-                                "evidence": "Điều 1", "reason": "văn bản khác"}], "missed": []})
-        verify_references(self.doc, self.structure, self.refs, self.client)
-        self.assertEqual(self.ref["verification"]["outcome"], "disputed_not_reference")
-        self.ref["target_ids"], self.ref["status"] = [], "unresolved"
-        verify_references(self.doc, self.structure, self.refs, self.client)
-        self.assertEqual(self.ref["verification"]["outcome"], "llm_not_internal")
-
-    def test_elided_evidence_and_implicit_article_are_accepted(self):
-        # "Khoản 1... Điều 1" quotes two parts in order; a target with only
-        # clause/point lies in the article containing the paragraph.
-        self.answer({"items": [{"ref_id": self.ref["id"], "verdict": "reference",
-                                "targets": [self.target("", "5", "b")],
-                                "evidence": "Trừ điểm b… Điều 1", "reason": ""}], "missed": []})
-        verify_references(self.doc, self.structure, self.refs, self.client)
-        record = self.ref["verification"]
-        self.assertEqual(record["outcome"], "disputed_unmapped")  # evidence accepted; Điều 2 has no khoản 5
-        self.answer({"items": [{"ref_id": self.ref["id"], "verdict": "reference",
-                                "targets": [self.target("", "1", "")],
-                                "evidence": "Điều 1… Điều 2", "reason": ""}], "missed": []})
-        verify_references(self.doc, self.structure, self.refs, self.client)
-        self.assertEqual(self.ref["verification"]["llm_target_ids"], ["article:2/clause:1"])
-        self.answer({"items": [{"ref_id": self.ref["id"], "verdict": "reference",
-                                "targets": [self.target("1", "5", "b")],
-                                "evidence": "Điều 2… Điều 1", "reason": ""}], "missed": []})
-        verify_references(self.doc, self.structure, self.refs, self.client)
-        self.assertEqual(self.ref["verification"]["outcome"], "invalid_evidence")  # wrong order
-
-    def test_annex_references_are_not_sent(self):
-        doc, _, refs = synthetic(["Điều 1. Một", "1. K1", "Điều 2. Hai",
-                                  "1. Theo khoản 1 Điều 1 và mẫu tại Phụ lục I.", "Phụ lục I", "Mẫu"])
-        self.assertEqual(select_paragraphs(doc, refs), [])
-
-    def test_missed_reference_must_be_quoted_from_paragraph(self):
-        self.answer({"items": [], "missed": [
-            {"text": "Trừ", "targets": [self.target("1")], "evidence": "Trừ"},
-            {"text": "khoản 9 Điều 1", "targets": [self.target("1", "9")], "evidence": "x"},
-            {"text": "khoản 1 Điều 2", "targets": [self.target("2", "1")], "evidence": "x"}]})
-        verify_references(self.doc, self.structure, self.refs, self.client)
-        missed = self.doc["verification_missed"]
-        self.assertEqual([m["text"] for m in missed], ["Trừ"])  # others absent or already found
-        self.assertEqual(missed[0]["llm_target_ids"], ["article:1"])
-
-    def test_truncated_answer_skips_item_without_stopping_run(self):
-        body = json.dumps({"candidates": [{"finishReason": "MAX_TOKENS",
-                                           "content": {"parts": [{"text": '{"items": ['}]}}]}).encode()
-        response = MagicMock()
-        response.__enter__.return_value = io.BytesIO(body)
-        with patch("scripts.legal_extractor.gemini.urlopen", return_value=response):
-            self.assertIsNone(self.client._call("x", verify_schema, valid_verification, 8192))
-        self.assertIsNone(self.client.stopped_reason)
-        self.assertEqual(self.client.invalid_responses, 1)
-        self.assertEqual(self.client.cache, {})
 
 
 class CorpusTests(unittest.TestCase):

@@ -21015,17 +21015,6 @@
           "start": 335,
           "end": 343
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản này",
-        "reason": "Dữ liệu chỉ đến khoản hiện tại của điều 17.",
-        "llm_target_ids": [
-          "article:17/clause:4"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -21182,18 +21171,6 @@
           "start": 150,
           "end": 158
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 2, khoản 3",
-        "reason": "Dẫn chiếu đến khoản 2 và khoản 3 của Điều 18.",
-        "llm_target_ids": [
-          "article:18/clause:2",
-          "article:18/clause:3"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -22480,17 +22457,6 @@
           "start": 127,
           "end": 135
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 2",
-        "reason": "Dẫn chiếu đến khoản 2 của Điều 54.",
-        "llm_target_ids": [
-          "article:54/clause:2"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -23014,16 +22980,6 @@
     "reference_status": {
       "resolved": 120,
       "ambiguous": 9
-    },
-    "verification": {
-      "paragraphs": 3,
-      "references": 3,
-      "batches": 1,
-      "outcomes": {
-        "confirmed": 3
-      },
-      "missed": 0
     }
-  },
-  "verification_missed": []
+  }
 }

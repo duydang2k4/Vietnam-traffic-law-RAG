@@ -17,9 +17,9 @@ def record(chunk_id, article, segments, references=(), variant=0):
                       "references": list(references), "cross_reference_context": []}}
 
 
-def ref(ref_id, targets, status="resolved", scope="internal_explicit", verification=None):
+def ref(ref_id, targets, status="resolved", scope="internal_explicit"):
     return {"id": ref_id, "text": "khoản 1 Điều 2", "status": status, "scope": scope,
-            "target_ids": targets, "verification": verification or {}}
+            "target_ids": targets}
 
 
 class ReferenceExpansionTests(unittest.TestCase):
@@ -28,7 +28,7 @@ class ReferenceExpansionTests(unittest.TestCase):
             record("vb::a1::0", "article:1", [("b1", "article:1/clause:1"), ("b2", "article:1/clause:2")],
                    [ref("r1", ["article:2/clause:1"]), ref("r2", ["article:1/clause:2"]),
                     ref("r3", ["article:3"], status="ambiguous"),
-                    ref("r4", ["article:3"], verification={"review_required": True})]),
+                    ref("r4", ["article:3"], scope="external_context")]),
             record("vb::a2::0", "article:2", [("b3", "article:2"), ("b4", "article:2/clause:1")]),
             record("vb::a2::0::context:0001", "article:2", [("b3", "article:2"), ("b4", "article:2/clause:1")],
                    variant=1),
@@ -38,7 +38,7 @@ class ReferenceExpansionTests(unittest.TestCase):
     def test_expands_eligible_targets_in_other_chunks_only(self):
         expansions = self.index.reference_expansions(0, 5)
         self.assertEqual([e["target_node_id"] for e in expansions], ["article:2/clause:1"])
-        # Context variants are not returned twice; same-chunk and unreviewed targets are skipped.
+        # Context variants are not returned twice; same-chunk and non-internal targets are skipped.
         self.assertEqual(expansions[0]["chunk_ids"], ["vb::a2::0"])
 
     def test_parent_node_target_finds_chunks_of_children(self):

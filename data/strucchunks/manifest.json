@@ -4,7 +4,7 @@
     {
       "source": "luat_35_2024_qh15_v1.docx",
       "output": "luat_35_2024_qh15_v1/chunks.json",
-      "input_document_sha256": "486219bec15cfc34e82640bb2c7572abb40faeaa3d70084e0df0e97e8ef586d0",
+      "input_document_sha256": "aee1aa7bd80aef98f592e38f532e75a2421fdfd215526c61f01258b7fcda4911",
       "articles": 86,
       "chunks": 120,
       "source_chunks": 120,
@@ -25,7 +25,7 @@
     {
       "source": "luat_36_2024_qh15_v1.docx",
       "output": "luat_36_2024_qh15_v1/chunks.json",
-      "input_document_sha256": "be2723829d2d24ca4af77f1368b1fab7fb938276baa2bb638936773f4b1c582e",
+      "input_document_sha256": "6a9b0ecee80026637adc4a778797514bbeae7a846b7b17a84888153685bf0389",
       "articles": 89,
       "chunks": 124,
       "source_chunks": 124,
@@ -45,7 +45,7 @@
     {
       "source": "nghi_dinh_151_2024_nd_cp.docx",
       "output": "nghi_dinh_151_2024_nd_cp/chunks.json",
-      "input_document_sha256": "929468ff962e29ba7908e46e384e83dec0ceb5adc4eb4f10de19f234bb8071f0",
+      "input_document_sha256": "8b36d38659d0be8ed3671970a7c1e4f432e2cf993305da4c4818234eb7b5c090",
       "articles": 39,
       "chunks": 58,
       "source_chunks": 58,
@@ -67,7 +67,7 @@
     {
       "source": "nghi_dinh_168_2024_nd_cp.docx",
       "output": "nghi_dinh_168_2024_nd_cp/chunks.json",
-      "input_document_sha256": "fd6c2b295f0da561961675902a1a46b99c242934f2d29f7d7b75bba0b77e580a",
+      "input_document_sha256": "89ea026bfaf9e2f8ede0171ea4a4e08a0e100a00cfcf15b53e983c75a1b9105b",
       "articles": 55,
       "chunks": 248,
       "source_chunks": 248,
@@ -78,7 +78,7 @@
       "target_occurrences": {
         "already_in_source": 82,
         "excerpt_added": 444,
-        "not_in_context": 1027
+        "not_in_context": 1034
       },
       "reference_occurrences": {
         "resolved": 921,
@@ -90,7 +90,7 @@
     {
       "source": "nghi_dinh_94_2026_nd_cp.docx",
       "output": "nghi_dinh_94_2026_nd_cp/chunks.json",
-      "input_document_sha256": "af36a5c1e017a2f1e4ae561747ab79224de08dedfb2d027b0e81751bcf3196af",
+      "input_document_sha256": "9ba4467b9b0d5995d473c7326e2347666f80c17392f9001ce349e864613ad966",
       "articles": 43,
       "chunks": 59,
       "source_chunks": 59,
@@ -111,7 +111,7 @@
     {
       "source": "thong_tu_38_2024_tt_bgtvt.docx",
       "output": "thong_tu_38_2024_tt_bgtvt/chunks.json",
-      "input_document_sha256": "5b590e18111c6ee5e5001d70e67733a088985b2e021694b083c0019e024e796d",
+      "input_document_sha256": "29d7684d1e31f2d1116099edeb6350605506c10351f2ed5d7c25bb39748ff08f",
       "articles": 12,
       "chunks": 12,
       "source_chunks": 12,
@@ -132,7 +132,7 @@
     {
       "source": "thong_tu_65_2024_tt_bca.docx",
       "output": "thong_tu_65_2024_tt_bca/chunks.json",
-      "input_document_sha256": "37a6aec3fb93705d2a680c5a1c272566e84dd8bfc166c95417c4447092a42a85",
+      "input_document_sha256": "8dcbf7e6e36de643e1673d15a6f49636a56876cbb3aee58a8b8990017ff20a35",
       "articles": 11,
       "chunks": 18,
       "source_chunks": 18,
@@ -152,7 +152,7 @@
     {
       "source": "thong_tu_65_2024_tt_bca_phu_luc.docx",
       "output": "thong_tu_65_2024_tt_bca_phu_luc/chunks.json",
-      "input_document_sha256": "af304e9100d414e4caabf2f6da9a5ebe6f65cceac317ced39dca0ecb81c05721",
+      "input_document_sha256": "d3fd9e24407174ba8f1a655564c68d870ad76a32e9dcc84a8106dd7495afd79a",
       "articles": 0,
       "chunks": 0,
       "source_chunks": 0,

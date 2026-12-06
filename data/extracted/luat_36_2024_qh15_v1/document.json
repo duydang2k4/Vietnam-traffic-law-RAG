@@ -23611,19 +23611,6 @@
           "start": 92,
           "end": 100
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a và điểm b khoản 1, khoản 2",
-        "reason": "Cụm dẫn chiếu trực tiếp tới điểm a khoản 1, điểm b khoản 1 và khoản 2 của Điều 65 (điều đang chứa đoạn).",
-        "llm_target_ids": [
-          "article:65/clause:1/point:a",
-          "article:65/clause:1/point:b",
-          "article:65/clause:2"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -24228,21 +24215,7 @@
         "article:89/clause:2/point:h"
       ],
       "candidate_ids": [],
-      "reason": "targets_exist_in_same_document",
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "các điểm đ, e, g và h khoản này",
-        "reason": "Cụm dẫn chiếu tới các điểm đ, e, g và h của khoản 2 Điều 89 (khoản đang chứa đoạn).",
-        "llm_target_ids": [
-          "article:89/clause:2/point:đ",
-          "article:89/clause:2/point:e",
-          "article:89/clause:2/point:g",
-          "article:89/clause:2/point:h"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
-      }
+      "reason": "targets_exist_in_same_document"
     },
     {
       "id": "ref:000111",
@@ -24264,22 +24237,7 @@
         "article:89/clause:2/point:i"
       ],
       "candidate_ids": [],
-      "reason": "targets_exist_in_same_document",
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "các điểm đ, e, g, h và i khoản này",
-        "reason": "Cụm dẫn chiếu tới các điểm đ, e, g, h và i của khoản 2 Điều 89 (khoản đang chứa đoạn).",
-        "llm_target_ids": [
-          "article:89/clause:2/point:đ",
-          "article:89/clause:2/point:e",
-          "article:89/clause:2/point:g",
-          "article:89/clause:2/point:h",
-          "article:89/clause:2/point:i"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
-      }
+      "reason": "targets_exist_in_same_document"
     },
     {
       "id": "ref:000112",
@@ -24381,16 +24339,6 @@
     "references": 116,
     "reference_status": {
       "resolved": 116
-    },
-    "verification": {
-      "paragraphs": 3,
-      "references": 3,
-      "batches": 1,
-      "outcomes": {
-        "confirmed": 3
-      },
-      "missed": 0
     }
-  },
-  "verification_missed": []
+  }
 }

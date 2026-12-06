@@ -29877,20 +29877,6 @@
           "start": 415,
           "end": 423
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm c, điểm d, điểm đ khoản 2",
-        "reason": "Dẫn chiếu tới các điểm a, c, d, đ khoản 2 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:2/point:a",
-          "article:6/clause:2/point:c",
-          "article:6/clause:2/point:d",
-          "article:6/clause:2/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -29921,22 +29907,6 @@
           "start": 415,
           "end": 423
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm d, điểm đ, điểm e, điểm n, điểm o khoản 3",
-        "reason": "Dẫn chiếu tới các điểm của khoản 3 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:3/point:a",
-          "article:6/clause:3/point:d",
-          "article:6/clause:3/point:đ",
-          "article:6/clause:3/point:e",
-          "article:6/clause:3/point:n",
-          "article:6/clause:3/point:o"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -29968,23 +29938,6 @@
           "start": 415,
           "end": 423
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm đ, điểm e, điểm i, điểm k, điểm l khoản 4",
-        "reason": "Dẫn chiếu tới các điểm của khoản 4 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:4/point:a",
-          "article:6/clause:4/point:b",
-          "article:6/clause:4/point:đ",
-          "article:6/clause:4/point:e",
-          "article:6/clause:4/point:i",
-          "article:6/clause:4/point:k",
-          "article:6/clause:4/point:l"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -30016,23 +29969,6 @@
           "start": 415,
           "end": 423
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm c, điểm d, điểm đ, điểm i, điểm k khoản 5",
-        "reason": "Dẫn chiếu tới các điểm của khoản 5 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:5/point:a",
-          "article:6/clause:5/point:b",
-          "article:6/clause:5/point:c",
-          "article:6/clause:5/point:d",
-          "article:6/clause:5/point:đ",
-          "article:6/clause:5/point:i",
-          "article:6/clause:5/point:k"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -30058,17 +29994,6 @@
           "start": 415,
           "end": 423
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 6",
-        "reason": "Dẫn chiếu tới điểm a khoản 6 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:6/point:a"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -30094,17 +30019,6 @@
           "start": 415,
           "end": 423
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 7",
-        "reason": "Dẫn chiếu tới khoản 7 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:7"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -30131,18 +30045,6 @@
           "start": 415,
           "end": 423
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm d khoản 9",
-        "reason": "Dẫn chiếu tới điểm b và điểm d khoản 9 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:9/point:b",
-          "article:6/clause:9/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -30168,17 +30070,6 @@
           "start": 415,
           "end": 423
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 10",
-        "reason": "Dẫn chiếu tới điểm a khoản 10 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:10/point:a"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -30277,17 +30168,6 @@
           "start": 788,
           "end": 796
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm đ khoản 4",
-        "reason": "Dẫn chiếu tới điểm đ khoản 4 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:4/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -30331,17 +30211,6 @@
           "start": 466,
           "end": 474
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm đ khoản 4",
-        "reason": "Dẫn chiếu tới điểm đ khoản 4 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:4/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -30493,17 +30362,6 @@
           "start": 180,
           "end": 188
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm d khoản 9",
-        "reason": "Dẫn chiếu tới điểm d khoản 9 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:9/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -30605,21 +30463,6 @@
           "start": 358,
           "end": 366
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm c, điểm d, điểm đ khoản 1",
-        "reason": "Dẫn chiếu tới các điểm của khoản 1 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:1/point:a",
-          "article:6/clause:1/point:b",
-          "article:6/clause:1/point:c",
-          "article:6/clause:1/point:d",
-          "article:6/clause:1/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -30645,17 +30488,6 @@
           "start": 358,
           "end": 366
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm c khoản 2",
-        "reason": "Dẫn chiếu tới điểm c khoản 2 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:2/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -30686,22 +30518,6 @@
           "start": 358,
           "end": 366
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm g, điểm h, điểm n, điểm o, điểm p, khoản 3",
-        "reason": "Dẫn chiếu tới các điểm của khoản 3 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:3/point:b",
-          "article:6/clause:3/point:g",
-          "article:6/clause:3/point:h",
-          "article:6/clause:3/point:n",
-          "article:6/clause:3/point:o",
-          "article:6/clause:3/point:p"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -30729,19 +30545,6 @@
           "start": 358,
           "end": 366
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm c, điểm d khoản 4",
-        "reason": "Dẫn chiếu tới các điểm của khoản 4 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:4/point:a",
-          "article:6/clause:4/point:c",
-          "article:6/clause:4/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -30773,23 +30576,6 @@
           "start": 358,
           "end": 366
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm c, điểm d, điểm e, điểm h, điểm n, điểm o, điểm q khoản 5",
-        "reason": "Dẫn chiếu tới các điểm của khoản 5 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:5/point:c",
-          "article:6/clause:5/point:d",
-          "article:6/clause:5/point:e",
-          "article:6/clause:5/point:h",
-          "article:6/clause:5/point:n",
-          "article:6/clause:5/point:o",
-          "article:6/clause:5/point:q"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -30815,17 +30601,6 @@
           "start": 358,
           "end": 366
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b khoản 7",
-        "reason": "Dẫn chiếu tới điểm b khoản 7 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:7/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -30946,20 +30721,6 @@
           "start": 94,
           "end": 102
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm c, điểm d khoản 11",
-        "reason": "Dẫn chiếu tới các điểm của khoản 11 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:11/point:a",
-          "article:6/clause:11/point:b",
-          "article:6/clause:11/point:c",
-          "article:6/clause:11/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -30985,17 +30746,6 @@
           "start": 94,
           "end": 102
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 13",
-        "reason": "Dẫn chiếu tới khoản 13 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:13"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -31040,18 +30790,6 @@
           "start": 209,
           "end": 217
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm h, điểm i khoản 3",
-        "reason": "Dẫn chiếu tới điểm h và điểm i khoản 3 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:3/point:h",
-          "article:6/clause:3/point:i"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -31082,22 +30820,6 @@
           "start": 209,
           "end": 217
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm c, điểm d, điểm đ, điểm g khoản 4",
-        "reason": "Dẫn chiếu tới các điểm của khoản 4 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:4/point:a",
-          "article:6/clause:4/point:b",
-          "article:6/clause:4/point:c",
-          "article:6/clause:4/point:d",
-          "article:6/clause:4/point:đ",
-          "article:6/clause:4/point:g"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -31151,17 +30873,6 @@
           "start": 106,
           "end": 114
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm h khoản 5",
-        "reason": "Dẫn chiếu tới điểm h khoản 5 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:5/point:h"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -31187,17 +30898,6 @@
           "start": 106,
           "end": 114
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 6",
-        "reason": "Dẫn chiếu tới khoản 6 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:6"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -31223,17 +30923,6 @@
           "start": 106,
           "end": 114
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b khoản 7",
-        "reason": "Dẫn chiếu tới điểm b khoản 7 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:7/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -31279,17 +30968,6 @@
           "start": 82,
           "end": 90
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm p khoản 5",
-        "reason": "Dẫn chiếu đến điểm p khoản 5 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:5/point:p"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -31316,18 +30994,6 @@
           "start": 82,
           "end": 90
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm c khoản 7",
-        "reason": "Dẫn chiếu đến điểm a và điểm c khoản 7 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:7/point:a",
-          "article:6/clause:7/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -31372,18 +31038,6 @@
           "start": 76,
           "end": 84
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 9, khoản 10",
-        "reason": "Dẫn chiếu đến điểm a khoản 9 và khoản 10 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:9/point:a",
-          "article:6/clause:10"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -31429,19 +31083,6 @@
           "start": 325,
           "end": 333
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm d, điểm e khoản 2",
-        "reason": "Dẫn chiếu đến các điểm b, d, e khoản 2 Điều 7",
-        "llm_target_ids": [
-          "article:7/clause:2/point:b",
-          "article:7/clause:2/point:d",
-          "article:7/clause:2/point:e"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -31470,20 +31111,6 @@
           "start": 325,
           "end": 333
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm c, điểm d, điểm h khoản 3",
-        "reason": "Dẫn chiếu đến các điểm a, c, d, h khoản 3 Điều 7",
-        "llm_target_ids": [
-          "article:7/clause:3/point:a",
-          "article:7/clause:3/point:c",
-          "article:7/clause:3/point:d",
-          "article:7/clause:3/point:h"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -31512,20 +31139,6 @@
           "start": 325,
           "end": 333
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm c, điểm d khoản 4",
-        "reason": "Dẫn chiếu đến các điểm a, b, c, d khoản 4 Điều 7",
-        "llm_target_ids": [
-          "article:7/clause:4/point:a",
-          "article:7/clause:4/point:b",
-          "article:7/clause:4/point:c",
-          "article:7/clause:4/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -31552,18 +31165,6 @@
           "start": 325,
           "end": 333
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm d khoản 6",
-        "reason": "Dẫn chiếu đến điểm b và điểm d khoản 6 Điều 7",
-        "llm_target_ids": [
-          "article:7/clause:6/point:b",
-          "article:7/clause:6/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -31591,19 +31192,6 @@
           "start": 325,
           "end": 333
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm c khoản 7",
-        "reason": "Dẫn chiếu đến các điểm a, b, c khoản 7 Điều 7",
-        "llm_target_ids": [
-          "article:7/clause:7/point:a",
-          "article:7/clause:7/point:b",
-          "article:7/clause:7/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -31629,17 +31217,6 @@
           "start": 325,
           "end": 333
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 8",
-        "reason": "Dẫn chiếu đến điểm a khoản 8 Điều 7",
-        "llm_target_ids": [
-          "article:7/clause:8/point:a"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -31665,17 +31242,6 @@
           "start": 325,
           "end": 333
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b khoản 9",
-        "reason": "Dẫn chiếu đến điểm b khoản 9 Điều 7",
-        "llm_target_ids": [
-          "article:7/clause:9/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -31853,23 +31419,6 @@
           "start": 349,
           "end": 357
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm d, điểm đ, điểm g, điểm h, điểm i, điểm k khoản 1",
-        "reason": "Dẫn chiếu đến khoản 1 Điều 7",
-        "llm_target_ids": [
-          "article:7/clause:1/point:a",
-          "article:7/clause:1/point:d",
-          "article:7/clause:1/point:đ",
-          "article:7/clause:1/point:g",
-          "article:7/clause:1/point:h",
-          "article:7/clause:1/point:i",
-          "article:7/clause:1/point:k"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -31897,19 +31446,6 @@
           "start": 349,
           "end": 357
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm c, điểm đ, điểm g khoản 2",
-        "reason": "Dẫn chiếu đến khoản 2 Điều 7",
-        "llm_target_ids": [
-          "article:7/clause:2/point:c",
-          "article:7/clause:2/point:đ",
-          "article:7/clause:2/point:g"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -31939,21 +31475,6 @@
           "start": 349,
           "end": 357
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm e, điểm g, điểm h, điểm k khoản 3",
-        "reason": "Dẫn chiếu đến khoản 3 Điều 7",
-        "llm_target_ids": [
-          "article:7/clause:3/point:b",
-          "article:7/clause:3/point:e",
-          "article:7/clause:3/point:g",
-          "article:7/clause:3/point:h",
-          "article:7/clause:3/point:k"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -31979,17 +31500,6 @@
           "start": 349,
           "end": 357
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm đ khoản 4",
-        "reason": "Dẫn chiếu đến khoản 4 Điều 7",
-        "llm_target_ids": [
-          "article:7/clause:4/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -32016,18 +31526,6 @@
           "start": 349,
           "end": 357
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm c, điểm d khoản 6",
-        "reason": "Dẫn chiếu đến khoản 6 Điều 7",
-        "llm_target_ids": [
-          "article:7/clause:6/point:c",
-          "article:7/clause:6/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -32055,19 +31553,6 @@
           "start": 349,
           "end": 357
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm c, điểm d, điểm đ khoản 7",
-        "reason": "Dẫn chiếu đến khoản 7 Điều 7",
-        "llm_target_ids": [
-          "article:7/clause:7/point:c",
-          "article:7/clause:7/point:d",
-          "article:7/clause:7/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -32175,20 +31660,6 @@
           "start": 83,
           "end": 91
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm d, điểm đ, điểm e, điểm g khoản 9",
-        "reason": "Dẫn chiếu đến khoản 9 Điều 7",
-        "llm_target_ids": [
-          "article:7/clause:9/point:d",
-          "article:7/clause:9/point:đ",
-          "article:7/clause:9/point:e",
-          "article:7/clause:9/point:g"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -32232,17 +31703,6 @@
           "start": 106,
           "end": 114
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b khoản 3",
-        "reason": "Dẫn chiếu đến khoản 3 Điều 7",
-        "llm_target_ids": [
-          "article:7/clause:3/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -32268,17 +31728,6 @@
           "start": 106,
           "end": 114
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 5",
-        "reason": "Dẫn chiếu đến khoản 5 Điều 7",
-        "llm_target_ids": [
-          "article:7/clause:5"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -32306,19 +31755,6 @@
           "start": 106,
           "end": 114
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm c, điểm d khoản 6",
-        "reason": "Dẫn chiếu đến khoản 6 Điều 7",
-        "llm_target_ids": [
-          "article:7/clause:6/point:b",
-          "article:7/clause:6/point:c",
-          "article:7/clause:6/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -32362,17 +31798,6 @@
           "start": 113,
           "end": 121
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm đ khoản 4",
-        "reason": "Dẫn chiếu đến khoản 4 Điều 7",
-        "llm_target_ids": [
-          "article:7/clause:4/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -32398,17 +31823,6 @@
           "start": 113,
           "end": 121
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 6",
-        "reason": "Dẫn chiếu đến khoản 6 Điều 7",
-        "llm_target_ids": [
-          "article:7/clause:6/point:a"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -32436,19 +31850,6 @@
           "start": 113,
           "end": 121
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm c, điểm d, điểm đ khoản 7",
-        "reason": "Dẫn chiếu đến khoản 7 Điều 7",
-        "llm_target_ids": [
-          "article:7/clause:7/point:c",
-          "article:7/clause:7/point:d",
-          "article:7/clause:7/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -32492,17 +31893,6 @@
           "start": 65,
           "end": 73
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b khoản 7",
-        "reason": "Dẫn chiếu đến khoản 7 Điều 7",
-        "llm_target_ids": [
-          "article:7/clause:7/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -32568,20 +31958,6 @@
           "start": 333,
           "end": 341
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm c, điểm đ khoản 2",
-        "reason": "Dẫn chiếu tới các điểm a, b, c, đ khoản 2 Điều 8.",
-        "llm_target_ids": [
-          "article:8/clause:2/point:a",
-          "article:8/clause:2/point:b",
-          "article:8/clause:2/point:c",
-          "article:8/clause:2/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -32609,19 +31985,6 @@
           "start": 333,
           "end": 341
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm d, điểm đ khoản 3",
-        "reason": "Dẫn chiếu tới các điểm a, d, đ khoản 3 Điều 8.",
-        "llm_target_ids": [
-          "article:8/clause:3/point:a",
-          "article:8/clause:3/point:d",
-          "article:8/clause:3/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -32647,17 +32010,6 @@
           "start": 333,
           "end": 341
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 4",
-        "reason": "Dẫn chiếu tới khoản 4 Điều 8.",
-        "llm_target_ids": [
-          "article:8/clause:4"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -32684,18 +32036,6 @@
           "start": 333,
           "end": 341
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm c khoản 5",
-        "reason": "Dẫn chiếu tới các điểm a, c khoản 5 Điều 8.",
-        "llm_target_ids": [
-          "article:8/clause:5/point:a",
-          "article:8/clause:5/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -32726,22 +32066,6 @@
           "start": 333,
           "end": 341
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm d, điểm đ, điểm e, điểm i khoản 6",
-        "reason": "Dẫn chiếu tới các điểm a, b, d, đ, e, i khoản 6 Điều 8.",
-        "llm_target_ids": [
-          "article:8/clause:6/point:a",
-          "article:8/clause:6/point:b",
-          "article:8/clause:6/point:d",
-          "article:8/clause:6/point:đ",
-          "article:8/clause:6/point:e",
-          "article:8/clause:6/point:i"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -32768,18 +32092,6 @@
           "start": 333,
           "end": 341
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm c, điểm d khoản 7",
-        "reason": "Dẫn chiếu tới các điểm c, d khoản 7 Điều 8.",
-        "llm_target_ids": [
-          "article:8/clause:7/point:c",
-          "article:8/clause:7/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -32806,18 +32118,6 @@
           "start": 333,
           "end": 341
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b khoản 8",
-        "reason": "Dẫn chiếu tới các điểm a, b khoản 8 Điều 8.",
-        "llm_target_ids": [
-          "article:8/clause:8/point:a",
-          "article:8/clause:8/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -32933,17 +32233,6 @@
           "start": 179,
           "end": 187
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm d khoản 7",
-        "reason": "Dẫn chiếu tới điểm d khoản 7 Điều 8.",
-        "llm_target_ids": [
-          "article:8/clause:7/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -32987,17 +32276,6 @@
           "start": 291,
           "end": 299
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm e khoản 6",
-        "reason": "Dẫn chiếu tới điểm e khoản 6 Điều 8.",
-        "llm_target_ids": [
-          "article:8/clause:6/point:e"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -33023,17 +32301,6 @@
           "start": 291,
           "end": 299
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm d khoản 7",
-        "reason": "Dẫn chiếu tới điểm d khoản 7 Điều 8.",
-        "llm_target_ids": [
-          "article:8/clause:7/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -33095,17 +32362,6 @@
           "start": 782,
           "end": 790
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b khoản 8",
-        "reason": "Dẫn chiếu tới điểm b khoản 8 Điều 8.",
-        "llm_target_ids": [
-          "article:8/clause:8/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -33168,18 +32424,6 @@
           "start": 261,
           "end": 269
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b khoản 1",
-        "reason": "Dẫn chiếu tới các điểm a, b khoản 1 Điều 8.",
-        "llm_target_ids": [
-          "article:8/clause:1/point:a",
-          "article:8/clause:1/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -33205,17 +32449,6 @@
           "start": 261,
           "end": 269
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm d khoản 2",
-        "reason": "Dẫn chiếu tới điểm d khoản 2 Điều 8.",
-        "llm_target_ids": [
-          "article:8/clause:2/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -33244,20 +32477,6 @@
           "start": 261,
           "end": 269
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm c, điểm d, điểm đ khoản 3",
-        "reason": "Dẫn chiếu tới các điểm b, c, d, đ khoản 3 Điều 8.",
-        "llm_target_ids": [
-          "article:8/clause:3/point:b",
-          "article:8/clause:3/point:c",
-          "article:8/clause:3/point:d",
-          "article:8/clause:3/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -33283,17 +32502,6 @@
           "start": 261,
           "end": 269
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b khoản 4",
-        "reason": "Dẫn chiếu tới điểm b khoản 4 Điều 8.",
-        "llm_target_ids": [
-          "article:8/clause:4/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -33319,17 +32527,6 @@
           "start": 261,
           "end": 269
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b khoản 5",
-        "reason": "Dẫn chiếu tới điểm b khoản 5 Điều 8.",
-        "llm_target_ids": [
-          "article:8/clause:5/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -33357,19 +32554,6 @@
           "start": 261,
           "end": 269
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm e, điểm g, điểm i khoản 6",
-        "reason": "Dẫn chiếu tới các điểm e, g, i khoản 6 Điều 8.",
-        "llm_target_ids": [
-          "article:8/clause:6/point:e",
-          "article:8/clause:6/point:g",
-          "article:8/clause:6/point:i"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -33432,17 +32616,6 @@
           "start": 144,
           "end": 152
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm đ khoản 2",
-        "reason": "Dẫn chiếu tới điểm đ khoản 2 Điều 9.",
-        "llm_target_ids": [
-          "article:9/clause:2/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -33560,17 +32733,6 @@
           "start": 282,
           "end": 288
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b khoản 5",
-        "reason": "Dẫn chiếu tới điểm b khoản 5 Điều 7.",
-        "llm_target_ids": [
-          "article:7/clause:5/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -33614,17 +32776,6 @@
           "start": 321,
           "end": 327
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm d khoản 5",
-        "reason": "Dẫn chiếu tới điểm d khoản 5 Điều 8.",
-        "llm_target_ids": [
-          "article:8/clause:5/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -33924,17 +33075,6 @@
           "start": 65,
           "end": 73
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 4",
-        "reason": "Dẫn chiếu tới điểm a khoản 4 Điều 13.",
-        "llm_target_ids": [
-          "article:13/clause:4/point:a"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -33978,17 +33118,6 @@
           "start": 131,
           "end": 139
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 1",
-        "reason": "Cụm dẫn chiếu đến khoản 1 của cùng Điều 13.",
-        "llm_target_ids": [
-          "article:13/clause:1"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -34014,17 +33143,6 @@
           "start": 131,
           "end": 139
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 2",
-        "reason": "Cụm dẫn chiếu đến khoản 2 của cùng Điều 13.",
-        "llm_target_ids": [
-          "article:13/clause:2"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -34051,18 +33169,6 @@
           "start": 131,
           "end": 139
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm c khoản 3",
-        "reason": "Cụm dẫn chiếu đến điểm b và điểm c khoản 3 của cùng Điều 13.",
-        "llm_target_ids": [
-          "article:13/clause:3/point:b",
-          "article:13/clause:3/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -34088,17 +33194,6 @@
           "start": 131,
           "end": 139
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b khoản 4",
-        "reason": "Cụm dẫn chiếu đến điểm b khoản 4 của cùng Điều 13.",
-        "llm_target_ids": [
-          "article:13/clause:4/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -34125,18 +33220,6 @@
           "start": 131,
           "end": 139
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm d khoản 5",
-        "reason": "Cụm dẫn chiếu đến điểm b và điểm d khoản 5 của cùng Điều 13.",
-        "llm_target_ids": [
-          "article:13/clause:5/point:b",
-          "article:13/clause:5/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -34254,18 +33337,6 @@
           "start": 100,
           "end": 108
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b khoản 3",
-        "reason": "Cụm dẫn chiếu đến điểm a và điểm b khoản 3 của cùng Điều 13.",
-        "llm_target_ids": [
-          "article:13/clause:3/point:a",
-          "article:13/clause:3/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -34291,17 +33362,6 @@
           "start": 100,
           "end": 108
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 4",
-        "reason": "Cụm dẫn chiếu đến khoản 4 của cùng Điều 13.",
-        "llm_target_ids": [
-          "article:13/clause:4"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -34327,17 +33387,6 @@
           "start": 100,
           "end": 108
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 5",
-        "reason": "Cụm dẫn chiếu đến khoản 5 của cùng Điều 13.",
-        "llm_target_ids": [
-          "article:13/clause:5"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -34363,17 +33412,6 @@
           "start": 100,
           "end": 108
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 6",
-        "reason": "Cụm dẫn chiếu đến khoản 6 của cùng Điều 13.",
-        "llm_target_ids": [
-          "article:13/clause:6"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -34417,17 +33455,6 @@
           "start": 65,
           "end": 73
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b khoản 7",
-        "reason": "Cụm dẫn chiếu đến điểm b khoản 7 của cùng Điều 13.",
-        "llm_target_ids": [
-          "article:13/clause:7/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -34730,17 +33757,6 @@
           "start": 178,
           "end": 186
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b khoản 5",
-        "reason": "Cụm dẫn chiếu đến điểm b khoản 5 Điều 18.",
-        "llm_target_ids": [
-          "article:18/clause:5/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -34802,17 +33818,6 @@
           "start": 160,
           "end": 168
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 5",
-        "reason": "Cụm dẫn chiếu đến điểm a khoản 5 Điều 18.",
-        "llm_target_ids": [
-          "article:18/clause:5/point:a"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -34838,17 +33843,6 @@
           "start": 160,
           "end": 168
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b khoản 7",
-        "reason": "Cụm dẫn chiếu đến điểm b khoản 7 Điều 18.",
-        "llm_target_ids": [
-          "article:18/clause:7/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -34893,18 +33887,6 @@
           "start": 192,
           "end": 200
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm c khoản 5",
-        "reason": "Cụm dẫn chiếu đến điểm a và điểm c khoản 5 Điều 18.",
-        "llm_target_ids": [
-          "article:18/clause:5/point:a",
-          "article:18/clause:5/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -34931,18 +33913,6 @@
           "start": 192,
           "end": 200
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm d khoản 7",
-        "reason": "Cụm dẫn chiếu đến điểm b và điểm d khoản 7 Điều 18.",
-        "llm_target_ids": [
-          "article:18/clause:7/point:b",
-          "article:18/clause:7/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -34968,17 +33938,6 @@
           "start": 192,
           "end": 200
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm c khoản 8",
-        "reason": "Cụm dẫn chiếu đến điểm c khoản 8 Điều 18.",
-        "llm_target_ids": [
-          "article:18/clause:8/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -35022,17 +33981,6 @@
           "start": 152,
           "end": 160
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm c khoản 5",
-        "reason": "Cụm dẫn chiếu đến điểm c khoản 5 Điều 18.",
-        "llm_target_ids": [
-          "article:18/clause:5/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -35058,17 +34006,6 @@
           "start": 152,
           "end": 160
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm d khoản 7",
-        "reason": "Cụm dẫn chiếu đến điểm d khoản 7 Điều 18.",
-        "llm_target_ids": [
-          "article:18/clause:7/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -35238,19 +34175,6 @@
           "start": 179,
           "end": 187
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm c, điểm d, điểm e khoản 3",
-        "reason": "Cụm dẫn chiếu đến các điểm c, d, e khoản 3 Điều 20.",
-        "llm_target_ids": [
-          "article:20/clause:3/point:c",
-          "article:20/clause:3/point:d",
-          "article:20/clause:3/point:e"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -35286,27 +34210,6 @@
           "start": 179,
           "end": 187
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm c, điểm d, điểm đ, điểm e, điểm g, điểm h, điểm i, điểm k, điểm m khoản 5",
-        "reason": "Cụm dẫn chiếu đến các điểm thuộc khoản 5 Điều 20.",
-        "llm_target_ids": [
-          "article:20/clause:5/point:a",
-          "article:20/clause:5/point:b",
-          "article:20/clause:5/point:c",
-          "article:20/clause:5/point:d",
-          "article:20/clause:5/point:đ",
-          "article:20/clause:5/point:e",
-          "article:20/clause:5/point:g",
-          "article:20/clause:5/point:h",
-          "article:20/clause:5/point:i",
-          "article:20/clause:5/point:k",
-          "article:20/clause:5/point:m"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -35332,17 +34235,6 @@
           "start": 179,
           "end": 187
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 6",
-        "reason": "Cụm dẫn chiếu đến khoản 6 Điều 20.",
-        "llm_target_ids": [
-          "article:20/clause:6"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -35380,19 +34272,7 @@
         "article:20/clause:4"
       ],
       "candidate_ids": [],
-      "reason": "targets_exist_in_same_document",
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 2, khoản 4 [...] Điều này",
-        "reason": "Dẫn chiếu đến khoản 2 và khoản 4 của chính Điều 20 đang chứa văn bản.",
-        "llm_target_ids": [
-          "article:20/clause:2",
-          "article:20/clause:4"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
-      }
+      "reason": "targets_exist_in_same_document"
     },
     {
       "id": "ref:000210",
@@ -35429,19 +34309,7 @@
         "article:20/clause:4"
       ],
       "candidate_ids": [],
-      "reason": "targets_exist_in_same_document",
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 2, khoản 4 [...] Điều này",
-        "reason": "Dẫn chiếu đến khoản 2 và khoản 4 của chính Điều 20 đang chứa văn bản.",
-        "llm_target_ids": [
-          "article:20/clause:2",
-          "article:20/clause:4"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
-      }
+      "reason": "targets_exist_in_same_document"
     },
     {
       "id": "ref:000212",
@@ -35482,17 +34350,6 @@
           "start": 248,
           "end": 255
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b khoản 1",
-        "reason": "Dẫn chiếu đến điểm b khoản 1 Điều 22.",
-        "llm_target_ids": [
-          "article:22/clause:1/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -35556,17 +34413,6 @@
           "start": 298,
           "end": 305
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 1 [...] của Nghị định này",
-        "reason": "Dẫn chiếu đến khoản 1 Điều 34 của Nghị định.",
-        "llm_target_ids": [
-          "article:34/clause:1"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -35628,17 +34474,6 @@
           "start": 124,
           "end": 132
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 1",
-        "reason": "Dẫn chiếu đến khoản 1 của chính Điều 21 đang chứa đoạn.",
-        "llm_target_ids": [
-          "article:21/clause:1"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -35703,19 +34538,6 @@
           "start": 131,
           "end": 139
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm c, điểm đ khoản 2",
-        "reason": "Dẫn chiếu đến các điểm b, c, đ khoản 2 Điều 21.",
-        "llm_target_ids": [
-          "article:21/clause:2/point:b",
-          "article:21/clause:2/point:c",
-          "article:21/clause:2/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -35741,17 +34563,6 @@
           "start": 131,
           "end": 139
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 3",
-        "reason": "Dẫn chiếu đến điểm a khoản 3 Điều 21.",
-        "llm_target_ids": [
-          "article:21/clause:3/point:a"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -35777,17 +34588,6 @@
           "start": 131,
           "end": 139
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 4",
-        "reason": "Dẫn chiếu đến khoản 4 Điều 21.",
-        "llm_target_ids": [
-          "article:21/clause:4"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -35813,17 +34613,6 @@
           "start": 131,
           "end": 139
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 5",
-        "reason": "Dẫn chiếu đến khoản 5 Điều 21.",
-        "llm_target_ids": [
-          "article:21/clause:5"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -35870,18 +34659,6 @@
           "start": 99,
           "end": 107
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b khoản 6",
-        "reason": "Dẫn chiếu đến điểm a, b khoản 6 Điều 21.",
-        "llm_target_ids": [
-          "article:21/clause:6/point:a",
-          "article:21/clause:6/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -35909,19 +34686,6 @@
           "start": 99,
           "end": 107
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm c, điểm d, điểm đ khoản 8",
-        "reason": "Dẫn chiếu đến điểm c, d, đ khoản 8 Điều 21.",
-        "llm_target_ids": [
-          "article:21/clause:8/point:c",
-          "article:21/clause:8/point:d",
-          "article:21/clause:8/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -36002,18 +34766,6 @@
           "start": 67,
           "end": 75
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b khoản 8",
-        "reason": "Dẫn chiếu đến điểm a, b khoản 8 Điều 21.",
-        "llm_target_ids": [
-          "article:21/clause:8/point:a",
-          "article:21/clause:8/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -36057,17 +34809,6 @@
           "start": 136,
           "end": 144
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 2",
-        "reason": "Dẫn chiếu đến khoản 2 Điều 22.",
-        "llm_target_ids": [
-          "article:22/clause:2"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -36292,19 +35033,7 @@
         "article:26/clause:4/point:d"
       ],
       "candidate_ids": [],
-      "reason": "targets_exist_in_same_document",
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm c, điểm d khoản này",
-        "reason": "Dẫn chiếu tới các điểm c và d khoản 4 Điều 26.",
-        "llm_target_ids": [
-          "article:26/clause:4/point:c",
-          "article:26/clause:4/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
-      }
+      "reason": "targets_exist_in_same_document"
     },
     {
       "id": "ref:000247",
@@ -36348,17 +35077,6 @@
           "start": 212,
           "end": 220
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm c khoản 2",
-        "reason": "Dẫn chiếu tới điểm c khoản 2 Điều 26.",
-        "llm_target_ids": [
-          "article:26/clause:2/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -36387,20 +35105,6 @@
           "start": 212,
           "end": 220
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm đ, điểm g khoản 4",
-        "reason": "Dẫn chiếu tới các điểm a, b, đ, g khoản 4 Điều 26.",
-        "llm_target_ids": [
-          "article:26/clause:4/point:a",
-          "article:26/clause:4/point:b",
-          "article:26/clause:4/point:đ",
-          "article:26/clause:4/point:g"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -36431,22 +35135,6 @@
           "start": 212,
           "end": 220
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm c, điểm d, điểm đ, điểm e, điểm g khoản 7",
-        "reason": "Dẫn chiếu tới các điểm b, c, d, đ, e, g khoản 7 Điều 26.",
-        "llm_target_ids": [
-          "article:26/clause:7/point:b",
-          "article:26/clause:7/point:c",
-          "article:26/clause:7/point:d",
-          "article:26/clause:7/point:đ",
-          "article:26/clause:7/point:e",
-          "article:26/clause:7/point:g"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -36510,19 +35198,6 @@
           "start": 81,
           "end": 89
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm c, điểm d khoản 4",
-        "reason": "Dẫn chiếu tới các điểm b, c, d khoản 4 Điều 26.",
-        "llm_target_ids": [
-          "article:26/clause:4/point:b",
-          "article:26/clause:4/point:c",
-          "article:26/clause:4/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -36567,18 +35242,6 @@
           "start": 81,
           "end": 89
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm đ, điểm e khoản 4",
-        "reason": "Dẫn chiếu tới các điểm đ, e khoản 4 Điều 26.",
-        "llm_target_ids": [
-          "article:26/clause:4/point:đ",
-          "article:26/clause:4/point:e"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -36624,18 +35287,6 @@
           "start": 67,
           "end": 75
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm h khoản 7",
-        "reason": "Dẫn chiếu tới các điểm a, h khoản 7 Điều 26.",
-        "llm_target_ids": [
-          "article:26/clause:7/point:a",
-          "article:26/clause:7/point:h"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -36698,17 +35349,6 @@
           "start": 121,
           "end": 129
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm đ khoản 2",
-        "reason": "Dẫn chiếu tới điểm đ khoản 2 Điều 26.",
-        "llm_target_ids": [
-          "article:26/clause:2/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -36736,19 +35376,6 @@
           "start": 121,
           "end": 129
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm c, điểm d khoản 6",
-        "reason": "Dẫn chiếu tới các điểm b, c, d khoản 6 Điều 26.",
-        "llm_target_ids": [
-          "article:26/clause:6/point:b",
-          "article:26/clause:6/point:c",
-          "article:26/clause:6/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -37067,24 +35694,6 @@
           "start": 156,
           "end": 163
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm e khoản 3",
-        "reason": "Dẫn chiếu tới điểm e khoản 3 Điều 32.",
-        "llm_target_ids": [],
-        "review_required": true,
-        "outcome": "disputed_unmapped",
-        "llm_targets": [
-          {
-            "chapter": "",
-            "section": "",
-            "article": "32",
-            "clause": "3",
-            "point": "e"
-          }
-        ]
       }
     },
     {
@@ -37128,24 +35737,6 @@
           "start": 290,
           "end": 297
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm e khoản 3",
-        "reason": "Dẫn chiếu tới điểm e khoản 3 Điều 32.",
-        "llm_target_ids": [],
-        "review_required": true,
-        "outcome": "disputed_unmapped",
-        "llm_targets": [
-          {
-            "chapter": "",
-            "section": "",
-            "article": "32",
-            "clause": "3",
-            "point": "e"
-          }
-        ]
       }
     },
     {
@@ -37372,18 +35963,6 @@
           "start": 230,
           "end": 238
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm c khoản 12",
-        "reason": "Dẫn chiếu tới các điểm b, c khoản 12 Điều 32.",
-        "llm_target_ids": [
-          "article:32/clause:12/point:b",
-          "article:32/clause:12/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -37996,25 +36575,7 @@
       "method": "rule",
       "target_ids": [],
       "candidate_ids": [],
-      "reason": "article:56:missing",
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 1 Điều 56",
-        "reason": "Dẫn chiếu cụ thể đến khoản 1 Điều 56 của Luật Trật tự, an toàn giao thông đường bộ.",
-        "llm_target_ids": [],
-        "review_required": true,
-        "outcome": "disputed_unmapped",
-        "llm_targets": [
-          {
-            "chapter": "",
-            "section": "",
-            "article": "56",
-            "clause": "1",
-            "point": ""
-          }
-        ]
-      }
+      "reason": "article:56:missing"
     },
     {
       "id": "ref:000327",
@@ -38030,25 +36591,7 @@
       "method": "rule",
       "target_ids": [],
       "candidate_ids": [],
-      "reason": "article:56:missing",
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 2 Điều 56",
-        "reason": "Dẫn chiếu cụ thể đến khoản 2 Điều 56 của Luật Trật tự, an toàn giao thông đường bộ.",
-        "llm_target_ids": [],
-        "review_required": true,
-        "outcome": "disputed_unmapped",
-        "llm_targets": [
-          {
-            "chapter": "",
-            "section": "",
-            "article": "56",
-            "clause": "2",
-            "point": ""
-          }
-        ]
-      }
+      "reason": "article:56:missing"
     },
     {
       "id": "ref:000328",
@@ -38274,18 +36817,6 @@
           "start": 91,
           "end": 99
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm g, điểm h khoản 8",
-        "reason": "Dẫn chiếu đến điểm g và điểm h khoản 8 của cùng điều (Điều 32).",
-        "llm_target_ids": [
-          "article:32/clause:8/point:g",
-          "article:32/clause:8/point:h"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -38311,17 +36842,6 @@
           "start": 91,
           "end": 99
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm c khoản 12",
-        "reason": "Dẫn chiếu đến điểm c khoản 12 của cùng điều (Điều 32).",
-        "llm_target_ids": [
-          "article:32/clause:12/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -38366,18 +36886,6 @@
           "start": 90,
           "end": 98
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm đ, điểm e khoản 8",
-        "reason": "Dẫn chiếu đến điểm đ và điểm e khoản 8 của cùng điều (Điều 32).",
-        "llm_target_ids": [
-          "article:32/clause:8/point:đ",
-          "article:32/clause:8/point:e"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -38403,17 +36911,6 @@
           "start": 90,
           "end": 98
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm đ khoản 9",
-        "reason": "Dẫn chiếu đến điểm đ khoản 9 của cùng điều (Điều 32).",
-        "llm_target_ids": [
-          "article:32/clause:9/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -38457,17 +36954,6 @@
           "start": 110,
           "end": 118
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm e khoản 7",
-        "reason": "Dẫn chiếu đến điểm e khoản 7 của cùng điều (Điều 32).",
-        "llm_target_ids": [
-          "article:32/clause:7/point:e"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -38493,17 +36979,6 @@
           "start": 110,
           "end": 118
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b khoản 11",
-        "reason": "Dẫn chiếu đến điểm b khoản 11 của cùng điều (Điều 32).",
-        "llm_target_ids": [
-          "article:32/clause:11/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -38530,18 +37005,6 @@
           "start": 110,
           "end": 118
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 13, khoản 15",
-        "reason": "Dẫn chiếu đến điểm a khoản 13 và khoản 15 của cùng điều (Điều 32).",
-        "llm_target_ids": [
-          "article:32/clause:13/point:a",
-          "article:32/clause:15"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -38585,17 +37048,6 @@
           "start": 84,
           "end": 92
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm d khoản 11",
-        "reason": "Dẫn chiếu đến điểm d khoản 11 của cùng điều (Điều 32).",
-        "llm_target_ids": [
-          "article:32/clause:11/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -38621,17 +37073,6 @@
           "start": 84,
           "end": 92
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm h khoản 14",
-        "reason": "Dẫn chiếu đến điểm h khoản 14 của cùng điều (Điều 32).",
-        "llm_target_ids": [
-          "article:32/clause:14/point:h"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -38695,18 +37136,6 @@
           "start": 418,
           "end": 426
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm e, điểm g khoản 7",
-        "reason": "Dẫn chiếu đến điểm e và điểm g khoản 7 của cùng điều (Điều 32).",
-        "llm_target_ids": [
-          "article:32/clause:7/point:e",
-          "article:32/clause:7/point:g"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -38733,18 +37162,6 @@
           "start": 418,
           "end": 426
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b khoản 11",
-        "reason": "Dẫn chiếu đến điểm a và điểm b khoản 11 của cùng điều (Điều 32).",
-        "llm_target_ids": [
-          "article:32/clause:11/point:a",
-          "article:32/clause:11/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -38773,20 +37190,6 @@
           "start": 418,
           "end": 426
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm c, điểm đ khoản 13",
-        "reason": "Dẫn chiếu đến các điểm a, b, c, đ khoản 13 của cùng điều (Điều 32).",
-        "llm_target_ids": [
-          "article:32/clause:13/point:a",
-          "article:32/clause:13/point:b",
-          "article:32/clause:13/point:c",
-          "article:32/clause:13/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -38818,23 +37221,6 @@
           "start": 418,
           "end": 426
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm c, điểm d, điểm đ, điểm e, điểm g khoản 14",
-        "reason": "Dẫn chiếu đến các điểm a, b, c, d, đ, e, g khoản 14 của cùng điều (Điều 32).",
-        "llm_target_ids": [
-          "article:32/clause:14/point:a",
-          "article:32/clause:14/point:b",
-          "article:32/clause:14/point:c",
-          "article:32/clause:14/point:d",
-          "article:32/clause:14/point:đ",
-          "article:32/clause:14/point:e",
-          "article:32/clause:14/point:g"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -38860,17 +37246,6 @@
           "start": 418,
           "end": 426
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 15",
-        "reason": "Dẫn chiếu đến khoản 15 của cùng điều (Điều 32).",
-        "llm_target_ids": [
-          "article:32/clause:15"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -38914,17 +37289,6 @@
           "start": 65,
           "end": 73
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 1",
-        "reason": "Dẫn chiếu đến điểm a khoản 1 của cùng điều (Điều 32).",
-        "llm_target_ids": [
-          "article:32/clause:1/point:a"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -38986,17 +37350,6 @@
           "start": 58,
           "end": 66
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 4",
-        "reason": "Dẫn chiếu đến khoản 4 của cùng điều (Điều 32).",
-        "llm_target_ids": [
-          "article:32/clause:4"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -39040,17 +37393,6 @@
           "start": 84,
           "end": 92
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm d khoản 11",
-        "reason": "Dẫn chiếu tới điểm d khoản 11 Điều 32 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:32/clause:11/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -39076,17 +37418,6 @@
           "start": 84,
           "end": 92
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm h khoản 14",
-        "reason": "Dẫn chiếu tới điểm h khoản 14 Điều 32 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:32/clause:14/point:h"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -39130,17 +37461,6 @@
           "start": 110,
           "end": 118
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm e khoản 7",
-        "reason": "Dẫn chiếu tới điểm e khoản 7 Điều 32 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:32/clause:7/point:e"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -39166,17 +37486,6 @@
           "start": 110,
           "end": 118
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b khoản 11",
-        "reason": "Dẫn chiếu tới điểm b khoản 11 Điều 32 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:32/clause:11/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -39203,18 +37512,6 @@
           "start": 110,
           "end": 118
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 13, khoản 15",
-        "reason": "Dẫn chiếu tới điểm a khoản 13 và khoản 15 Điều 32 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:32/clause:13/point:a",
-          "article:32/clause:15"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -39260,19 +37557,6 @@
           "start": 247,
           "end": 255
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm đ, điểm e, điểm g khoản 7",
-        "reason": "Dẫn chiếu tới các điểm đ, e, g khoản 7 Điều 32 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:32/clause:7/point:d",
-          "article:32/clause:7/point:e",
-          "article:32/clause:7/point:g"
-        ],
-        "review_required": true,
-        "outcome": "disputed"
       }
     },
     {
@@ -39298,17 +37582,6 @@
           "start": 247,
           "end": 255
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm c khoản 9",
-        "reason": "Dẫn chiếu tới điểm c khoản 9 Điều 32 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:32/clause:9/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -39335,18 +37608,6 @@
           "start": 247,
           "end": 255
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm c khoản 11",
-        "reason": "Dẫn chiếu tới các điểm b, c khoản 11 Điều 32 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:32/clause:11/point:b",
-          "article:32/clause:11/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -39374,19 +37635,6 @@
           "start": 247,
           "end": 255
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm c khoản 13",
-        "reason": "Dẫn chiếu tới các điểm a, b, c khoản 13 Điều 32 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:32/clause:13/point:a",
-          "article:32/clause:13/point:b",
-          "article:32/clause:13/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -39418,23 +37666,6 @@
           "start": 247,
           "end": 255
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm c, điểm d, điểm đ, điểm e, điểm g khoản 14",
-        "reason": "Dẫn chiếu tới các điểm a, b, c, d, đ, e, g khoản 14 Điều 32 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:32/clause:14/point:a",
-          "article:32/clause:14/point:b",
-          "article:32/clause:14/point:c",
-          "article:32/clause:14/point:d",
-          "article:32/clause:14/point:đ",
-          "article:32/clause:14/point:e",
-          "article:32/clause:14/point:g"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -39460,17 +37691,6 @@
           "start": 247,
           "end": 255
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 15",
-        "reason": "Dẫn chiếu tới khoản 15 Điều 32 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:32/clause:15"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -39515,17 +37735,6 @@
           "start": 130,
           "end": 138
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b khoản 3",
-        "reason": "Dẫn chiếu tới điểm b khoản 3 Điều 32 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:32/clause:3/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -39553,19 +37762,6 @@
           "start": 130,
           "end": 138
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm c, điểm h khoản 7",
-        "reason": "Dẫn chiếu tới các điểm b, c, h khoản 7 Điều 32 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:32/clause:7/point:b",
-          "article:32/clause:7/point:c",
-          "article:32/clause:7/point:h"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -39592,18 +37788,6 @@
           "start": 130,
           "end": 138
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm d, điểm đ khoản 8",
-        "reason": "Dẫn chiếu tới các điểm d, đ khoản 8 Điều 32 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:32/clause:8/point:d",
-          "article:32/clause:8/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -39647,17 +37831,6 @@
           "start": 65,
           "end": 73
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm c khoản 3",
-        "reason": "Dẫn chiếu tới điểm c khoản 3 Điều 32 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:32/clause:3/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -39701,17 +37874,6 @@
           "start": 65,
           "end": 73
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm e khoản 8",
-        "reason": "Dẫn chiếu tới điểm e khoản 8 Điều 32 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:32/clause:8/point:e"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -39792,18 +37954,6 @@
           "start": 164,
           "end": 172
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm d khoản 7",
-        "reason": "Dẫn chiếu tới các điểm a, d khoản 7 Điều 32 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:32/clause:7/point:a",
-          "article:32/clause:7/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -39830,18 +37980,6 @@
           "start": 164,
           "end": 172
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm e khoản 8",
-        "reason": "Dẫn chiếu tới các điểm a, e khoản 8 Điều 32 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:32/clause:8/point:a",
-          "article:32/clause:8/point:e"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -39887,19 +38025,6 @@
           "start": 221,
           "end": 229
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm đ, điểm g, điểm m khoản 7",
-        "reason": "Dẫn chiếu tới các điểm đ, g, m khoản 7 Điều 32 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:32/clause:7/point:đ",
-          "article:32/clause:7/point:g",
-          "article:32/clause:7/point:m"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -39926,18 +38051,6 @@
           "start": 221,
           "end": 229
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm đ, điểm e khoản 8",
-        "reason": "Dẫn chiếu tới các điểm đ, e khoản 8 Điều 32 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:32/clause:8/point:đ",
-          "article:32/clause:8/point:e"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -39966,20 +38079,6 @@
           "start": 221,
           "end": 229
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm c, điểm d, điểm đ khoản 9",
-        "reason": "Dẫn chiếu tới các điểm b, c, d, đ khoản 9 Điều 32 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:32/clause:9/point:b",
-          "article:32/clause:9/point:c",
-          "article:32/clause:9/point:d",
-          "article:32/clause:9/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -40007,19 +38106,6 @@
           "start": 221,
           "end": 229
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm đ khoản 11",
-        "reason": "Dẫn chiếu tới các điểm a, b, đ khoản 11 Điều 32 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:32/clause:11/point:a",
-          "article:32/clause:11/point:b",
-          "article:32/clause:11/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -40045,17 +38131,6 @@
           "start": 221,
           "end": 229
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 12",
-        "reason": "Dẫn chiếu tới điểm a khoản 12 Điều 32 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:32/clause:12/point:a"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -40081,17 +38156,6 @@
           "start": 221,
           "end": 229
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm c khoản 13",
-        "reason": "Dẫn chiếu tới điểm c khoản 13 Điều 32 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:32/clause:13/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -40157,19 +38221,6 @@
           "start": 124,
           "end": 132
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm đ khoản 13",
-        "reason": "Dẫn chiếu tới các điểm a, b, đ khoản 13 Điều 32.",
-        "llm_target_ids": [
-          "article:32/clause:13/point:a",
-          "article:32/clause:13/point:b",
-          "article:32/clause:13/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -40198,20 +38249,6 @@
           "start": 124,
           "end": 132
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm c, điểm d khoản 14",
-        "reason": "Dẫn chiếu tới các điểm a, b, c, d khoản 14 Điều 32.",
-        "llm_target_ids": [
-          "article:32/clause:14/point:a",
-          "article:32/clause:14/point:b",
-          "article:32/clause:14/point:c",
-          "article:32/clause:14/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -40274,17 +38311,6 @@
           "start": 66,
           "end": 74
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm h khoản 8",
-        "reason": "Dẫn chiếu tới điểm h khoản 8 Điều 32.",
-        "llm_target_ids": [
-          "article:32/clause:8/point:h"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -40346,17 +38372,6 @@
           "start": 67,
           "end": 75
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm d khoản 13",
-        "reason": "Dẫn chiếu tới điểm d khoản 13 Điều 32.",
-        "llm_target_ids": [
-          "article:32/clause:13/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -40438,18 +38453,6 @@
           "start": 206,
           "end": 214
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b khoản 3",
-        "reason": "Dẫn chiếu tới các điểm a, b khoản 3 Điều 34.",
-        "llm_target_ids": [
-          "article:34/clause:3/point:a",
-          "article:34/clause:3/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -40517,18 +38520,6 @@
           "start": 67,
           "end": 75
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 1, khoản 3",
-        "reason": "Dẫn chiếu tới khoản 1 và khoản 3 Điều 34.",
-        "llm_target_ids": [
-          "article:34/clause:1",
-          "article:34/clause:3"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -40666,17 +38657,6 @@
           "start": 169,
           "end": 177
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 2",
-        "reason": "Dẫn chiếu tới khoản 2 Điều 37.",
-        "llm_target_ids": [
-          "article:37/clause:2"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -40703,18 +38683,6 @@
           "start": 169,
           "end": 177
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm c khoản 3",
-        "reason": "Dẫn chiếu tới các điểm b, c khoản 3 Điều 37.",
-        "llm_target_ids": [
-          "article:37/clause:3/point:b",
-          "article:37/clause:3/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -40740,17 +38708,6 @@
           "start": 169,
           "end": 177
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 4",
-        "reason": "Dẫn chiếu tới điểm a khoản 4 Điều 37.",
-        "llm_target_ids": [
-          "article:37/clause:4/point:a"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -40832,17 +38789,6 @@
           "start": 143,
           "end": 151
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b khoản 1",
-        "reason": "Dẫn chiếu tới điểm b khoản 1 Điều 38.",
-        "llm_target_ids": [
-          "article:38/clause:1/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -40929,22 +38875,6 @@
           "start": 166,
           "end": 174
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm c, điểm d, điểm đ, điểm e khoản 3",
-        "reason": "Dẫn chiếu tới các điểm a, b, c, d, đ, e khoản 3 Điều 39.",
-        "llm_target_ids": [
-          "article:39/clause:3/point:a",
-          "article:39/clause:3/point:b",
-          "article:39/clause:3/point:c",
-          "article:39/clause:3/point:d",
-          "article:39/clause:3/point:đ",
-          "article:39/clause:3/point:e"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -40993,17 +38923,6 @@
           "start": 110,
           "end": 118
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm c khoản 4",
-        "reason": "Dẫn chiếu tới điểm c khoản 4 Điều 39",
-        "llm_target_ids": [
-          "article:39/clause:4/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -41050,17 +38969,6 @@
           "start": 147,
           "end": 155
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm h khoản 3",
-        "reason": "Dẫn chiếu tới điểm h khoản 3 Điều 39",
-        "llm_target_ids": [
-          "article:39/clause:3/point:h"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -41087,18 +38995,6 @@
           "start": 147,
           "end": 155
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm i, điểm k khoản 4",
-        "reason": "Dẫn chiếu tới các điểm i, k khoản 4 Điều 39",
-        "llm_target_ids": [
-          "article:39/clause:4/point:i",
-          "article:39/clause:4/point:k"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -41241,21 +39137,6 @@
           "start": 90,
           "end": 98
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm c, điểm d, điểm g khoản 2",
-        "reason": "Dẫn chiếu tới các điểm a, b, c, d, g khoản 2 Điều 40",
-        "llm_target_ids": [
-          "article:40/clause:2/point:a",
-          "article:40/clause:2/point:b",
-          "article:40/clause:2/point:c",
-          "article:40/clause:2/point:d",
-          "article:40/clause:2/point:g"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -41347,17 +39228,6 @@
           "start": 52,
           "end": 59
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Khoản 1",
-        "reason": "Dẫn chiếu tới khoản 1 Điều 37",
-        "llm_target_ids": [
-          "article:37/clause:1"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -41383,17 +39253,6 @@
           "start": 52,
           "end": 59
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 3",
-        "reason": "Dẫn chiếu tới điểm a khoản 3 Điều 37",
-        "llm_target_ids": [
-          "article:37/clause:3/point:a"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -41460,21 +39319,6 @@
           "start": 123,
           "end": 130
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điểm a, điểm b, điểm c, điểm d, điểm e khoản 1",
-        "reason": "Dẫn chiếu tới các điểm a, b, c, d, e khoản 1 Điều 39",
-        "llm_target_ids": [
-          "article:39/clause:1/point:a",
-          "article:39/clause:1/point:b",
-          "article:39/clause:1/point:c",
-          "article:39/clause:1/point:d",
-          "article:39/clause:1/point:e"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -41500,17 +39344,6 @@
           "start": 123,
           "end": 130
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 2",
-        "reason": "Dẫn chiếu tới điểm a khoản 2 Điều 39",
-        "llm_target_ids": [
-          "article:39/clause:2/point:a"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -41538,19 +39371,6 @@
           "start": 123,
           "end": 130
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm c khoản 3",
-        "reason": "Dẫn chiếu tới các điểm a, b, c khoản 3 Điều 39",
-        "llm_target_ids": [
-          "article:39/clause:3/point:a",
-          "article:39/clause:3/point:b",
-          "article:39/clause:3/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -41576,17 +39396,6 @@
           "start": 123,
           "end": 130
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm d khoản 4",
-        "reason": "Dẫn chiếu tới điểm d khoản 4 Điều 39",
-        "llm_target_ids": [
-          "article:39/clause:4/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -41631,18 +39440,6 @@
           "start": 270,
           "end": 276
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điểm c, điểm đ khoản 1",
-        "reason": "Dẫn chiếu tới các điểm c, đ khoản 1 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:1/point:c",
-          "article:6/clause:1/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -41669,18 +39466,6 @@
           "start": 270,
           "end": 276
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm d, điểm đ khoản 2",
-        "reason": "Dẫn chiếu tới các điểm d, đ khoản 2 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:2/point:d",
-          "article:6/clause:2/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -41711,22 +39496,6 @@
           "start": 270,
           "end": 276
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm d, điểm đ, điểm e, điểm g, điểm o khoản 3",
-        "reason": "Dẫn chiếu tới các điểm b, d, đ, e, g, o khoản 3 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:3/point:b",
-          "article:6/clause:3/point:d",
-          "article:6/clause:3/point:đ",
-          "article:6/clause:3/point:e",
-          "article:6/clause:3/point:g",
-          "article:6/clause:3/point:o"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -41756,21 +39525,6 @@
           "start": 270,
           "end": 276
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm c, điểm đ, điểm i, điểm k khoản 4",
-        "reason": "Dẫn chiếu tới các điểm b, c, đ, i, k khoản 4 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:4/point:b",
-          "article:6/clause:4/point:c",
-          "article:6/clause:4/point:đ",
-          "article:6/clause:4/point:i",
-          "article:6/clause:4/point:k"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -41797,18 +39551,6 @@
           "start": 270,
           "end": 276
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm i, điểm k khoản 5",
-        "reason": "Dẫn chiếu tới các điểm i, k khoản 5 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:5/point:i",
-          "article:6/clause:5/point:k"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -41836,19 +39578,6 @@
           "start": 270,
           "end": 276
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm c, điểm d khoản 6",
-        "reason": "Dẫn chiếu tới các điểm b, c, d khoản 6 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:6/point:b",
-          "article:6/clause:6/point:c",
-          "article:6/clause:6/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -41874,17 +39603,6 @@
           "start": 270,
           "end": 276
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 9",
-        "reason": "Dẫn chiếu tới khoản 9 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:9"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -41913,20 +39631,6 @@
           "start": 270,
           "end": 276
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm c, điểm d khoản 11",
-        "reason": "Dẫn chiếu tới các điểm a, b, c, d khoản 11 Điều 6",
-        "llm_target_ids": [
-          "article:6/clause:11/point:a",
-          "article:6/clause:11/point:b",
-          "article:6/clause:11/point:c",
-          "article:6/clause:11/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -41973,20 +39677,6 @@
           "start": 396,
           "end": 402
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điểm e, điểm g, điểm i, điểm k khoản 1",
-        "reason": "Dẫn chiếu tới các điểm e, g, i, k khoản 1 Điều 7",
-        "llm_target_ids": [
-          "article:7/clause:1/point:e",
-          "article:7/clause:1/point:g",
-          "article:7/clause:1/point:i",
-          "article:7/clause:1/point:k"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -42019,24 +39709,6 @@
           "start": 396,
           "end": 402
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm c, điểm d, điểm e, điểm g, điểm h, điểm i, điểm k khoản 2",
-        "reason": "Dẫn chiếu tới các điểm a, c, d, e, g, h, i, k khoản 2 Điều 7",
-        "llm_target_ids": [
-          "article:7/clause:2/point:a",
-          "article:7/clause:2/point:c",
-          "article:7/clause:2/point:d",
-          "article:7/clause:2/point:e",
-          "article:7/clause:2/point:g",
-          "article:7/clause:2/point:h",
-          "article:7/clause:2/point:i",
-          "article:7/clause:2/point:k"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -42067,22 +39739,6 @@
           "start": 396,
           "end": 402
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm c, điểm d, điểm e, điểm g, điểm k khoản 3",
-        "reason": "Dẫn chiếu tới các điểm b, c, d, e, g, k khoản 3 Điều 7",
-        "llm_target_ids": [
-          "article:7/clause:3/point:b",
-          "article:7/clause:3/point:c",
-          "article:7/clause:3/point:d",
-          "article:7/clause:3/point:e",
-          "article:7/clause:3/point:g",
-          "article:7/clause:3/point:k"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -42110,19 +39766,6 @@
           "start": 396,
           "end": 402
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm d, điểm đ khoản 4",
-        "reason": "Dẫn chiếu tới các điểm b, d, đ khoản 4 Điều 7",
-        "llm_target_ids": [
-          "article:7/clause:4/point:b",
-          "article:7/clause:4/point:d",
-          "article:7/clause:4/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -42149,18 +39792,6 @@
           "start": 396,
           "end": 402
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm c khoản 5",
-        "reason": "Dẫn chiếu tới các điểm b, c khoản 5 Điều 7",
-        "llm_target_ids": [
-          "article:7/clause:5/point:b",
-          "article:7/clause:5/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -42188,19 +39819,6 @@
           "start": 396,
           "end": 402
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm c khoản 6",
-        "reason": "Dẫn chiếu tới các điểm a, b, c khoản 6 Điều 7",
-        "llm_target_ids": [
-          "article:7/clause:6/point:a",
-          "article:7/clause:6/point:b",
-          "article:7/clause:6/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -42228,19 +39846,6 @@
           "start": 396,
           "end": 402
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm c, điểm d khoản 7",
-        "reason": "Dẫn chiếu tới các điểm a, c, d khoản 7 Điều 7",
-        "llm_target_ids": [
-          "article:7/clause:7/point:a",
-          "article:7/clause:7/point:c",
-          "article:7/clause:7/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -42266,17 +39871,6 @@
           "start": 396,
           "end": 402
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b khoản 8",
-        "reason": "Dẫn chiếu tới điểm b khoản 8 Điều 7",
-        "llm_target_ids": [
-          "article:7/clause:8/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -42310,25 +39904,6 @@
           "start": 396,
           "end": 402
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm d, điểm đ, điểm e, điểm g, điểm h, điểm i, điểm k khoản 9",
-        "reason": "Dẫn chiếu tới các điểm a, b, d, đ, e, g, h, i, k khoản 9 Điều 7",
-        "llm_target_ids": [
-          "article:7/clause:9/point:a",
-          "article:7/clause:9/point:b",
-          "article:7/clause:9/point:d",
-          "article:7/clause:9/point:đ",
-          "article:7/clause:9/point:e",
-          "article:7/clause:9/point:g",
-          "article:7/clause:9/point:h",
-          "article:7/clause:9/point:i",
-          "article:7/clause:9/point:k"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -42372,17 +39947,6 @@
           "start": 204,
           "end": 210
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Khoản 2",
-        "reason": "Dẫn chiếu đến khoản 2 Điều 8 của văn bản",
-        "llm_target_ids": [
-          "article:8/clause:2"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -42410,19 +39974,6 @@
           "start": 204,
           "end": 210
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm c, điểm đ khoản 3",
-        "reason": "Dẫn chiếu đến các điểm b, c, đ khoản 3 Điều 8 của văn bản",
-        "llm_target_ids": [
-          "article:8/clause:3/point:b",
-          "article:8/clause:3/point:c",
-          "article:8/clause:3/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -42452,21 +40003,6 @@
           "start": 204,
           "end": 210
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm c, điểm d, điểm đ, điểm e khoản 4",
-        "reason": "Dẫn chiếu đến các điểm b, c, d, đ, e khoản 4 Điều 8 của văn bản",
-        "llm_target_ids": [
-          "article:8/clause:4/point:b",
-          "article:8/clause:4/point:c",
-          "article:8/clause:4/point:d",
-          "article:8/clause:4/point:đ",
-          "article:8/clause:4/point:e"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -42494,19 +40030,6 @@
           "start": 204,
           "end": 210
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm c khoản 5",
-        "reason": "Dẫn chiếu đến các điểm a, b, c khoản 5 Điều 8 của văn bản",
-        "llm_target_ids": [
-          "article:8/clause:5/point:a",
-          "article:8/clause:5/point:b",
-          "article:8/clause:5/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -42534,19 +40057,6 @@
           "start": 204,
           "end": 210
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm c, điểm d, điểm g khoản 6",
-        "reason": "Dẫn chiếu đến các điểm c, d, g khoản 6 Điều 8 của văn bản",
-        "llm_target_ids": [
-          "article:8/clause:6/point:c",
-          "article:8/clause:6/point:d",
-          "article:8/clause:6/point:g"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -42572,17 +40082,6 @@
           "start": 204,
           "end": 210
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 7",
-        "reason": "Dẫn chiếu đến khoản 7 Điều 8 của văn bản",
-        "llm_target_ids": [
-          "article:8/clause:7"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -42650,17 +40149,6 @@
           "start": 35,
           "end": 42
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Khoản 1",
-        "reason": "Dẫn chiếu đến khoản 1 Điều 10 của văn bản",
-        "llm_target_ids": [
-          "article:10/clause:1"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -42724,17 +40212,6 @@
           "start": 135,
           "end": 142
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Khoản 1",
-        "reason": "Dẫn chiếu đến khoản 1 Điều 12 của văn bản",
-        "llm_target_ids": [
-          "article:12/clause:1"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -42760,17 +40237,6 @@
           "start": 135,
           "end": 142
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 2",
-        "reason": "Dẫn chiếu đến khoản 2 Điều 12 của văn bản",
-        "llm_target_ids": [
-          "article:12/clause:2"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -42796,17 +40262,6 @@
           "start": 135,
           "end": 142
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 3",
-        "reason": "Dẫn chiếu đến khoản 3 Điều 12 của văn bản",
-        "llm_target_ids": [
-          "article:12/clause:3"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -42832,17 +40287,6 @@
           "start": 135,
           "end": 142
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 5",
-        "reason": "Dẫn chiếu đến khoản 5 Điều 12 của văn bản",
-        "llm_target_ids": [
-          "article:12/clause:5"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -42869,18 +40313,6 @@
           "start": 135,
           "end": 142
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm c, điểm d khoản 6",
-        "reason": "Dẫn chiếu đến các điểm c, d khoản 6 Điều 12 của văn bản",
-        "llm_target_ids": [
-          "article:12/clause:6/point:c",
-          "article:12/clause:6/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -42906,17 +40338,6 @@
           "start": 135,
           "end": 142
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 7",
-        "reason": "Dẫn chiếu đến khoản 7 Điều 12 của văn bản",
-        "llm_target_ids": [
-          "article:12/clause:7"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -42942,17 +40363,6 @@
           "start": 135,
           "end": 142
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 9",
-        "reason": "Dẫn chiếu đến khoản 9 Điều 12 của văn bản",
-        "llm_target_ids": [
-          "article:12/clause:9"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -42978,17 +40388,6 @@
           "start": 135,
           "end": 142
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 10",
-        "reason": "Dẫn chiếu đến khoản 10 Điều 12 của văn bản",
-        "llm_target_ids": [
-          "article:12/clause:10"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -43015,18 +40414,6 @@
           "start": 135,
           "end": 142
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm c khoản 11",
-        "reason": "Dẫn chiếu đến các điểm a, c khoản 11 Điều 12 của văn bản",
-        "llm_target_ids": [
-          "article:12/clause:11/point:a",
-          "article:12/clause:11/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -43052,17 +40439,6 @@
           "start": 135,
           "end": 142
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 12",
-        "reason": "Dẫn chiếu đến khoản 12 Điều 12 của văn bản",
-        "llm_target_ids": [
-          "article:12/clause:12"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -43125,17 +40501,6 @@
           "start": 90,
           "end": 97
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điểm b khoản 3",
-        "reason": "Dẫn chiếu đến điểm b khoản 3 Điều 20 của văn bản",
-        "llm_target_ids": [
-          "article:20/clause:3/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -43164,20 +40529,6 @@
           "start": 90,
           "end": 97
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm c, điểm d, điểm g khoản 5",
-        "reason": "Dẫn chiếu đến các điểm a, c, d, g khoản 5 Điều 20 của văn bản",
-        "llm_target_ids": [
-          "article:20/clause:5/point:a",
-          "article:20/clause:5/point:c",
-          "article:20/clause:5/point:d",
-          "article:20/clause:5/point:g"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -43371,17 +40722,6 @@
           "start": 90,
           "end": 96
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điểm đ khoản 1",
-        "reason": "Dẫn chiếu đến điểm đ khoản 1 Điều 6 của văn bản",
-        "llm_target_ids": [
-          "article:6/clause:1/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -43408,18 +40748,6 @@
           "start": 90,
           "end": 96
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm d, điểm đ khoản 2",
-        "reason": "Dẫn chiếu đến các điểm d, đ khoản 2 Điều 6 của văn bản",
-        "llm_target_ids": [
-          "article:6/clause:2/point:d",
-          "article:6/clause:2/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -43470,20 +40798,6 @@
           "start": 186,
           "end": 192
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điểm d, điểm e, điểm g, điểm i khoản 1",
-        "reason": "Dẫn chiếu đến các điểm d, e, g, i khoản 1 Điều 7 của văn bản",
-        "llm_target_ids": [
-          "article:7/clause:1/point:d",
-          "article:7/clause:1/point:e",
-          "article:7/clause:1/point:g",
-          "article:7/clause:1/point:i"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -43515,23 +40829,6 @@
           "start": 186,
           "end": 192
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm d, điểm e, điểm g, điểm h, điểm i, điểm k khoản 2",
-        "reason": "Dẫn chiếu đến các điểm a, d, e, g, h, i, k khoản 2 Điều 7 của văn bản",
-        "llm_target_ids": [
-          "article:7/clause:2/point:a",
-          "article:7/clause:2/point:d",
-          "article:7/clause:2/point:e",
-          "article:7/clause:2/point:g",
-          "article:7/clause:2/point:h",
-          "article:7/clause:2/point:i",
-          "article:7/clause:2/point:k"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -43561,21 +40858,6 @@
           "start": 186,
           "end": 192
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm c, điểm e, điểm g, điểm k khoản 3",
-        "reason": "Dẫn chiếu đến các điểm b, c, e, g, k khoản 3 Điều 7 của văn bản",
-        "llm_target_ids": [
-          "article:7/clause:3/point:b",
-          "article:7/clause:3/point:c",
-          "article:7/clause:3/point:e",
-          "article:7/clause:3/point:g",
-          "article:7/clause:3/point:k"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -43621,17 +40903,6 @@
           "start": 75,
           "end": 81
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Khoản 2",
-        "reason": "Dẫn chiếu đến khoản 2 Điều 8 của văn bản",
-        "llm_target_ids": [
-          "article:8/clause:2"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -43658,18 +40929,6 @@
           "start": 75,
           "end": 81
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm c khoản 3",
-        "reason": "Dẫn chiếu đến các điểm b, c khoản 3 Điều 8 của văn bản",
-        "llm_target_ids": [
-          "article:8/clause:3/point:b",
-          "article:8/clause:3/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -43729,30 +40988,6 @@
           "start": 187,
           "end": 193
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điểm a, điểm b, điểm c, điểm d, điểm đ, điểm e, điểm g, điểm h, điểm i, điểm k, điểm l, điểm m, điểm n, điểm o khoản 1",
-        "reason": "Dẫn chiếu đến các điểm a, b, c, d, đ, e, g, h, i, k, l, m, n, o khoản 1 Điều 9 của văn bản",
-        "llm_target_ids": [
-          "article:9/clause:1/point:a",
-          "article:9/clause:1/point:b",
-          "article:9/clause:1/point:c",
-          "article:9/clause:1/point:d",
-          "article:9/clause:1/point:đ",
-          "article:9/clause:1/point:e",
-          "article:9/clause:1/point:g",
-          "article:9/clause:1/point:h",
-          "article:9/clause:1/point:i",
-          "article:9/clause:1/point:k",
-          "article:9/clause:1/point:l",
-          "article:9/clause:1/point:m",
-          "article:9/clause:1/point:n",
-          "article:9/clause:1/point:o"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -43778,17 +41013,6 @@
           "start": 187,
           "end": 193
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 2",
-        "reason": "Dẫn chiếu đến khoản 2 Điều 9 của văn bản",
-        "llm_target_ids": [
-          "article:9/clause:2"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -43816,19 +41040,6 @@
           "start": 187,
           "end": 193
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm c khoản 3",
-        "reason": "Dẫn chiếu đến các điểm a, b, c khoản 3 Điều 9 của văn bản",
-        "llm_target_ids": [
-          "article:9/clause:3/point:a",
-          "article:9/clause:3/point:b",
-          "article:9/clause:3/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -43873,17 +41084,6 @@
           "start": 35,
           "end": 42
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Khoản 1; điểm b, điểm c khoản 2 Điều 10",
-        "reason": "Dẫn chiếu tới khoản 1 Điều 10",
-        "llm_target_ids": [
-          "article:10/clause:1"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -43947,17 +41147,6 @@
           "start": 62,
           "end": 69
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Khoản 1; khoản 2; khoản 3; khoản 5; điểm c, điểm d khoản 6 Điều 12",
-        "reason": "Dẫn chiếu tới khoản 1 Điều 12",
-        "llm_target_ids": [
-          "article:12/clause:1"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -43983,17 +41172,6 @@
           "start": 62,
           "end": 69
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Khoản 1; khoản 2; khoản 3; khoản 5; điểm c, điểm d khoản 6 Điều 12",
-        "reason": "Dẫn chiếu tới khoản 2 Điều 12",
-        "llm_target_ids": [
-          "article:12/clause:2"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -44019,17 +41197,6 @@
           "start": 62,
           "end": 69
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Khoản 1; khoản 2; khoản 3; khoản 5; điểm c, điểm d khoản 6 Điều 12",
-        "reason": "Dẫn chiếu tới khoản 3 Điều 12",
-        "llm_target_ids": [
-          "article:12/clause:3"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -44055,17 +41222,6 @@
           "start": 62,
           "end": 69
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Khoản 1; khoản 2; khoản 3; khoản 5; điểm c, điểm d khoản 6 Điều 12",
-        "reason": "Dẫn chiếu tới khoản 5 Điều 12",
-        "llm_target_ids": [
-          "article:12/clause:5"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -44201,15 +41357,6 @@
           "start": 166,
           "end": 173
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Khoản 1 Điều 26",
-        "reason": "Dẫn chiếu tới khoản 1 Điều 26",
-        "llm_target_ids": [],
-        "review_required": false,
-        "outcome": "invalid_evidence"
       }
     },
     {
@@ -44239,15 +41386,6 @@
           "start": 166,
           "end": 173
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm c, điểm d, điểm e khoản 2 Điều 26",
-        "reason": "Dẫn chiếu tới các điểm a, b, c, d, e khoản 2 Điều 26",
-        "llm_target_ids": [],
-        "review_required": false,
-        "outcome": "invalid_evidence"
       }
     },
     {
@@ -44273,15 +41411,6 @@
           "start": 166,
           "end": 173
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 3 Điều 26",
-        "reason": "Dẫn chiếu tới khoản 3 Điều 26",
-        "llm_target_ids": [],
-        "review_required": false,
-        "outcome": "invalid_evidence"
       }
     },
     {
@@ -44307,15 +41436,6 @@
           "start": 166,
           "end": 173
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 4 Điều 26",
-        "reason": "Dẫn chiếu tới khoản 4 Điều 26",
-        "llm_target_ids": [],
-        "review_required": false,
-        "outcome": "invalid_evidence"
       }
     },
     {
@@ -44341,15 +41461,6 @@
           "start": 166,
           "end": 173
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 5 Điều 26",
-        "reason": "Dẫn chiếu tới khoản 5 Điều 26",
-        "llm_target_ids": [],
-        "review_required": false,
-        "outcome": "invalid_evidence"
       }
     },
     {
@@ -44375,15 +41486,6 @@
           "start": 166,
           "end": 173
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 6 Điều 26",
-        "reason": "Dẫn chiếu tới điểm a khoản 6 Điều 26",
-        "llm_target_ids": [],
-        "review_required": false,
-        "outcome": "invalid_evidence"
       }
     },
     {
@@ -44412,15 +41514,6 @@
           "start": 166,
           "end": 173
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm d, điểm g, điểm h khoản 7 Điều 26",
-        "reason": "Dẫn chiếu tới các điểm a, d, g, h khoản 7 Điều 26",
-        "llm_target_ids": [],
-        "review_required": false,
-        "outcome": "invalid_evidence"
       }
     },
     {
@@ -44465,15 +41558,6 @@
           "start": 288,
           "end": 295
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 2 Điều 32",
-        "reason": "Dẫn chiếu tới điểm a khoản 2 Điều 32",
-        "llm_target_ids": [],
-        "review_required": false,
-        "outcome": "invalid_evidence"
       }
     },
     {
@@ -44500,15 +41584,6 @@
           "start": 288,
           "end": 295
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm i, điểm l khoản 7 Điều 32",
-        "reason": "Dẫn chiếu tới điểm i và điểm l khoản 7 Điều 32",
-        "llm_target_ids": [],
-        "review_required": false,
-        "outcome": "invalid_evidence"
       }
     },
     {
@@ -44534,15 +41609,6 @@
           "start": 288,
           "end": 295
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b khoản 8 Điều 32",
-        "reason": "Dẫn chiếu tới điểm b khoản 8 Điều 32",
-        "llm_target_ids": [],
-        "review_required": false,
-        "outcome": "invalid_evidence"
       }
     },
     {
@@ -44568,15 +41634,6 @@
           "start": 288,
           "end": 295
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 9 Điều 32",
-        "reason": "Dẫn chiếu tới điểm a khoản 9 Điều 32",
-        "llm_target_ids": [],
-        "review_required": false,
-        "outcome": "invalid_evidence"
       }
     },
     {
@@ -44602,15 +41659,6 @@
           "start": 288,
           "end": 295
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm c khoản 16 Điều 32",
-        "reason": "Dẫn chiếu tới điểm c khoản 16 Điều 32",
-        "llm_target_ids": [],
-        "review_required": false,
-        "outcome": "invalid_evidence"
       }
     },
     {
@@ -45096,15 +42144,6 @@
           "start": 111,
           "end": 118
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 4 Điều 13",
-        "reason": "Dẫn chiếu tới điểm a khoản 4 Điều 13",
-        "llm_target_ids": [],
-        "review_required": false,
-        "outcome": "invalid_evidence"
       }
     },
     {
@@ -45130,15 +42169,6 @@
           "start": 111,
           "end": 118
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 6 Điều 13",
-        "reason": "Dẫn chiếu tới điểm a khoản 6 Điều 13",
-        "llm_target_ids": [],
-        "review_required": false,
-        "outcome": "invalid_evidence"
       }
     },
     {
@@ -45165,15 +42195,6 @@
           "start": 111,
           "end": 118
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b khoản 7 Điều 13",
-        "reason": "Dẫn chiếu tới các điểm a, b khoản 7 Điều 13",
-        "llm_target_ids": [],
-        "review_required": false,
-        "outcome": "invalid_evidence"
       }
     },
     {
@@ -45199,15 +42220,6 @@
           "start": 111,
           "end": 118
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 8 Điều 13",
-        "reason": "Dẫn chiếu tới điểm a khoản 8 Điều 13",
-        "llm_target_ids": [],
-        "review_required": false,
-        "outcome": "invalid_evidence"
       }
     },
     {
@@ -45253,15 +42265,6 @@
           "start": 193,
           "end": 200
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm c khoản 2 Điều 14",
-        "reason": "Dẫn chiếu tới các điểm a, b, c khoản 2 Điều 14",
-        "llm_target_ids": [],
-        "review_required": false,
-        "outcome": "invalid_evidence"
       }
     },
     {
@@ -45287,15 +42290,6 @@
           "start": 193,
           "end": 200
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 3 Điều 14",
-        "reason": "Dẫn chiếu tới điểm a khoản 3 Điều 14",
-        "llm_target_ids": [],
-        "review_required": false,
-        "outcome": "invalid_evidence"
       }
     },
     {
@@ -45339,15 +42333,6 @@
           "start": 251,
           "end": 258
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 1 Điều 16",
-        "reason": "Dẫn chiếu tới điểm a khoản 1 Điều 16",
-        "llm_target_ids": [],
-        "review_required": false,
-        "outcome": "invalid_evidence"
       }
     },
     {
@@ -45376,15 +42361,6 @@
           "start": 251,
           "end": 258
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm c, điểm d, điểm đ khoản 2 Điều 16",
-        "reason": "Dẫn chiếu tới các điểm a, c, d, đ khoản 2 Điều 16",
-        "llm_target_ids": [],
-        "review_required": false,
-        "outcome": "invalid_evidence"
       }
     },
     {
@@ -45430,15 +42406,6 @@
           "start": 362,
           "end": 369
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm đ, điểm e, điểm h khoản 8 Điều 32",
-        "reason": "Dẫn chiếu tới các điểm đ, e, h khoản 8 Điều 32",
-        "llm_target_ids": [],
-        "review_required": false,
-        "outcome": "invalid_evidence"
       }
     },
     {
@@ -45464,15 +42431,6 @@
           "start": 362,
           "end": 369
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm đ khoản 9 Điều 32",
-        "reason": "Dẫn chiếu tới điểm đ khoản 9 Điều 32",
-        "llm_target_ids": [],
-        "review_required": false,
-        "outcome": "invalid_evidence"
       }
     },
     {
@@ -45499,15 +42457,6 @@
           "start": 362,
           "end": 369
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b khoản 12 Điều 32",
-        "reason": "Dẫn chiếu tới điểm a, b khoản 12 Điều 32",
-        "llm_target_ids": [],
-        "review_required": false,
-        "outcome": "invalid_evidence"
       }
     },
     {
@@ -45533,15 +42482,6 @@
           "start": 362,
           "end": 369
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm d khoản 13 Điều 32",
-        "reason": "Dẫn chiếu tới điểm d khoản 13 Điều 32",
-        "llm_target_ids": [],
-        "review_required": false,
-        "outcome": "invalid_evidence"
       }
     },
     {
@@ -45603,17 +42543,6 @@
           "start": 124,
           "end": 131
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 13 (điểm a khoản 5",
-        "reason": "Cụm dẫn chiếu tới điểm a khoản 5 Điều 13",
-        "llm_target_ids": [
-          "article:13/clause:5/point:a"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -45640,18 +42569,6 @@
           "start": 124,
           "end": 131
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b khoản 6",
-        "reason": "Cụm dẫn chiếu tới các điểm a, b khoản 6 Điều 13",
-        "llm_target_ids": [
-          "article:13/clause:6/point:a",
-          "article:13/clause:6/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -45695,17 +42612,6 @@
           "start": 174,
           "end": 181
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 16 (điểm đ khoản 1",
-        "reason": "Cụm dẫn chiếu tới điểm đ khoản 1 Điều 16",
-        "llm_target_ids": [
-          "article:16/clause:1/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -45732,18 +42638,6 @@
           "start": 174,
           "end": 181
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm đ khoản 2",
-        "reason": "Cụm dẫn chiếu tới các điểm b, đ khoản 2 Điều 16",
-        "llm_target_ids": [
-          "article:16/clause:2/point:b",
-          "article:16/clause:2/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -45788,18 +42682,6 @@
           "start": 269,
           "end": 276
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 32 (điểm b, điểm đ khoản 9",
-        "reason": "Cụm dẫn chiếu tới các điểm b, đ khoản 9 Điều 32",
-        "llm_target_ids": [
-          "article:32/clause:9/point:b",
-          "article:32/clause:9/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -45825,17 +42707,6 @@
           "start": 269,
           "end": 276
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 11",
-        "reason": "Cụm dẫn chiếu tới điểm a khoản 11 Điều 32",
-        "llm_target_ids": [
-          "article:32/clause:11/point:a"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -45898,18 +42769,6 @@
           "start": 137,
           "end": 144
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 20 (điểm d khoản 6, khoản 7)",
-        "reason": "Cụm dẫn chiếu tới điểm d khoản 6 và khoản 7 Điều 20",
-        "llm_target_ids": [
-          "article:20/clause:6/point:d",
-          "article:20/clause:7"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -45953,17 +42812,6 @@
           "start": 172,
           "end": 179
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 21 (điểm b khoản 5",
-        "reason": "Cụm dẫn chiếu tới điểm b khoản 5 Điều 21",
-        "llm_target_ids": [
-          "article:21/clause:5/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -45989,17 +42837,6 @@
           "start": 172,
           "end": 179
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm c khoản 6",
-        "reason": "Cụm dẫn chiếu tới điểm c khoản 6 Điều 21",
-        "llm_target_ids": [
-          "article:21/clause:6/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -46043,17 +42880,6 @@
           "start": 259,
           "end": 266
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 32 (điểm d khoản 9",
-        "reason": "Cụm dẫn chiếu tới điểm d khoản 9 Điều 32",
-        "llm_target_ids": [
-          "article:32/clause:9/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -46079,17 +42905,6 @@
           "start": 259,
           "end": 266
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm đ khoản 11",
-        "reason": "Cụm dẫn chiếu tới điểm đ khoản 11 Điều 32",
-        "llm_target_ids": [
-          "article:32/clause:11/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -46151,17 +42966,6 @@
           "start": 81,
           "end": 88
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 13 (điểm a khoản 9)",
-        "reason": "Cụm dẫn chiếu tới điểm a khoản 9 Điều 13",
-        "llm_target_ids": [
-          "article:13/clause:9/point:a"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -46205,17 +43009,6 @@
           "start": 152,
           "end": 159
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 32 (điểm c khoản 17)",
-        "reason": "Cụm dẫn chiếu tới điểm c khoản 17 Điều 32",
-        "llm_target_ids": [
-          "article:32/clause:17/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -46277,17 +43070,6 @@
           "start": 81,
           "end": 88
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 13 (điểm c khoản 5)",
-        "reason": "Cụm dẫn chiếu tới điểm c khoản 5 Điều 13",
-        "llm_target_ids": [
-          "article:13/clause:5/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -46331,17 +43113,6 @@
           "start": 152,
           "end": 159
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 26 (điểm i khoản 7)",
-        "reason": "Cụm dẫn chiếu tới điểm i khoản 7 Điều 26",
-        "llm_target_ids": [
-          "article:26/clause:7/point:i"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -46403,17 +43174,6 @@
           "start": 150,
           "end": 157
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 13 (điểm d khoản 3",
-        "reason": "Cụm dẫn chiếu tới điểm d khoản 3 Điều 13",
-        "llm_target_ids": [
-          "article:13/clause:3/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -46439,17 +43199,6 @@
           "start": 150,
           "end": 157
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b khoản 4",
-        "reason": "Cụm dẫn chiếu tới điểm b khoản 4 Điều 13",
-        "llm_target_ids": [
-          "article:13/clause:4/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -46493,17 +43242,6 @@
           "start": 237,
           "end": 244
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 32 (điểm d khoản 11",
-        "reason": "Cụm dẫn chiếu tới điểm d khoản 11 Điều 32",
-        "llm_target_ids": [
-          "article:32/clause:11/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -46529,17 +43267,6 @@
           "start": 237,
           "end": 244
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm h khoản 14",
-        "reason": "Cụm dẫn chiếu tới điểm h khoản 14 Điều 32",
-        "llm_target_ids": [
-          "article:32/clause:14/point:h"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -46601,17 +43328,6 @@
           "start": 144,
           "end": 151
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 20 (điểm l khoản 5",
-        "reason": "Cụm dẫn chiếu tới điểm l khoản 5 Điều 20",
-        "llm_target_ids": [
-          "article:20/clause:5/point:l"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -46637,17 +43353,6 @@
           "start": 144,
           "end": 151
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm đ khoản 6",
-        "reason": "Cụm dẫn chiếu tới điểm đ khoản 6 Điều 20",
-        "llm_target_ids": [
-          "article:20/clause:6/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -46691,17 +43396,6 @@
           "start": 186,
           "end": 193
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 21 (điểm b khoản 3",
-        "reason": "Cụm dẫn chiếu tới điểm b khoản 3 Điều 21",
-        "llm_target_ids": [
-          "article:21/clause:3/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -46727,17 +43421,6 @@
           "start": 186,
           "end": 193
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm c khoản 5",
-        "reason": "Cụm dẫn chiếu tới điểm c khoản 5 Điều 21",
-        "llm_target_ids": [
-          "article:21/clause:5/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -46781,17 +43464,6 @@
           "start": 228,
           "end": 235
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 27 (điểm c khoản 1",
-        "reason": "Cụm dẫn chiếu tới điểm c khoản 1 Điều 27",
-        "llm_target_ids": [
-          "article:27/clause:1/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -46817,17 +43489,6 @@
           "start": 228,
           "end": 235
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 3",
-        "reason": "Cụm dẫn chiếu tới điểm a khoản 3 Điều 27",
-        "llm_target_ids": [
-          "article:27/clause:3/point:a"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -46872,18 +43533,6 @@
           "start": 315,
           "end": 322
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 26 (điểm c, điểm g khoản 7)",
-        "reason": "Cụm dẫn chiếu tới các điểm c, g khoản 7 Điều 26",
-        "llm_target_ids": [
-          "article:26/clause:7/point:c",
-          "article:26/clause:7/point:g"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -46946,18 +43595,6 @@
           "start": 144,
           "end": 151
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 29 (khoản 1, khoản 3)",
-        "reason": "Cụm dẫn chiếu tới khoản 1 và khoản 3 Điều 29",
-        "llm_target_ids": [
-          "article:29/clause:1",
-          "article:29/clause:3"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -47002,18 +43639,6 @@
           "start": 172,
           "end": 179
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 30 (khoản 1, khoản 2)",
-        "reason": "Cụm dẫn chiếu tới khoản 1 và khoản 2 Điều 30",
-        "llm_target_ids": [
-          "article:30/clause:1",
-          "article:30/clause:2"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -47058,18 +43683,6 @@
           "start": 245,
           "end": 252
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 32 (điểm m, điểm n khoản 7)",
-        "reason": "Cụm dẫn chiếu tới các điểm m, n khoản 7 Điều 32",
-        "llm_target_ids": [
-          "article:32/clause:7/point:m",
-          "article:32/clause:7/point:n"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -47132,18 +43745,6 @@
           "start": 149,
           "end": 156
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 20 (điểm h, điểm i khoản 3)",
-        "reason": "Cụm dẫn chiếu tới các điểm h, i khoản 3 Điều 20",
-        "llm_target_ids": [
-          "article:20/clause:3/point:h",
-          "article:20/clause:3/point:i"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -47187,17 +43788,6 @@
           "start": 228,
           "end": 235
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 26 (điểm c khoản 2",
-        "reason": "Cụm dẫn chiếu tới điểm c khoản 2 Điều 26",
-        "llm_target_ids": [
-          "article:26/clause:2/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -47223,17 +43813,6 @@
           "start": 228,
           "end": 235
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm đ khoản 4",
-        "reason": "Cụm dẫn chiếu tới điểm đ khoản 4 Điều 26",
-        "llm_target_ids": [
-          "article:26/clause:4/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -47295,17 +43874,6 @@
           "start": 79,
           "end": 86
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 20 (khoản 8)",
-        "reason": "Dẫn chiếu tới khoản 8 Điều 20",
-        "llm_target_ids": [
-          "article:20/clause:8"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -47349,17 +43917,6 @@
           "start": 98,
           "end": 105
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 21 (khoản 9)",
-        "reason": "Dẫn chiếu tới khoản 9 Điều 21",
-        "llm_target_ids": [
-          "article:21/clause:9"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -47403,17 +43960,6 @@
           "start": 162,
           "end": 169
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 26 (điểm c khoản 8)",
-        "reason": "Dẫn chiếu tới điểm c khoản 8 Điều 26",
-        "llm_target_ids": [
-          "article:26/clause:8/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -47475,17 +44021,6 @@
           "start": 123,
           "end": 130
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 29 (khoản 2)",
-        "reason": "Dẫn chiếu tới khoản 2 Điều 29",
-        "llm_target_ids": [
-          "article:29/clause:2"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -47529,17 +44064,6 @@
           "start": 183,
           "end": 190
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 32 (điểm o khoản 7)",
-        "reason": "Dẫn chiếu tới điểm o khoản 7 Điều 32",
-        "llm_target_ids": [
-          "article:32/clause:7/point:o"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -47601,17 +44125,6 @@
           "start": 164,
           "end": 171
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 27 (điểm b khoản 3)",
-        "reason": "Dẫn chiếu tới điểm b khoản 3 Điều 27",
-        "llm_target_ids": [
-          "article:27/clause:3/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -47655,17 +44168,6 @@
           "start": 231,
           "end": 238
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 26 (điểm b khoản 6)",
-        "reason": "Dẫn chiếu tới điểm b khoản 6 Điều 26",
-        "llm_target_ids": [
-          "article:26/clause:6/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -47728,18 +44230,6 @@
           "start": 121,
           "end": 128
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 27 (điểm c, điểm d khoản 3)",
-        "reason": "Dẫn chiếu tới điểm c và điểm d khoản 3 Điều 27",
-        "llm_target_ids": [
-          "article:27/clause:3/point:c",
-          "article:27/clause:3/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -47784,18 +44274,6 @@
           "start": 196,
           "end": 203
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 26 (điểm c, điểm d khoản 6)",
-        "reason": "Dẫn chiếu tới điểm c và điểm d khoản 6 Điều 26",
-        "llm_target_ids": [
-          "article:26/clause:6/point:c",
-          "article:26/clause:6/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -47914,17 +44392,6 @@
           "start": 134,
           "end": 141
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 21 (điểm a khoản 10)",
-        "reason": "Dẫn chiếu tới điểm a khoản 10 Điều 21",
-        "llm_target_ids": [
-          "article:21/clause:10/point:a"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -47968,17 +44435,6 @@
           "start": 202,
           "end": 209
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 32 (điểm đ khoản 13)",
-        "reason": "Dẫn chiếu tới điểm đ khoản 13 Điều 32",
-        "llm_target_ids": [
-          "article:32/clause:13/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -48040,17 +44496,6 @@
           "start": 88,
           "end": 95
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 20 (điểm k khoản 3)",
-        "reason": "Dẫn chiếu tới điểm k khoản 3 Điều 20",
-        "llm_target_ids": [
-          "article:20/clause:3/point:k"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -48094,17 +44539,6 @@
           "start": 155,
           "end": 162
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 26 (điểm g khoản 4)",
-        "reason": "Dẫn chiếu tới điểm g khoản 4 Điều 26",
-        "llm_target_ids": [
-          "article:26/clause:4/point:g"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -48166,17 +44600,6 @@
           "start": 150,
           "end": 157
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 20 (điểm c khoản 3)",
-        "reason": "Dẫn chiếu tới điểm c khoản 3 Điều 20",
-        "llm_target_ids": [
-          "article:20/clause:3/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -48220,17 +44643,6 @@
           "start": 221,
           "end": 228
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 26 (điểm b khoản 7)",
-        "reason": "Dẫn chiếu tới điểm b khoản 7 Điều 26",
-        "llm_target_ids": [
-          "article:26/clause:7/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -48292,17 +44704,6 @@
           "start": 78,
           "end": 85
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 20 (điểm e khoản 5)",
-        "reason": "Dẫn chiếu tới điểm e khoản 5 Điều 20",
-        "llm_target_ids": [
-          "article:20/clause:5/point:e"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -48346,17 +44747,6 @@
           "start": 104,
           "end": 111
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 21 (điểm đ khoản 2)",
-        "reason": "Dẫn chiếu tới điểm đ khoản 2 Điều 21",
-        "llm_target_ids": [
-          "article:21/clause:2/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -48400,17 +44790,6 @@
           "start": 171,
           "end": 178
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điều 26 (điểm đ khoản 2)",
-        "reason": "Dẫn chiếu tới điểm đ khoản 2 Điều 26",
-        "llm_target_ids": [
-          "article:26/clause:2/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -48472,17 +44851,6 @@
           "start": 202,
           "end": 209
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 1",
-        "reason": "Dẫn chiếu tới khoản 1 Điều 23",
-        "llm_target_ids": [
-          "article:23/clause:1"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -48526,17 +44894,6 @@
           "start": 262,
           "end": 269
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm e khoản 2",
-        "reason": "Dẫn chiếu tới điểm e khoản 2 Điều 26",
-        "llm_target_ids": [
-          "article:26/clause:2/point:e"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -48635,17 +44992,6 @@
           "start": 451,
           "end": 458
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 4",
-        "reason": "Dẫn chiếu tới điểm a khoản 4 Điều 34",
-        "llm_target_ids": [
-          "article:34/clause:4/point:a"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -48713,17 +45059,6 @@
           "start": 109,
           "end": 116
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm g khoản 2",
-        "reason": "Dẫn chiếu tới điểm g khoản 2 Điều 12",
-        "llm_target_ids": [
-          "article:12/clause:2/point:g"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -48749,17 +45084,6 @@
           "start": 109,
           "end": 116
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 7",
-        "reason": "Dẫn chiếu tới khoản 7 Điều 12",
-        "llm_target_ids": [
-          "article:12/clause:7"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -48785,17 +45109,6 @@
           "start": 109,
           "end": 116
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 9",
-        "reason": "Dẫn chiếu tới khoản 9 Điều 12",
-        "llm_target_ids": [
-          "article:12/clause:9"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -48821,17 +45134,6 @@
           "start": 109,
           "end": 116
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 11",
-        "reason": "Dẫn chiếu tới điểm a khoản 11 Điều 12",
-        "llm_target_ids": [
-          "article:12/clause:11/point:a"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -48897,19 +45199,6 @@
           "start": 154,
           "end": 161
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm d khoản 2",
-        "reason": "Dẫn chiếu tới các điểm a, b, d khoản 2 Điều 21",
-        "llm_target_ids": [
-          "article:21/clause:2/point:a",
-          "article:21/clause:2/point:b",
-          "article:21/clause:2/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -48936,18 +45225,6 @@
           "start": 154,
           "end": 161
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm d khoản 5",
-        "reason": "Dẫn chiếu tới các điểm a, d khoản 5 Điều 21",
-        "llm_target_ids": [
-          "article:21/clause:5/point:a",
-          "article:21/clause:5/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -48974,18 +45251,6 @@
           "start": 154,
           "end": 161
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b khoản 6",
-        "reason": "Dẫn chiếu tới các điểm a, b khoản 6 Điều 21",
-        "llm_target_ids": [
-          "article:21/clause:6/point:a",
-          "article:21/clause:6/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -49011,17 +45276,6 @@
           "start": 154,
           "end": 161
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 7",
-        "reason": "Dẫn chiếu tới khoản 7 Điều 21",
-        "llm_target_ids": [
-          "article:21/clause:7"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -49066,17 +45320,6 @@
           "start": 75,
           "end": 82
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 1",
-        "reason": "Dẫn chiếu tới điểm a khoản 1 Điều 26",
-        "llm_target_ids": [
-          "article:26/clause:1/point:a"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -49102,17 +45345,6 @@
           "start": 75,
           "end": 82
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 3",
-        "reason": "Dẫn chiếu tới khoản 3 Điều 26",
-        "llm_target_ids": [
-          "article:26/clause:3"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -49158,19 +45390,6 @@
           "start": 264,
           "end": 271
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm đ, điểm e, điểm g khoản 7",
-        "reason": "Dẫn chiếu tới các điểm đ, e, g khoản 7 Điều 32",
-        "llm_target_ids": [
-          "article:32/clause:7/point:đ",
-          "article:32/clause:7/point:e",
-          "article:32/clause:7/point:g"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -49196,17 +45415,6 @@
           "start": 264,
           "end": 271
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm c khoản 9",
-        "reason": "Dẫn chiếu tới điểm c khoản 9 Điều 32",
-        "llm_target_ids": [
-          "article:32/clause:9/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -49233,18 +45441,6 @@
           "start": 264,
           "end": 271
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm c khoản 11",
-        "reason": "Dẫn chiếu tới các điểm b, c khoản 11 Điều 32",
-        "llm_target_ids": [
-          "article:32/clause:11/point:b",
-          "article:32/clause:11/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -49272,19 +45468,6 @@
           "start": 264,
           "end": 271
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm c khoản 13",
-        "reason": "Dẫn chiếu tới các điểm a, b, c khoản 13 Điều 32",
-        "llm_target_ids": [
-          "article:32/clause:13/point:a",
-          "article:32/clause:13/point:b",
-          "article:32/clause:13/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -49316,23 +45499,6 @@
           "start": 264,
           "end": 271
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm c, điểm d, điểm đ, điểm e, điểm g khoản 14",
-        "reason": "Dẫn chiếu tới các điểm a, b, c, d, đ, e, g khoản 14 Điều 32",
-        "llm_target_ids": [
-          "article:32/clause:14/point:a",
-          "article:32/clause:14/point:b",
-          "article:32/clause:14/point:c",
-          "article:32/clause:14/point:d",
-          "article:32/clause:14/point:đ",
-          "article:32/clause:14/point:e",
-          "article:32/clause:14/point:g"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -49358,17 +45524,6 @@
           "start": 264,
           "end": 271
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 15",
-        "reason": "Dẫn chiếu tới khoản 15 Điều 32",
-        "llm_target_ids": [
-          "article:32/clause:15"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -49395,18 +45550,6 @@
           "start": 264,
           "end": 271
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b khoản 16",
-        "reason": "Dẫn chiếu tới các điểm a, b khoản 16 Điều 32",
-        "llm_target_ids": [
-          "article:32/clause:16/point:a",
-          "article:32/clause:16/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -49450,17 +45593,6 @@
           "start": 109,
           "end": 116
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 1",
-        "reason": "Dẫn chiếu tới khoản 1 Điều 34",
-        "llm_target_ids": [
-          "article:34/clause:1"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -49486,17 +45618,6 @@
           "start": 109,
           "end": 116
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 2",
-        "reason": "Dẫn chiếu tới khoản 2 Điều 34",
-        "llm_target_ids": [
-          "article:34/clause:2"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -49524,19 +45645,6 @@
           "start": 109,
           "end": 116
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm c, điểm d khoản 3",
-        "reason": "Dẫn chiếu tới các điểm a, c, d khoản 3 Điều 34",
-        "llm_target_ids": [
-          "article:34/clause:3/point:a",
-          "article:34/clause:3/point:c",
-          "article:34/clause:3/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -49562,17 +45670,6 @@
           "start": 109,
           "end": 116
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 4",
-        "reason": "Dẫn chiếu tới khoản 4 Điều 34",
-        "llm_target_ids": [
-          "article:34/clause:4"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -49636,18 +45733,6 @@
           "start": 109,
           "end": 116
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 5, khoản 6",
-        "reason": "Dẫn chiếu tới khoản 5 và khoản 6 Điều 20",
-        "llm_target_ids": [
-          "article:20/clause:5",
-          "article:20/clause:6"
-        ],
-        "review_required": true,
-        "outcome": "disputed"
       }
     },
     {
@@ -49692,17 +45777,6 @@
           "start": 76,
           "end": 83
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 1, điểm đ khoản 8, khoản 10 Điều 21",
-        "reason": "Cụm dẫn chiếu đến khoản 1 Điều 21 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:21/clause:1"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -49740,18 +45814,7 @@
         "article:47/clause:6/point:a"
       ],
       "candidate_ids": [],
-      "reason": "targets_exist_in_same_document",
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản này",
-        "reason": "Cụm dẫn chiếu đến điểm a khoản 6 Điều 47 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:47/clause:6/point:a"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
-      }
+      "reason": "targets_exist_in_same_document"
     },
     {
       "id": "ref:000740",
@@ -49773,22 +45836,7 @@
         "article:47/clause:6/point:e"
       ],
       "candidate_ids": [],
-      "reason": "targets_exist_in_same_document",
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm c, điểm d, điểm đ, điểm e khoản này",
-        "reason": "Cụm dẫn chiếu đến các điểm b, c, d, đ, e khoản 6 Điều 47 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:47/clause:6/point:b",
-          "article:47/clause:6/point:c",
-          "article:47/clause:6/point:d",
-          "article:47/clause:6/point:đ",
-          "article:47/clause:6/point:e"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
-      }
+      "reason": "targets_exist_in_same_document"
     },
     {
       "id": "ref:000741",
@@ -49847,17 +45895,6 @@
           "start": 91,
           "end": 98
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 3, điểm h khoản 7 Điều 32",
-        "reason": "Cụm dẫn chiếu đến điểm a khoản 3 Điều 32 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:32/clause:3/point:a"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -49935,17 +45972,6 @@
           "start": 127,
           "end": 133
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điểm g khoản 5",
-        "reason": "Cụm dẫn chiếu đến điểm g khoản 5 Điều 6 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:6/clause:5/point:g"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -49971,17 +45997,6 @@
           "start": 127,
           "end": 133
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm c khoản 6",
-        "reason": "Cụm dẫn chiếu đến điểm c khoản 6 Điều 6 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:6/clause:6/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -50007,17 +46022,6 @@
           "start": 127,
           "end": 133
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b khoản 7",
-        "reason": "Cụm dẫn chiếu đến điểm b khoản 7 Điều 6 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:6/clause:7/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -50043,17 +46047,6 @@
           "start": 127,
           "end": 133
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 9",
-        "reason": "Cụm dẫn chiếu đến điểm a khoản 9 Điều 6 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:6/clause:9/point:a"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -50082,20 +46075,6 @@
           "start": 127,
           "end": 133
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm c, điểm d khoản 11",
-        "reason": "Cụm dẫn chiếu đến các điểm a, b, c, d khoản 11 Điều 6 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:6/clause:11/point:a",
-          "article:6/clause:11/point:b",
-          "article:6/clause:11/point:c",
-          "article:6/clause:11/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -50121,17 +46100,6 @@
           "start": 127,
           "end": 133
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 12",
-        "reason": "Cụm dẫn chiếu đến khoản 12 Điều 6 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:6/clause:12"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -50175,17 +46143,6 @@
           "start": 140,
           "end": 146
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điểm a khoản 6",
-        "reason": "Cụm dẫn chiếu đến điểm a khoản 6 Điều 7 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:7/clause:6/point:a"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -50211,17 +46168,6 @@
           "start": 140,
           "end": 146
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b khoản 7",
-        "reason": "Cụm dẫn chiếu đến điểm b khoản 7 Điều 7 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:7/clause:7/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -50247,17 +46193,6 @@
           "start": 140,
           "end": 146
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b khoản 8",
-        "reason": "Cụm dẫn chiếu đến điểm b khoản 8 Điều 7 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:7/clause:8/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -50291,25 +46226,6 @@
           "start": 140,
           "end": 146
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm d, điểm đ, điểm e, điểm g, điểm h, điểm i, điểm k khoản 9",
-        "reason": "Cụm dẫn chiếu đến các điểm a, b, d, đ, e, g, h, i, k khoản 9 Điều 7 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:7/clause:9/point:a",
-          "article:7/clause:9/point:b",
-          "article:7/clause:9/point:d",
-          "article:7/clause:9/point:đ",
-          "article:7/clause:9/point:e",
-          "article:7/clause:9/point:g",
-          "article:7/clause:9/point:h",
-          "article:7/clause:9/point:i",
-          "article:7/clause:9/point:k"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -50353,17 +46269,6 @@
           "start": 90,
           "end": 96
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điểm c khoản 6",
-        "reason": "Cụm dẫn chiếu đến điểm c khoản 6 Điều 8 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:8/clause:6/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -50389,17 +46294,6 @@
           "start": 90,
           "end": 96
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 7",
-        "reason": "Cụm dẫn chiếu đến điểm a khoản 7 Điều 8 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:8/clause:7/point:a"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -50425,17 +46319,6 @@
           "start": 90,
           "end": 96
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b khoản 8",
-        "reason": "Cụm dẫn chiếu đến điểm b khoản 8 Điều 8 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:8/clause:8/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -50482,17 +46365,6 @@
           "start": 156,
           "end": 162
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điểm p khoản 1",
-        "reason": "Cụm dẫn chiếu đến điểm p khoản 1 Điều 9 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:9/clause:1/point:p"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -50518,17 +46390,6 @@
           "start": 156,
           "end": 162
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm d khoản 3",
-        "reason": "Cụm dẫn chiếu đến điểm d khoản 3 Điều 9 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:9/clause:3/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -50556,19 +46417,6 @@
           "start": 156,
           "end": 162
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm c, điểm d (trong trường hợp người vi phạm là người dưới 16 tuổi và điều khiển phương tiện) khoản 4",
-        "reason": "Cụm dẫn chiếu đến điểm b, c, d khoản 4 Điều 9 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:9/clause:4/point:b",
-          "article:9/clause:4/point:c",
-          "article:9/clause:4/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -50612,17 +46460,6 @@
           "start": 159,
           "end": 166
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Khoản 10",
-        "reason": "Cụm dẫn chiếu đến khoản 10 Điều 12 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:12/clause:10"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -50641,18 +46478,7 @@
         "article:12/clause:14/point:a"
       ],
       "candidate_ids": [],
-      "reason": "targets_exist_in_same_document",
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 14 (trong trường hợp người vi phạm là người điều khiển phương tiện) Điều 12",
-        "reason": "Cụm dẫn chiếu đến điểm a khoản 14 Điều 12 của cùng văn bản.",
-        "llm_target_ids": [
-          "article:12/clause:14/point:a"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
-      }
+      "reason": "targets_exist_in_same_document"
     },
     {
       "id": "ref:000769",
@@ -50677,17 +46503,6 @@
           "start": 92,
           "end": 99
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điểm a khoản 4",
-        "reason": "Dẫn chiếu đến điểm a khoản 4 Điều 13.",
-        "llm_target_ids": [
-          "article:13/clause:4/point:a"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -50714,18 +46529,6 @@
           "start": 92,
           "end": 99
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b khoản 5",
-        "reason": "Dẫn chiếu đến điểm a và điểm b khoản 5 Điều 13.",
-        "llm_target_ids": [
-          "article:13/clause:5/point:a",
-          "article:13/clause:5/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -50751,17 +46554,6 @@
           "start": 92,
           "end": 99
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 6",
-        "reason": "Dẫn chiếu đến khoản 6 Điều 13.",
-        "llm_target_ids": [
-          "article:13/clause:6"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -50787,17 +46579,6 @@
           "start": 92,
           "end": 99
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b khoản 7",
-        "reason": "Dẫn chiếu đến điểm b khoản 7 Điều 13.",
-        "llm_target_ids": [
-          "article:13/clause:7/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -50823,17 +46604,6 @@
           "start": 92,
           "end": 99
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 8",
-        "reason": "Dẫn chiếu đến điểm a khoản 8 Điều 13.",
-        "llm_target_ids": [
-          "article:13/clause:8/point:a"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -50878,18 +46648,6 @@
           "start": 51,
           "end": 58
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điểm a, điểm b khoản 2",
-        "reason": "Dẫn chiếu đến điểm a và điểm b khoản 2 Điều 14.",
-        "llm_target_ids": [
-          "article:14/clause:2/point:a",
-          "article:14/clause:2/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -50915,17 +46673,6 @@
           "start": 51,
           "end": 58
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 3",
-        "reason": "Dẫn chiếu đến điểm a khoản 3 Điều 14.",
-        "llm_target_ids": [
-          "article:14/clause:3/point:a"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -50970,15 +46717,6 @@
           "start": 75,
           "end": 82
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điểm a, đ khoản 1",
-        "reason": "Dẫn chiếu đến điểm a và điểm đ khoản 1 Điều 16.",
-        "llm_target_ids": [],
-        "review_required": false,
-        "outcome": "invalid_evidence"
       }
     },
     {
@@ -51007,20 +46745,6 @@
           "start": 75,
           "end": 82
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm c, điểm d, điểm đ khoản 2",
-        "reason": "Dẫn chiếu đến các điểm b, c, d, đ khoản 2 Điều 16.",
-        "llm_target_ids": [
-          "article:16/clause:2/point:b",
-          "article:16/clause:2/point:c",
-          "article:16/clause:2/point:d",
-          "article:16/clause:2/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -51064,17 +46788,6 @@
           "start": 72,
           "end": 79
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Khoản 1",
-        "reason": "Dẫn chiếu đến khoản 1 Điều 18.",
-        "llm_target_ids": [
-          "article:18/clause:1"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -51100,17 +46813,6 @@
           "start": 72,
           "end": 79
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 4",
-        "reason": "Dẫn chiếu đến điểm a khoản 4 Điều 18.",
-        "llm_target_ids": [
-          "article:18/clause:4/point:a"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -51136,17 +46838,6 @@
           "start": 72,
           "end": 79
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 5",
-        "reason": "Dẫn chiếu đến khoản 5 Điều 18.",
-        "llm_target_ids": [
-          "article:18/clause:5"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -51172,17 +46863,6 @@
           "start": 72,
           "end": 79
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 6",
-        "reason": "Dẫn chiếu đến khoản 6 Điều 18.",
-        "llm_target_ids": [
-          "article:18/clause:6"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -51208,17 +46888,6 @@
           "start": 72,
           "end": 79
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 7",
-        "reason": "Dẫn chiếu đến khoản 7 Điều 18.",
-        "llm_target_ids": [
-          "article:18/clause:7"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -51244,17 +46913,6 @@
           "start": 72,
           "end": 79
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 8",
-        "reason": "Dẫn chiếu đến khoản 8 Điều 18.",
-        "llm_target_ids": [
-          "article:18/clause:8"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -51319,20 +46977,6 @@
           "start": 187,
           "end": 194
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "Điểm b, điểm đ, điểm e, điểm h khoản 8",
-        "reason": "Dẫn chiếu đến các điểm b, đ, e, h khoản 8 Điều 32.",
-        "llm_target_ids": [
-          "article:32/clause:8/point:b",
-          "article:32/clause:8/point:đ",
-          "article:32/clause:8/point:e",
-          "article:32/clause:8/point:h"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -51359,18 +47003,6 @@
           "start": 187,
           "end": 194
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b, điểm đ khoản 9",
-        "reason": "Dẫn chiếu đến điểm b và điểm đ khoản 9 Điều 32.",
-        "llm_target_ids": [
-          "article:32/clause:9/point:b",
-          "article:32/clause:9/point:đ"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -51396,17 +47028,6 @@
           "start": 187,
           "end": 194
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "khoản 10",
-        "reason": "Dẫn chiếu đến khoản 10 Điều 32.",
-        "llm_target_ids": [
-          "article:32/clause:10"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -51432,17 +47053,6 @@
           "start": 187,
           "end": 194
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a khoản 11",
-        "reason": "Dẫn chiếu đến điểm a khoản 11 Điều 32.",
-        "llm_target_ids": [
-          "article:32/clause:11/point:a"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -51470,19 +47080,6 @@
           "start": 187,
           "end": 194
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm a, điểm b, điểm d khoản 12",
-        "reason": "Dẫn chiếu đến các điểm a, b, d khoản 12 Điều 32.",
-        "llm_target_ids": [
-          "article:32/clause:12/point:a",
-          "article:32/clause:12/point:b",
-          "article:32/clause:12/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -51508,17 +47105,6 @@
           "start": 187,
           "end": 194
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm d khoản 13",
-        "reason": "Dẫn chiếu đến điểm d khoản 13 Điều 32.",
-        "llm_target_ids": [
-          "article:32/clause:13/point:d"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -51544,17 +47130,6 @@
           "start": 187,
           "end": 194
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm i khoản 14",
-        "reason": "Dẫn chiếu đến điểm i khoản 14 Điều 32.",
-        "llm_target_ids": [
-          "article:32/clause:14/point:i"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -51580,17 +47155,6 @@
           "start": 187,
           "end": 194
         }
-      },
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm c khoản 16",
-        "reason": "Dẫn chiếu đến điểm c khoản 16 Điều 32.",
-        "llm_target_ids": [
-          "article:32/clause:16/point:c"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
       }
     },
     {
@@ -51805,18 +47369,7 @@
         "article:48/clause:3/point:b"
       ],
       "candidate_ids": [],
-      "reason": "targets_exist_in_same_document",
-      "verification": {
-        "model": "gemini-3.5-flash-lite",
-        "verdict": "reference",
-        "evidence": "điểm b khoản này",
-        "reason": "Dẫn chiếu nội bộ đến điểm b khoản 3 của cùng Điều 48.",
-        "llm_target_ids": [
-          "article:48/clause:3/point:b"
-        ],
-        "review_required": false,
-        "outcome": "confirmed"
-      }
+      "reason": "targets_exist_in_same_document"
     },
     {
       "id": "ref:000808",
@@ -54604,19 +50157,6 @@
       "external": 16,
       "unresolved": 2,
       "ambiguous": 131
-    },
-    "verification": {
-      "paragraphs": 129,
-      "references": 374,
-      "batches": 17,
-      "outcomes": {
-        "confirmed": 343,
-        "disputed_unmapped": 4,
-        "disputed": 2,
-        "invalid_evidence": 25
-      },
-      "missed": 0
     }
-  },
-  "verification_missed": []
+  }
 }

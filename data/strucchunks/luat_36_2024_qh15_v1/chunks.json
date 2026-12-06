@@ -9060,19 +9060,6 @@
               "start": 92,
               "end": 100
             }
-          },
-          "verification": {
-            "model": "gemini-3.5-flash-lite",
-            "verdict": "reference",
-            "evidence": "điểm a và điểm b khoản 1, khoản 2",
-            "reason": "Cụm dẫn chiếu trực tiếp tới điểm a khoản 1, điểm b khoản 1 và khoản 2 của Điều 65 (điều đang chứa đoạn).",
-            "llm_target_ids": [
-              "article:65/clause:1/point:a",
-              "article:65/clause:1/point:b",
-              "article:65/clause:2"
-            ],
-            "review_required": false,
-            "outcome": "confirmed"
           }
         },
         {
@@ -11691,21 +11678,7 @@
             "article:89/clause:2/point:g",
             "article:89/clause:2/point:h"
           ],
-          "reason": "targets_exist_in_same_document",
-          "verification": {
-            "model": "gemini-3.5-flash-lite",
-            "verdict": "reference",
-            "evidence": "các điểm đ, e, g và h khoản này",
-            "reason": "Cụm dẫn chiếu tới các điểm đ, e, g và h của khoản 2 Điều 89 (khoản đang chứa đoạn).",
-            "llm_target_ids": [
-              "article:89/clause:2/point:đ",
-              "article:89/clause:2/point:e",
-              "article:89/clause:2/point:g",
-              "article:89/clause:2/point:h"
-            ],
-            "review_required": false,
-            "outcome": "confirmed"
-          }
+          "reason": "targets_exist_in_same_document"
         },
         {
           "id": "ref:000111",
@@ -11725,22 +11698,7 @@
             "article:89/clause:2/point:h",
             "article:89/clause:2/point:i"
           ],
-          "reason": "targets_exist_in_same_document",
-          "verification": {
-            "model": "gemini-3.5-flash-lite",
-            "verdict": "reference",
-            "evidence": "các điểm đ, e, g, h và i khoản này",
-            "reason": "Cụm dẫn chiếu tới các điểm đ, e, g, h và i của khoản 2 Điều 89 (khoản đang chứa đoạn).",
-            "llm_target_ids": [
-              "article:89/clause:2/point:đ",
-              "article:89/clause:2/point:e",
-              "article:89/clause:2/point:g",
-              "article:89/clause:2/point:h",
-              "article:89/clause:2/point:i"
-            ],
-            "review_required": false,
-            "outcome": "confirmed"
-          }
+          "reason": "targets_exist_in_same_document"
         }
       ],
       "article_context": [],
@@ -11850,22 +11808,7 @@
             "article:89/clause:2/point:h",
             "article:89/clause:2/point:i"
           ],
-          "reason": "targets_exist_in_same_document",
-          "verification": {
-            "model": "gemini-3.5-flash-lite",
-            "verdict": "reference",
-            "evidence": "các điểm đ, e, g, h và i khoản này",
-            "reason": "Cụm dẫn chiếu tới các điểm đ, e, g, h và i của khoản 2 Điều 89 (khoản đang chứa đoạn).",
-            "llm_target_ids": [
-              "article:89/clause:2/point:đ",
-              "article:89/clause:2/point:e",
-              "article:89/clause:2/point:g",
-              "article:89/clause:2/point:h",
-              "article:89/clause:2/point:i"
-            ],
-            "review_required": false,
-            "outcome": "confirmed"
-          }
+          "reason": "targets_exist_in_same_document"
         },
         {
           "id": "ref:000112",
@@ -12221,5 +12164,5 @@
       "context_variant_index": 0
     }
   ],
-  "input_document_sha256": "be2723829d2d24ca4af77f1368b1fab7fb938276baa2bb638936773f4b1c582e"
+  "input_document_sha256": "6a9b0ecee80026637adc4a778797514bbeae7a846b7b17a84888153685bf0389"
 }

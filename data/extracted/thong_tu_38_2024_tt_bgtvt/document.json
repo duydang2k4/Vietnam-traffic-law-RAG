@@ -3151,14 +3151,6 @@
     "reference_status": {
       "external": 3,
       "resolved": 7
-    },
-    "verification": {
-      "paragraphs": 0,
-      "references": 0,
-      "batches": 0,
-      "outcomes": {},
-      "missed": 0
     }
-  },
-  "verification_missed": []
+  }
 }

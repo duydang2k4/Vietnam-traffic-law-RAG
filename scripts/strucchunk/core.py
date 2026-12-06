@@ -21,16 +21,12 @@ LABELS = {"part": "Phần", "chapter": "Chương", "section": "Mục",
           "subsection": "Tiểu mục", "article": "Điều", "clause": "khoản",
           "point": "điểm"}
 INTERNAL_SCOPES = {"internal_explicit", "internal_inferred"}
-REVIEW_OUTCOMES = {"disputed", "disputed_unmapped", "disputed_not_reference", "llm_not_internal"}
 BREADCRUMB_TITLE_CHARS = 80
 
 
 def is_context_eligible(ref: dict) -> bool:
-    """A resolved internal citation that no review step has questioned."""
-    verification = ref.get("verification") or {}
-    return (ref["status"] == "resolved" and ref["scope"] in INTERNAL_SCOPES
-            and not verification.get("review_required", False)
-            and verification.get("outcome") not in REVIEW_OUTCOMES)
+    """A citation the rules resolved to units of the same document."""
+    return ref["status"] == "resolved" and ref["scope"] in INTERNAL_SCOPES
 
 
 class StructureChunker:
@@ -175,7 +171,7 @@ class StructureChunker:
                 span = ref["span"]
                 if ref["id"] not in seen and segment["start"] <= span["start"] and span["end"] <= segment["end"]:
                     keys = ("id", "source_node_id", "source_block_id", "span", "text", "scope", "status",
-                            "target_ids", "reason", "article_context", "verification")
+                            "target_ids", "reason", "article_context")
                     result.append({k: ref[k] for k in keys if k in ref})
                     seen.add(ref["id"])
         return result

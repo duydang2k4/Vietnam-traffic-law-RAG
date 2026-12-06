@@ -632,19 +632,7 @@
             "article:9/clause:2/point:a",
             "article:9/clause:2/point:c"
           ],
-          "reason": "targets_exist_in_same_document",
-          "verification": {
-            "model": "gemini-3.5-flash-lite",
-            "verdict": "reference",
-            "evidence": "điểm a, điểm c khoản này",
-            "reason": "Cụm dẫn chiếu tới điểm a và điểm c của khoản 2 Điều 9, là đơn vị chứa đoạn này.",
-            "llm_target_ids": [
-              "article:9/clause:2/point:a",
-              "article:9/clause:2/point:c"
-            ],
-            "review_required": false,
-            "outcome": "confirmed"
-          }
+          "reason": "targets_exist_in_same_document"
         }
       ],
       "article_context": [],
@@ -5160,17 +5148,6 @@
               "start": 462,
               "end": 469
             }
-          },
-          "verification": {
-            "model": "gemini-3.5-flash-lite",
-            "verdict": "reference",
-            "evidence": "điểm c khoản 1",
-            "reason": "Cụm dẫn chiếu tới điểm c khoản 1 Điều 20.",
-            "llm_target_ids": [
-              "article:20/clause:1/point:c"
-            ],
-            "review_required": false,
-            "outcome": "confirmed"
           }
         },
         {
@@ -5487,17 +5464,6 @@
               "start": 208,
               "end": 215
             }
-          },
-          "verification": {
-            "model": "gemini-3.5-flash-lite",
-            "verdict": "reference",
-            "evidence": "điểm b khoản 1",
-            "reason": "Cụm dẫn chiếu tới điểm b khoản 1 Điều 10.",
-            "llm_target_ids": [
-              "article:10/clause:1/point:b"
-            ],
-            "review_required": false,
-            "outcome": "confirmed"
           }
         },
         {
@@ -5620,17 +5586,6 @@
               "start": 208,
               "end": 215
             }
-          },
-          "verification": {
-            "model": "gemini-3.5-flash-lite",
-            "verdict": "reference",
-            "evidence": "điểm b khoản 1",
-            "reason": "Cụm dẫn chiếu tới điểm b khoản 1 Điều 10.",
-            "llm_target_ids": [
-              "article:10/clause:1/point:b"
-            ],
-            "review_required": false,
-            "outcome": "confirmed"
           }
         },
         {
@@ -5820,18 +5775,7 @@
           "target_ids": [
             "article:42/clause:5"
           ],
-          "reason": "targets_exist_in_same_document",
-          "verification": {
-            "model": "gemini-3.5-flash-lite",
-            "verdict": "reference",
-            "evidence": "khoản này",
-            "reason": "Cụm dẫn chiếu tới khoản 5 Điều 42 là đơn vị chứa đoạn.",
-            "llm_target_ids": [
-              "article:42/clause:5"
-            ],
-            "review_required": false,
-            "outcome": "confirmed"
-          }
+          "reason": "targets_exist_in_same_document"
         },
         {
           "id": "ref:000094",
@@ -5907,5 +5851,5 @@
       "context_variant_index": 0
     }
   ],
-  "input_document_sha256": "af36a5c1e017a2f1e4ae561747ab79224de08dedfb2d027b0e81751bcf3196af"
+  "input_document_sha256": "9ba4467b9b0d5995d473c7326e2347666f80c17392f9001ce349e864613ad966"
 }

@@ -159,6 +159,8 @@ def evaluate_ranking(question: dict, ranking: list[list[dict]], texts: dict) -> 
 def summarize(rows: list[dict]) -> dict:
     out = {"n": len(rows)}
     for key in rows[0]:
+        if key == "id":
+            continue
         values = [r[key] for r in rows]
         if isinstance(values[0], tuple):
             hits, total = sum(v[0] for v in values), sum(v[1] for v in values)

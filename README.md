@@ -53,13 +53,9 @@ Mặc định không gọi mạng. Để dùng Gemini, sao chép cấu hình và
 ```powershell
 Copy-Item .env.example .env
 python -m scripts.legal_extractor --gemini --gemini-max-requests 20
-
-# Kiểm tra chéo dẫn chiếu trong dữ liệu đã trích xuất
-python -m scripts.legal_extractor.verify --input data/extracted --dry-run
-python -m scripts.legal_extractor.verify --input data/extracted --gemini-max-requests 30
 ```
 
-Chỉ các ứng viên đủ điều kiện và ngữ cảnh liên quan được gửi tới Google. Kiểm tra model, quota và chi phí trong [Google AI Studio](https://aistudio.google.com/rate-limit) trước khi chạy. Kết quả Gemini không ghi đè quyết định của quy tắc; các trường hợp cần rà soát được đánh dấu `review_required`. Cache lưu ngữ cảnh và kết quả, không lưu API key.
+Chỉ các ứng viên đủ điều kiện và ngữ cảnh liên quan được gửi tới Google. Kiểm tra model, quota và chi phí trong [Google AI Studio](https://aistudio.google.com/rate-limit) trước khi chạy. Gemini chỉ đề xuất đích cho dẫn chiếu mà quy tắc chưa phân giải được; đề xuất được đánh dấu `review_required` và không ghi đè quyết định của quy tắc. StrucChunk và Legal KG chỉ dùng dẫn chiếu nội bộ do quy tắc phân giải. Cache lưu ngữ cảnh và kết quả, không lưu API key.
 
 ## Dữ liệu và cách hoạt động
 
@@ -96,4 +92,4 @@ Bộ câu hỏi gồm 120 câu theo mẫu; báo cáo phân biệt câu có đíc
 
 ## Giới hạn
 
-Các quy tắc được xây dựng cho tập DOCX hiện có và không bảo đảm nhận diện đầy đủ mọi dạng văn bản, dẫn chiếu, bảng hay phụ lục. Các nhãn biểu mẫu, điều kiện và dữ liệu kỹ thuật chỉ là ứng viên heuristic. Dẫn chiếu được phân giải hoặc Gemini xác nhận vẫn cần đối chiếu ngữ cảnh và văn bản gốc; trích đoạn có thể bị cắt. Công cụ không diễn giải hiệu lực, không liên kết các văn bản khác nhau và không xử lý OCR cho hình ảnh.
+Các quy tắc được xây dựng cho tập DOCX hiện có và không bảo đảm nhận diện đầy đủ mọi dạng văn bản, dẫn chiếu, bảng hay phụ lục. Các nhãn biểu mẫu, điều kiện và dữ liệu kỹ thuật chỉ là ứng viên heuristic. Dẫn chiếu được phân giải vẫn cần đối chiếu ngữ cảnh và văn bản gốc; trích đoạn có thể bị cắt. Công cụ không diễn giải hiệu lực, không liên kết các văn bản khác nhau và không xử lý OCR cho hình ảnh.

@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0",
   "description": "120 câu kiểm thử truy xuất dẫn chiếu nội bộ, không bao gồm phụ lục. v2 thêm question_no_quote, nhãn theo điều (gold_target_articles), nhãn theo đoạn (gold_source_block_ids, gold_evidence[].block_ids) và label_check.",
-  "generation": "generation-6866acb3c83849cca78a5d83627f8535",
-  "generation_metadata_sha256": "012209b12768bf1aed36d5cdb279ce0482df48ab4b67a4ea037be9ad5aab9bd6",
+  "generation": "generation-cd0b83be396f4f1593ade3a2dad74a2e",
+  "generation_metadata_sha256": "5a8aab8647e701e46532f044dc09793b6f7cace1cc926b939e40681702d0198d",
   "annotation_note": "Nhãn được tạo từ kết quả phân giải tham chiếu của dự án; chưa được chuyên gia pháp lý xác nhận. Không suy ra hiệu lực hiện hành của văn bản.",
   "evaluation_note": "Câu hỏi đã cung cấp nguyên văn đoạn nguồn, đánh giá chính là tìm đủ các đích được dẫn (gold_evidence); có thể báo cáo thêm độ phủ nguồn. Một block dài có thể nằm trong nhiều chunk: danh sách chunk là ứng viên chứa block, không phải tất cả đều bắt buộc. Xem source_target_chunk_overlap để tách các ca cùng chunk.",
   "questions": [
