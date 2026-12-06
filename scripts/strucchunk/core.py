@@ -22,6 +22,9 @@ LABELS = {"part": "Phần", "chapter": "Chương", "section": "Mục",
           "point": "điểm"}
 INTERNAL_SCOPES = {"internal_explicit", "internal_inferred"}
 BREADCRUMB_TITLE_CHARS = 80
+SPLIT_STRATEGIES = ("structural", "length")
+# A clause lead-in longer than this share of the limit is not repeated.
+MAX_LEAD_IN_SHARE = 0.5
 
 
 def is_context_eligible(ref: dict) -> bool:
@@ -33,9 +36,13 @@ class StructureChunker:
     """Create article-based chunks with one-hop, source-linked context."""
 
     def __init__(self, document: dict, chunk_size: int = 512, overlap: float = 0.15,
-                 max_cross_refs: int = 3, excerpt_chars: int = 200, context_variants: bool = False):
+                 max_cross_refs: int = 3, excerpt_chars: int = 200, context_variants: bool = False,
+                 split_strategy: str = "structural"):
         if chunk_size < 32 or not 0 <= overlap < 1 or max_cross_refs < 0 or excerpt_chars < 1:
             raise ValueError("chunk_size >= 32, 0 <= overlap < 1, max_cross_refs >= 0 and excerpt_chars >= 1 required")
+        if split_strategy not in SPLIT_STRATEGIES:
+            raise ValueError(f"split_strategy phải là một trong {SPLIT_STRATEGIES}")
+        self.split_strategy = split_strategy
         self.document = document
         self.nodes = {n["id"]: n for n in document["structure"]["nodes"]}
         self.owners = document["structure"]["block_owners"]
@@ -263,7 +270,8 @@ class StructureChunker:
         contexts = candidates[context_offset:context_offset + context_limit]
         breadcrumb = self._breadcrumb(article["id"])
         body = self._body(segments)
-        start_node_id = self.owners.get(segments[0]["block_id"])
+        first_own = next((s for s in segments if not s.get("repeated_lead_in")), segments[0])
+        start_node_id = self.owners.get(first_own["block_id"])
         start_units = [f"{LABELS[n['kind']]} {n['number']}" for n in reversed(list(self._ancestors(start_node_id)))
                        if n["kind"] in {"clause", "point"} and n.get("number")]
         start_location = " > ".join(start_units)
@@ -287,7 +295,120 @@ class StructureChunker:
                 "source_segments": [{**s, "source_node_id": self.owners.get(s["block_id"])} for s in segments],
                 "references": references, "article_context": list(article_contexts.values()),
                 "cross_reference_context": contexts, "eligible_context_candidates": len(candidates),
+                "repeated_lead_in": any(s.get("repeated_lead_in") for s in segments),
                 "estimated_tokens": math.ceil(len(text) / 4)}
+
+    # ---- splitting strategies for articles that do not fit in one chunk ----
+
+    def _clause_and_point(self, block_id: str) -> tuple[str | None, str | None]:
+        clause = point = None
+        for node in self._ancestors(self.owners.get(block_id)):
+            if node["kind"] == "point" and point is None:
+                point = node["id"]
+            elif node["kind"] == "clause" and clause is None:
+                clause = node["id"]
+        return clause, point
+
+    @staticmethod
+    def _whole(paragraphs: list[dict]) -> list[dict]:
+        return [{"block_id": p["id"], "start": 0, "end": len(p["text"])} for p in paragraphs]
+
+    @staticmethod
+    def _runs(items: list, key) -> list[tuple]:
+        """Group consecutive items that share key(item)."""
+        runs = []
+        for item in items:
+            value = key(item)
+            if runs and runs[-1][0] == value:
+                runs[-1][1].append(item)
+            else:
+                runs.append((value, [item]))
+        return runs
+
+    def _fits(self, article: dict, segments: list[dict]) -> bool:
+        return len(self._make_chunk(article, segments)["text"]) <= self.max_chars
+
+    def _length_split(self, article: dict, units: list[dict], prefix: list[dict] = ()) -> list[list[dict]]:
+        """Greedy split by size with character overlap (the original method)."""
+        prefix = list(prefix)
+        groups, current = [], []
+        for unit in units:
+            if current and not self._fits(article, prefix + current + [unit]):
+                groups.append(current)
+                overlap_units, overlap_size = [], 0
+                for previous in reversed(current):
+                    size = previous["end"] - previous["start"]
+                    if overlap_size + size > self.max_chars * self.overlap:
+                        break
+                    overlap_units.insert(0, previous)
+                    overlap_size += size
+                if overlap_units and not self._fits(article, prefix + overlap_units + [unit]):
+                    overlap_units = []
+                current = overlap_units
+            current.append(unit)
+        if current:
+            groups.append(current)
+        return groups
+
+    def _split_clause(self, article: dict, paragraphs: list[dict], unit_limit: int) -> list[list[dict]]:
+        """Split one oversized clause at point boundaries, repeating its lead-in."""
+        runs = self._runs(paragraphs, lambda p: self._clause_and_point(p["id"])[1])
+        lead = []
+        if len(runs) > 1 and runs[0][0] is None:
+            lead = self._whole(runs.pop(0)[1])
+            if not self._fits(article, lead) or \
+                    sum(s["end"] - s["start"] for s in lead) > self.max_chars * MAX_LEAD_IN_SHARE:
+                runs.insert(0, (None, [self.paragraphs[s["block_id"]] for s in lead]))
+                lead = []
+        repeated = [{**s, "repeated_lead_in": True} for s in lead]
+        groups, current = [], list(lead)  # the first piece shows the lead-in as its own text
+
+        def has_body(segments):
+            return len(segments) > len(lead)
+
+        for _, paras in runs:
+            item = self._whole(paras)
+            if self._fits(article, current + item):
+                current += item
+                continue
+            if has_body(current):
+                groups.append(current)
+                current = list(repeated) if groups else list(lead)
+                if self._fits(article, current + item):
+                    current += item
+                    continue
+            # A single point (or a clause without points) is too long: fall back
+            # to size-based pieces, each still carrying the clause lead-in.
+            prefix = current
+            units = [u for p in paras for u in self._split_paragraph(p, unit_limit)]
+            pieces = self._length_split(article, units, prefix=prefix)
+            groups.append(prefix + pieces[0])
+            groups.extend(list(repeated) + piece for piece in pieces[1:-1])
+            current = list(repeated) + pieces[-1] if len(pieces) > 1 else list(repeated)
+            if len(pieces) == 1:
+                current = groups.pop()
+        if has_body(current):
+            groups.append(current)
+        return groups
+
+    def _structural_split(self, article: dict, paragraphs: list[dict], unit_limit: int) -> list[list[dict]]:
+        """Pack whole clauses; split only oversized clauses, by point."""
+        groups, current = [], []
+        for _, paras in self._runs(paragraphs, lambda p: self._clause_and_point(p["id"])[0]):
+            item = self._whole(paras)
+            if self._fits(article, item):
+                if current and not self._fits(article, current + item):
+                    groups.append(current)
+                    current = []
+                current += item
+                continue
+            if current:
+                groups.append(current)
+                current = []
+            groups.extend(self._split_clause(article, paras, unit_limit))
+        if current:
+            groups.append(current)
+        return groups
 
     def chunk(self) -> dict:
         chunks = []
@@ -304,25 +425,11 @@ class StructureChunker:
             full = self._make_chunk(article, units)
             if len(full["text"]) <= self.max_chars * 1.5:
                 article_chunks = [full]
+            elif self.split_strategy == "structural":
+                article_chunks = [self._make_chunk(article, group)
+                                  for group in self._structural_split(article, paragraphs, unit_limit)]
             else:
-                article_chunks, current = [], []
-                for unit in units:
-                    candidate = self._make_chunk(article, current + [unit])
-                    if current and len(candidate["text"]) > self.max_chars:
-                        article_chunks.append(self._make_chunk(article, current))
-                        overlap_units, overlap_size = [], 0
-                        for previous in reversed(current):
-                            size = previous["end"] - previous["start"]
-                            if overlap_size + size > self.max_chars * self.overlap:
-                                break
-                            overlap_units.insert(0, previous)
-                            overlap_size += size
-                        if overlap_units and len(self._make_chunk(article, overlap_units + [unit])["text"]) > self.max_chars:
-                            overlap_units = []
-                        current = overlap_units
-                    current.append(unit)
-                if current:
-                    article_chunks.append(self._make_chunk(article, current))
+                article_chunks = [self._make_chunk(article, group) for group in self._length_split(article, units)]
             for index, chunk in enumerate(article_chunks):
                 segments = chunk["source_segments"]
                 if self.max_cross_refs:
@@ -369,9 +476,11 @@ class StructureChunker:
                 "config": {"chunk_size": self.chunk_size, "token_estimate": "ceil(characters/4)",
                            "overlap": self.overlap, "max_cross_refs": self.max_cross_refs,
                            "excerpt_chars": self.excerpt_chars, "context_variants": self.context_variants,
-                           "breadcrumb_title_chars": BREADCRUMB_TITLE_CHARS},
+                           "breadcrumb_title_chars": BREADCRUMB_TITLE_CHARS,
+                           "split_strategy": self.split_strategy},
                 "summary": {"articles": len(articles), "chunks": len(chunks),
                             "source_chunks": len(grouped), "extra_context_views": len(chunks) - len(grouped),
+                            "chunks_with_repeated_lead_in": sum(c["repeated_lead_in"] for c in chunks),
                             "chunks_with_context": sum(bool(c["cross_reference_context"]) for c in chunks),
                             "context_excerpts": sum(len(c["cross_reference_context"]) for c in chunks),
                             "chunks_over_1_5_limit": sum(len(c["text"]) > self.max_chars * 1.5 for c in chunks),
@@ -393,6 +502,9 @@ def main(argv=None) -> int:
     parser.add_argument("--excerpt-chars", type=int, default=200)
     parser.add_argument("--context-variants", action="store_true",
                         help="Tạo thêm bản ngữ cảnh cho các đích vượt --max-cross-refs (lặp lại nội dung chunk).")
+    parser.add_argument("--split-strategy", choices=SPLIT_STRATEGIES, default="structural",
+                        help="Cách chia điều dài: structural = theo khoản/điểm, lặp câu dẫn khoản; "
+                             "length = theo độ dài với overlap (cách cũ, để so sánh).")
     args = parser.parse_args(argv)
     if args.input.resolve() == args.output.resolve():
         print("Thư mục đầu ra phải khác thư mục đầu vào.", file=sys.stderr)
@@ -404,14 +516,14 @@ def main(argv=None) -> int:
     try:
         if args.chunk_size < 32 or not 0 <= args.overlap < 1 or args.max_cross_refs < 0 or args.excerpt_chars < 1:
             raise ValueError("Tham số chunk không hợp lệ.")
-        manifest = {"method": "strucchunk-inspired", "documents": [], "errors": []}
+        manifest = {"method": "strucchunk-inspired", "split_strategy": args.split_strategy, "documents": [], "errors": []}
         for path in files:
             try:
                 source_bytes = path.read_bytes()
                 document = json.loads(source_bytes.decode("utf-8"))
                 result = StructureChunker(document, args.chunk_size, args.overlap,
                                           args.max_cross_refs, args.excerpt_chars,
-                                          args.context_variants).chunk()
+                                          args.context_variants, args.split_strategy).chunk()
                 result["input_document_sha256"] = hashlib.sha256(source_bytes).hexdigest()
                 write_json(args.output / path.parent.name / "chunks.json", result)
                 manifest["documents"].append({"source": document["source"]["filename"],

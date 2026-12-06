@@ -215,6 +215,38 @@ class StructureChunkerTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "không tồn tại"):
             StructureChunker(self.doc)
 
+    def test_structural_split_keeps_clauses_whole_and_repeats_lead_in(self):
+        points = [f"{c}) Hành vi vi phạm thứ {c} " + "rất dài dòng " * 8 + "." for c in "abcdefgh"]
+        doc = document(["Điều 1. Xử phạt",
+                        "1. Phạt tiền từ 100.000 đồng đến 200.000 đồng đối với hành vi sau đây:", *points,
+                        "2. Phạt cảnh cáo đối với người vi phạm lần đầu.",
+                        "3. Phạt tiền từ 1.000.000 đồng đến 2.000.000 đồng đối với hành vi tái phạm."])
+        chunks = StructureChunker(doc, chunk_size=128).chunk()["chunks"]
+        self.assertGreater(len(chunks), 2)
+        clause1 = [c for c in chunks if c["start_location"].startswith("khoản 1")]
+        self.assertGreater(len(clause1), 1)
+        for chunk in clause1:
+            self.assertIn("100.000 đồng đến 200.000 đồng", chunk["text"])
+        later = clause1[1:]
+        self.assertTrue(all(c["repeated_lead_in"] and "điểm" in c["start_location"] for c in later))
+        self.assertTrue(all(len(c["text"]) <= 128 * 4 for c in chunks))
+        # points are never cut, and no point is duplicated across chunks
+        seen = [s["block_id"] for c in chunks for s in c["source_segments"] if not s.get("repeated_lead_in")]
+        self.assertEqual(len(seen), len(set(seen)))
+        self.assertEqual(set(seen), {b["id"] for b in doc["blocks"]})
+        # short clauses 2 and 3 are packed together, whole
+        tail = chunks[-1]
+        self.assertIn("Phạt cảnh cáo", tail["text"])
+        self.assertIn("tái phạm", tail["text"])
+        self.assertNotIn("100.000", tail["text"])
+        length = StructureChunker(doc, chunk_size=128, split_strategy="length").chunk()
+        self.assertEqual(length["config"]["split_strategy"], "length")
+        self.assertFalse(any(c["repeated_lead_in"] for c in length["chunks"]))
+
+    def test_rejects_unknown_split_strategy(self):
+        with self.assertRaises(ValueError):
+            StructureChunker(self.doc, split_strategy="khoan")
+
     def test_separate_cli_output_and_input_overwrite_guard(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
