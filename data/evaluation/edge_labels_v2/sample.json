@@ -1,0 +1,372 @@
+{
+ "seed": "edges-v2",
+ "per_label": 5,
+ "excluded_questions": [
+  "data\\evaluation\\reference_questions_v3.json"
+ ],
+ "excluded_samples": [
+  "data\\evaluation\\edge_labels\\sample.json"
+ ],
+ "items": [
+  {
+   "id": "E001",
+   "document": "thong_tu_38_2024_tt_bgtvt.docx",
+   "source": "article:10/clause:4",
+   "target": "article:10/clause:3",
+   "reference_id": "ref:000007",
+   "reference_text": "khoản 3 Điều này",
+   "predicted": "other"
+  },
+  {
+   "id": "E002",
+   "document": "luat_35_2024_qh15_v1.docx",
+   "source": "article:14/clause:1/point:d",
+   "target": "article:14/clause:1/point:c",
+   "reference_id": "ref:000013",
+   "reference_text": "các điểm a, b và c khoản này",
+   "predicted": "other"
+  },
+  {
+   "id": "E003",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:48/clause:1/point:c",
+   "target": "article:8/clause:9/point:d",
+   "reference_id": "ref:000762",
+   "reference_text": "điểm a, điểm b, điểm c, điểm d khoản 9 Điều 8",
+   "predicted": "preventive"
+  },
+  {
+   "id": "E004",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:41/clause:3/point:c",
+   "target": "article:8/clause:3/point:đ",
+   "reference_id": "ref:000474",
+   "reference_text": "điểm b, điểm c, điểm đ khoản 3",
+   "predicted": "competence"
+  },
+  {
+   "id": "E005",
+   "document": "luat_36_2024_qh15_v1.docx",
+   "source": "article:89/clause:2/point:k",
+   "target": "article:89/clause:2/point:h",
+   "reference_id": "ref:000111",
+   "reference_text": "các điểm đ, e, g, h và i khoản này",
+   "predicted": "other"
+  },
+  {
+   "id": "E006",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:32/clause:18/point:a",
+   "target": "article:32/clause:13/point:d",
+   "reference_id": "ref:000341",
+   "reference_text": "điểm d khoản 13 Điều này",
+   "predicted": "consequence"
+  },
+  {
+   "id": "E007",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:38/clause:5",
+   "target": "article:38/clause:1/point:b",
+   "reference_id": "ref:000426",
+   "reference_text": "điểm b khoản 1",
+   "predicted": "consequence"
+  },
+  {
+   "id": "E008",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:41/clause:3/point:c",
+   "target": "article:8/clause:4/point:e",
+   "reference_id": "ref:000475",
+   "reference_text": "điểm b, điểm c, điểm d, điểm đ, điểm e khoản 4",
+   "predicted": "competence"
+  },
+  {
+   "id": "E009",
+   "document": "luat_35_2024_qh15_v1.docx",
+   "source": "article:48/clause:5",
+   "target": "article:48/clause:3",
+   "reference_id": "ref:000088",
+   "reference_text": "các khoản 2, 3 và 4 Điều này",
+   "predicted": "other"
+  },
+  {
+   "id": "E010",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:47/clause:3/point:b",
+   "target": "article:32/clause:9/point:b",
+   "reference_id": "ref:000595",
+   "reference_text": "điểm b, điểm đ khoản 9",
+   "predicted": "procedure"
+  },
+  {
+   "id": "E011",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:6/clause:16/point:b",
+   "target": "article:6/clause:7/point:b",
+   "reference_id": "ref:000054",
+   "reference_text": "điểm b khoản 7",
+   "predicted": "consequence"
+  },
+  {
+   "id": "E012",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:6/clause:1/point:a",
+   "target": "article:6/clause:2/point:đ",
+   "reference_id": "ref:000008",
+   "reference_text": "điểm a, điểm c, điểm d, điểm đ khoản 2",
+   "predicted": "exception"
+  },
+  {
+   "id": "E013",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:48/clause:1/point:c",
+   "target": "article:8/clause:9/point:c",
+   "reference_id": "ref:000762",
+   "reference_text": "điểm a, điểm b, điểm c, điểm d khoản 9 Điều 8",
+   "predicted": "preventive"
+  },
+  {
+   "id": "E014",
+   "document": "luat_35_2024_qh15_v1.docx",
+   "source": "article:11/clause:2",
+   "target": "article:11/clause:1/point:a",
+   "reference_id": "ref:000010",
+   "reference_text": "điểm a khoản 1 Điều này",
+   "predicted": "other"
+  },
+  {
+   "id": "E015",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:47/clause:3/point:n",
+   "target": "article:26/clause:6/point:d",
+   "reference_id": "ref:000669",
+   "reference_text": "điểm c, điểm d khoản 6",
+   "predicted": "procedure"
+  },
+  {
+   "id": "E016",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:41/clause:4/point:b",
+   "target": "article:7/clause:2/point:d",
+   "reference_id": "ref:000511",
+   "reference_text": "điểm a, điểm d, điểm e, điểm g, điểm h, điểm i, điểm k khoản 2",
+   "predicted": "competence"
+  },
+  {
+   "id": "E017",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:47/clause:5/point:đ",
+   "target": "article:32/clause:16/point:a",
+   "reference_id": "ref:000727",
+   "reference_text": "điểm a, điểm b khoản 16",
+   "predicted": "procedure"
+  },
+  {
+   "id": "E018",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:32/clause:13/point:đ",
+   "target": "article:21/clause:10/point:a",
+   "reference_id": "ref:000310",
+   "reference_text": "điểm a khoản 10 Điều 21",
+   "predicted": "owner"
+  },
+  {
+   "id": "E019",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:18/clause:11",
+   "target": "article:18/clause:9/point:b",
+   "reference_id": "ref:000194",
+   "reference_text": "điểm b khoản 9 Điều này",
+   "predicted": "consequence"
+  },
+  {
+   "id": "E020",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:16/clause:5/point:a",
+   "target": "article:16/clause:1/point:d",
+   "reference_id": "ref:000181",
+   "reference_text": "điểm b, điểm c, điểm d khoản 1 Điều này",
+   "predicted": "consequence"
+  },
+  {
+   "id": "E021",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:48/clause:1/point:l",
+   "target": "article:32/clause:11/point:a",
+   "reference_id": "ref:000792",
+   "reference_text": "điểm a khoản 11",
+   "predicted": "preventive"
+  },
+  {
+   "id": "E022",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:47/clause:10",
+   "target": "article:32/clause:7/point:h",
+   "reference_id": "ref:000744",
+   "reference_text": "điểm h khoản 7 Điều 32",
+   "predicted": "procedure"
+  },
+  {
+   "id": "E023",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:12/clause:8",
+   "target": "article:6/clause:4/point:g",
+   "reference_id": "ref:000133",
+   "reference_text": "điểm g khoản 4, khoản 8 Điều 6",
+   "predicted": "exception"
+  },
+  {
+   "id": "E024",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:47/clause:3/point:c",
+   "target": "article:21/clause:5/point:b",
+   "reference_id": "ref:000601",
+   "reference_text": "điểm b khoản 5",
+   "predicted": "procedure"
+  },
+  {
+   "id": "E025",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:8/clause:1/point:a",
+   "target": "article:8/clause:8/point:b",
+   "reference_id": "ref:000105",
+   "reference_text": "điểm a, điểm b khoản 8",
+   "predicted": "exception"
+  },
+  {
+   "id": "E026",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:45/clause:3",
+   "target": "article:20/clause:2",
+   "reference_id": "ref:000567",
+   "reference_text": "khoản 2, khoản 4 Điều 20",
+   "predicted": "competence"
+  },
+  {
+   "id": "E027",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:34/clause:1",
+   "target": "article:34/clause:3/point:a",
+   "reference_id": "ref:000410",
+   "reference_text": "điểm a, điểm b khoản 3",
+   "predicted": "exception"
+  },
+  {
+   "id": "E028",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:22/clause:1/point:b",
+   "target": "article:22/clause:3/point:b",
+   "reference_id": "ref:000235",
+   "reference_text": "điểm b, điểm c, điểm d khoản 3 Điều này",
+   "predicted": "exception"
+  },
+  {
+   "id": "E029",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:48/clause:1/point:c",
+   "target": "article:8/clause:6/point:c",
+   "reference_id": "ref:000759",
+   "reference_text": "Điểm c khoản 6",
+   "predicted": "preventive"
+  },
+  {
+   "id": "E030",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:48/clause:1/point:l",
+   "target": "article:32/clause:12/point:b",
+   "reference_id": "ref:000793",
+   "reference_text": "điểm a, điểm b, điểm d khoản 12",
+   "predicted": "preventive"
+  },
+  {
+   "id": "E031",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:6/clause:10/point:b",
+   "target": "article:6/clause:5/point:e",
+   "reference_id": "ref:000039",
+   "reference_text": "điểm c, điểm d, điểm e, điểm h, điểm n, điểm o, điểm q khoản 5",
+   "predicted": "aggravation"
+  },
+  {
+   "id": "E032",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:43/clause:3/point:d",
+   "target": "article:3/clause:3/point:b",
+   "reference_id": "ref:000554",
+   "reference_text": "điểm a, điểm b khoản 3 Điều 3",
+   "predicted": "competence"
+  },
+  {
+   "id": "E033",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:6/clause:10/point:b",
+   "target": "article:6/clause:3/point:n",
+   "reference_id": "ref:000037",
+   "reference_text": "điểm b, điểm g, điểm h, điểm n, điểm o, điểm p, khoản 3",
+   "predicted": "aggravation"
+  },
+  {
+   "id": "E034",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:6/clause:10/point:b",
+   "target": "article:6/clause:4/point:c",
+   "reference_id": "ref:000038",
+   "reference_text": "điểm a, điểm c, điểm d khoản 4",
+   "predicted": "aggravation"
+  },
+  {
+   "id": "E035",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:32/clause:9/point:c",
+   "target": "article:21/clause:4",
+   "reference_id": "ref:000286",
+   "reference_text": "khoản 4 Điều 21",
+   "predicted": "owner"
+  },
+  {
+   "id": "E036",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:6/clause:10/point:b",
+   "target": "article:6/clause:9/point:c",
+   "reference_id": "ref:000041",
+   "reference_text": "điểm b, điểm c, điểm d khoản 9 Điều này",
+   "predicted": "aggravation"
+  },
+  {
+   "id": "E037",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:32/clause:7/point:đ",
+   "target": "article:20/clause:5/point:i",
+   "reference_id": "ref:000279",
+   "reference_text": "điểm i khoản 5 Điều 20",
+   "predicted": "owner"
+  },
+  {
+   "id": "E038",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:32/clause:14/point:g",
+   "target": "article:34/clause:4/point:c",
+   "reference_id": "ref:000324",
+   "reference_text": "điểm c khoản 4 Điều 34",
+   "predicted": "owner"
+  },
+  {
+   "id": "E039",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:32/clause:7/point:g",
+   "target": "article:21/clause:2/point:b",
+   "reference_id": "ref:000284",
+   "reference_text": "điểm b khoản 2 Điều 21",
+   "predicted": "owner"
+  },
+  {
+   "id": "E040",
+   "document": "nghi_dinh_168_2024_nd_cp.docx",
+   "source": "article:21/clause:11",
+   "target": "article:21/clause:8/point:đ",
+   "reference_id": "ref:000220",
+   "reference_text": "điểm đ khoản 8, khoản 10 Điều này",
+   "predicted": "aggravation"
+  }
+ ]
+}

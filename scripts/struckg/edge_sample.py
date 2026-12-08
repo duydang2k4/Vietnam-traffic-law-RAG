@@ -11,6 +11,8 @@
 
     python -m scripts.struckg.edge_sample sample
     python -m scripts.struckg.edge_sample score
+    # mẫu mới, độc lập với mẫu đã dùng để sửa luật:
+    python -m scripts.struckg.edge_sample sample --output data/evaluation/edge_labels_v2         --exclude-sample data/evaluation/edge_labels/sample.json --per-label 5 --seed edges-v2
 """
 from __future__ import annotations
 
@@ -75,13 +77,15 @@ def label_of(doc, node_id: str) -> str:
 def sample(args) -> int:
     docs = load_edges(args.extracted)
     gold = gold_nodes(args.questions)
+    used = {(x["document"], x["source"], x["target"]) for path in args.exclude_sample
+            for x in json.loads(path.read_text(encoding="utf-8"))["items"]}
     strata = defaultdict(list)
     for name, doc in docs.items():
         touched = gold.get(name, [])
         seen = set()
         for e in doc.edges:
             key = (name, e["source"], e["target"])
-            if key in seen or any(within(e["source"], g) or within(g, e["source"]) or within(e["target"], g)
+            if key in seen or key in used or any(within(e["source"], g) or within(g, e["source"]) or within(e["target"], g)
                                   or within(g, e["target"]) for g in touched):
                 continue
             seen.add(key)
@@ -126,6 +130,7 @@ def sample(args) -> int:
                   "Nhãn: ", "Ghi chú: ", ""]
     (args.output / "sample.json").write_text(json.dumps({"seed": args.seed, "per_label": args.per_label,
                                                          "excluded_questions": [str(p) for p in args.questions],
+                                                         "excluded_samples": [str(p) for p in args.exclude_sample],
                                                          "items": items}, ensure_ascii=False, indent=1) + "\n",
                                              encoding="utf-8")
     (args.output / "review.md").write_text("\n".join(lines), encoding="utf-8")
@@ -189,6 +194,8 @@ def main(argv=None) -> int:
     parser.add_argument("--per-label", type=int, default=13)
     parser.add_argument("--seed", default="edges-v1")
     parser.add_argument("--score-name", default="score.json")
+    parser.add_argument("--exclude-sample", type=Path, action="append", default=[],
+                        help="sample.json của mẫu trước: không lấy lại các cạnh đó.")
     args = parser.parse_args(argv)
     try:
         return sample(args) if args.command == "sample" else score(args)

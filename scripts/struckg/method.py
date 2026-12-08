@@ -3,7 +3,8 @@
 Các bước
 1. Truy hồi trên corpus cấp ``point`` của Legal KG (điểm; khoản không có điểm), bằng
    hybrid BM25 (bm25s, cùng tokenizer với StrucChunk) + dense BGE-M3, hợp nhất RRF k=60
-   với 2×top_k ứng viên mỗi bên như StrucChunk.
+   với 2×top_k ứng viên mỗi bên như StrucChunk. Vector dense nhúng đơn vị kèm breadcrumb
+   kiểu StrucChunk (``contextual.py``); BM25 và văn bản đưa vào ngữ cảnh không đổi.
 2. Với mỗi đơn vị, mở rộng:
    * ngược: các quy định dẫn chiếu tới đơn vị (hoặc khoản chứa nó), lọc theo nhãn cạnh
      (``edges.allowed``); từ cạnh ``aggravation`` đi thêm một bước tới hệ quả/ngăn chặn;
@@ -25,6 +26,7 @@ from .edges import SECOND_HOP, DocumentEdges, allowed, load_edges
 @dataclass(frozen=True)
 class Config:
     retrieval: str = "hybrid"      # hybrid | dense | bm25
+    embedding: str = "breadcrumb"  # breadcrumb (contextual.py, kiểu StrucChunk) | plain (văn bản Legal KG)
     reverse: str = "filtered"      # filtered | all | none
     second_hop: bool = True
     forward: bool = True
@@ -35,7 +37,8 @@ class Config:
         return replace(self, **changes)
 
 
-# Cấu hình chính (chọn trên dev v3) và các biến thể ablation.
+# Cấu hình chính (chọn trên dev v3) và các biến thể ablation. Nhúng breadcrumb được đưa vào cấu hình
+# chính sau khi thử trên dev v3 (coverage@1000w 0.933 -> 0.974, không câu nào giảm; v2 không đổi).
 MAIN = Config()
 ABLATIONS = {
     "full": MAIN,
@@ -45,6 +48,7 @@ ABLATIONS = {
     "no_forward": MAIN.with_(forward=False),
     "with_parent": MAIN.with_(parent=True),
     "dense_only": MAIN.with_(retrieval="dense"),
+    "no_breadcrumb_embedding": MAIN.with_(embedding="plain"),
 }
 
 
@@ -77,28 +81,34 @@ def reciprocal_rank_fusion(rankings: list[list[int]], k: int = 60) -> list[int]:
 
 class StrucKG:
     def __init__(self, graph: Graph, corpus: list[dict], edges: dict[str, DocumentEdges], *,
-                 dense=None, encoder=None, metadata: dict | None = None, bm25: BM25 | None = None):
+                 dense=None, encoder=None, metadata: dict | None = None, bm25: BM25 | None = None,
+                 breadcrumb_dense=None):
         if corpus and corpus[0].get("granularity") != "point":
             raise ValueError("StrucKG dùng corpus cấp point của Legal KG.")
         self.graph, self.corpus, self.edges = graph, corpus, edges
         self.dense, self.encoder, self.metadata = dense, encoder, metadata or {}
         self.bm25 = bm25
+        self.dense_by_embedding = {"plain": dense, "breadcrumb": breadcrumb_dense}
         self._rendered: dict[str, dict] = {}
 
     @classmethod
     def load(cls, kg_dir: Path, extracted: Path, *, encoder=None, with_dense: bool = True) -> "StrucKG":
         from ..legal_kg.retrieval import load_artifacts, load_dense
+        from .contextual import load_contextual_dense
         graph, corpus = load_artifacts(Path(kg_dir), "point")
         dense, metadata = load_dense(Path(kg_dir), "point") if with_dense else (None, None)
-        return cls(graph, corpus, load_edges(Path(extracted)), dense=dense, encoder=encoder, metadata=metadata)
+        breadcrumb = load_contextual_dense(Path(kg_dir)) if with_dense else None
+        return cls(graph, corpus, load_edges(Path(extracted)), dense=dense, encoder=encoder, metadata=metadata,
+                   breadcrumb_dense=breadcrumb[0] if breadcrumb else None)
 
     # 1. Truy hồi -----------------------------------------------------------------------------
-    def _dense(self, query: str, top_k: int) -> list[int]:
-        if self.dense is None or self.encoder is None:
-            raise ValueError("Chưa tải chỉ mục dense hoặc encoder.")
+    def _dense(self, query: str, top_k: int, embedding: str = "plain") -> list[int]:
+        dense = self.dense_by_embedding.get(embedding)
+        if dense is None or self.encoder is None:
+            raise ValueError(f"Chưa tải chỉ mục dense '{embedding}' hoặc encoder.")
         vector = self.encoder.encode([query], is_query=True,
                                      max_length=self.metadata.get("query_max_length", 2048), batch_size=1)
-        _, indices = self.dense.search(vector, min(top_k, len(self.corpus)))
+        _, indices = dense.search(vector, min(top_k, len(self.corpus)))
         return [int(i) for i in indices[0] if i >= 0]
 
     def _bm25(self, query: str, top_k: int) -> list[int]:
@@ -110,12 +120,12 @@ class StrucKG:
         if not query.strip() or top_k < 1:
             raise ValueError("Cần câu hỏi không rỗng và top-k >= 1.")
         if config.retrieval == "dense":
-            return self._dense(query, top_k)
+            return self._dense(query, top_k, config.embedding)
         if config.retrieval == "bm25":
             return self._bm25(query, top_k)
         if config.retrieval != "hybrid":
             raise ValueError(f"Kiểu truy hồi không hợp lệ: {config.retrieval}")
-        return reciprocal_rank_fusion([self._dense(query, 2 * top_k), self._bm25(query, 2 * top_k)],
+        return reciprocal_rank_fusion([self._dense(query, 2 * top_k, config.embedding), self._bm25(query, 2 * top_k)],
                                       k=config.rrf_k)[:top_k]
 
     # 2. Mở rộng ------------------------------------------------------------------------------

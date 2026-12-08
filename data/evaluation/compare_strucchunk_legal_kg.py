@@ -77,9 +77,10 @@ NOTES = {
     "strucchunk|article|hybrid|plain": "Baseline StrucChunk: cấu hình chính của bài (StrucChunk + Hybrid).",
     "strucchunk|article|*|refs": ("Không có trong bài StrucChunk: gắn nguyên chunk đích dẫn chiếu, tức là "
                                   "lai sang ý tưởng mở rộng của Legal KG. Dùng như phác thảo kết hợp, không phải baseline."),
-    "struckg|point|*": ("Phương pháp đề xuất: truy hồi hybrid cấp điểm + mở rộng dẫn chiếu ngược có phân loại "
-                        "cạnh (+ bước 2 qua 'gây tai nạn') + dẫn chiếu xuôi. Cấu hình chính chọn trên dev v3 "
-                        "trong 5 biến thể thử nghiệm; các biến thể khác là ablation."),
+    "struckg|point|*": ("Phương pháp đề xuất: truy hồi hybrid cấp điểm (nhúng kèm breadcrumb StrucChunk) + mở "
+                        "rộng dẫn chiếu ngược có phân loại cạnh (+ bước 2 qua 'gây tai nạn') + dẫn chiếu xuôi. "
+                        "Cấu hình chính chọn trên dev v3 (5 biến thể thử nghiệm + nhúng breadcrumb); các biến thể "
+                        "khác là ablation."),
     "legal_kg|*": "Legal KG tái hiện với BGE-M3 (bài gốc: KaLM-Embedding-Gemma3-12B; không chạy được trên GPU 4 GB).",
 }
 
@@ -297,16 +298,23 @@ def SharedBM25(texts: list[str]):
 
 def evaluate_struckg(graph, corpus, dense, encoder, meta, bm25, questions, fields, args, texts, per_config):
     from scripts.struckg import ABLATIONS, StrucKG, load_edges
+    from scripts.struckg.contextual import load_contextual_dense
+    breadcrumb = load_contextual_dense(args.kg_dir)
+    if breadcrumb is None:
+        raise ValueError("Thiếu chỉ mục nhúng breadcrumb của StrucKG: python -m scripts.struckg index-contextual")
+    if (breadcrumb[1]["model"], breadcrumb[1]["revision"]) != (meta["model"], meta["revision"]):
+        raise ValueError("Chỉ mục nhúng breadcrumb không cùng model/revision.")
     method = StrucKG(graph, corpus, load_edges(args.extracted), dense=dense, encoder=encoder, metadata=meta,
-                     bm25=bm25)
+                     bm25=bm25, breadcrumb_dense=breadcrumb[0])
     for field in fields:
         for q in questions:
-            rankings: dict[str, list[int]] = {}
+            rankings: dict[tuple, list[int]] = {}
             for variant, config in ABLATIONS.items():
-                if config.retrieval not in rankings:
-                    rankings[config.retrieval] = method.rank(q[field], args.depth, config)
+                key = (config.retrieval, config.embedding)
+                if key not in rankings:
+                    rankings[key] = method.rank(q[field], args.depth, config)
                 ranking = []
-                for i in rankings[config.retrieval]:
+                for i in rankings[key]:
                     chunk = corpus[i]
                     ranking.append([item(chunk["document"], chunk["text"], chunk["source_segments"]),
                                     *(item(chunk["document"], x["text"], x["source_segments"])
