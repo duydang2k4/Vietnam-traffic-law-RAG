@@ -1,0 +1,3975 @@
+{
+  "schema_version": "3.0",
+  "description": "Pilot bộ câu hỏi tình huống v3. Câu hỏi và nhãn do Claude soạn từ văn bản (ứng viên trong candidates.json), CẦN người duyệt. Câu hỏi không nêu số điều/khoản/điểm và không chép nguyên văn.",
+  "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)",
+  "rejected_candidates": {
+    "C020": "Quy định ủy quyền (Bộ trưởng quy định chi tiết), không đặt được câu hỏi tình huống tự nhiên.",
+    "C068": "Quy định ủy quyền (Chính phủ/Bộ trưởng quy định chi tiết).",
+    "C069": "Quy định ủy quyền.",
+    "C095": "Điều khoản bãi bỏ văn bản khác, không có tình huống.",
+    "C097": "Nguồn 'khác theo quy định của pháp luật', quá chung."
+  },
+  "questions": [
+    {
+      "id": "SC-001",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một tài xế (không phải chủ xe) lái ô tô chở hàng siêu trường, siêu trọng đã có giấy phép lưu hành còn hạn, nhưng sau khi xếp hàng thì kích thước bao ngoài của xe lớn hơn mức ghi trong giấy phép. Tài xế bị phạt bao nhiêu, có bị trừ điểm giấy phép lái xe không, và nếu làm hư hỏng cầu, đường thì còn phải chịu biện pháp gì?",
+      "question_no_quote": "Một tài xế (không phải chủ xe) lái ô tô chở hàng siêu trường, siêu trọng đã có giấy phép lưu hành còn hạn, nhưng sau khi xếp hàng thì kích thước bao ngoài của xe lớn hơn mức ghi trong giấy phép. Tài xế bị phạt bao nhiêu, có bị trừ điểm giấy phép lái xe không, và nếu làm hư hỏng cầu, đường thì còn phải chịu biện pháp gì?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:22/clause:2",
+          "article:22/clause:6/point:b",
+          "article:22/clause:4"
+        ],
+        "source_node_id": "article:22/clause:2"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:22/clause:2",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000677"
+          ]
+        },
+        {
+          "node_id": "article:22/clause:6/point:b",
+          "role": "trừ điểm",
+          "block_ids": [
+            "b000685",
+            "b000687"
+          ]
+        },
+        {
+          "node_id": "article:22/clause:4",
+          "role": "biện pháp khắc phục",
+          "block_ids": [
+            "b000683"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000677"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 7,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-002",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một cá nhân là chủ xe cứu thương tự mình lái chiếc xe đó ra đường trong khi xe không lắp thiết bị giám sát hành trình. Người này bị xử phạt theo quy định dành cho chủ xe hay cho người lái, mức phạt bao nhiêu và có bị trừ điểm giấy phép lái xe không?",
+      "question_no_quote": "Một cá nhân là chủ xe cứu thương tự mình lái chiếc xe đó ra đường trong khi xe không lắp thiết bị giám sát hành trình. Người này bị xử phạt theo quy định dành cho chủ xe hay cho người lái, mức phạt bao nhiêu và có bị trừ điểm giấy phép lái xe không?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:32/clause:7/point:m",
+          "article:32/clause:21/point:a",
+          "article:47/clause:3/point:h"
+        ],
+        "source_node_id": "article:32/clause:7/point:m"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:32/clause:7/point:m",
+          "role": "hành vi + mức phạt (chủ xe)",
+          "block_ids": [
+            "b000812",
+            "b000824"
+          ]
+        },
+        {
+          "node_id": "article:32/clause:21/point:a",
+          "role": "trừ điểm khi chủ xe trực tiếp lái",
+          "block_ids": [
+            "b000903",
+            "b000904"
+          ]
+        },
+        {
+          "node_id": "article:47/clause:3/point:h",
+          "role": "nguyên tắc: chủ xe trực tiếp lái bị phạt theo điều về chủ xe",
+          "block_ids": [
+            "b001196",
+            "b001204"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000812",
+        "b000824"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 8,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-003",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Người lái xe máy chuyên dùng cho xe chạy vào làn dừng xe khẩn cấp trên đường cao tốc. Mức phạt là bao nhiêu, và nếu hành vi đó gây tai nạn giao thông thì bị phạt thế nào?",
+      "question_no_quote": "Người lái xe máy chuyên dùng cho xe chạy vào làn dừng xe khẩn cấp trên đường cao tốc. Mức phạt là bao nhiêu, và nếu hành vi đó gây tai nạn giao thông thì bị phạt thế nào?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:8/clause:6/point:e",
+          "article:8/clause:8/point:d"
+        ],
+        "source_node_id": "article:8/clause:6/point:e"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:8/clause:6/point:e",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000305",
+            "b000311"
+          ]
+        },
+        {
+          "node_id": "article:8/clause:8/point:d",
+          "role": "mức phạt khi gây tai nạn",
+          "block_ids": [
+            "b000320",
+            "b000324"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000305",
+        "b000311"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 5,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-004",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một người lái xe mô tô (có giấy phép lái xe phù hợp) vào vòng xuyến có biển chỉ dẫn đi theo vòng xuyến nhưng vẫn giữ nguyên tốc độ, không chịu nhường xe đang tới từ phía tay trái. Người đó bị phạt bao nhiêu, bị trừ mấy điểm bằng lái, và nếu gây tai nạn thì bị phạt và trừ điểm ra sao?",
+      "question_no_quote": "Một người lái xe mô tô (có giấy phép lái xe phù hợp) vào vòng xuyến có biển chỉ dẫn đi theo vòng xuyến nhưng vẫn giữ nguyên tốc độ, không chịu nhường xe đang tới từ phía tay trái. Người đó bị phạt bao nhiêu, bị trừ mấy điểm bằng lái, và nếu gây tai nạn thì bị phạt và trừ điểm ra sao?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:7/clause:6/point:d",
+          "article:7/clause:13/point:a",
+          "article:7/clause:10/point:b",
+          "article:7/clause:13/point:d"
+        ],
+        "source_node_id": "article:7/clause:6/point:d"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:7/clause:6/point:d",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000234",
+            "b000238"
+          ]
+        },
+        {
+          "node_id": "article:7/clause:13/point:a",
+          "role": "trừ điểm",
+          "block_ids": [
+            "b000270",
+            "b000271"
+          ]
+        },
+        {
+          "node_id": "article:7/clause:10/point:b",
+          "role": "mức phạt khi gây tai nạn",
+          "block_ids": [
+            "b000259",
+            "b000261"
+          ]
+        },
+        {
+          "node_id": "article:7/clause:13/point:d",
+          "role": "trừ điểm khi gây tai nạn (hai bước: qua khoản 10)",
+          "block_ids": [
+            "b000270",
+            "b000274"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000234",
+        "b000238"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 4,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-005",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một du khách nước ngoài lái xe máy 110 phân khối ở Việt Nam bằng giấy phép lái xe quốc tế do nước thành viên Công ước Viên 1968 (không phải Việt Nam) cấp; người này có bằng lái quốc gia phù hợp nhưng không mang theo. Người này bị phạt bao nhiêu và cảnh sát có được tạm giữ xe trước khi ra quyết định xử phạt không?",
+      "question_no_quote": "Một du khách nước ngoài lái xe máy 110 phân khối ở Việt Nam bằng giấy phép lái xe quốc tế do nước thành viên Công ước Viên 1968 (không phải Việt Nam) cấp; người này có bằng lái quốc gia phù hợp nhưng không mang theo. Người này bị phạt bao nhiêu và cảnh sát có được tạm giữ xe trước khi ra quyết định xử phạt không?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:18/clause:5/point:b",
+          "article:48/clause:1/point:i"
+        ],
+        "source_node_id": "article:18/clause:5/point:b"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:18/clause:5/point:b",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000554",
+            "b000556"
+          ]
+        },
+        {
+          "node_id": "article:48/clause:1/point:i",
+          "role": "tạm giữ phương tiện",
+          "block_ids": [
+            "b001249",
+            "b001258"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000554",
+        "b000556"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 7,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-006",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Người điều khiển xe máy đăng ký hoạt động trong khu kinh tế cửa khẩu quốc tế đi ra ngoài khu mà không có tờ khai phương tiện tạm nhập, tái xuất. Người đó bị phạt bao nhiêu, phải khắc phục hậu quả thế nào, và nếu tái phạm thì bị xử lý ra sao?",
+      "question_no_quote": "Người điều khiển xe máy đăng ký hoạt động trong khu kinh tế cửa khẩu quốc tế đi ra ngoài khu mà không có tờ khai phương tiện tạm nhập, tái xuất. Người đó bị phạt bao nhiêu, phải khắc phục hậu quả thế nào, và nếu tái phạm thì bị xử lý ra sao?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:38/clause:1/point:a",
+          "article:38/clause:4",
+          "article:38/clause:3"
+        ],
+        "source_node_id": "article:38/clause:1/point:a"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:38/clause:1/point:a",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000974",
+            "b000975"
+          ]
+        },
+        {
+          "node_id": "article:38/clause:4",
+          "role": "biện pháp khắc phục",
+          "block_ids": [
+            "b000981"
+          ]
+        },
+        {
+          "node_id": "article:38/clause:3",
+          "role": "tái phạm: tịch thu phương tiện",
+          "block_ids": [
+            "b000980"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000974",
+        "b000975"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 7,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-007",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Tài xế xe khách mang biển số Việt Nam chạy tuyến cố định liên vận quốc tế nhưng không mang theo lệnh vận chuyển. Tài xế bị phạt bao nhiêu và bị trừ mấy điểm giấy phép lái xe?",
+      "question_no_quote": "Tài xế xe khách mang biển số Việt Nam chạy tuyến cố định liên vận quốc tế nhưng không mang theo lệnh vận chuyển. Tài xế bị phạt bao nhiêu và bị trừ mấy điểm giấy phép lái xe?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:20/clause:5/point:h",
+          "article:20/clause:10/point:a"
+        ],
+        "source_node_id": "article:20/clause:5/point:h"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:20/clause:5/point:h",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000599",
+            "b000607"
+          ]
+        },
+        {
+          "node_id": "article:20/clause:10/point:a",
+          "role": "trừ điểm",
+          "block_ids": [
+            "b000622",
+            "b000623"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000599",
+        "b000607"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 6,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-008",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một tài xế ô tô con đi nhầm lối ra nên quay đầu xe ngay trên đường cao tốc. Người này bị phạt bao nhiêu tiền và bị trừ bao nhiêu điểm giấy phép lái xe?",
+      "question_no_quote": "Một tài xế ô tô con đi nhầm lối ra nên quay đầu xe ngay trên đường cao tốc. Người này bị phạt bao nhiêu tiền và bị trừ bao nhiêu điểm giấy phép lái xe?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:6/clause:11/point:đ",
+          "article:6/clause:16/point:d"
+        ],
+        "source_node_id": "article:6/clause:11/point:đ"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:6/clause:11/point:đ",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000171",
+            "b000176"
+          ]
+        },
+        {
+          "node_id": "article:6/clause:16/point:d",
+          "role": "trừ điểm",
+          "block_ids": [
+            "b000184",
+            "b000188"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000171",
+        "b000176"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 5,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-009",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một xe khách gắn biển số nước ngoài chở khách tại Việt Nam mà không có danh sách hành khách. Tài xế bị phạt bao nhiêu và Cảnh sát giao thông có thẩm quyền xử phạt hành vi này không?",
+      "question_no_quote": "Một xe khách gắn biển số nước ngoài chở khách tại Việt Nam mà không có danh sách hành khách. Tài xế bị phạt bao nhiêu và Cảnh sát giao thông có thẩm quyền xử phạt hành vi này không?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:37/clause:1/point:b",
+          "article:41/clause:2/point:b"
+        ],
+        "source_node_id": "article:37/clause:1/point:b"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:37/clause:1/point:b",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000959",
+            "b000961"
+          ]
+        },
+        {
+          "node_id": "article:41/clause:2/point:b",
+          "role": "thẩm quyền Cảnh sát giao thông",
+          "block_ids": [
+            "b001077",
+            "b001079"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000959",
+        "b000961"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 6,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-010",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một doanh nghiệp kinh doanh vận tải hành khách bằng ô tô theo hình thức bắt buộc lái xe phải được tập huấn nghiệp vụ, nhưng vẫn dùng tài xế chưa được tập huấn về nghiệp vụ chở khách và an toàn giao thông. Doanh nghiệp bị phạt bao nhiêu, có bị tước phù hiệu của xe không, và phải khắc phục hậu quả thế nào?",
+      "question_no_quote": "Một doanh nghiệp kinh doanh vận tải hành khách bằng ô tô theo hình thức bắt buộc lái xe phải được tập huấn nghiệp vụ, nhưng vẫn dùng tài xế chưa được tập huấn về nghiệp vụ chở khách và an toàn giao thông. Doanh nghiệp bị phạt bao nhiêu, có bị tước phù hiệu của xe không, và phải khắc phục hậu quả thế nào?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:26/clause:4/point:b",
+          "article:26/clause:12",
+          "article:26/clause:13/point:b"
+        ],
+        "source_node_id": "article:26/clause:4/point:b"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:26/clause:4/point:b",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000717",
+            "b000719"
+          ]
+        },
+        {
+          "node_id": "article:26/clause:12",
+          "role": "tước phù hiệu",
+          "block_ids": [
+            "b000752"
+          ]
+        },
+        {
+          "node_id": "article:26/clause:13/point:b",
+          "role": "biện pháp khắc phục",
+          "block_ids": [
+            "b000753",
+            "b000755"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000717",
+        "b000719"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 6,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-011",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một người dắt trâu đi trên đường không chấp hành hiệu lệnh của người điều khiển giao thông. Mức phạt là bao nhiêu và Trưởng Công an xã có thẩm quyền xử phạt hành vi này không?",
+      "question_no_quote": "Một người dắt trâu đi trên đường không chấp hành hiệu lệnh của người điều khiển giao thông. Mức phạt là bao nhiêu và Trưởng Công an xã có thẩm quyền xử phạt hành vi này không?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:11/clause:2/point:a",
+          "article:41/clause:4/point:e"
+        ],
+        "source_node_id": "article:11/clause:2/point:a"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:11/clause:2/point:a",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000385",
+            "b000386"
+          ]
+        },
+        {
+          "node_id": "article:41/clause:4/point:e",
+          "role": "thẩm quyền Trưởng Công an cấp xã",
+          "block_ids": [
+            "b001096",
+            "b001102"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000385",
+        "b000386"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 6,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-012",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Xe tải chở đất từ công trường ra, bánh xe kéo bùn đất vương vãi ra mặt đường gây mất an toàn giao thông. Tài xế bị phạt bao nhiêu, và tại nơi bị phát hiện thì tài xế buộc phải làm gì để chấm dứt vi phạm?",
+      "question_no_quote": "Xe tải chở đất từ công trường ra, bánh xe kéo bùn đất vương vãi ra mặt đường gây mất an toàn giao thông. Tài xế bị phạt bao nhiêu, và tại nơi bị phát hiện thì tài xế buộc phải làm gì để chấm dứt vi phạm?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:17/clause:2/point:b",
+          "article:47/clause:5/point:b"
+        ],
+        "source_node_id": "article:17/clause:2/point:b"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:17/clause:2/point:b",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000530",
+            "b000532"
+          ]
+        },
+        {
+          "node_id": "article:47/clause:5/point:b",
+          "role": "buộc thu dọn",
+          "block_ids": [
+            "b001217",
+            "b001219"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000530",
+        "b000532"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 6,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-013",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một trung tâm đăng kiểm vẫn kiểm định đạt cho chiếc ô tô dù xe không đáp ứng tiêu chuẩn kỹ thuật. Trung tâm bị phạt bao nhiêu, và có bị tước giấy chứng nhận đủ điều kiện hoạt động đăng kiểm xe không, trong bao lâu?",
+      "question_no_quote": "Một trung tâm đăng kiểm vẫn kiểm định đạt cho chiếc ô tô dù xe không đáp ứng tiêu chuẩn kỹ thuật. Trung tâm bị phạt bao nhiêu, và có bị tước giấy chứng nhận đủ điều kiện hoạt động đăng kiểm xe không, trong bao lâu?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:40/clause:4/point:a",
+          "article:40/clause:6/point:b"
+        ],
+        "source_node_id": "article:40/clause:4/point:a"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:40/clause:4/point:a",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b001060",
+            "b001061"
+          ]
+        },
+        {
+          "node_id": "article:40/clause:6/point:b",
+          "role": "tước giấy chứng nhận",
+          "block_ids": [
+            "b001067",
+            "b001069"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b001060",
+        "b001061"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 8,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-014",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một tài xế (không phải chủ xe) lái ô tô gắn biển số giả, không do cơ quan có thẩm quyền cấp. Ngoài phạt tiền, tài xế còn bị xử lý thế nào đối với biển số và điểm giấy phép lái xe, và xe có thể bị tạm giữ không?",
+      "question_no_quote": "Một tài xế (không phải chủ xe) lái ô tô gắn biển số giả, không do cơ quan có thẩm quyền cấp. Ngoài phạt tiền, tài xế còn bị xử lý thế nào đối với biển số và điểm giấy phép lái xe, và xe có thể bị tạm giữ không?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:13/clause:8/point:a",
+          "article:13/clause:10/point:a",
+          "article:13/clause:13/point:c",
+          "article:48/clause:1/point:e"
+        ],
+        "source_node_id": "article:13/clause:8/point:a"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:13/clause:8/point:a",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000457",
+            "b000458"
+          ]
+        },
+        {
+          "node_id": "article:13/clause:10/point:a",
+          "role": "tịch thu biển số",
+          "block_ids": [
+            "b000463",
+            "b000464"
+          ]
+        },
+        {
+          "node_id": "article:13/clause:13/point:c",
+          "role": "trừ điểm",
+          "block_ids": [
+            "b000472",
+            "b000475"
+          ]
+        },
+        {
+          "node_id": "article:48/clause:1/point:e",
+          "role": "tạm giữ phương tiện",
+          "block_ids": [
+            "b001249",
+            "b001255"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000457",
+        "b000458"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 8,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-015",
+      "category": "scenario_F",
+      "type": "F",
+      "question": "Tường bảo vệ, hàng rào hộ lan trên đường bộ được bố trí ở những vị trí nào, và nếu không đặt kèm cọc tiêu thì cần gắn hoặc sơn gì lên tường bảo vệ, hàng rào hộ lan để cảnh báo người đi đường?",
+      "question_no_quote": "Tường bảo vệ, hàng rào hộ lan trên đường bộ được bố trí ở những vị trí nào, và nếu không đặt kèm cọc tiêu thì cần gắn hoặc sơn gì lên tường bảo vệ, hàng rào hộ lan để cảnh báo người đi đường?",
+      "document": {
+        "id": "luat_35_2024_qh15_v1",
+        "source_filename": "luat_35_2024_qh15_v1.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:23/clause:5/point:g",
+          "article:24/clause:3"
+        ],
+        "source_node_id": "article:23/clause:5/point:g"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:23/clause:5/point:g",
+          "role": "nguồn",
+          "block_ids": [
+            "b000310",
+            "b000317"
+          ]
+        },
+        {
+          "node_id": "article:24/clause:3",
+          "role": "đích: nội dung bố trí",
+          "block_ids": [
+            "b000327",
+            "b000328"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000310",
+        "b000317"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 7,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-016",
+      "category": "scenario_F",
+      "type": "F",
+      "question": "Trưởng phòng Cảnh sát giao thông thuộc Công an cấp tỉnh có được áp dụng biện pháp khắc phục hậu quả buộc tái xuất phương tiện khỏi Việt Nam đối với vi phạm giao thông đường bộ không?",
+      "question_no_quote": "Trưởng phòng Cảnh sát giao thông thuộc Công an cấp tỉnh có được áp dụng biện pháp khắc phục hậu quả buộc tái xuất phương tiện khỏi Việt Nam đối với vi phạm giao thông đường bộ không?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:43/clause:4/point:đ",
+          "article:3/clause:3/point:c"
+        ],
+        "source_node_id": "article:43/clause:4/point:đ"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:43/clause:4/point:đ",
+          "role": "nguồn: quyền áp dụng biện pháp, trừ hai biện pháp",
+          "block_ids": [
+            "b001142",
+            "b001147"
+          ]
+        },
+        {
+          "node_id": "article:3/clause:3/point:c",
+          "role": "đích: buộc tái xuất",
+          "block_ids": [
+            "b000038",
+            "b000041"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b001142",
+        "b001147"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 8,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-017",
+      "category": "scenario_F",
+      "type": "F",
+      "question": "Một cá nhân là chủ xe tự mình lái chiếc ô tô tải của mình có kích thước thùng xe không đúng thông số kỹ thuật ghi trong giấy chứng nhận kiểm định. Người này bị xử phạt theo mức dành cho người lái xe hay cho chủ xe, và mức phạt là bao nhiêu?",
+      "question_no_quote": "Một cá nhân là chủ xe tự mình lái chiếc ô tô tải của mình có kích thước thùng xe không đúng thông số kỹ thuật ghi trong giấy chứng nhận kiểm định. Người này bị xử phạt theo mức dành cho người lái xe hay cho chủ xe, và mức phạt là bao nhiêu?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:47/clause:3/point:e",
+          "article:13/clause:4/point:b",
+          "article:32/clause:14/point:h"
+        ],
+        "source_node_id": "article:47/clause:3/point:e"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:47/clause:3/point:e",
+          "role": "nguồn: nguyên tắc chủ xe trực tiếp lái",
+          "block_ids": [
+            "b001196",
+            "b001202"
+          ]
+        },
+        {
+          "node_id": "article:13/clause:4/point:b",
+          "role": "đích: hành vi của người lái",
+          "block_ids": [
+            "b000442",
+            "b000444"
+          ]
+        },
+        {
+          "node_id": "article:32/clause:14/point:h",
+          "role": "hành vi tương ứng của chủ xe, mức phạt áp dụng",
+          "block_ids": [
+            "b000861",
+            "b000869"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b001196",
+        "b001202"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 7,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-018",
+      "category": "scenario_F",
+      "type": "F",
+      "question": "Nếu ngân sách nhà nước đã chi đáp ứng đầy đủ nhu cầu hỗ trợ cả nạn nhân và gia đình nạn nhân một vụ tai nạn giao thông, thì quỹ giảm thiểu thiệt hại do tai nạn đường bộ có còn được chi hỗ trợ cho cùng hoạt động đó không?",
+      "question_no_quote": "Nếu ngân sách nhà nước đã chi đáp ứng đầy đủ nhu cầu hỗ trợ cả nạn nhân và gia đình nạn nhân một vụ tai nạn giao thông, thì quỹ giảm thiểu thiệt hại do tai nạn đường bộ có còn được chi hỗ trợ cho cùng hoạt động đó không?",
+      "document": {
+        "id": "luat_36_2024_qh15_v1",
+        "source_filename": "luat_36_2024_qh15_v1.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:85/clause:4/point:c",
+          "article:85/clause:3"
+        ],
+        "source_node_id": "article:85/clause:4/point:c"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:85/clause:4/point:c",
+          "role": "nguồn: nguyên tắc chi",
+          "block_ids": [
+            "b000940",
+            "b000943"
+          ]
+        },
+        {
+          "node_id": "article:85/clause:3",
+          "role": "đích: các khoản được chi",
+          "block_ids": [
+            "b000937",
+            "b000938",
+            "b000939"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000940",
+        "b000943"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 5,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-019",
+      "category": "scenario_F",
+      "type": "F",
+      "question": "Một cửa hàng treo biển quảng cáo che khuất biển báo hiệu đường bộ. Chủ cửa hàng (cá nhân) bị phạt bao nhiêu và Trưởng Công an xã có thẩm quyền xử phạt không?",
+      "question_no_quote": "Một cửa hàng treo biển quảng cáo che khuất biển báo hiệu đường bộ. Chủ cửa hàng (cá nhân) bị phạt bao nhiêu và Trưởng Công an xã có thẩm quyền xử phạt không?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:41/clause:4/point:g",
+          "article:12/clause:3"
+        ],
+        "source_node_id": "article:41/clause:4/point:g"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:41/clause:4/point:g",
+          "role": "nguồn: thẩm quyền",
+          "block_ids": [
+            "b001096",
+            "b001103"
+          ]
+        },
+        {
+          "node_id": "article:12/clause:3",
+          "role": "đích: hành vi + mức phạt",
+          "block_ids": [
+            "b000400"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b001096",
+        "b001103"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 7,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-020",
+      "category": "scenario_F",
+      "type": "F",
+      "question": "Nhóm thông tin về tài xế xe cơ giới và người lái xe máy chuyên dùng (như số, hạng bằng lái, chứng chỉ bồi dưỡng kiến thức pháp luật, kết quả khám sức khỏe) trong cơ sở dữ liệu trật tự an toàn giao thông được thu thập từ những nguồn cơ sở dữ liệu nào?",
+      "question_no_quote": "Nhóm thông tin về tài xế xe cơ giới và người lái xe máy chuyên dùng (như số, hạng bằng lái, chứng chỉ bồi dưỡng kiến thức pháp luật, kết quả khám sức khỏe) trong cơ sở dữ liệu trật tự an toàn giao thông được thu thập từ những nguồn cơ sở dữ liệu nào?",
+      "document": {
+        "id": "nghi_dinh_151_2024_nd_cp",
+        "source_filename": "nghi_dinh_151_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:12/clause:3",
+          "article:12/clause:1/point:a",
+          "article:12/clause:1/point:đ",
+          "article:12/clause:2/point:a",
+          "article:12/clause:2/point:b",
+          "article:11/clause:7"
+        ],
+        "source_node_id": "article:12/clause:3"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:12/clause:3",
+          "role": "nguồn",
+          "block_ids": [
+            "b000185",
+            "b000186",
+            "b000187"
+          ]
+        },
+        {
+          "node_id": "article:12/clause:1/point:a",
+          "role": "đích",
+          "block_ids": [
+            "b000175",
+            "b000176"
+          ]
+        },
+        {
+          "node_id": "article:12/clause:1/point:đ",
+          "role": "đích",
+          "block_ids": [
+            "b000175",
+            "b000180"
+          ]
+        },
+        {
+          "node_id": "article:12/clause:2/point:a",
+          "role": "đích",
+          "block_ids": [
+            "b000181",
+            "b000182"
+          ]
+        },
+        {
+          "node_id": "article:12/clause:2/point:b",
+          "role": "đích",
+          "block_ids": [
+            "b000181",
+            "b000183"
+          ]
+        },
+        {
+          "node_id": "article:11/clause:7",
+          "role": "đích: nhóm thông tin người lái mà 12/3 dẫn chiếu",
+          "block_ids": [
+            "b000137"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000185",
+        "b000186",
+        "b000187"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 8,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-021",
+      "category": "scenario_F",
+      "type": "F",
+      "question": "Một người (không phải chủ xe) đi xe máy, loại xe bắt buộc phải gắn biển số, nhưng gắn biển số tự làm, không phải biển do cơ quan đăng ký cấp. Người này bị phạt bao nhiêu, và cảnh sát có được giữ xe lại trước khi ra quyết định xử phạt không?",
+      "question_no_quote": "Một người (không phải chủ xe) đi xe máy, loại xe bắt buộc phải gắn biển số, nhưng gắn biển số tự làm, không phải biển do cơ quan đăng ký cấp. Người này bị phạt bao nhiêu, và cảnh sát có được giữ xe lại trước khi ra quyết định xử phạt không?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:48/clause:1/point:g",
+          "article:14/clause:3/point:a"
+        ],
+        "source_node_id": "article:48/clause:1/point:g"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:48/clause:1/point:g",
+          "role": "nguồn: tạm giữ phương tiện",
+          "block_ids": [
+            "b001249",
+            "b001256"
+          ]
+        },
+        {
+          "node_id": "article:14/clause:3/point:a",
+          "role": "đích: hành vi + mức phạt",
+          "block_ids": [
+            "b000489",
+            "b000490"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b001249",
+        "b001256"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 7,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-022",
+      "category": "scenario_S",
+      "type": "S",
+      "question": "Theo Luật Đường bộ, một công ty vận tải nhận đưa đón học sinh bằng ô tô phải tuân theo quy định chung về loại hình kinh doanh nào?",
+      "question_no_quote": "Theo Luật Đường bộ, một công ty vận tải nhận đưa đón học sinh bằng ô tô phải tuân theo quy định chung về loại hình kinh doanh nào?",
+      "document": {
+        "id": "luat_35_2024_qh15_v1",
+        "source_filename": "luat_35_2024_qh15_v1.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:70/clause:2/point:b"
+        ],
+        "source_node_id": "article:70/clause:2/point:b"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:70/clause:2/point:b",
+          "role": "quy định",
+          "block_ids": [
+            "b000806",
+            "b000808"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000806",
+        "b000808"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 3,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-023",
+      "category": "scenario_S",
+      "type": "S",
+      "question": "Khi đến chỗ đường bộ giao cắt đường sắt mà đèn đỏ nhấp nháy và chuông đang kêu, người lái xe phải dừng lại ở đâu?",
+      "question_no_quote": "Khi đến chỗ đường bộ giao cắt đường sắt mà đèn đỏ nhấp nháy và chuông đang kêu, người lái xe phải dừng lại ở đâu?",
+      "document": {
+        "id": "luat_36_2024_qh15_v1",
+        "source_filename": "luat_36_2024_qh15_v1.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:24/clause:1"
+        ],
+        "source_node_id": "article:24/clause:1"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:24/clause:1",
+          "role": "quy định",
+          "block_ids": [
+            "b000260"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000260"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 3,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-024",
+      "category": "scenario_S",
+      "type": "S",
+      "question": "Nhà xe kinh doanh vận tải hành khách có bắt buộc phải giảm giá vé cho người khuyết tật hay người cao tuổi không?",
+      "question_no_quote": "Nhà xe kinh doanh vận tải hành khách có bắt buộc phải giảm giá vé cho người khuyết tật hay người cao tuổi không?",
+      "document": {
+        "id": "luat_35_2024_qh15_v1",
+        "source_filename": "luat_35_2024_qh15_v1.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:58/clause:2/point:đ"
+        ],
+        "source_node_id": "article:58/clause:2/point:đ"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:58/clause:2/point:đ",
+          "role": "quy định",
+          "block_ids": [
+            "b000708",
+            "b000713"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000708",
+        "b000713"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 6,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-025",
+      "category": "scenario_S",
+      "type": "S",
+      "question": "Đơn vị quản lý, khai thác đường cao tốc có thể báo thông tin thay đổi cho người đi đường bằng những hình thức nào?",
+      "question_no_quote": "Đơn vị quản lý, khai thác đường cao tốc có thể báo thông tin thay đổi cho người đi đường bằng những hình thức nào?",
+      "document": {
+        "id": "luat_35_2024_qh15_v1",
+        "source_filename": "luat_35_2024_qh15_v1.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:54/clause:4/point:d"
+        ],
+        "source_node_id": "article:54/clause:4/point:d"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:54/clause:4/point:d",
+          "role": "quy định",
+          "block_ids": [
+            "b000651",
+            "b000655"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000651",
+        "b000655"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 4,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-026",
+      "category": "scenario_S",
+      "type": "S",
+      "question": "Thanh tra viên, người được giao nhiệm vụ thanh tra chuyên ngành giao thông đang thi hành công vụ được tịch thu tang vật, phương tiện vi phạm có giá trị tối đa bao nhiêu?",
+      "question_no_quote": "Thanh tra viên, người được giao nhiệm vụ thanh tra chuyên ngành giao thông đang thi hành công vụ được tịch thu tang vật, phương tiện vi phạm có giá trị tối đa bao nhiêu?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:44/clause:1/point:c"
+        ],
+        "source_node_id": "article:44/clause:1/point:c"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:44/clause:1/point:c",
+          "role": "quy định",
+          "block_ids": [
+            "b001161",
+            "b001164"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b001161",
+        "b001164"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 6,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-027",
+      "category": "scenario_S",
+      "type": "S",
+      "question": "Xe ô tô chở hàng siêu trường, siêu trọng khi đi qua đoạn đường đã hư hỏng, xuống cấp thì có phải thực hiện các biện pháp bảo đảm an toàn giao thông không?",
+      "question_no_quote": "Xe ô tô chở hàng siêu trường, siêu trọng khi đi qua đoạn đường đã hư hỏng, xuống cấp thì có phải thực hiện các biện pháp bảo đảm an toàn giao thông không?",
+      "document": {
+        "id": "nghi_dinh_151_2024_nd_cp",
+        "source_filename": "nghi_dinh_151_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:31/clause:1/point:c"
+        ],
+        "source_node_id": "article:31/clause:1/point:c"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:31/clause:1/point:c",
+          "role": "quy định",
+          "block_ids": [
+            "b000332",
+            "b000335"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000332",
+        "b000335"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 8,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-028",
+      "category": "scenario_S",
+      "type": "S",
+      "question": "Theo Luật Đường bộ số 35/2024/QH15, bộ nào chịu trách nhiệm giúp Chính phủ quản lý nhà nước đối với hoạt động đường bộ?",
+      "question_no_quote": "Theo Luật Đường bộ số 35/2024/QH15, bộ nào chịu trách nhiệm giúp Chính phủ quản lý nhà nước đối với hoạt động đường bộ?",
+      "document": {
+        "id": "luat_35_2024_qh15_v1",
+        "source_filename": "luat_35_2024_qh15_v1.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:82/clause:2"
+        ],
+        "source_node_id": "article:82/clause:2"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:82/clause:2",
+          "role": "quy định",
+          "block_ids": [
+            "b000898"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000898"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 6,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-029",
+      "category": "scenario_S",
+      "type": "S",
+      "question": "Khi gửi hàng qua nhà xe, ai có trách nhiệm kiểm tra hàng và tờ khai gửi hàng được lập thành mấy bản?",
+      "question_no_quote": "Khi gửi hàng qua nhà xe, ai có trách nhiệm kiểm tra hàng và tờ khai gửi hàng được lập thành mấy bản?",
+      "document": {
+        "id": "luat_35_2024_qh15_v1",
+        "source_filename": "luat_35_2024_qh15_v1.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:68/clause:4"
+        ],
+        "source_node_id": "article:68/clause:4"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:68/clause:4",
+          "role": "quy định",
+          "block_ids": [
+            "b000792"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000792"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 6,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-030",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Người lái máy xúc bánh lốp (xe máy chuyên dùng) quay đầu xe ngay trên cầu, nơi không bố trí chỗ quay đầu, không có hiệu lệnh hay biển báo tạm thời cho phép. Người đó bị phạt bao nhiêu và Trưởng Công an xã có thẩm quyền xử phạt không?",
+      "question_no_quote": "Người lái máy xúc bánh lốp (xe máy chuyên dùng) quay đầu xe ngay trên cầu, nơi không bố trí chỗ quay đầu, không có hiệu lệnh hay biển báo tạm thời cho phép. Người đó bị phạt bao nhiêu và Trưởng Công an xã có thẩm quyền xử phạt không?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:8/clause:4/point:đ",
+          "article:41/clause:4/point:c"
+        ],
+        "source_node_id": "article:8/clause:4/point:đ"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:8/clause:4/point:đ",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000291",
+            "b000296"
+          ]
+        },
+        {
+          "node_id": "article:41/clause:4/point:c",
+          "role": "thẩm quyền Trưởng Công an cấp xã",
+          "block_ids": [
+            "b001096",
+            "b001099"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000291",
+        "b000296"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 5,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-031",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một công ty là chủ xe cứu hộ giao thông đưa xe ra đường làm nhiệm vụ trong khi xe không có dụng cụ, thiết bị chuyên dụng phục vụ cứu hộ như quy định bắt buộc. Công ty bị phạt bao nhiêu và buộc phải khắc phục thế nào?",
+      "question_no_quote": "Một công ty là chủ xe cứu hộ giao thông đưa xe ra đường làm nhiệm vụ trong khi xe không có dụng cụ, thiết bị chuyên dụng phục vụ cứu hộ như quy định bắt buộc. Công ty bị phạt bao nhiêu và buộc phải khắc phục thế nào?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:32/clause:7/point:o",
+          "article:32/clause:19/point:l"
+        ],
+        "source_node_id": "article:32/clause:7/point:o"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:32/clause:7/point:o",
+          "role": "hành vi + mức phạt (tổ chức là chủ xe)",
+          "block_ids": [
+            "b000812",
+            "b000826"
+          ]
+        },
+        {
+          "node_id": "article:32/clause:19/point:l",
+          "role": "buộc lắp đặt thiết bị",
+          "block_ids": [
+            "b000890",
+            "b000901"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000812",
+        "b000826"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 7,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-032",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một cá nhân vừa là chủ vừa tự mình lái chiếc xe cứu hộ giao thông không có dụng cụ, thiết bị chuyên dụng phục vụ cứu hộ như quy định bắt buộc. Người này bị xử phạt theo mức dành cho người lái hay cho chủ xe, mức phạt là bao nhiêu và buộc khắc phục thế nào?",
+      "question_no_quote": "Một cá nhân vừa là chủ vừa tự mình lái chiếc xe cứu hộ giao thông không có dụng cụ, thiết bị chuyên dụng phục vụ cứu hộ như quy định bắt buộc. Người này bị xử phạt theo mức dành cho người lái hay cho chủ xe, mức phạt là bao nhiêu và buộc khắc phục thế nào?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:47/clause:3/point:l",
+          "article:32/clause:7/point:o",
+          "article:29/clause:2",
+          "article:32/clause:19/point:l"
+        ],
+        "source_node_id": "article:47/clause:3/point:l"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:47/clause:3/point:l",
+          "role": "nguyên tắc: chủ xe trực tiếp lái",
+          "block_ids": [
+            "b001196",
+            "b001207"
+          ]
+        },
+        {
+          "node_id": "article:32/clause:7/point:o",
+          "role": "hành vi + mức phạt chủ xe (áp dụng)",
+          "block_ids": [
+            "b000812",
+            "b000826"
+          ]
+        },
+        {
+          "node_id": "article:29/clause:2",
+          "role": "hành vi tương ứng của người lái",
+          "block_ids": [
+            "b000783"
+          ]
+        },
+        {
+          "node_id": "article:32/clause:19/point:l",
+          "role": "buộc lắp đặt thiết bị",
+          "block_ids": [
+            "b000890",
+            "b000901"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b001196",
+        "b001207"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 7,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-033",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một tài xế (không phải chủ xe) lái xe khách mà hành lý buộc trên nóc vượt ra ngoài kích thước bao ngoài của xe. Tài xế bị phạt bao nhiêu và bị trừ mấy điểm giấy phép lái xe?",
+      "question_no_quote": "Một tài xế (không phải chủ xe) lái xe khách mà hành lý buộc trên nóc vượt ra ngoài kích thước bao ngoài của xe. Tài xế bị phạt bao nhiêu và bị trừ mấy điểm giấy phép lái xe?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:20/clause:3/point:e",
+          "article:20/clause:10/point:a"
+        ],
+        "source_node_id": "article:20/clause:3/point:e"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:20/clause:3/point:e",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000587",
+            "b000593"
+          ]
+        },
+        {
+          "node_id": "article:20/clause:10/point:a",
+          "role": "trừ điểm",
+          "block_ids": [
+            "b000622",
+            "b000623"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000587",
+        "b000593"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 6,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-034",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một người lái mô tô phân khối lớn 300 cm3 nhưng giấy phép lái xe của họ chỉ cho phép điều khiển mô tô đến 125 cm3. Người này bị phạt bao nhiêu và có thể bị tạm giữ xe trước khi ra quyết định xử phạt không?",
+      "question_no_quote": "Một người lái mô tô phân khối lớn 300 cm3 nhưng giấy phép lái xe của họ chỉ cho phép điều khiển mô tô đến 125 cm3. Người này bị phạt bao nhiêu và có thể bị tạm giữ xe trước khi ra quyết định xử phạt không?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:18/clause:7/point:a",
+          "article:48/clause:1/point:i"
+        ],
+        "source_node_id": "article:18/clause:7/point:a"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:18/clause:7/point:a",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000559",
+            "b000560"
+          ]
+        },
+        {
+          "node_id": "article:48/clause:1/point:i",
+          "role": "tạm giữ phương tiện",
+          "block_ids": [
+            "b001249",
+            "b001258"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000559",
+        "b000560"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 7,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-035",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một người lái xe mô tô vừa đi vừa mang vác một tấm kính lớn cồng kềnh. Người đó bị phạt bao nhiêu? Nếu vì thế mà gây tai nạn thì bị phạt và trừ điểm giấy phép lái xe ra sao?",
+      "question_no_quote": "Một người lái xe mô tô vừa đi vừa mang vác một tấm kính lớn cồng kềnh. Người đó bị phạt bao nhiêu? Nếu vì thế mà gây tai nạn thì bị phạt và trừ điểm giấy phép lái xe ra sao?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:7/clause:3/point:e",
+          "article:7/clause:10/point:b",
+          "article:7/clause:13/point:d"
+        ],
+        "source_node_id": "article:7/clause:3/point:e"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:7/clause:3/point:e",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000212",
+            "b000218"
+          ]
+        },
+        {
+          "node_id": "article:7/clause:10/point:b",
+          "role": "mức phạt khi gây tai nạn",
+          "block_ids": [
+            "b000259",
+            "b000261"
+          ]
+        },
+        {
+          "node_id": "article:7/clause:13/point:d",
+          "role": "trừ điểm khi gây tai nạn (qua khoản 10)",
+          "block_ids": [
+            "b000270",
+            "b000274"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000212",
+        "b000218"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 6,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-036",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Tài xế ô tô chủ động dừng xe (không do sự cố hay tình huống bắt buộc) giữa làn xe chạy trên một đoạn đường ngoài khu đô thị, dù bên cạnh có lề đường rộng. Người này bị phạt bao nhiêu và Trưởng Công an xã có thẩm quyền xử phạt không?",
+      "question_no_quote": "Tài xế ô tô chủ động dừng xe (không do sự cố hay tình huống bắt buộc) giữa làn xe chạy trên một đoạn đường ngoài khu đô thị, dù bên cạnh có lề đường rộng. Người này bị phạt bao nhiêu và Trưởng Công an xã có thẩm quyền xử phạt không?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:6/clause:2/point:d",
+          "article:41/clause:4/point:a"
+        ],
+        "source_node_id": "article:6/clause:2/point:d"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:6/clause:2/point:d",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000102",
+            "b000106"
+          ]
+        },
+        {
+          "node_id": "article:41/clause:4/point:a",
+          "role": "thẩm quyền Trưởng Công an cấp xã",
+          "block_ids": [
+            "b001096",
+            "b001097"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000102",
+        "b000106"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 5,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-037",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một tài xế (không phải chủ xe) lái xe tải có tổng trọng lượng vượt tải trọng cho phép của đường khoảng 15% mà không có giấy phép lưu hành. Tài xế bị phạt bao nhiêu, tại chỗ phải xử lý hàng hóa thế nào, và nếu làm hư hại cầu, đường thì sao?",
+      "question_no_quote": "Một tài xế (không phải chủ xe) lái xe tải có tổng trọng lượng vượt tải trọng cho phép của đường khoảng 15% mà không có giấy phép lưu hành. Tài xế bị phạt bao nhiêu, tại chỗ phải xử lý hàng hóa thế nào, và nếu làm hư hại cầu, đường thì sao?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:34/clause:2",
+          "article:47/clause:5/point:e",
+          "article:34/clause:6"
+        ],
+        "source_node_id": "article:34/clause:2"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:34/clause:2",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000923"
+          ]
+        },
+        {
+          "node_id": "article:47/clause:5/point:e",
+          "role": "buộc hạ tải tại chỗ",
+          "block_ids": [
+            "b001217",
+            "b001223"
+          ]
+        },
+        {
+          "node_id": "article:34/clause:6",
+          "role": "khôi phục khi hư hại cầu đường",
+          "block_ids": [
+            "b000936"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000923"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 6,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-038",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một doanh nghiệp vận tải (tổ chức) tái phạm theo quy định pháp luật hành vi không truyền dữ liệu của thiết bị giám sát hành trình, tức là lại vi phạm khi chưa hết thời hạn được coi là chưa bị xử phạt. Doanh nghiệp bị phạt bao nhiêu và buộc phải làm gì?",
+      "question_no_quote": "Một doanh nghiệp vận tải (tổ chức) tái phạm theo quy định pháp luật hành vi không truyền dữ liệu của thiết bị giám sát hành trình, tức là lại vi phạm khi chưa hết thời hạn được coi là chưa bị xử phạt. Doanh nghiệp bị phạt bao nhiêu và buộc phải làm gì?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:26/clause:11",
+          "article:26/clause:7/point:a",
+          "article:26/clause:13/point:d"
+        ],
+        "source_node_id": "article:26/clause:11"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:26/clause:11",
+          "role": "mức phạt khi tái phạm",
+          "block_ids": [
+            "b000751"
+          ]
+        },
+        {
+          "node_id": "article:26/clause:7/point:a",
+          "role": "hành vi gốc",
+          "block_ids": [
+            "b000731",
+            "b000732"
+          ]
+        },
+        {
+          "node_id": "article:26/clause:13/point:d",
+          "role": "biện pháp khắc phục",
+          "block_ids": [
+            "b000753",
+            "b000757"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000751"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 6,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-039",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một cơ sở đào tạo lái xe tuyển và đào tạo số học viên vượt quá lưu lượng ghi trong giấy phép đào tạo. Cơ sở này bị phạt bao nhiêu và có bị đình chỉ tuyển sinh không, trong bao lâu?",
+      "question_no_quote": "Một cơ sở đào tạo lái xe tuyển và đào tạo số học viên vượt quá lưu lượng ghi trong giấy phép đào tạo. Cơ sở này bị phạt bao nhiêu và có bị đình chỉ tuyển sinh không, trong bao lâu?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:39/clause:4/point:a",
+          "article:39/clause:9/point:a"
+        ],
+        "source_node_id": "article:39/clause:4/point:a"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:39/clause:4/point:a",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b001006",
+            "b001007"
+          ]
+        },
+        {
+          "node_id": "article:39/clause:9/point:a",
+          "role": "đình chỉ tuyển sinh",
+          "block_ids": [
+            "b001034",
+            "b001035"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b001006",
+        "b001007"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 6,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-040",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một người dựng xe đạp dưới lòng đường gây cản trở các xe khác. Người đó bị phạt bao nhiêu và Trưởng Công an xã có thẩm quyền xử phạt không?",
+      "question_no_quote": "Một người dựng xe đạp dưới lòng đường gây cản trở các xe khác. Người đó bị phạt bao nhiêu và Trưởng Công an xã có thẩm quyền xử phạt không?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:9/clause:1/point:k",
+          "article:41/clause:4/point:d"
+        ],
+        "source_node_id": "article:9/clause:1/point:k"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:9/clause:1/point:k",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000333",
+            "b000343"
+          ]
+        },
+        {
+          "node_id": "article:41/clause:4/point:d",
+          "role": "thẩm quyền Trưởng Công an cấp xã",
+          "block_ids": [
+            "b001096",
+            "b001100"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000333",
+        "b000343"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 5,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-041",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Tài xế ô tô tải đổ trộm đất đá, phế thải xây dựng ra đường phố. Tài xế bị phạt bao nhiêu, có bị trừ điểm giấy phép lái xe không, và tại chỗ buộc phải làm gì?",
+      "question_no_quote": "Tài xế ô tô tải đổ trộm đất đá, phế thải xây dựng ra đường phố. Tài xế bị phạt bao nhiêu, có bị trừ điểm giấy phép lái xe không, và tại chỗ buộc phải làm gì?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:17/clause:4",
+          "article:17/clause:5",
+          "article:47/clause:5/point:b"
+        ],
+        "source_node_id": "article:17/clause:4"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:17/clause:4",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000534"
+          ]
+        },
+        {
+          "node_id": "article:17/clause:5",
+          "role": "trừ điểm",
+          "block_ids": [
+            "b000535"
+          ]
+        },
+        {
+          "node_id": "article:47/clause:5/point:b",
+          "role": "buộc thu dọn",
+          "block_ids": [
+            "b001217",
+            "b001219"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000534"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 7,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-042",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một người để trâu kéo xe đi trên đường mà không có ai điều khiển. Người này bị phạt bao nhiêu và Cảnh sát cơ động có thẩm quyền xử phạt hành vi này không?",
+      "question_no_quote": "Một người để trâu kéo xe đi trên đường mà không có ai điều khiển. Người này bị phạt bao nhiêu và Cảnh sát cơ động có thẩm quyền xử phạt hành vi này không?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:11/clause:1/point:e",
+          "article:41/clause:3/point:e"
+        ],
+        "source_node_id": "article:11/clause:1/point:e"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:11/clause:1/point:e",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000377",
+            "b000383"
+          ]
+        },
+        {
+          "node_id": "article:41/clause:3/point:e",
+          "role": "thẩm quyền Cảnh sát cơ động",
+          "block_ids": [
+            "b001082",
+            "b001088"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000377",
+        "b000383"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 5,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-043",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một người lái chiếc xe máy chuyên dùng do xưởng tự lắp ráp, cải tạo trái quy định ra đường. Người đó bị xử lý thế nào đối với chiếc xe, và xe có thể bị tạm giữ trước khi ra quyết định xử phạt không?",
+      "question_no_quote": "Một người lái chiếc xe máy chuyên dùng do xưởng tự lắp ráp, cải tạo trái quy định ra đường. Người đó bị xử lý thế nào đối với chiếc xe, và xe có thể bị tạm giữ trước khi ra quyết định xử phạt không?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:16/clause:3",
+          "article:48/clause:1/point:h"
+        ],
+        "source_node_id": "article:16/clause:3"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:16/clause:3",
+          "role": "tịch thu phương tiện",
+          "block_ids": [
+            "b000520"
+          ]
+        },
+        {
+          "node_id": "article:48/clause:1/point:h",
+          "role": "tạm giữ phương tiện",
+          "block_ids": [
+            "b001249",
+            "b001257"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000520"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 7,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-044",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một cơ sở đăng kiểm giao việc của đăng kiểm viên cho người không đủ điều kiện. Cơ sở này bị phạt bao nhiêu và có bị tước giấy chứng nhận đủ điều kiện hoạt động không, trong bao lâu?",
+      "question_no_quote": "Một cơ sở đăng kiểm giao việc của đăng kiểm viên cho người không đủ điều kiện. Cơ sở này bị phạt bao nhiêu và có bị tước giấy chứng nhận đủ điều kiện hoạt động không, trong bao lâu?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:40/clause:2/point:c",
+          "article:40/clause:6/point:b"
+        ],
+        "source_node_id": "article:40/clause:2/point:c"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:40/clause:2/point:c",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b001045",
+            "b001048"
+          ]
+        },
+        {
+          "node_id": "article:40/clause:6/point:b",
+          "role": "tước giấy chứng nhận",
+          "block_ids": [
+            "b001067",
+            "b001069"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b001045",
+        "b001048"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 8,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-045",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một nhóm thanh niên đã đủ 18 tuổi đá bóng trái phép trên đường bộ. Mỗi người bị phạt bao nhiêu và Trưởng Công an xã có thẩm quyền xử phạt không?",
+      "question_no_quote": "Một nhóm thanh niên đã đủ 18 tuổi đá bóng trái phép trên đường bộ. Mỗi người bị phạt bao nhiêu và Trưởng Công an xã có thẩm quyền xử phạt không?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:12/clause:2/point:b",
+          "article:41/clause:4/point:g"
+        ],
+        "source_node_id": "article:12/clause:2/point:b"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:12/clause:2/point:b",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000392",
+            "b000394"
+          ]
+        },
+        {
+          "node_id": "article:41/clause:4/point:g",
+          "role": "thẩm quyền Trưởng Công an cấp xã",
+          "block_ids": [
+            "b001096",
+            "b001103"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000392",
+        "b000394"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 5,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-046",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một người điều khiển chiếc xe máy do cơ sở không phép tự sản xuất, lắp ráp trái quy định đi trên đường bộ. Chiếc xe bị xử lý thế nào, và cảnh sát có được tạm giữ xe trước khi ra quyết định xử phạt không?",
+      "question_no_quote": "Một người điều khiển chiếc xe máy do cơ sở không phép tự sản xuất, lắp ráp trái quy định đi trên đường bộ. Chiếc xe bị xử lý thế nào, và cảnh sát có được tạm giữ xe trước khi ra quyết định xử phạt không?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:14/clause:4",
+          "article:48/clause:1/point:g"
+        ],
+        "source_node_id": "article:14/clause:4"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:14/clause:4",
+          "role": "tịch thu phương tiện",
+          "block_ids": [
+            "b000492"
+          ]
+        },
+        {
+          "node_id": "article:48/clause:1/point:g",
+          "role": "tạm giữ phương tiện",
+          "block_ids": [
+            "b001249",
+            "b001256"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000492"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 7,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-047",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một tài xế được bệnh viện thuê (không phải chủ xe) lái xe cứu thương mà thiết bị giám sát hành trình trên xe không hoạt động. Tài xế bị phạt bao nhiêu và có bị trừ điểm giấy phép lái xe không?",
+      "question_no_quote": "Một tài xế được bệnh viện thuê (không phải chủ xe) lái xe cứu thương mà thiết bị giám sát hành trình trên xe không hoạt động. Tài xế bị phạt bao nhiêu và có bị trừ điểm giấy phép lái xe không?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:30/clause:2",
+          "article:30/clause:3"
+        ],
+        "source_node_id": "article:30/clause:2"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:30/clause:2",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000788"
+          ]
+        },
+        {
+          "node_id": "article:30/clause:3",
+          "role": "trừ điểm",
+          "block_ids": [
+            "b000789"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000788"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 7,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-048",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một tài xế làm thuê (không phải cá nhân kinh doanh vận tải tự lái) điều khiển ô tô kinh doanh vận tải đưa đón học sinh, nhưng xe không gắn biển báo hiệu cho biết đây là xe chở học sinh. Tài xế bị phạt bao nhiêu và bị trừ mấy điểm giấy phép lái xe?",
+      "question_no_quote": "Một tài xế làm thuê (không phải cá nhân kinh doanh vận tải tự lái) điều khiển ô tô kinh doanh vận tải đưa đón học sinh, nhưng xe không gắn biển báo hiệu cho biết đây là xe chở học sinh. Tài xế bị phạt bao nhiêu và bị trừ mấy điểm giấy phép lái xe?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:27/clause:3/point:d",
+          "article:27/clause:4"
+        ],
+        "source_node_id": "article:27/clause:3/point:d"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:27/clause:3/point:d",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000768",
+            "b000772"
+          ]
+        },
+        {
+          "node_id": "article:27/clause:4",
+          "role": "trừ điểm",
+          "block_ids": [
+            "b000773"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000768",
+        "b000772"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 6,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-049",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một tài xế (không phải chủ xe) lái ô tô đã tháo bộ phận giảm thanh, xe xả khói và gây ồn vượt quy chuẩn môi trường. Tài xế bị phạt bao nhiêu và buộc phải khắc phục thế nào?",
+      "question_no_quote": "Một tài xế (không phải chủ xe) lái ô tô đã tháo bộ phận giảm thanh, xe xả khói và gây ồn vượt quy chuẩn môi trường. Tài xế bị phạt bao nhiêu và buộc phải khắc phục thế nào?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:13/clause:2/point:c",
+          "article:13/clause:11/point:a"
+        ],
+        "source_node_id": "article:13/clause:2/point:c"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:13/clause:2/point:c",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000433",
+            "b000436"
+          ]
+        },
+        {
+          "node_id": "article:13/clause:11/point:a",
+          "role": "buộc lắp, khôi phục thiết bị",
+          "block_ids": [
+            "b000466",
+            "b000467"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000433",
+        "b000436"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 4,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-050",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một người đi bộ trèo qua dải phân cách để sang đường. Người đó bị phạt bao nhiêu và Trưởng Công an xã có thẩm quyền xử phạt không?",
+      "question_no_quote": "Một người đi bộ trèo qua dải phân cách để sang đường. Người đó bị phạt bao nhiêu và Trưởng Công an xã có thẩm quyền xử phạt không?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:10/clause:1/point:a",
+          "article:41/clause:4/point:đ"
+        ],
+        "source_node_id": "article:10/clause:1/point:a"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:10/clause:1/point:a",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000368",
+            "b000369"
+          ]
+        },
+        {
+          "node_id": "article:41/clause:4/point:đ",
+          "role": "thẩm quyền Trưởng Công an cấp xã",
+          "block_ids": [
+            "b001096",
+            "b001101"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000368",
+        "b000369"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 5,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-051",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một ô tô biển số nước ngoài vào Việt Nam theo diện tạm nhập nhưng tiếp tục lưu hành trên lãnh thổ Việt Nam quá thời hạn được phép. Người điều khiển bị phạt bao nhiêu và phải chịu biện pháp khắc phục hậu quả nào?",
+      "question_no_quote": "Một ô tô biển số nước ngoài vào Việt Nam theo diện tạm nhập nhưng tiếp tục lưu hành trên lãnh thổ Việt Nam quá thời hạn được phép. Người điều khiển bị phạt bao nhiêu và phải chịu biện pháp khắc phục hậu quả nào?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:37/clause:6",
+          "article:37/clause:7"
+        ],
+        "source_node_id": "article:37/clause:6"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:37/clause:6",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000971"
+          ]
+        },
+        {
+          "node_id": "article:37/clause:7",
+          "role": "buộc tái xuất",
+          "block_ids": [
+            "b000972"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000971"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 8,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-052",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một người trực tiếp điều khiển mô tô tham gia đua xe trái phép trên đường giao thông, hành vi chỉ bị xử lý hành chính. Chiếc xe bị xử lý thế nào, người này có bị tước giấy phép lái xe không, và xe có thể bị tạm giữ không?",
+      "question_no_quote": "Một người trực tiếp điều khiển mô tô tham gia đua xe trái phép trên đường giao thông, hành vi chỉ bị xử lý hành chính. Chiếc xe bị xử lý thế nào, người này có bị tước giấy phép lái xe không, và xe có thể bị tạm giữ không?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:35/clause:3/point:b",
+          "article:35/clause:4",
+          "article:48/clause:1/point:n"
+        ],
+        "source_node_id": "article:35/clause:3/point:b"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:35/clause:3/point:b",
+          "role": "tịch thu phương tiện",
+          "block_ids": [
+            "b000945",
+            "b000947"
+          ]
+        },
+        {
+          "node_id": "article:35/clause:4",
+          "role": "tước giấy phép lái xe",
+          "block_ids": [
+            "b000948"
+          ]
+        },
+        {
+          "node_id": "article:48/clause:1/point:n",
+          "role": "tạm giữ phương tiện",
+          "block_ids": [
+            "b001249",
+            "b001262"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000945",
+        "b000947"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 6,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-053",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một tài xế (không phải chủ xe) chở hàng siêu trọng có giấy phép lưu hành còn hạn nhưng đi sai tuyến đường ghi trong giấy phép. Tài xế bị phạt bao nhiêu, bị trừ mấy điểm, và nếu làm hư hại cầu, đường thì sao?",
+      "question_no_quote": "Một tài xế (không phải chủ xe) chở hàng siêu trọng có giấy phép lưu hành còn hạn nhưng đi sai tuyến đường ghi trong giấy phép. Tài xế bị phạt bao nhiêu, bị trừ mấy điểm, và nếu làm hư hại cầu, đường thì sao?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:22/clause:3/point:c",
+          "article:22/clause:6/point:b",
+          "article:22/clause:4"
+        ],
+        "source_node_id": "article:22/clause:3/point:c"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:22/clause:3/point:c",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000678",
+            "b000681"
+          ]
+        },
+        {
+          "node_id": "article:22/clause:6/point:b",
+          "role": "trừ điểm",
+          "block_ids": [
+            "b000685",
+            "b000687"
+          ]
+        },
+        {
+          "node_id": "article:22/clause:4",
+          "role": "khôi phục khi hư hại cầu đường",
+          "block_ids": [
+            "b000683"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000678",
+        "b000681"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 8,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-054",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Tài xế một xe chở người bốn bánh có gắn động cơ (loại xe chở khách tham quan, vận tốc thiết kế không quá 30 km/h) chở nhiều người hơn số người được phép. Tài xế bị phạt bao nhiêu và Cảnh sát trật tự có thẩm quyền xử phạt không?",
+      "question_no_quote": "Tài xế một xe chở người bốn bánh có gắn động cơ (loại xe chở khách tham quan, vận tốc thiết kế không quá 30 km/h) chở nhiều người hơn số người được phép. Tài xế bị phạt bao nhiêu và Cảnh sát trật tự có thẩm quyền xử phạt không?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:28/clause:1",
+          "article:41/clause:3/point:m"
+        ],
+        "source_node_id": "article:28/clause:1"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:28/clause:1",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000775"
+          ]
+        },
+        {
+          "node_id": "article:41/clause:3/point:m",
+          "role": "thẩm quyền Cảnh sát trật tự",
+          "block_ids": [
+            "b001082",
+            "b001094"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000775"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 5,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-055",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một tài xế (không phải chủ xe) lái xe tải chở hàng vượt 70% khối lượng hàng cho phép ghi trong giấy chứng nhận kiểm định. Tài xế bị phạt bao nhiêu, bị trừ mấy điểm và tại chỗ phải làm gì với số hàng?",
+      "question_no_quote": "Một tài xế (không phải chủ xe) lái xe tải chở hàng vượt 70% khối lượng hàng cho phép ghi trong giấy chứng nhận kiểm định. Tài xế bị phạt bao nhiêu, bị trừ mấy điểm và tại chỗ phải làm gì với số hàng?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:21/clause:6/point:a",
+          "article:21/clause:13/point:b",
+          "article:47/clause:5/point:c"
+        ],
+        "source_node_id": "article:21/clause:6/point:a"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:21/clause:6/point:a",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000646",
+            "b000647"
+          ]
+        },
+        {
+          "node_id": "article:21/clause:13/point:b",
+          "role": "trừ điểm",
+          "block_ids": [
+            "b000667",
+            "b000669"
+          ]
+        },
+        {
+          "node_id": "article:47/clause:5/point:c",
+          "role": "buộc hạ tải",
+          "block_ids": [
+            "b001217",
+            "b001220"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000646",
+        "b000647"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 7,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-056",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Tài xế ô tô chở thịt tươi sống không tuân thủ yêu cầu về vệ sinh, phòng dịch khi vận chuyển. Tài xế bị phạt bao nhiêu và có bị trừ điểm giấy phép lái xe không?",
+      "question_no_quote": "Tài xế ô tô chở thịt tươi sống không tuân thủ yêu cầu về vệ sinh, phòng dịch khi vận chuyển. Tài xế bị phạt bao nhiêu và có bị trừ điểm giấy phép lái xe không?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:24/clause:2",
+          "article:24/clause:3"
+        ],
+        "source_node_id": "article:24/clause:2"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:24/clause:2",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000700"
+          ]
+        },
+        {
+          "node_id": "article:24/clause:3",
+          "role": "trừ điểm",
+          "block_ids": [
+            "b000701"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000700"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 7,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-057",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một người lái máy lu (xe máy chuyên dùng) trên đường mà không có bằng hay chứng chỉ điều khiển xe máy chuyên dùng. Người này bị phạt bao nhiêu và có thể bị tạm giữ phương tiện không?",
+      "question_no_quote": "Một người lái máy lu (xe máy chuyên dùng) trên đường mà không có bằng hay chứng chỉ điều khiển xe máy chuyên dùng. Người này bị phạt bao nhiêu và có thể bị tạm giữ phương tiện không?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:19/clause:2",
+          "article:48/clause:1/point:k"
+        ],
+        "source_node_id": "article:19/clause:2"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:19/clause:2",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000576"
+          ]
+        },
+        {
+          "node_id": "article:48/clause:1/point:k",
+          "role": "tạm giữ phương tiện",
+          "block_ids": [
+            "b001249",
+            "b001259"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000576"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 8,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-058",
+      "category": "scenario_R",
+      "type": "R",
+      "question": "Một tài xế ô tô lạng lách, đánh võng trên đường nhưng không gây tai nạn. Người này bị phạt bao nhiêu, có bị tước bằng lái không, xe có thể bị tạm giữ không, và nếu tái phạm theo quy định pháp luật thì bị xử lý ra sao?",
+      "question_no_quote": "Một tài xế ô tô lạng lách, đánh võng trên đường nhưng không gây tai nạn. Người này bị phạt bao nhiêu, có bị tước bằng lái không, xe có thể bị tạm giữ không, và nếu tái phạm theo quy định pháp luật thì bị xử lý ra sao?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:6/clause:12",
+          "article:6/clause:15/point:b",
+          "article:48/clause:1/point:a",
+          "article:6/clause:14"
+        ],
+        "source_node_id": "article:6/clause:12"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:6/clause:12",
+          "role": "hành vi + mức phạt",
+          "block_ids": [
+            "b000177"
+          ]
+        },
+        {
+          "node_id": "article:6/clause:15/point:b",
+          "role": "tước giấy phép lái xe",
+          "block_ids": [
+            "b000180",
+            "b000182"
+          ]
+        },
+        {
+          "node_id": "article:48/clause:1/point:a",
+          "role": "tạm giữ phương tiện",
+          "block_ids": [
+            "b001249",
+            "b001250"
+          ]
+        },
+        {
+          "node_id": "article:6/clause:14",
+          "role": "tái phạm: tịch thu phương tiện",
+          "block_ids": [
+            "b000179"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000177"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 6,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-059",
+      "category": "scenario_F",
+      "type": "F",
+      "question": "Chánh Thanh tra Sở Giao thông vận tải được quyền áp dụng biện pháp buộc khôi phục lại tình trạng ban đầu bị thay đổi do vi phạm giao thông gây ra không?",
+      "question_no_quote": "Chánh Thanh tra Sở Giao thông vận tải được quyền áp dụng biện pháp buộc khôi phục lại tình trạng ban đầu bị thay đổi do vi phạm giao thông gây ra không?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:44/clause:2/point:đ",
+          "article:3/clause:3/point:a"
+        ],
+        "source_node_id": "article:44/clause:2/point:đ"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:44/clause:2/point:đ",
+          "role": "nguồn: quyền áp dụng biện pháp",
+          "block_ids": [
+            "b001166",
+            "b001171"
+          ]
+        },
+        {
+          "node_id": "article:3/clause:3/point:a",
+          "role": "đích: biện pháp khôi phục",
+          "block_ids": [
+            "b000038",
+            "b000039"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b001166",
+        "b001171"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 8,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-060",
+      "category": "scenario_F",
+      "type": "F",
+      "question": "Khi đấu nối một tuyến đường khác vào đường cao tốc thì vị trí đấu nối phải đáp ứng những yêu cầu gì?",
+      "question_no_quote": "Khi đấu nối một tuyến đường khác vào đường cao tốc thì vị trí đấu nối phải đáp ứng những yêu cầu gì?",
+      "document": {
+        "id": "luat_35_2024_qh15_v1",
+        "source_filename": "luat_35_2024_qh15_v1.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:30/clause:3/point:b",
+          "article:30/clause:3/point:a",
+          "article:30/clause:3/point:c"
+        ],
+        "source_node_id": "article:30/clause:3/point:b"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:30/clause:3/point:b",
+          "role": "nguồn",
+          "block_ids": [
+            "b000413",
+            "b000415"
+          ]
+        },
+        {
+          "node_id": "article:30/clause:3/point:a",
+          "role": "đích",
+          "block_ids": [
+            "b000413",
+            "b000414"
+          ]
+        },
+        {
+          "node_id": "article:30/clause:3/point:c",
+          "role": "đích",
+          "block_ids": [
+            "b000413",
+            "b000416"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000413",
+        "b000415"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 5,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-061",
+      "category": "scenario_F",
+      "type": "F",
+      "question": "Thông tin về sức khỏe của tài xế và người lái xe máy chuyên dùng (nơi khám, thời gian và kết quả khám) trong cơ sở dữ liệu trật tự an toàn giao thông được thu thập từ những nguồn nào?",
+      "question_no_quote": "Thông tin về sức khỏe của tài xế và người lái xe máy chuyên dùng (nơi khám, thời gian và kết quả khám) trong cơ sở dữ liệu trật tự an toàn giao thông được thu thập từ những nguồn nào?",
+      "document": {
+        "id": "nghi_dinh_151_2024_nd_cp",
+        "source_filename": "nghi_dinh_151_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:12/clause:9",
+          "article:12/clause:1/point:a",
+          "article:12/clause:1/point:đ",
+          "article:11/clause:13"
+        ],
+        "source_node_id": "article:12/clause:9"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:12/clause:9",
+          "role": "nguồn",
+          "block_ids": [
+            "b000200",
+            "b000201",
+            "b000202"
+          ]
+        },
+        {
+          "node_id": "article:12/clause:1/point:a",
+          "role": "đích",
+          "block_ids": [
+            "b000175",
+            "b000176"
+          ]
+        },
+        {
+          "node_id": "article:12/clause:1/point:đ",
+          "role": "đích",
+          "block_ids": [
+            "b000175",
+            "b000180"
+          ]
+        },
+        {
+          "node_id": "article:11/clause:13",
+          "role": "nhóm thông tin được thu thập",
+          "block_ids": [
+            "b000173"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000200",
+        "b000201",
+        "b000202"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 6,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-062",
+      "category": "scenario_F",
+      "type": "F",
+      "question": "Xe cơ giới chạy thử nghiệm để nghiên cứu phát triển muốn ra đường thì được cấp đăng ký, biển số tạm thời khi nào, và ai quy định yêu cầu kỹ thuật cho loại xe này?",
+      "question_no_quote": "Xe cơ giới chạy thử nghiệm để nghiên cứu phát triển muốn ra đường thì được cấp đăng ký, biển số tạm thời khi nào, và ai quy định yêu cầu kỹ thuật cho loại xe này?",
+      "document": {
+        "id": "luat_36_2024_qh15_v1",
+        "source_filename": "luat_36_2024_qh15_v1.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:39/clause:5/point:c",
+          "article:42/clause:5/point:h"
+        ],
+        "source_node_id": "article:39/clause:5/point:c"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:39/clause:5/point:c",
+          "role": "nguồn",
+          "block_ids": [
+            "b000439",
+            "b000442"
+          ]
+        },
+        {
+          "node_id": "article:42/clause:5/point:h",
+          "role": "đích",
+          "block_ids": [
+            "b000481",
+            "b000489"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000439",
+        "b000442"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 4,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-063",
+      "category": "scenario_F",
+      "type": "F",
+      "question": "Tôi là người đứng tên đăng ký một chiếc ô tô, đã bán xe cho người khác nhưng chưa làm thủ tục thu hồi giấy đăng ký và biển số. Tôi có còn phải chịu trách nhiệm của chủ xe không?",
+      "question_no_quote": "Tôi là người đứng tên đăng ký một chiếc ô tô, đã bán xe cho người khác nhưng chưa làm thủ tục thu hồi giấy đăng ký và biển số. Tôi có còn phải chịu trách nhiệm của chủ xe không?",
+      "document": {
+        "id": "luat_36_2024_qh15_v1",
+        "source_filename": "luat_36_2024_qh15_v1.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:43/clause:2/point:c",
+          "article:39/clause:6/point:a"
+        ],
+        "source_node_id": "article:43/clause:2/point:c"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:43/clause:2/point:c",
+          "role": "nguồn",
+          "block_ids": [
+            "b000494",
+            "b000497"
+          ]
+        },
+        {
+          "node_id": "article:39/clause:6/point:a",
+          "role": "đích: trường hợp chuyển quyền sở hữu",
+          "block_ids": [
+            "b000443",
+            "b000444"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000494",
+        "b000497"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 6,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-064",
+      "category": "scenario_F",
+      "type": "F",
+      "question": "Trung tâm sát hạch lái xe bị mất giấy phép sát hạch thì phải gửi văn bản đề nghị cấp lại đến cơ quan nào?",
+      "question_no_quote": "Trung tâm sát hạch lái xe bị mất giấy phép sát hạch thì phải gửi văn bản đề nghị cấp lại đến cơ quan nào?",
+      "document": {
+        "id": "nghi_dinh_94_2026_nd_cp",
+        "source_filename": "nghi_dinh_94_2026_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:29/clause:2/point:a",
+          "article:26/clause:1"
+        ],
+        "source_node_id": "article:29/clause:2/point:a"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:29/clause:2/point:a",
+          "role": "nguồn",
+          "block_ids": [
+            "b000281",
+            "b000282"
+          ]
+        },
+        {
+          "node_id": "article:26/clause:1",
+          "role": "đích: cơ quan có thẩm quyền",
+          "block_ids": [
+            "b000259",
+            "b000260"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000281",
+        "b000282"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 6,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-065",
+      "category": "scenario_F",
+      "type": "F",
+      "question": "Một cá nhân là chủ xe cứu thương tự mình lái chiếc xe chưa gắn thiết bị ghi nhận hình ảnh người lái. Người này bị xử phạt theo mức dành cho người lái hay cho chủ xe, và mức phạt là bao nhiêu?",
+      "question_no_quote": "Một cá nhân là chủ xe cứu thương tự mình lái chiếc xe chưa gắn thiết bị ghi nhận hình ảnh người lái. Người này bị xử phạt theo mức dành cho người lái hay cho chủ xe, và mức phạt là bao nhiêu?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:47/clause:3/point:h",
+          "article:30/clause:1",
+          "article:32/clause:7/point:n"
+        ],
+        "source_node_id": "article:47/clause:3/point:h"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:47/clause:3/point:h",
+          "role": "nguồn: nguyên tắc chủ xe trực tiếp lái",
+          "block_ids": [
+            "b001196",
+            "b001204"
+          ]
+        },
+        {
+          "node_id": "article:30/clause:1",
+          "role": "đích: hành vi của người lái",
+          "block_ids": [
+            "b000787"
+          ]
+        },
+        {
+          "node_id": "article:32/clause:7/point:n",
+          "role": "hành vi tương ứng của chủ xe, mức phạt áp dụng",
+          "block_ids": [
+            "b000812",
+            "b000825"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b001196",
+        "b001204"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 8,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-066",
+      "category": "scenario_F",
+      "type": "F",
+      "question": "Cảnh sát cơ động có thẩm quyền xử phạt người đi xe máy vượt đèn đỏ không, và mức phạt cho hành vi này là bao nhiêu?",
+      "question_no_quote": "Cảnh sát cơ động có thẩm quyền xử phạt người đi xe máy vượt đèn đỏ không, và mức phạt cho hành vi này là bao nhiêu?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:41/clause:3/point:b",
+          "article:7/clause:7/point:c"
+        ],
+        "source_node_id": "article:41/clause:3/point:b"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:41/clause:3/point:b",
+          "role": "nguồn: thẩm quyền",
+          "block_ids": [
+            "b001082",
+            "b001084"
+          ]
+        },
+        {
+          "node_id": "article:7/clause:7/point:c",
+          "role": "đích: hành vi + mức phạt",
+          "block_ids": [
+            "b000239",
+            "b000242"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b001082",
+        "b001084"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 5,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-067",
+      "category": "scenario_F",
+      "type": "F",
+      "question": "Khi xe quá tải trọng được cho phép lưu hành mà gây hư hỏng cầu, đường thì những ai phải bồi thường, và ai chịu chi phí gia cường công trình trước đó?",
+      "question_no_quote": "Khi xe quá tải trọng được cho phép lưu hành mà gây hư hỏng cầu, đường thì những ai phải bồi thường, và ai chịu chi phí gia cường công trình trước đó?",
+      "document": {
+        "id": "luat_36_2024_qh15_v1",
+        "source_filename": "luat_36_2024_qh15_v1.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:52/clause:4/point:d",
+          "article:52/clause:4/point:a",
+          "article:52/clause:4/point:b",
+          "article:52/clause:4/point:c"
+        ],
+        "source_node_id": "article:52/clause:4/point:d"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:52/clause:4/point:d",
+          "role": "nguồn",
+          "block_ids": [
+            "b000582",
+            "b000586"
+          ]
+        },
+        {
+          "node_id": "article:52/clause:4/point:a",
+          "role": "đích",
+          "block_ids": [
+            "b000582",
+            "b000583"
+          ]
+        },
+        {
+          "node_id": "article:52/clause:4/point:b",
+          "role": "đích",
+          "block_ids": [
+            "b000582",
+            "b000584"
+          ]
+        },
+        {
+          "node_id": "article:52/clause:4/point:c",
+          "role": "đích",
+          "block_ids": [
+            "b000582",
+            "b000585"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000582",
+        "b000586"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 4,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-068",
+      "category": "scenario_F",
+      "type": "F",
+      "question": "Có hai tình huống về tước giấy phép lái xe. Thứ nhất, bằng lái ô tô chỉ còn hạn hai tháng nhưng người lái bị tước ba tháng thì có bị ra quyết định tước không? Thứ hai, nếu bằng là loại tích hợp mô tô và ô tô và người đó bị tước khi đang lái mô tô thì phần nào bị tước?",
+      "question_no_quote": "Có hai tình huống về tước giấy phép lái xe. Thứ nhất, bằng lái ô tô chỉ còn hạn hai tháng nhưng người lái bị tước ba tháng thì có bị ra quyết định tước không? Thứ hai, nếu bằng là loại tích hợp mô tô và ô tô và người đó bị tước khi đang lái mô tô thì phần nào bị tước?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:5/clause:5",
+          "article:5/clause:6"
+        ],
+        "source_node_id": "article:5/clause:5"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:5/clause:5",
+          "role": "nguồn",
+          "block_ids": [
+            "b000086"
+          ]
+        },
+        {
+          "node_id": "article:5/clause:6",
+          "role": "đích",
+          "block_ids": [
+            "b000087"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000086"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 4,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-069",
+      "category": "scenario_F",
+      "type": "F",
+      "question": "Một trung tâm sát hạch lái xe đã hai lần bị tước giấy phép sát hạch trong vòng 12 tháng. Trung tâm có bị thu hồi giấy phép không, và quyết định thu hồi phải được ban hành trong thời hạn bao lâu?",
+      "question_no_quote": "Một trung tâm sát hạch lái xe đã hai lần bị tước giấy phép sát hạch trong vòng 12 tháng. Trung tâm có bị thu hồi giấy phép không, và quyết định thu hồi phải được ban hành trong thời hạn bao lâu?",
+      "document": {
+        "id": "nghi_dinh_94_2026_nd_cp",
+        "source_filename": "nghi_dinh_94_2026_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:30/clause:2/point:a",
+          "article:30/clause:1/point:c"
+        ],
+        "source_node_id": "article:30/clause:2/point:a"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:30/clause:2/point:a",
+          "role": "nguồn: trình tự thu hồi",
+          "block_ids": [
+            "b000295",
+            "b000296"
+          ]
+        },
+        {
+          "node_id": "article:30/clause:1/point:c",
+          "role": "đích: trường hợp thu hồi (tước từ 2 lần trong 18 tháng)",
+          "block_ids": [
+            "b000287",
+            "b000290"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000295",
+        "b000296"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 6,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-070",
+      "category": "scenario_F",
+      "type": "F",
+      "question": "Theo bản gốc Nghị định 168/2024, Chủ tịch Ủy ban nhân dân cấp huyện được quyền áp dụng biện pháp buộc tái xuất phương tiện khỏi Việt Nam đối với vi phạm giao thông đường bộ không?",
+      "question_no_quote": "Theo bản gốc Nghị định 168/2024, Chủ tịch Ủy ban nhân dân cấp huyện được quyền áp dụng biện pháp buộc tái xuất phương tiện khỏi Việt Nam đối với vi phạm giao thông đường bộ không?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:42/clause:2/point:đ",
+          "article:3/clause:3/point:c"
+        ],
+        "source_node_id": "article:42/clause:2/point:đ"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:42/clause:2/point:đ",
+          "role": "nguồn",
+          "block_ids": [
+            "b001118",
+            "b001123"
+          ]
+        },
+        {
+          "node_id": "article:3/clause:3/point:c",
+          "role": "đích: buộc tái xuất",
+          "block_ids": [
+            "b000038",
+            "b000041"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b001118",
+        "b001123"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 8,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-071",
+      "category": "scenario_F",
+      "type": "F",
+      "question": "Một tuyến cao tốc đã khai thác từ trước khi Luật Đường bộ có hiệu lực nhưng chưa có đường gom hoặc đường bên, chưa có trạm dừng nghỉ. Việc đầu tư bổ sung các công trình này theo lộ trình do ai quy định?",
+      "question_no_quote": "Một tuyến cao tốc đã khai thác từ trước khi Luật Đường bộ có hiệu lực nhưng chưa có đường gom hoặc đường bên, chưa có trạm dừng nghỉ. Việc đầu tư bổ sung các công trình này theo lộ trình do ai quy định?",
+      "document": {
+        "id": "luat_35_2024_qh15_v1",
+        "source_filename": "luat_35_2024_qh15_v1.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:86/clause:2",
+          "article:47/clause:2"
+        ],
+        "source_node_id": "article:86/clause:2"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:86/clause:2",
+          "role": "nguồn",
+          "block_ids": [
+            "b000935",
+            "b000936"
+          ]
+        },
+        {
+          "node_id": "article:47/clause:2",
+          "role": "đích: các công trình phải đầu tư đồng bộ",
+          "block_ids": [
+            "b000578",
+            "b000579",
+            "b000580",
+            "b000581",
+            "b000582",
+            "b000583"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000935",
+        "b000936"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 5,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-072",
+      "category": "scenario_F",
+      "type": "F",
+      "question": "Một công ty dùng ô tô của mình chở chính người lao động của công ty đi làm, không thu tiền, chi phí tính vào chi phí sản xuất. Đây có phải là kinh doanh vận tải không?",
+      "question_no_quote": "Một công ty dùng ô tô của mình chở chính người lao động của công ty đi làm, không thu tiền, chi phí tính vào chi phí sản xuất. Đây có phải là kinh doanh vận tải không?",
+      "document": {
+        "id": "luat_35_2024_qh15_v1",
+        "source_filename": "luat_35_2024_qh15_v1.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:56/clause:5",
+          "article:56/clause:12"
+        ],
+        "source_node_id": "article:56/clause:5"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:56/clause:5",
+          "role": "nguồn: định nghĩa kinh doanh vận tải, trừ vận tải nội bộ",
+          "block_ids": [
+            "b000674"
+          ]
+        },
+        {
+          "node_id": "article:56/clause:12",
+          "role": "đích: vận tải nội bộ",
+          "block_ids": [
+            "b000687",
+            "b000688",
+            "b000689"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000674"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 4,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-073",
+      "category": "scenario_F",
+      "type": "F",
+      "question": "Sau khi kết thúc khóa tập huấn, cơ sở đào tạo phải gửi văn bản đề nghị kiểm tra để cấp giấy chứng nhận cho giáo viên dạy lái xe thực hành trong thời hạn bao lâu, kèm hồ sơ gồm những gì?",
+      "question_no_quote": "Sau khi kết thúc khóa tập huấn, cơ sở đào tạo phải gửi văn bản đề nghị kiểm tra để cấp giấy chứng nhận cho giáo viên dạy lái xe thực hành trong thời hạn bao lâu, kèm hồ sơ gồm những gì?",
+      "document": {
+        "id": "nghi_dinh_94_2026_nd_cp",
+        "source_filename": "nghi_dinh_94_2026_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:12/clause:2/point:b",
+          "article:12/clause:1"
+        ],
+        "source_node_id": "article:12/clause:2/point:b"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:12/clause:2/point:b",
+          "role": "nguồn",
+          "block_ids": [
+            "b000105",
+            "b000110",
+            "b000111",
+            "b000112",
+            "b000113"
+          ]
+        },
+        {
+          "node_id": "article:12/clause:1",
+          "role": "đích: thành phần hồ sơ",
+          "block_ids": [
+            "b000099",
+            "b000100",
+            "b000101",
+            "b000102",
+            "b000103",
+            "b000104"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000105",
+        "b000110",
+        "b000111",
+        "b000112",
+        "b000113"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 6,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-074",
+      "category": "scenario_F",
+      "type": "F",
+      "question": "Bộ Công an, với tư cách cơ quan quản lý cơ sở dữ liệu về đăng ký xe cơ giới (trừ xe quân sự), có trách nhiệm gì trong việc bổ sung, điều chỉnh và đồng bộ thông tin với cơ sở dữ liệu trật tự an toàn giao thông?",
+      "question_no_quote": "Bộ Công an, với tư cách cơ quan quản lý cơ sở dữ liệu về đăng ký xe cơ giới (trừ xe quân sự), có trách nhiệm gì trong việc bổ sung, điều chỉnh và đồng bộ thông tin với cơ sở dữ liệu trật tự an toàn giao thông?",
+      "document": {
+        "id": "nghi_dinh_151_2024_nd_cp",
+        "source_filename": "nghi_dinh_151_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:13/clause:2",
+          "article:10/clause:3/point:a"
+        ],
+        "source_node_id": "article:13/clause:2"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:13/clause:2",
+          "role": "nguồn",
+          "block_ids": [
+            "b000208"
+          ]
+        },
+        {
+          "node_id": "article:10/clause:3/point:a",
+          "role": "đích: cơ sở dữ liệu do Bộ Công an quản lý",
+          "block_ids": [
+            "b000115",
+            "b000116"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000208"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 7,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-075",
+      "category": "scenario_F",
+      "type": "F",
+      "question": "Xe tương tự xe ô tô hoặc xe mô tô có thuộc nhóm xe cơ giới không, và pháp luật định nghĩa xe ô tô, xe mô tô (làm căn cứ so sánh) như thế nào?",
+      "question_no_quote": "Xe tương tự xe ô tô hoặc xe mô tô có thuộc nhóm xe cơ giới không, và pháp luật định nghĩa xe ô tô, xe mô tô (làm căn cứ so sánh) như thế nào?",
+      "document": {
+        "id": "luat_36_2024_qh15_v1",
+        "source_filename": "luat_36_2024_qh15_v1.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:34/clause:1/point:h",
+          "article:34/clause:1/point:a",
+          "article:34/clause:1/point:e"
+        ],
+        "source_node_id": "article:34/clause:1/point:h"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:34/clause:1/point:h",
+          "role": "nguồn: xe tương tự",
+          "block_ids": [
+            "b000352",
+            "b000360"
+          ]
+        },
+        {
+          "node_id": "article:34/clause:1/point:a",
+          "role": "đích: định nghĩa xe ô tô",
+          "block_ids": [
+            "b000352",
+            "b000353"
+          ]
+        },
+        {
+          "node_id": "article:34/clause:1/point:e",
+          "role": "đích: định nghĩa xe mô tô",
+          "block_ids": [
+            "b000352",
+            "b000358"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000352",
+        "b000360"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 3,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-076",
+      "category": "scenario_S",
+      "type": "S",
+      "question": "Một cơ sở thử nghiệm xe cơ giới phục vụ sản xuất, lắp ráp, nhập khẩu dùng dụng cụ đo không bảo đảm yêu cầu về đo lường để kiểm tra xe. Cơ sở bị phạt bao nhiêu?",
+      "question_no_quote": "Một cơ sở thử nghiệm xe cơ giới phục vụ sản xuất, lắp ráp, nhập khẩu dùng dụng cụ đo không bảo đảm yêu cầu về đo lường để kiểm tra xe. Cơ sở bị phạt bao nhiêu?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:40/clause:3/point:d"
+        ],
+        "source_node_id": "article:40/clause:3/point:d"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:40/clause:3/point:d",
+          "role": "quy định",
+          "block_ids": [
+            "b001053",
+            "b001057"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b001053",
+        "b001057"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 6,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-077",
+      "category": "scenario_S",
+      "type": "S",
+      "question": "Xe công an đi làm nhiệm vụ khẩn cấp được dùng tín hiệu đèn và còi như thế nào?",
+      "question_no_quote": "Xe công an đi làm nhiệm vụ khẩn cấp được dùng tín hiệu đèn và còi như thế nào?",
+      "document": {
+        "id": "nghi_dinh_151_2024_nd_cp",
+        "source_filename": "nghi_dinh_151_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:19/clause:2/point:c"
+        ],
+        "source_node_id": "article:19/clause:2/point:c"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:19/clause:2/point:c",
+          "role": "quy định",
+          "block_ids": [
+            "b000250",
+            "b000253"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000250",
+        "b000253"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 6,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-078",
+      "category": "scenario_S",
+      "type": "S",
+      "question": "Trên đường hai chiều, khi đến gần đỉnh dốc mà tầm nhìn bị che khuất thì có được vượt xe không?",
+      "question_no_quote": "Trên đường hai chiều, khi đến gần đỉnh dốc mà tầm nhìn bị che khuất thì có được vượt xe không?",
+      "document": {
+        "id": "luat_36_2024_qh15_v1",
+        "source_filename": "luat_36_2024_qh15_v1.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:14/clause:6/point:d"
+        ],
+        "source_node_id": "article:14/clause:6/point:d"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:14/clause:6/point:d",
+          "role": "quy định",
+          "block_ids": [
+            "b000174",
+            "b000178"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000174",
+        "b000178"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 4,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-079",
+      "category": "scenario_S",
+      "type": "S",
+      "question": "Theo nguyên tắc chung, mọi hành vi vi phạm luật giao thông đường bộ phải bị phát hiện và xử lý ra sao?",
+      "question_no_quote": "Theo nguyên tắc chung, mọi hành vi vi phạm luật giao thông đường bộ phải bị phát hiện và xử lý ra sao?",
+      "document": {
+        "id": "luat_36_2024_qh15_v1",
+        "source_filename": "luat_36_2024_qh15_v1.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:3/clause:5"
+        ],
+        "source_node_id": "article:3/clause:5"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:3/clause:5",
+          "role": "quy định",
+          "block_ids": [
+            "b000030"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000030"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 5,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-080",
+      "category": "scenario_S",
+      "type": "S",
+      "question": "Xe bốn bánh có gắn động cơ chở khách theo hình thức kinh doanh vận tải phải niêm yết những thông tin gì cho khách biết?",
+      "question_no_quote": "Xe bốn bánh có gắn động cơ chở khách theo hình thức kinh doanh vận tải phải niêm yết những thông tin gì cho khách biết?",
+      "document": {
+        "id": "luat_36_2024_qh15_v1",
+        "source_filename": "luat_36_2024_qh15_v1.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:48/clause:1/point:b"
+        ],
+        "source_node_id": "article:48/clause:1/point:b"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:48/clause:1/point:b",
+          "role": "quy định",
+          "block_ids": [
+            "b000541",
+            "b000543"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000541",
+        "b000543"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 7,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-081",
+      "category": "scenario_S",
+      "type": "S",
+      "question": "Học sinh trung học cơ sở được giáo dục những gì liên quan đến mũ bảo hiểm khi tham gia giao thông?",
+      "question_no_quote": "Học sinh trung học cơ sở được giáo dục những gì liên quan đến mũ bảo hiểm khi tham gia giao thông?",
+      "document": {
+        "id": "nghi_dinh_151_2024_nd_cp",
+        "source_filename": "nghi_dinh_151_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:4/clause:3/point:c"
+        ],
+        "source_node_id": "article:4/clause:3/point:c"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:4/clause:3/point:c",
+          "role": "quy định",
+          "block_ids": [
+            "b000056",
+            "b000059"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000056",
+        "b000059"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 6,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-082",
+      "category": "scenario_S",
+      "type": "S",
+      "question": "Một cá nhân là chủ ô tô thuộc loại xe phải khai báo trước khi cải tạo, nhưng đã cải tạo xe mà không khai báo với cơ quan đăng ký xe. Người này bị phạt bao nhiêu?",
+      "question_no_quote": "Một cá nhân là chủ ô tô thuộc loại xe phải khai báo trước khi cải tạo, nhưng đã cải tạo xe mà không khai báo với cơ quan đăng ký xe. Người này bị phạt bao nhiêu?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:32/clause:2/point:b"
+        ],
+        "source_node_id": "article:32/clause:2/point:b"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:32/clause:2/point:b",
+          "role": "quy định",
+          "block_ids": [
+            "b000802",
+            "b000804"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000802",
+        "b000804"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 8,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-083",
+      "category": "scenario_S",
+      "type": "S",
+      "question": "Giấy vận tải có ý nghĩa gì trong việc chở hàng hóa bằng ô tô?",
+      "question_no_quote": "Giấy vận tải có ý nghĩa gì trong việc chở hàng hóa bằng ô tô?",
+      "document": {
+        "id": "luat_35_2024_qh15_v1",
+        "source_filename": "luat_35_2024_qh15_v1.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:61/clause:1"
+        ],
+        "source_node_id": "article:61/clause:1"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:61/clause:1",
+          "role": "quy định",
+          "block_ids": [
+            "b000740"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000740"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 3,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-084",
+      "category": "scenario_S",
+      "type": "S",
+      "question": "Ai có thẩm quyền định giá dịch vụ cho xe ra, vào bến xe khách?",
+      "question_no_quote": "Ai có thẩm quyền định giá dịch vụ cho xe ra, vào bến xe khách?",
+      "document": {
+        "id": "luat_35_2024_qh15_v1",
+        "source_filename": "luat_35_2024_qh15_v1.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:72/clause:6"
+        ],
+        "source_node_id": "article:72/clause:6"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:72/clause:6",
+          "role": "quy định",
+          "block_ids": [
+            "b000826"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000826"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 5,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-085",
+      "category": "scenario_S",
+      "type": "S",
+      "question": "Theo bản gốc Nghị định 168/2024, đối với một hành vi vi phạm giao thông đường bộ của cá nhân, Trưởng Công an cấp huyện được phạt tiền tối đa bao nhiêu?",
+      "question_no_quote": "Theo bản gốc Nghị định 168/2024, đối với một hành vi vi phạm giao thông đường bộ của cá nhân, Trưởng Công an cấp huyện được phạt tiền tối đa bao nhiêu?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:43/clause:4/point:b"
+        ],
+        "source_node_id": "article:43/clause:4/point:b"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:43/clause:4/point:b",
+          "role": "quy định",
+          "block_ids": [
+            "b001142",
+            "b001144"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b001142",
+        "b001144"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 5,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-086",
+      "category": "scenario_S",
+      "type": "S",
+      "question": "Xe dùng để sát hạch lái xe mô tô cho người khuyết tật phải là loại xe nào và đáp ứng điều kiện gì?",
+      "question_no_quote": "Xe dùng để sát hạch lái xe mô tô cho người khuyết tật phải là loại xe nào và đáp ứng điều kiện gì?",
+      "document": {
+        "id": "nghi_dinh_94_2026_nd_cp",
+        "source_filename": "nghi_dinh_94_2026_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:24/clause:7/point:e"
+        ],
+        "source_node_id": "article:24/clause:7/point:e"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:24/clause:7/point:e",
+          "role": "quy định",
+          "block_ids": [
+            "b000233",
+            "b000239"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000233",
+        "b000239"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 4,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-087",
+      "category": "scenario_S",
+      "type": "S",
+      "question": "Một đơn vị muốn dùng tạm một đoạn lòng đường để tổ chức lễ hội văn hóa thì cần làm gì?",
+      "question_no_quote": "Một đơn vị muốn dùng tạm một đoạn lòng đường để tổ chức lễ hội văn hóa thì cần làm gì?",
+      "document": {
+        "id": "luat_36_2024_qh15_v1",
+        "source_filename": "luat_36_2024_qh15_v1.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:77/clause:1"
+        ],
+        "source_node_id": "article:77/clause:1"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:77/clause:1",
+          "role": "quy định",
+          "block_ids": [
+            "b000860"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000860"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 2,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-088",
+      "category": "scenario_S",
+      "type": "S",
+      "question": "Trọng tải của xe được hiểu là gì và được ghi trên những giấy tờ nào?",
+      "question_no_quote": "Trọng tải của xe được hiểu là gì và được ghi trên những giấy tờ nào?",
+      "document": {
+        "id": "thong_tu_38_2024_tt_bgtvt",
+        "source_filename": "thong_tu_38_2024_tt_bgtvt.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:3/clause:5"
+        ],
+        "source_node_id": "article:3/clause:5"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:3/clause:5",
+          "role": "quy định",
+          "block_ids": [
+            "b000021"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000021"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 3,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-089",
+      "category": "scenario_S",
+      "type": "S",
+      "question": "Chính sách phát triển hạ tầng đường bộ hướng tới những yêu cầu gì về khí hậu, môi trường và kết nối?",
+      "question_no_quote": "Chính sách phát triển hạ tầng đường bộ hướng tới những yêu cầu gì về khí hậu, môi trường và kết nối?",
+      "document": {
+        "id": "luat_35_2024_qh15_v1",
+        "source_filename": "luat_35_2024_qh15_v1.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:4/clause:1/point:a"
+        ],
+        "source_node_id": "article:4/clause:1/point:a"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:4/clause:1/point:a",
+          "role": "quy định",
+          "block_ids": [
+            "b000028",
+            "b000029"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000028",
+        "b000029"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 4,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-090",
+      "category": "scenario_S",
+      "type": "S",
+      "question": "Người có thẩm quyền xử phạt có được dùng dữ liệu trong cơ sở dữ liệu trật tự an toàn giao thông làm căn cứ xác định vi phạm không?",
+      "question_no_quote": "Người có thẩm quyền xử phạt có được dùng dữ liệu trong cơ sở dữ liệu trật tự an toàn giao thông làm căn cứ xác định vi phạm không?",
+      "document": {
+        "id": "nghi_dinh_168_2024_nd_cp",
+        "source_filename": "nghi_dinh_168_2024_nd_cp.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:47/clause:9"
+        ],
+        "source_node_id": "article:47/clause:9"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:47/clause:9",
+          "role": "quy định",
+          "block_ids": [
+            "b001241"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b001241"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 6,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-091",
+      "category": "scenario_S",
+      "type": "S",
+      "question": "Xe vượt quá khổ giới hạn cho phép của xe, dùng để chở ô tô con (đến 8 chỗ, không kể lái xe) từ cảng nhập khẩu về nơi sử dụng, có thuộc trường hợp được cấp giấy phép lưu hành không?",
+      "question_no_quote": "Xe vượt quá khổ giới hạn cho phép của xe, dùng để chở ô tô con (đến 8 chỗ, không kể lái xe) từ cảng nhập khẩu về nơi sử dụng, có thuộc trường hợp được cấp giấy phép lưu hành không?",
+      "document": {
+        "id": "luat_36_2024_qh15_v1",
+        "source_filename": "luat_36_2024_qh15_v1.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:52/clause:3/point:c"
+        ],
+        "source_node_id": "article:52/clause:3/point:c"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:52/clause:3/point:c",
+          "role": "quy định",
+          "block_ids": [
+            "b000578",
+            "b000581"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000578",
+        "b000581"
+      ],
+      "source_target_chunk_overlap": false,
+      "max_copied_words": 8,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    },
+    {
+      "id": "SC-092",
+      "category": "scenario_S",
+      "type": "S",
+      "question": "Đinh phản quang, tiêu phản quang trên đường dùng để làm gì?",
+      "question_no_quote": "Đinh phản quang, tiêu phản quang trên đường dùng để làm gì?",
+      "document": {
+        "id": "luat_36_2024_qh15_v1",
+        "source_filename": "luat_36_2024_qh15_v1.docx"
+      },
+      "reference": {
+        "target_node_ids": [
+          "article:11/clause:9"
+        ],
+        "source_node_id": "article:11/clause:9"
+      },
+      "gold_evidence": [
+        {
+          "node_id": "article:11/clause:9",
+          "role": "quy định",
+          "block_ids": [
+            "b000137"
+          ]
+        }
+      ],
+      "gold_source_block_ids": [
+        "b000137"
+      ],
+      "source_target_chunk_overlap": true,
+      "max_copied_words": 6,
+      "label_status": "reviewed_by_user_2026-12-07 (pilot + batch 2)"
+    }
+  ]
+}
