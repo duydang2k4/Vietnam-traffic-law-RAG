@@ -1,5 +1,5 @@
 {
-  "extractor_version": "0.2.3",
+  "extractor_version": "0.4.0",
   "documents": [
     {
       "source": "luat_35_2024_qh15_v1.docx",
@@ -95,9 +95,10 @@
       "articles": 11,
       "annexes": 0,
       "related_annex_files": 1,
-      "references": 7,
+      "references": 10,
       "reference_status": {
-        "resolved": 7
+        "resolved": 7,
+        "resolved_companion": 3
       },
       "annex_sources": [
         "thong_tu_65_2024_tt_bca_phu_luc.docx"

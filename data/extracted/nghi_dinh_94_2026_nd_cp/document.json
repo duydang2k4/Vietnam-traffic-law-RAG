@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1",
-  "extractor_version": "0.2.3",
+  "extractor_version": "0.4.0",
   "metadata": {
     "number": "94/2026/NĐ-CP",
     "number_evidence": "b000000/r1/c0/p0",
@@ -49343,7 +49343,34 @@
         "annex:III"
       ],
       "candidate_ids": [],
-      "reason": "targets_exist_in_same_document"
+      "reason": "targets_exist_in_same_document",
+      "forms_context": {
+        "text": "Mẫu số 01 và Mẫu số 02",
+        "span": {
+          "start": 73,
+          "end": 95
+        }
+      },
+      "target_forms": [
+        {
+          "document": null,
+          "annex_id": "annex:III",
+          "number": "01",
+          "block_ids": [
+            "b000514/r0/c0/p0",
+            "b000548"
+          ]
+        },
+        {
+          "document": null,
+          "annex_id": "annex:III",
+          "number": "02",
+          "block_ids": [
+            "b000514/r1/c0/p0",
+            "b000571"
+          ]
+        }
+      ]
     },
     {
       "id": "ref:000008",
@@ -49652,7 +49679,34 @@
         "annex:VII"
       ],
       "candidate_ids": [],
-      "reason": "targets_exist_in_same_document"
+      "reason": "targets_exist_in_same_document",
+      "forms_context": {
+        "text": "Mẫu số 01, Mẫu số 02",
+        "span": {
+          "start": 117,
+          "end": 137
+        }
+      },
+      "target_forms": [
+        {
+          "document": null,
+          "annex_id": "annex:VII",
+          "number": "01",
+          "block_ids": [
+            "b000660/r0/c0/p0",
+            "b000663"
+          ]
+        },
+        {
+          "document": null,
+          "annex_id": "annex:VII",
+          "number": "02",
+          "block_ids": [
+            "b000660/r1/c0/p0",
+            "b000675"
+          ]
+        }
+      ]
     },
     {
       "id": "ref:000025",
@@ -49785,7 +49839,34 @@
         "annex:X"
       ],
       "candidate_ids": [],
-      "reason": "targets_exist_in_same_document"
+      "reason": "targets_exist_in_same_document",
+      "forms_context": {
+        "text": "Mẫu số 01 và Mẫu số 02",
+        "span": {
+          "start": 55,
+          "end": 77
+        }
+      },
+      "target_forms": [
+        {
+          "document": null,
+          "annex_id": "annex:X",
+          "number": "01",
+          "block_ids": [
+            "b000795/r0/c0/p0",
+            "b000828"
+          ]
+        },
+        {
+          "document": null,
+          "annex_id": "annex:X",
+          "number": "02",
+          "block_ids": [
+            "b000795/r1/c0/p0",
+            "b000837"
+          ]
+        }
+      ]
     },
     {
       "id": "ref:000032",
@@ -50058,7 +50139,34 @@
         "annex:XIV"
       ],
       "candidate_ids": [],
-      "reason": "targets_exist_in_same_document"
+      "reason": "targets_exist_in_same_document",
+      "forms_context": {
+        "text": "Mẫu số 01 và Mẫu số 02",
+        "span": {
+          "start": 44,
+          "end": 66
+        }
+      },
+      "target_forms": [
+        {
+          "document": null,
+          "annex_id": "annex:XIV",
+          "number": "01",
+          "block_ids": [
+            "b001009/r0/c0/p0",
+            "b001067"
+          ]
+        },
+        {
+          "document": null,
+          "annex_id": "annex:XIV",
+          "number": "02",
+          "block_ids": [
+            "b001009/r1/c0/p0",
+            "b001110"
+          ]
+        }
+      ]
     },
     {
       "id": "ref:000047",
@@ -50094,7 +50202,25 @@
         "annex:XV"
       ],
       "candidate_ids": [],
-      "reason": "targets_exist_in_same_document"
+      "reason": "targets_exist_in_same_document",
+      "forms_context": {
+        "text": "Mẫu số 01",
+        "span": {
+          "start": 64,
+          "end": 73
+        }
+      },
+      "target_forms": [
+        {
+          "document": null,
+          "annex_id": "annex:XV",
+          "number": "01",
+          "block_ids": [
+            "b001132/r0/c0/p0",
+            "b001166"
+          ]
+        }
+      ]
     },
     {
       "id": "ref:000049",
@@ -50130,7 +50256,25 @@
         "annex:XV"
       ],
       "candidate_ids": [],
-      "reason": "targets_exist_in_same_document"
+      "reason": "targets_exist_in_same_document",
+      "forms_context": {
+        "text": "Mẫu số 01",
+        "span": {
+          "start": 134,
+          "end": 143
+        }
+      },
+      "target_forms": [
+        {
+          "document": null,
+          "annex_id": "annex:XV",
+          "number": "01",
+          "block_ids": [
+            "b001132/r0/c0/p0",
+            "b001166"
+          ]
+        }
+      ]
     },
     {
       "id": "ref:000051",
@@ -50184,7 +50328,25 @@
         "annex:XV"
       ],
       "candidate_ids": [],
-      "reason": "targets_exist_in_same_document"
+      "reason": "targets_exist_in_same_document",
+      "forms_context": {
+        "text": "Mẫu số 02",
+        "span": {
+          "start": 98,
+          "end": 107
+        }
+      },
+      "target_forms": [
+        {
+          "document": null,
+          "annex_id": "annex:XV",
+          "number": "02",
+          "block_ids": [
+            "b001132/r1/c0/p0",
+            "b001200"
+          ]
+        }
+      ]
     },
     {
       "id": "ref:000054",
@@ -50256,7 +50418,25 @@
         "annex:XV"
       ],
       "candidate_ids": [],
-      "reason": "targets_exist_in_same_document"
+      "reason": "targets_exist_in_same_document",
+      "forms_context": {
+        "text": "Mẫu số 02",
+        "span": {
+          "start": 97,
+          "end": 106
+        }
+      },
+      "target_forms": [
+        {
+          "document": null,
+          "annex_id": "annex:XV",
+          "number": "02",
+          "block_ids": [
+            "b001132/r1/c0/p0",
+            "b001200"
+          ]
+        }
+      ]
     },
     {
       "id": "ref:000058",
@@ -50405,7 +50585,34 @@
         "annex:XVII"
       ],
       "candidate_ids": [],
-      "reason": "targets_exist_in_same_document"
+      "reason": "targets_exist_in_same_document",
+      "forms_context": {
+        "text": "Mẫu số 01 và Mẫu số 02",
+        "span": {
+          "start": 87,
+          "end": 109
+        }
+      },
+      "target_forms": [
+        {
+          "document": null,
+          "annex_id": "annex:XVII",
+          "number": "01",
+          "block_ids": [
+            "b001337/r0/c0/p0",
+            "b001368"
+          ]
+        },
+        {
+          "document": null,
+          "annex_id": "annex:XVII",
+          "number": "02",
+          "block_ids": [
+            "b001337/r1/c0/p0",
+            "b001372"
+          ]
+        }
+      ]
     },
     {
       "id": "ref:000066",
@@ -50441,7 +50648,25 @@
         "annex:XVIII"
       ],
       "candidate_ids": [],
-      "reason": "targets_exist_in_same_document"
+      "reason": "targets_exist_in_same_document",
+      "forms_context": {
+        "text": "Mẫu số 01",
+        "span": {
+          "start": 103,
+          "end": 112
+        }
+      },
+      "target_forms": [
+        {
+          "document": null,
+          "annex_id": "annex:XVIII",
+          "number": "01",
+          "block_ids": [
+            "b001386/r0/c0/p0",
+            "b001428"
+          ]
+        }
+      ]
     },
     {
       "id": "ref:000068",
@@ -50477,7 +50702,25 @@
         "annex:XVIII"
       ],
       "candidate_ids": [],
-      "reason": "targets_exist_in_same_document"
+      "reason": "targets_exist_in_same_document",
+      "forms_context": {
+        "text": "Mẫu số 02",
+        "span": {
+          "start": 168,
+          "end": 177
+        }
+      },
+      "target_forms": [
+        {
+          "document": null,
+          "annex_id": "annex:XVIII",
+          "number": "02",
+          "block_ids": [
+            "b001386/r1/c0/p0",
+            "b001467"
+          ]
+        }
+      ]
     },
     {
       "id": "ref:000070",
@@ -50531,7 +50774,25 @@
         "annex:XVIII"
       ],
       "candidate_ids": [],
-      "reason": "targets_exist_in_same_document"
+      "reason": "targets_exist_in_same_document",
+      "forms_context": {
+        "text": "Mẫu số 02",
+        "span": {
+          "start": 172,
+          "end": 181
+        }
+      },
+      "target_forms": [
+        {
+          "document": null,
+          "annex_id": "annex:XVIII",
+          "number": "02",
+          "block_ids": [
+            "b001386/r1/c0/p0",
+            "b001467"
+          ]
+        }
+      ]
     },
     {
       "id": "ref:000073",

@@ -31,6 +31,10 @@ Thước đo (mỗi chỉ số có hậu tố @k hoặc @<n>w)
 Trích đoạn StrucChunk được tính chi phí nhưng không được tính trúng (giống bộ đánh
 giá gốc): nó chỉ là 200 ký tự đầu của đích.
 
+Phương pháp đề xuất StrucKG (``scripts/struckg``) chạy trên cùng corpus/chỉ mục cấp point
+của Legal KG, cùng BM25 và encoder; mỗi biến thể ablation là một cấu hình
+``struckg|point|<biến thể>``.
+
 Chạy tại thư mục gốc:
     python data/evaluation/compare_strucchunk_legal_kg.py            # dev
     python data/evaluation/compare_strucchunk_legal_kg.py --split test
@@ -65,6 +69,7 @@ FIELD = "question_no_quote"
 SYSTEMS = {
     "naive100w": "legal_kg|naive100w|dense|base",
     "strucchunk": "strucchunk|article|hybrid|plain",
+    "struckg": "struckg|point|full",
 }
 KG_CANDIDATES = tuple(f"legal_kg|{level}|dense|{exp}" for level in ("sentence", "point")
                       for exp in ("cited", "combined"))
@@ -72,6 +77,9 @@ NOTES = {
     "strucchunk|article|hybrid|plain": "Baseline StrucChunk: cấu hình chính của bài (StrucChunk + Hybrid).",
     "strucchunk|article|*|refs": ("Không có trong bài StrucChunk: gắn nguyên chunk đích dẫn chiếu, tức là "
                                   "lai sang ý tưởng mở rộng của Legal KG. Dùng như phác thảo kết hợp, không phải baseline."),
+    "struckg|point|*": ("Phương pháp đề xuất: truy hồi hybrid cấp điểm + mở rộng dẫn chiếu ngược có phân loại "
+                        "cạnh (+ bước 2 qua 'gây tai nạn') + dẫn chiếu xuôi. Cấu hình chính chọn trên dev v3 "
+                        "trong 5 biến thể thử nghiệm; các biến thể khác là ablation."),
     "legal_kg|*": "Legal KG tái hiện với BGE-M3 (bài gốc: KaLM-Embedding-Gemma3-12B; không chạy được trên GPU 4 GB).",
 }
 
@@ -281,23 +289,30 @@ class STAdapter:
         return np.ascontiguousarray(vectors, dtype="float32")
 
 
-class SharedBM25:
-    """bm25s with the same defaults and tokenizer as the StrucChunk index."""
+def SharedBM25(texts: list[str]):
+    """bm25s with the same defaults and tokenizer as the StrucChunk index (shared with StrucKG)."""
+    from scripts.struckg import BM25
+    return BM25(texts)
 
-    def __init__(self, texts: list[str]):
-        import bm25s
-        from scripts.legal_extractor.retrieval import tokenize
-        self.tokenize = tokenize
-        self.model = bm25s.BM25()
-        self.model.index([tokenize(t) for t in texts], show_progress=False)
 
-    def search(self, query: str, top_k: int) -> list[int]:
-        tokens = [t for t in self.tokenize(query) if t in self.model.vocab_dict]
-        if not tokens:
-            return []
-        scores = self.model.get_scores(tokens)
-        pairs = sorted(((i, float(s)) for i, s in enumerate(scores) if s > 0), key=lambda p: (-p[1], p[0]))
-        return [i for i, _ in pairs[:top_k]]
+def evaluate_struckg(graph, corpus, dense, encoder, meta, bm25, questions, fields, args, texts, per_config):
+    from scripts.struckg import ABLATIONS, StrucKG, load_edges
+    method = StrucKG(graph, corpus, load_edges(args.extracted), dense=dense, encoder=encoder, metadata=meta,
+                     bm25=bm25)
+    for field in fields:
+        for q in questions:
+            rankings: dict[str, list[int]] = {}
+            for variant, config in ABLATIONS.items():
+                if config.retrieval not in rankings:
+                    rankings[config.retrieval] = method.rank(q[field], args.depth, config)
+                ranking = []
+                for i in rankings[config.retrieval]:
+                    chunk = corpus[i]
+                    ranking.append([item(chunk["document"], chunk["text"], chunk["source_segments"]),
+                                    *(item(chunk["document"], x["text"], x["source_segments"])
+                                      for x in method.expansions(chunk, q[field], config))])
+                per_config[f"struckg|point|{variant}|{field}"].append(
+                    {"id": q["id"], **evaluate_ranking(q, ranking, texts)})
 
 
 def load_split(path: Path, questions_path: Path, split: str) -> set[str] | None:
@@ -377,6 +392,9 @@ def main(argv=None) -> int:
             raise ValueError(f"Chỉ mục KG {level} không cùng model/revision với StrucChunk.")
         index = KGIndex(graph, corpus, dense=dense, encoder=encoder, metadata=meta)
         bm25 = SharedBM25([c["text"] for c in corpus])
+        if level == "point":
+            evaluate_struckg(graph, corpus, dense, encoder, meta, bm25, questions, fields, args, texts, per_config)
+            print(f"struckg {level} xong ({time.time() - started:.0f}s)", file=sys.stderr, flush=True)
         expansions_cache: dict[tuple, list[dict]] = {}
         for field in fields:
             for mode in ("bm25", "dense"):

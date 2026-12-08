@@ -1,0 +1,131 @@
+{
+ "labelled": 104,
+ "accuracy": 0.798,
+ "follow_decision": {
+  "accuracy": 0.817,
+  "followed_but_should_not": 1,
+  "skipped_but_should_follow": 18
+ },
+ "per_label": {
+  "competence": {
+   "precision": 0.385,
+   "recall": 1.0,
+   "predicted": 13,
+   "human": 5
+  },
+  "procedure": {
+   "precision": 0.154,
+   "recall": 0.5,
+   "predicted": 13,
+   "human": 4
+  },
+  "preventive": {
+   "precision": 0.923,
+   "recall": 1.0,
+   "predicted": 13,
+   "human": 12
+  },
+  "consequence": {
+   "precision": 1.0,
+   "recall": 0.867,
+   "predicted": 13,
+   "human": 15
+  },
+  "exception": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "predicted": 13,
+   "human": 13
+  },
+  "aggravation": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "predicted": 13,
+   "human": 13
+  },
+  "owner": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "predicted": 13,
+   "human": 13
+  },
+  "other": {
+   "precision": 0.923,
+   "recall": 0.414,
+   "predicted": 13,
+   "human": 29
+  }
+ },
+ "confusion": [
+  {
+   "predicted": "aggravation",
+   "human": "aggravation",
+   "count": 13
+  },
+  {
+   "predicted": "competence",
+   "human": "competence",
+   "count": 5
+  },
+  {
+   "predicted": "competence",
+   "human": "other",
+   "count": 7
+  },
+  {
+   "predicted": "competence",
+   "human": "procedure",
+   "count": 1
+  },
+  {
+   "predicted": "consequence",
+   "human": "consequence",
+   "count": 13
+  },
+  {
+   "predicted": "exception",
+   "human": "exception",
+   "count": 13
+  },
+  {
+   "predicted": "other",
+   "human": "consequence",
+   "count": 1
+  },
+  {
+   "predicted": "other",
+   "human": "other",
+   "count": 12
+  },
+  {
+   "predicted": "owner",
+   "human": "owner",
+   "count": 13
+  },
+  {
+   "predicted": "preventive",
+   "human": "preventive",
+   "count": 12
+  },
+  {
+   "predicted": "preventive",
+   "human": "procedure",
+   "count": 1
+  },
+  {
+   "predicted": "procedure",
+   "human": "consequence",
+   "count": 1
+  },
+  {
+   "predicted": "procedure",
+   "human": "other",
+   "count": 10
+  },
+  {
+   "predicted": "procedure",
+   "human": "procedure",
+   "count": 2
+  }
+ ]
+}

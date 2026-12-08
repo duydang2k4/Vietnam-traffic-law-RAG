@@ -11,7 +11,7 @@
     ]
   },
   "input_schema_version": "0.1",
-  "input_extractor_version": "0.2.3",
+  "input_extractor_version": "0.4.0",
   "config": {
     "chunk_size": 512,
     "token_estimate": "ceil(characters/4)",
@@ -19,13 +19,15 @@
     "max_cross_refs": 3,
     "excerpt_chars": 200,
     "context_variants": false,
-    "breadcrumb_title_chars": 80
+    "breadcrumb_title_chars": 80,
+    "split_strategy": "length"
   },
   "summary": {
     "articles": 11,
     "chunks": 18,
     "source_chunks": 18,
     "extra_context_views": 0,
+    "chunks_with_repeated_lead_in": 0,
     "chunks_with_context": 6,
     "context_excerpts": 9,
     "chunks_over_1_5_limit": 0,
@@ -35,7 +37,8 @@
       "not_in_context": 4
     },
     "reference_occurrences": {
-      "resolved": 9
+      "resolved": 9,
+      "resolved_companion": 4
     }
   },
   "chunks": [
@@ -64,6 +67,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 73,
       "chunk_index": 0,
       "id": "thong_tu_65_2024_tt_bca.docx::article:1::0000",
@@ -113,6 +117,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 116,
       "chunk_index": 0,
       "id": "thong_tu_65_2024_tt_bca.docx::article:2::0000",
@@ -144,6 +149,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 95,
       "chunk_index": 0,
       "id": "thong_tu_65_2024_tt_bca.docx::article:3::0000",
@@ -187,6 +193,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 111,
       "chunk_index": 0,
       "id": "thong_tu_65_2024_tt_bca.docx::article:4::0000",
@@ -265,6 +272,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 430,
       "chunk_index": 0,
       "id": "thong_tu_65_2024_tt_bca.docx::article:5::0000",
@@ -344,6 +352,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 502,
       "chunk_index": 0,
       "id": "thong_tu_65_2024_tt_bca.docx::article:6::0000",
@@ -393,6 +402,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 463,
       "chunk_index": 1,
       "id": "thong_tu_65_2024_tt_bca.docx::article:6::0001",
@@ -485,6 +495,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 402,
       "chunk_index": 2,
       "id": "thong_tu_65_2024_tt_bca.docx::article:6::0002",
@@ -618,6 +629,7 @@
         }
       ],
       "eligible_context_candidates": 7,
+      "repeated_lead_in": false,
       "estimated_tokens": 484,
       "chunk_index": 3,
       "id": "thong_tu_65_2024_tt_bca.docx::article:6::0003",
@@ -649,6 +661,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 151,
       "chunk_index": 4,
       "id": "thong_tu_65_2024_tt_bca.docx::article:6::0004",
@@ -726,6 +739,22 @@
       ],
       "references": [
         {
+          "id": "ref:000008",
+          "source_node_id": "article:7/clause:1/point:a",
+          "source_block_id": "b000061",
+          "span": {
+            "start": 89,
+            "end": 128
+          },
+          "text": "mẫu số 01 Phụ lục kèm theo Thông tư này",
+          "scope": "companion_annex",
+          "status": "resolved_companion",
+          "target_ids": [
+            "annex:file"
+          ],
+          "reason": "targets_exist_in_companion_file"
+        },
+        {
           "id": "ref:000004",
           "source_node_id": "article:7/clause:2/point:b",
           "source_block_id": "b000066",
@@ -787,6 +816,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 432,
       "chunk_index": 0,
       "id": "thong_tu_65_2024_tt_bca.docx::article:7::0000",
@@ -885,6 +915,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 414,
       "chunk_index": 1,
       "id": "thong_tu_65_2024_tt_bca.docx::article:7::0001",
@@ -936,10 +967,28 @@
           "source_node_id": "article:7/clause:7"
         }
       ],
-      "references": [],
+      "references": [
+        {
+          "id": "ref:000009",
+          "source_node_id": "article:7/clause:7",
+          "source_block_id": "b000077",
+          "span": {
+            "start": 67,
+            "end": 106
+          },
+          "text": "mẫu số 02 Phụ lục kèm theo Thông tư này",
+          "scope": "companion_annex",
+          "status": "resolved_companion",
+          "target_ids": [
+            "annex:file"
+          ],
+          "reason": "targets_exist_in_companion_file"
+        }
+      ],
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 509,
       "chunk_index": 2,
       "id": "thong_tu_65_2024_tt_bca.docx::article:7::0002",
@@ -967,10 +1016,28 @@
           "source_node_id": "article:7/clause:7"
         }
       ],
-      "references": [],
+      "references": [
+        {
+          "id": "ref:000009",
+          "source_node_id": "article:7/clause:7",
+          "source_block_id": "b000077",
+          "span": {
+            "start": 67,
+            "end": 106
+          },
+          "text": "mẫu số 02 Phụ lục kèm theo Thông tư này",
+          "scope": "companion_annex",
+          "status": "resolved_companion",
+          "target_ids": [
+            "annex:file"
+          ],
+          "reason": "targets_exist_in_companion_file"
+        }
+      ],
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 151,
       "chunk_index": 3,
       "id": "thong_tu_65_2024_tt_bca.docx::article:7::0003",
@@ -1056,6 +1123,22 @@
             "article:5"
           ],
           "reason": "targets_exist_in_same_document"
+        },
+        {
+          "id": "ref:000010",
+          "source_node_id": "article:8/clause:4",
+          "source_block_id": "b000083",
+          "span": {
+            "start": 256,
+            "end": 295
+          },
+          "text": "mẫu số 01 Phụ lục kèm theo Thông tư này",
+          "scope": "companion_annex",
+          "status": "resolved_companion",
+          "target_ids": [
+            "annex:file"
+          ],
+          "reason": "targets_exist_in_companion_file"
         }
       ],
       "article_context": [],
@@ -1087,6 +1170,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 533,
       "chunk_index": 0,
       "id": "thong_tu_65_2024_tt_bca.docx::article:8::0000",
@@ -1118,6 +1202,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 135,
       "chunk_index": 0,
       "id": "thong_tu_65_2024_tt_bca.docx::article:9::0000",
@@ -1149,6 +1234,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 45,
       "chunk_index": 0,
       "id": "thong_tu_65_2024_tt_bca.docx::article:10::0000",
@@ -1277,6 +1363,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 442,
       "chunk_index": 0,
       "id": "thong_tu_65_2024_tt_bca.docx::article:11::0000",
@@ -1284,5 +1371,5 @@
       "context_variant_index": 0
     }
   ],
-  "input_document_sha256": "8dcbf7e6e36de643e1673d15a6f49636a56876cbb3aee58a8b8990017ff20a35"
+  "input_document_sha256": "1eb5ddd645475df5edcf2d3b13c6f165233937b2435c0404427f43711e98fb77"
 }

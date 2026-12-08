@@ -131,10 +131,12 @@ def main(argv=None) -> int:
             print(str(exc), file=sys.stderr)
             return 2
     summary = {"extractor_version": __version__, "documents": [], "errors": []}
+    # Pass 1 builds every structure, so a document's citations can resolve into
+    # its separately filed appendices in pass 2.
+    prepared: dict[Path, tuple[dict, dict]] = {}
     for path in sources:
         try:
-            out = args.output / path.stem
-            doc = read_docx(path, out / "assets")
+            doc = read_docx(path, args.output / path.stem / "assets")
             source_info = doc["source"]
             source_info["role"] = "annex" if path in parents else "document"
             if path in parents:
@@ -146,8 +148,24 @@ def main(argv=None) -> int:
                     doc["warnings"].append({"code": "annex_parent_file_missing", "expected_filename": expected})
             if path in annexes:
                 source_info["annex_filenames"] = [annex.name for annex in annexes[path]]
-            structure = build_structure(doc)
-            references = extract_references(doc, structure)
+            prepared[path] = (doc, build_structure(doc))
+        except (OSError, ValueError, KeyError, TypeError, BadZipFile, ParseError) as exc:
+            summary["errors"].append({"source": path.name, "error": f"{type(exc).__name__}: {exc}"})
+            print(f"LỖI {path.name}: {exc}", file=sys.stderr)
+    for path in sources:
+        if path not in prepared:
+            continue
+        try:
+            out = args.output / path.stem
+            doc, structure = prepared[path]
+            source_info = doc["source"]
+            companions = []
+            for annex_path in annexes.get(path, []):
+                if annex_path in prepared:
+                    companions.append({"filename": annex_path.name, "structure": prepared[annex_path][1]})
+                else:
+                    doc["warnings"].append({"code": "annex_file_not_extracted", "filename": annex_path.name})
+            references = extract_references(doc, structure, companions)
             if resolver:
                 resolver.resolve(doc, structure, references)
             counts = {"blocks": len(doc["blocks"]), "articles": sum(x["kind"] == "article" for x in structure["nodes"]),

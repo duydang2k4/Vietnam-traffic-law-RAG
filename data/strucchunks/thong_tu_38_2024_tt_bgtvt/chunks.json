@@ -8,7 +8,7 @@
     "role": "document"
   },
   "input_schema_version": "0.1",
-  "input_extractor_version": "0.2.3",
+  "input_extractor_version": "0.4.0",
   "config": {
     "chunk_size": 512,
     "token_estimate": "ceil(characters/4)",
@@ -16,13 +16,15 @@
     "max_cross_refs": 3,
     "excerpt_chars": 200,
     "context_variants": false,
-    "breadcrumb_title_chars": 80
+    "breadcrumb_title_chars": 80,
+    "split_strategy": "length"
   },
   "summary": {
     "articles": 12,
     "chunks": 12,
     "source_chunks": 12,
     "extra_context_views": 0,
+    "chunks_with_repeated_lead_in": 0,
     "chunks_with_context": 2,
     "context_excerpts": 5,
     "chunks_over_1_5_limit": 0,
@@ -62,6 +64,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 87,
       "chunk_index": 0,
       "id": "thong_tu_38_2024_tt_bgtvt.docx::article:1::0000",
@@ -93,6 +96,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 101,
       "chunk_index": 0,
       "id": "thong_tu_38_2024_tt_bgtvt.docx::article:2::0000",
@@ -178,6 +182,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 435,
       "chunk_index": 0,
       "id": "thong_tu_38_2024_tt_bgtvt.docx::article:3::0000",
@@ -310,6 +315,7 @@
         }
       ],
       "eligible_context_candidates": 4,
+      "repeated_lead_in": false,
       "estimated_tokens": 365,
       "chunk_index": 0,
       "id": "thong_tu_38_2024_tt_bgtvt.docx::article:4::0000",
@@ -365,6 +371,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 357,
       "chunk_index": 0,
       "id": "thong_tu_38_2024_tt_bgtvt.docx::article:5::0000",
@@ -611,6 +618,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 515,
       "chunk_index": 0,
       "id": "thong_tu_38_2024_tt_bgtvt.docx::article:6::0000",
@@ -642,6 +650,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 123,
       "chunk_index": 0,
       "id": "thong_tu_38_2024_tt_bgtvt.docx::article:7::0000",
@@ -679,6 +688,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 172,
       "chunk_index": 0,
       "id": "thong_tu_38_2024_tt_bgtvt.docx::article:8::0000",
@@ -728,6 +738,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 238,
       "chunk_index": 0,
       "id": "thong_tu_38_2024_tt_bgtvt.docx::article:9::0000",
@@ -916,6 +927,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 671,
       "chunk_index": 0,
       "id": "thong_tu_38_2024_tt_bgtvt.docx::article:10::0000",
@@ -1054,6 +1066,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 388,
       "chunk_index": 0,
       "id": "thong_tu_38_2024_tt_bgtvt.docx::article:11::0000",
@@ -1106,6 +1119,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 193,
       "chunk_index": 0,
       "id": "thong_tu_38_2024_tt_bgtvt.docx::article:12::0000",
@@ -1113,5 +1127,5 @@
       "context_variant_index": 0
     }
   ],
-  "input_document_sha256": "29d7684d1e31f2d1116099edeb6350605506c10351f2ed5d7c25bb39748ff08f"
+  "input_document_sha256": "b6c9bef1c595b6a4796d98bf16b31a76d47c0b64e45973c9d14a31868eaa0237"
 }

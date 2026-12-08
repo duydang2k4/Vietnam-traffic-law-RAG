@@ -46,6 +46,48 @@ AMENDMENT_TITLE = re.compile(
     r"^\s*(?:sửa\s+đổi|bổ\s+sung|bãi\s+bỏ|thay\s+thế)\b.*\b(?:bộ\s+luật|luật|nghị\s+định|thông\s+tư|"
     r"nghị\s+quyết|pháp\s+lệnh|quyết\s+định|văn\s+bản)\b", re.I | re.S)
 EXTERNAL = re.compile(r"^\s*(?:của\s+|theo\s+)?(?P<kind>Bộ\s+luật|Luật|Nghị\s+định|Thông\s+tư|Nghị\s+quyết|Quyết\s+định|Pháp\s+lệnh)\b(?P<tail>[^.;\n]{0,90})", re.I)
+# Forms inside an appendix: "Mẫu số 02b Phụ lục II", "Mẫu số 01 và Mẫu số 02
+# Phụ lục III", "mẫu số 01 Phụ lục kèm theo Thông tư này".
+FORM_VALUE = r"\d+[a-zđ]?(?![\w])"
+FORMS = rf"mẫu\s+số\s+{FORM_VALUE}(?:{SEP}(?:mẫu\s+số\s+)?{FORM_VALUE})*"
+FORM_PREFIX = re.compile(rf"(?<!\w)(?P<forms>{FORMS})\s+(?:(?:của|tại|thuộc)\s+)?$", re.I)
+FORM_KEY = re.compile(r"^\s*mẫu\s+số\s+(\d+)([a-zđ]?)(?![\w])", re.I)
+# An appendix without a number is named by the document it accompanies:
+# "Phụ lục kèm theo Thông tư này", "các phụ lục ban hành kèm theo Nghị định
+# này". Requiring "… này" keeps out headings such as "Phụ lục kèm theo Nghị
+# định" (an article title) and "(Kèm theo Thông tư số …)" subtitles.
+UNNUMBERED_ANNEX_REF = re.compile(
+    rf"(?<!\w)(?:(?P<forms>{FORMS})\s+(?:(?:của|tại|thuộc)\s+)?)?(?P<plural>các\s+)?phụ\s+lục\s+"
+    r"(?:được\s+)?(?:ban\s+hành\s+)?kèm\s+theo\s+"
+    r"(?:Bộ\s+luật|Luật|Nghị\s+định|Thông\s+tư|Nghị\s+quyết|Quyết\s+định|Pháp\s+lệnh)\s+này(?!\w)", re.I)
+
+
+def form_key(text: str) -> tuple[int, str] | None:
+    """"Mẫu số 01", "mẫu số 1" and "Mẫu số 01. Tiêu đề" share the key (1, "")."""
+    match = FORM_KEY.match(text)
+    return (int(match.group(1)), match.group(2).lower()) if match else None
+
+
+def form_numbers(forms_text: str) -> list[str]:
+    return values(forms_text, r"(?<!\w)\d+[a-zđ]?(?!\w)")
+
+
+def locate_forms(numbers: list[str], annexes: list[tuple[str | None, dict]], ranged: bool
+                 ) -> tuple[list[dict], list[str]]:
+    """Find each form number in the first of the target appendices that has it."""
+    if ranged:
+        return [], ["form_range_unsupported"]
+    found, errors = [], []
+    for number in numbers:
+        key = form_key(f"mẫu số {number}")
+        for filename, annex in annexes:
+            blocks = [form["block_id"] for form in annex.get("forms", []) if form_key(form["text"]) == key]
+            if blocks:
+                found.append({"document": filename, "annex_id": annex["id"], "number": number, "block_ids": blocks})
+                break
+        else:
+            errors.append(f"form:{number}:missing")
+    return found, errors
 
 
 def values(text: str, pattern: str) -> list[str]:
@@ -53,7 +95,12 @@ def values(text: str, pattern: str) -> list[str]:
     return [x.lower() for x in re.findall(pattern, clean, re.I)]
 
 
-def extract_references(document: dict, structure: dict) -> list[dict]:
+def extract_references(document: dict, structure: dict, companions: list[dict] | None = None) -> list[dict]:
+    """Extract citations. ``companions`` are separately filed appendices of this
+    document, each ``{"filename": ..., "structure": ...}``; an unnumbered
+    "Phụ lục kèm theo … này" may resolve into them. Such targets are node IDs of
+    the companion file and carry status ``resolved_companion``, so consumers
+    that expect same-document targets for ``resolved`` are unaffected."""
     nodes = structure["nodes"]
     by_id = {x["id"]: x for x in nodes}
     owner = structure["block_owners"]
@@ -334,6 +381,91 @@ def extract_references(document: dict, structure: dict) -> list[dict]:
             ref["reason"] = "targets_exist_in_same_document"
         refs.append(ref)
 
+    def attach_forms(ref: dict, before: str) -> None:
+        """Record "Mẫu số NN" preceding a numbered appendix without changing the
+        citation's span or status."""
+        prefix = FORM_PREFIX.search(before)
+        if not prefix:
+            return
+        annexes = [(None, by_id[target]) for target in ref["target_ids"] if by_id[target]["kind"] == "annex"]
+        found, errors = locate_forms(form_numbers(prefix.group("forms")), annexes,
+                                     bool(re.search(r"\bđến\b", prefix.group("forms"), re.I)))
+        ref["forms_context"] = {"text": prefix.group("forms"),
+                                "span": {"start": prefix.start("forms"), "end": prefix.end("forms")}}
+        ref["target_forms"] = found
+        if errors:
+            ref["form_reason"] = ";".join(errors)
+
+    def extract_unnumbered_annexes() -> None:
+        own = [(None, n) for n in nodes if n["kind"] == "annex" and n["parent_id"] == "document"]
+        companion = [(item["filename"], n) for item in companions or []
+                     for n in item["structure"]["nodes"] if n["kind"] == "annex"]
+        candidates = own + companion
+        taken: dict[str, list[tuple[int, int]]] = {}
+        for ref in refs:
+            taken.setdefault(ref["source_block_id"], []).append((ref["span"]["start"], ref["span"]["end"]))
+        headings = {n["heading_block_id"] for n in nodes if n["kind"] == "annex"}
+        for para in paragraphs.values():
+            if para["id"] in headings:
+                continue
+            for match in UNNUMBERED_ANNEX_REF.finditer(para["text"]):
+                if any(a < match.end() and match.start() < b for a, b in taken.get(para["id"], [])):
+                    continue
+                node = by_id.get(owner.get(para["id"], ""))
+                ref = {"id": f"ref:{len(refs) + 1:06d}", "source_node_id": node["id"] if node else None,
+                       "source_block_id": para["id"], "span": {"start": match.start(), "end": match.end()},
+                       "text": match.group(0), "scope": "unknown", "status": "unresolved", "method": "rule",
+                       "target_ids": [], "candidate_ids": [], "reason": "", "unnumbered_annex": True}
+                refs.append(ref)
+                if para.get("quoted_amendment"):
+                    ref.update({"scope": "external_context", "status": "ambiguous",
+                                "reason": "quoted_amendment_uses_amended_document_scope"})
+                    continue
+                forms_text = match.group("forms") or ""
+                numbers = form_numbers(forms_text) if forms_text else []
+                ranged = bool(re.search(r"\bđến\b", forms_text, re.I))
+                if match.group("plural"):
+                    chosen = candidates
+                elif len(candidates) <= 1:
+                    chosen = candidates
+                else:
+                    # Several appendices: the cited form may single one out.
+                    chosen = [c for c in candidates if numbers and not ranged
+                              and not locate_forms(numbers, [c], False)[1]]
+                    chosen = chosen if len(chosen) == 1 else []
+                if not chosen:
+                    reason = "annex_missing" if not candidates else "unnumbered_annex_ambiguous"
+                    ref.update({"scope": "internal_explicit", "status": "unresolved" if not candidates else "ambiguous",
+                                "reason": reason,
+                                "candidate_ids": [n["id"] for f, n in candidates if f is None][:12],
+                                "candidate_targets": [{"document": f, "node_id": n["id"]} for f, n in candidates]})
+                    continue
+                files = {f for f, _ in chosen}
+                errors = []
+                if forms_text:
+                    found, errors = locate_forms(numbers, chosen, ranged)
+                    ref["forms_context"] = {"text": forms_text,
+                                            "span": {"start": match.start("forms"), "end": match.end("forms")}}
+                    ref["target_forms"] = found
+                in_companion = any(f is not None for f in files)
+                ref["target_ids"] = [n["id"] for _, n in chosen]
+                if in_companion:
+                    # target_ids alone cannot say which file a node is in.
+                    own_name = document.get("source", {}).get("filename")
+                    ref["target_nodes"] = [{"document": f or own_name, "node_id": n["id"]} for f, n in chosen]
+                    if len(files) == 1:
+                        ref["target_document"] = next(iter(files))
+                    ref["scope"] = "companion_annex"
+                    status = "resolved_companion"
+                    reason = "targets_exist_in_companion_file"
+                else:
+                    ref["scope"] = "internal_explicit"
+                    status = "resolved"
+                    reason = "targets_exist_in_same_document"
+                if errors:
+                    status, reason = "partially_resolved", ";".join(errors)
+                ref.update({"status": status, "reason": reason})
+
     for para in paragraphs.values():
         text = para["text"]
         source_node = by_id.get(owner.get(para["id"], ""))
@@ -393,7 +525,12 @@ def extract_references(document: dict, structure: dict) -> list[dict]:
                 continue
             make_reference(para, match, trailing_article=trailing.get(i))
             seen_spans.append((match.start(), match.end()))
+            if match.group("annexes") and refs[-1]["target_ids"]:
+                attach_forms(refs[-1], text[:match.start()])
         for match in DEICTIC.finditer(text):
             if not any(a <= match.start() < b for a, b in seen_spans):
                 make_reference(para, match, deictic=True)
+    # Later passes append with new IDs so earlier IDs stay stable for labels
+    # that cite them.
+    extract_unnumbered_annexes()
     return refs

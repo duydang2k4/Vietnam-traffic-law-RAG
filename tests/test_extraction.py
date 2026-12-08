@@ -268,6 +268,80 @@ class ReferenceTests(unittest.TestCase):
                          [["article:1/clause:1/point:a1"], ["article:1/clause:1/point:đ2"]])
 
 
+class AnnexReferenceTests(unittest.TestCase):
+    def companion(self, lines: list[str], filename: str = "vb_phu_luc.docx") -> dict:
+        blocks = [{"id": f"b{i:06}", "type": "paragraph", "text": text,
+                   "numbering": None, "images": []} for i, text in enumerate(lines)]
+        return {"filename": filename,
+                "structure": build_structure({"blocks": blocks, "source": {"role": "annex"}})}
+
+    def body(self, lines: list[str], companions: list[dict] | None = None):
+        blocks = [{"id": f"b{i:06}", "type": "paragraph", "text": text,
+                   "numbering": None, "images": []} for i, text in enumerate(lines)]
+        document = {"blocks": blocks, "source": {"filename": "vb.docx"}}
+        structure = build_structure(document)
+        return structure, extract_references(document, structure, companions)
+
+    def test_numbered_annex_keeps_span_and_records_forms(self):
+        _, refs = self.body([
+            "Điều 1. Hồ sơ", "1. Theo Mẫu số 01 và Mẫu số 02 Phụ lục I kèm theo Nghị định này.",
+            "2. Theo Mẫu số 03 Phụ lục I kèm theo Nghị định này.",
+            "Phụ lục I", "BIỂU MẪU HỒ SƠ", "Mẫu số 01", "Đơn đề nghị", "Mẫu số 02. Giấy phép"])
+        first, second = refs
+        self.assertEqual((first["text"], first["status"], first["target_ids"]), ("Phụ lục I", "resolved", ["annex:I"]))
+        self.assertEqual([(f["annex_id"], f["number"], f["block_ids"]) for f in first["target_forms"]],
+                         [("annex:I", "01", ["b000005"]), ("annex:I", "02", ["b000007"])])
+        self.assertEqual(first["forms_context"]["text"], "Mẫu số 01 và Mẫu số 02")
+        # A missing form is reported but does not change the appendix citation.
+        self.assertEqual((second["status"], second["target_forms"], second["form_reason"]),
+                         ("resolved", [], "form:03:missing"))
+
+    def test_unnumbered_annex_resolves_into_companion_file(self):
+        appendix = self.companion(["PHỤ LỤC", "Biểu mẫu kiểm tra", "Mẫu số 01", "Đơn", "Mẫu số 02", "Biên bản"])
+        structure, refs = self.body([
+            "Điều 1. Kiểm tra", "1. Điều 1 áp dụng chung.",
+            "2. Nộp đơn theo mẫu số 01 Phụ lục kèm theo Thông tư này.",
+            "3. Các biểu mẫu tại Phụ lục ban hành kèm theo Thông tư này."], [appendix])
+        old, form_ref, plain = refs
+        self.assertEqual(old["id"], "ref:000001")  # existing IDs come first and stay stable
+        self.assertEqual((form_ref["text"], form_ref["status"], form_ref["scope"]),
+                         ("mẫu số 01 Phụ lục kèm theo Thông tư này", "resolved_companion", "companion_annex"))
+        self.assertEqual((form_ref["target_ids"], form_ref["target_document"]), (["annex:file"], "vb_phu_luc.docx"))
+        self.assertEqual([(f["document"], f["number"], f["block_ids"]) for f in form_ref["target_forms"]],
+                         [("vb_phu_luc.docx", "01", ["b000002"])])
+        self.assertEqual((plain["text"], plain["status"]), ("Phụ lục ban hành kèm theo Thông tư này", "resolved_companion"))
+        self.assertNotIn("target_forms", plain)
+        # Companion targets are not nodes of this document.
+        self.assertNotIn("annex:file", {n["id"] for n in structure["nodes"]})
+
+    def test_form_number_selects_one_of_several_appendices(self):
+        appendix = self.companion(["Phụ lục I", "Biểu mẫu A", "Mẫu số 01a", "Phụ lục II", "Biểu mẫu B", "Mẫu số 02"])
+        _, refs = self.body([
+            "Điều 1. Hồ sơ", "1. Theo Mẫu số 02 Phụ lục kèm theo Thông tư này.",
+            "2. Theo Phụ lục kèm theo Thông tư này.", "3. Theo các phụ lục kèm theo Thông tư này."], [appendix])
+        chosen, unclear, plural = refs
+        self.assertEqual((chosen["status"], chosen["target_ids"]), ("resolved_companion", ["annex:II"]))
+        self.assertEqual((unclear["status"], unclear["reason"], unclear["target_ids"], unclear["candidate_ids"]),
+                         ("ambiguous", "unnumbered_annex_ambiguous", [], []))
+        self.assertEqual([c["node_id"] for c in unclear["candidate_targets"]], ["annex:I", "annex:II"])
+        self.assertEqual(plural["target_ids"], ["annex:I", "annex:II"])
+
+    def test_unnumbered_annex_in_same_document_and_headings(self):
+        _, refs = self.body([
+            "Điều 1. Phụ lục kèm theo Nghị định", "Ban hành kèm theo Nghị định này Phụ lục I.",
+            "Điều 2. Hồ sơ", "Theo Mẫu số 01 Phụ lục kèm theo Nghị định này.",
+            "Phụ lục I", "BIỂU MẪU", "Mẫu số 01"])
+        texts = [(r["text"], r["status"], r["scope"], r["target_ids"]) for r in refs]
+        self.assertIn(("Mẫu số 01 Phụ lục kèm theo Nghị định này", "resolved", "internal_explicit", ["annex:I"]), texts)
+        # An article title without "này" is not a citation.
+        self.assertFalse(any(r["source_block_id"] == "b000000" for r in refs))
+
+    def test_missing_appendix_is_unresolved(self):
+        _, refs = self.body(["Điều 1. Hồ sơ", "Theo mẫu số 01 Phụ lục kèm theo Thông tư này."])
+        ref, = refs
+        self.assertEqual((ref["status"], ref["reason"]), ("unresolved", "annex_missing"))
+
+
 class GeminiValidationTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
@@ -391,6 +465,15 @@ class CorpusTests(unittest.TestCase):
             self.assertEqual(len(annex["tables"]), 5)
             self.assertEqual(set(annex["block_ids"]), {block["id"] for block in appendix["blocks"]})
             self.assertEqual(len(annex["form_groups"]), 2)
+            companion_refs = [r for r in body["references"] if r["status"] == "resolved_companion"]
+            self.assertEqual([(r["source_node_id"], r["target_forms"][0]["number"]) for r in companion_refs],
+                             [("article:7/clause:1/point:a", "01"), ("article:7/clause:7", "02"),
+                              ("article:8/clause:4", "01")])
+            for ref in companion_refs:
+                self.assertEqual((ref["target_document"], ref["target_ids"]), (paths[1].name, [annex["id"]]))
+                self.assertEqual(ref["target_forms"][0]["block_ids"],
+                                 [f["block_id"] for f in annex["forms"]
+                                  if f["text"].strip() == f"Mẫu số {ref['target_forms'][0]['number']}"])
 
     def test_filename_companion_is_linked_and_unnumbered_annex_is_extracted(self):
         with tempfile.TemporaryDirectory() as temp:

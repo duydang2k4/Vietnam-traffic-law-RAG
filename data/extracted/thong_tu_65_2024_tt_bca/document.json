@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1",
-  "extractor_version": "0.2.3",
+  "extractor_version": "0.4.0",
   "metadata": {
     "number": "65/2024/TT-BCA",
     "number_evidence": "b000000/r1/c0/p0",
@@ -2545,6 +2545,135 @@
       ],
       "candidate_ids": [],
       "reason": "targets_exist_in_same_document"
+    },
+    {
+      "id": "ref:000008",
+      "source_node_id": "article:7/clause:1/point:a",
+      "source_block_id": "b000061",
+      "span": {
+        "start": 89,
+        "end": 128
+      },
+      "text": "mẫu số 01 Phụ lục kèm theo Thông tư này",
+      "scope": "companion_annex",
+      "status": "resolved_companion",
+      "method": "rule",
+      "target_ids": [
+        "annex:file"
+      ],
+      "candidate_ids": [],
+      "reason": "targets_exist_in_companion_file",
+      "unnumbered_annex": true,
+      "forms_context": {
+        "text": "mẫu số 01",
+        "span": {
+          "start": 89,
+          "end": 98
+        }
+      },
+      "target_forms": [
+        {
+          "document": "thong_tu_65_2024_tt_bca_phu_luc.docx",
+          "annex_id": "annex:file",
+          "number": "01",
+          "block_ids": [
+            "b000000/r0/c0/p7"
+          ]
+        }
+      ],
+      "target_nodes": [
+        {
+          "document": "thong_tu_65_2024_tt_bca_phu_luc.docx",
+          "node_id": "annex:file"
+        }
+      ],
+      "target_document": "thong_tu_65_2024_tt_bca_phu_luc.docx"
+    },
+    {
+      "id": "ref:000009",
+      "source_node_id": "article:7/clause:7",
+      "source_block_id": "b000077",
+      "span": {
+        "start": 67,
+        "end": 106
+      },
+      "text": "mẫu số 02 Phụ lục kèm theo Thông tư này",
+      "scope": "companion_annex",
+      "status": "resolved_companion",
+      "method": "rule",
+      "target_ids": [
+        "annex:file"
+      ],
+      "candidate_ids": [],
+      "reason": "targets_exist_in_companion_file",
+      "unnumbered_annex": true,
+      "forms_context": {
+        "text": "mẫu số 02",
+        "span": {
+          "start": 67,
+          "end": 76
+        }
+      },
+      "target_forms": [
+        {
+          "document": "thong_tu_65_2024_tt_bca_phu_luc.docx",
+          "annex_id": "annex:file",
+          "number": "02",
+          "block_ids": [
+            "b000005"
+          ]
+        }
+      ],
+      "target_nodes": [
+        {
+          "document": "thong_tu_65_2024_tt_bca_phu_luc.docx",
+          "node_id": "annex:file"
+        }
+      ],
+      "target_document": "thong_tu_65_2024_tt_bca_phu_luc.docx"
+    },
+    {
+      "id": "ref:000010",
+      "source_node_id": "article:8/clause:4",
+      "source_block_id": "b000083",
+      "span": {
+        "start": 256,
+        "end": 295
+      },
+      "text": "mẫu số 01 Phụ lục kèm theo Thông tư này",
+      "scope": "companion_annex",
+      "status": "resolved_companion",
+      "method": "rule",
+      "target_ids": [
+        "annex:file"
+      ],
+      "candidate_ids": [],
+      "reason": "targets_exist_in_companion_file",
+      "unnumbered_annex": true,
+      "forms_context": {
+        "text": "mẫu số 01",
+        "span": {
+          "start": 256,
+          "end": 265
+        }
+      },
+      "target_forms": [
+        {
+          "document": "thong_tu_65_2024_tt_bca_phu_luc.docx",
+          "annex_id": "annex:file",
+          "number": "01",
+          "block_ids": [
+            "b000000/r0/c0/p7"
+          ]
+        }
+      ],
+      "target_nodes": [
+        {
+          "document": "thong_tu_65_2024_tt_bca_phu_luc.docx",
+          "node_id": "annex:file"
+        }
+      ],
+      "target_document": "thong_tu_65_2024_tt_bca_phu_luc.docx"
     }
   ],
   "summary": {
@@ -2552,9 +2681,10 @@
     "articles": 11,
     "annexes": 0,
     "related_annex_files": 1,
-    "references": 7,
+    "references": 10,
     "reference_status": {
-      "resolved": 7
+      "resolved": 7,
+      "resolved_companion": 3
     }
   }
 }

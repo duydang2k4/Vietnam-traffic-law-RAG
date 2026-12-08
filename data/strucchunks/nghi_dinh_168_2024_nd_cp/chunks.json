@@ -8,7 +8,7 @@
     "role": "document"
   },
   "input_schema_version": "0.1",
-  "input_extractor_version": "0.2.3",
+  "input_extractor_version": "0.4.0",
   "config": {
     "chunk_size": 512,
     "token_estimate": "ceil(characters/4)",
@@ -16,13 +16,15 @@
     "max_cross_refs": 3,
     "excerpt_chars": 200,
     "context_variants": false,
-    "breadcrumb_title_chars": 80
+    "breadcrumb_title_chars": 80,
+    "split_strategy": "length"
   },
   "summary": {
     "articles": 55,
     "chunks": 248,
     "source_chunks": 248,
     "extra_context_views": 0,
+    "chunks_with_repeated_lead_in": 0,
     "chunks_with_context": 152,
     "context_excerpts": 362,
     "chunks_over_1_5_limit": 0,
@@ -82,6 +84,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 274,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:1::0000",
@@ -202,6 +205,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 434,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:2::0000",
@@ -374,6 +378,7 @@
         }
       ],
       "eligible_context_candidates": 3,
+      "repeated_lead_in": false,
       "estimated_tokens": 508,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:3::0000",
@@ -509,6 +514,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 493,
       "chunk_index": 1,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:3::0001",
@@ -594,6 +600,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 465,
       "chunk_index": 2,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:3::0002",
@@ -646,6 +653,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 320,
       "chunk_index": 3,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:3::0003",
@@ -683,6 +691,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 400,
       "chunk_index": 4,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:3::0004",
@@ -759,6 +768,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 510,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:4::0000",
@@ -856,6 +866,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 460,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:5::0000",
@@ -910,6 +921,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 293,
       "chunk_index": 1,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:5::0001",
@@ -964,6 +976,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 456,
       "chunk_index": 2,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:5::0002",
@@ -989,6 +1002,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 151,
       "chunk_index": 3,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:5::0003",
@@ -1300,6 +1314,7 @@
         }
       ],
       "eligible_context_candidates": 30,
+      "repeated_lead_in": false,
       "estimated_tokens": 455,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:6::0000",
@@ -1425,6 +1440,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 492,
       "chunk_index": 1,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:6::0001",
@@ -1548,6 +1564,7 @@
         }
       ],
       "eligible_context_candidates": 3,
+      "repeated_lead_in": false,
       "estimated_tokens": 451,
       "chunk_index": 2,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:6::0002",
@@ -1656,6 +1673,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 452,
       "chunk_index": 3,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:6::0003",
@@ -1711,6 +1729,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 472,
       "chunk_index": 4,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:6::0004",
@@ -1831,6 +1850,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 494,
       "chunk_index": 5,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:6::0005",
@@ -1904,6 +1924,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 356,
       "chunk_index": 6,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:6::0006",
@@ -1986,6 +2007,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 438,
       "chunk_index": 7,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:6::0007",
@@ -2093,6 +2115,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 508,
       "chunk_index": 8,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:6::0008",
@@ -2169,6 +2192,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 398,
       "chunk_index": 9,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:6::0009",
@@ -2288,6 +2312,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 494,
       "chunk_index": 10,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:6::0010",
@@ -2420,6 +2445,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 507,
       "chunk_index": 11,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:6::0011",
@@ -2517,6 +2543,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 465,
       "chunk_index": 12,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:6::0012",
@@ -2590,6 +2617,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 469,
       "chunk_index": 13,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:6::0013",
@@ -2688,6 +2716,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 425,
       "chunk_index": 14,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:6::0014",
@@ -2979,6 +3008,7 @@
         }
       ],
       "eligible_context_candidates": 27,
+      "repeated_lead_in": false,
       "estimated_tokens": 473,
       "chunk_index": 15,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:6::0015",
@@ -3133,6 +3163,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 460,
       "chunk_index": 16,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:6::0016",
@@ -3566,6 +3597,7 @@
         }
       ],
       "eligible_context_candidates": 36,
+      "repeated_lead_in": false,
       "estimated_tokens": 492,
       "chunk_index": 17,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:6::0017",
@@ -3850,6 +3882,7 @@
         }
       ],
       "eligible_context_candidates": 13,
+      "repeated_lead_in": false,
       "estimated_tokens": 323,
       "chunk_index": 18,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:6::0018",
@@ -4163,6 +4196,7 @@
         }
       ],
       "eligible_context_candidates": 20,
+      "repeated_lead_in": false,
       "estimated_tokens": 465,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:7::0000",
@@ -4273,6 +4307,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 502,
       "chunk_index": 1,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:7::0001",
@@ -4358,6 +4393,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 493,
       "chunk_index": 2,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:7::0002",
@@ -4464,6 +4500,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 500,
       "chunk_index": 3,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:7::0003",
@@ -4584,6 +4621,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 475,
       "chunk_index": 4,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:7::0004",
@@ -4715,6 +4753,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 472,
       "chunk_index": 5,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:7::0005",
@@ -4828,6 +4867,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 490,
       "chunk_index": 6,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:7::0006",
@@ -4937,6 +4977,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 504,
       "chunk_index": 7,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:7::0007",
@@ -4998,6 +5039,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 424,
       "chunk_index": 8,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:7::0008",
@@ -5331,6 +5373,7 @@
         }
       ],
       "eligible_context_candidates": 26,
+      "repeated_lead_in": false,
       "estimated_tokens": 511,
       "chunk_index": 9,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:7::0009",
@@ -5759,6 +5802,7 @@
         }
       ],
       "eligible_context_candidates": 27,
+      "repeated_lead_in": false,
       "estimated_tokens": 495,
       "chunk_index": 10,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:7::0010",
@@ -6061,6 +6105,7 @@
         }
       ],
       "eligible_context_candidates": 21,
+      "repeated_lead_in": false,
       "estimated_tokens": 495,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:8::0000",
@@ -6125,6 +6170,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 331,
       "chunk_index": 1,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:8::0001",
@@ -6189,6 +6235,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 498,
       "chunk_index": 2,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:8::0002",
@@ -6280,6 +6327,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 465,
       "chunk_index": 3,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:8::0003",
@@ -6353,6 +6401,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 482,
       "chunk_index": 4,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:8::0004",
@@ -6459,6 +6508,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 486,
       "chunk_index": 5,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:8::0005",
@@ -6579,6 +6629,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 442,
       "chunk_index": 6,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:8::0006",
@@ -6767,6 +6818,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 497,
       "chunk_index": 7,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:8::0007",
@@ -6861,6 +6913,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 363,
       "chunk_index": 8,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:8::0008",
@@ -6960,6 +7013,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 453,
       "chunk_index": 9,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:8::0009",
@@ -7244,6 +7298,7 @@
         }
       ],
       "eligible_context_candidates": 15,
+      "repeated_lead_in": false,
       "estimated_tokens": 495,
       "chunk_index": 10,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:8::0010",
@@ -7326,6 +7381,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 269,
       "chunk_index": 11,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:8::0011",
@@ -7488,6 +7544,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 511,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:9::0000",
@@ -7591,6 +7648,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 500,
       "chunk_index": 1,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:9::0001",
@@ -7682,6 +7740,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 506,
       "chunk_index": 2,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:9::0002",
@@ -7713,6 +7772,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 180,
       "chunk_index": 3,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:9::0003",
@@ -7803,6 +7863,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 279,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:10::0000",
@@ -7923,6 +7984,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 405,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:11::0000",
@@ -7990,6 +8052,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 347,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:12::0000",
@@ -8106,6 +8169,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 498,
       "chunk_index": 1,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:12::0001",
@@ -8173,6 +8237,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 405,
       "chunk_index": 2,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:12::0002",
@@ -8362,6 +8427,7 @@
         }
       ],
       "eligible_context_candidates": 7,
+      "repeated_lead_in": false,
       "estimated_tokens": 407,
       "chunk_index": 3,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:12::0003",
@@ -8547,6 +8613,7 @@
         }
       ],
       "eligible_context_candidates": 8,
+      "repeated_lead_in": false,
       "estimated_tokens": 506,
       "chunk_index": 4,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:12::0004",
@@ -8631,6 +8698,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 444,
       "chunk_index": 5,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:12::0005",
@@ -8770,6 +8838,7 @@
         }
       ],
       "eligible_context_candidates": 4,
+      "repeated_lead_in": false,
       "estimated_tokens": 396,
       "chunk_index": 6,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:12::0006",
@@ -8895,6 +8964,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 506,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:13::0000",
@@ -8962,6 +9032,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 482,
       "chunk_index": 1,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:13::0001",
@@ -9029,6 +9100,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 345,
       "chunk_index": 2,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:13::0002",
@@ -9102,6 +9174,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 511,
       "chunk_index": 3,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:13::0003",
@@ -9224,6 +9297,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 467,
       "chunk_index": 4,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:13::0004",
@@ -9326,6 +9400,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 480,
       "chunk_index": 5,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:13::0005",
@@ -9587,6 +9662,7 @@
         }
       ],
       "eligible_context_candidates": 11,
+      "repeated_lead_in": false,
       "estimated_tokens": 457,
       "chunk_index": 6,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:13::0006",
@@ -9704,6 +9780,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 485,
       "chunk_index": 7,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:13::0007",
@@ -9963,6 +10040,7 @@
         }
       ],
       "eligible_context_candidates": 9,
+      "repeated_lead_in": false,
       "estimated_tokens": 345,
       "chunk_index": 8,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:13::0008",
@@ -10036,6 +10114,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 442,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:14::0000",
@@ -10103,6 +10182,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 484,
       "chunk_index": 1,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:14::0001",
@@ -10173,6 +10253,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 227,
       "chunk_index": 2,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:14::0002",
@@ -10253,6 +10334,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 469,
       "chunk_index": 3,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:14::0003",
@@ -10382,6 +10464,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 492,
       "chunk_index": 4,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:14::0004",
@@ -10500,6 +10583,7 @@
         }
       ],
       "eligible_context_candidates": 4,
+      "repeated_lead_in": false,
       "estimated_tokens": 320,
       "chunk_index": 5,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:14::0005",
@@ -10537,6 +10621,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 222,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:15::0000",
@@ -10622,6 +10707,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 497,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:16::0000",
@@ -10665,6 +10751,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 341,
       "chunk_index": 1,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:16::0001",
@@ -10731,6 +10818,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 382,
       "chunk_index": 2,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:16::0002",
@@ -10811,6 +10899,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 474,
       "chunk_index": 3,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:16::0003",
@@ -10929,6 +11018,7 @@
         }
       ],
       "eligible_context_candidates": 4,
+      "repeated_lead_in": false,
       "estimated_tokens": 428,
       "chunk_index": 4,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:16::0004",
@@ -10987,6 +11077,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 297,
       "chunk_index": 5,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:16::0005",
@@ -11072,6 +11163,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 400,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:17::0000",
@@ -11127,6 +11219,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 407,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:18::0000",
@@ -11272,6 +11365,7 @@
         }
       ],
       "eligible_context_candidates": 3,
+      "repeated_lead_in": false,
       "estimated_tokens": 511,
       "chunk_index": 1,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:18::0001",
@@ -11333,6 +11427,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 468,
       "chunk_index": 2,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:18::0002",
@@ -11400,6 +11495,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 505,
       "chunk_index": 3,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:18::0003",
@@ -11467,6 +11563,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 464,
       "chunk_index": 4,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:18::0004",
@@ -11706,6 +11803,7 @@
         }
       ],
       "eligible_context_candidates": 5,
+      "repeated_lead_in": false,
       "estimated_tokens": 490,
       "chunk_index": 5,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:18::0005",
@@ -11933,6 +12031,7 @@
         }
       ],
       "eligible_context_candidates": 6,
+      "repeated_lead_in": false,
       "estimated_tokens": 403,
       "chunk_index": 6,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:18::0006",
@@ -11970,6 +12069,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 252,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:19::0000",
@@ -12082,6 +12182,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 500,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:20::0000",
@@ -12167,6 +12268,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 439,
       "chunk_index": 1,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:20::0001",
@@ -12299,6 +12401,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 491,
       "chunk_index": 2,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:20::0002",
@@ -12412,6 +12515,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 427,
       "chunk_index": 3,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:20::0003",
@@ -12494,6 +12598,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 494,
       "chunk_index": 4,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:20::0004",
@@ -12754,6 +12859,7 @@
         }
       ],
       "eligible_context_candidates": 17,
+      "repeated_lead_in": false,
       "estimated_tokens": 512,
       "chunk_index": 5,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:20::0005",
@@ -12888,6 +12994,7 @@
         }
       ],
       "eligible_context_candidates": 3,
+      "repeated_lead_in": false,
       "estimated_tokens": 365,
       "chunk_index": 6,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:20::0006",
@@ -12961,6 +13068,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 477,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:21::0000",
@@ -13043,6 +13151,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 501,
       "chunk_index": 1,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:21::0001",
@@ -13119,6 +13228,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 511,
       "chunk_index": 2,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:21::0002",
@@ -13311,6 +13421,7 @@
         }
       ],
       "eligible_context_candidates": 7,
+      "repeated_lead_in": false,
       "estimated_tokens": 481,
       "chunk_index": 3,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:21::0003",
@@ -13372,6 +13483,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 433,
       "chunk_index": 4,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:21::0004",
@@ -13522,6 +13634,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 465,
       "chunk_index": 5,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:21::0005",
@@ -13888,6 +14001,7 @@
         }
       ],
       "eligible_context_candidates": 17,
+      "repeated_lead_in": false,
       "estimated_tokens": 504,
       "chunk_index": 6,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:21::0006",
@@ -14115,6 +14229,7 @@
         }
       ],
       "eligible_context_candidates": 11,
+      "repeated_lead_in": false,
       "estimated_tokens": 363,
       "chunk_index": 7,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:21::0007",
@@ -14333,6 +14448,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 656,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:22::0000",
@@ -14495,6 +14611,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 668,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:23::0000",
@@ -14555,6 +14672,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 274,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:24::0000",
@@ -14609,6 +14727,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 197,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:25::0000",
@@ -14688,6 +14807,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 506,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:26::0000",
@@ -14737,6 +14857,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 340,
       "chunk_index": 1,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:26::0001",
@@ -14822,6 +14943,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 460,
       "chunk_index": 2,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:26::0002",
@@ -14883,6 +15005,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 472,
       "chunk_index": 3,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:26::0003",
@@ -14944,6 +15067,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 383,
       "chunk_index": 4,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:26::0004",
@@ -14999,6 +15123,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 460,
       "chunk_index": 5,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:26::0005",
@@ -15072,6 +15197,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 446,
       "chunk_index": 6,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:26::0006",
@@ -15176,6 +15302,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 442,
       "chunk_index": 7,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:26::0007",
@@ -15439,6 +15566,7 @@
         }
       ],
       "eligible_context_candidates": 17,
+      "repeated_lead_in": false,
       "estimated_tokens": 508,
       "chunk_index": 8,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:26::0008",
@@ -15674,6 +15802,7 @@
         }
       ],
       "eligible_context_candidates": 13,
+      "repeated_lead_in": false,
       "estimated_tokens": 508,
       "chunk_index": 9,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:26::0009",
@@ -15864,6 +15993,7 @@
         }
       ],
       "eligible_context_candidates": 9,
+      "repeated_lead_in": false,
       "estimated_tokens": 427,
       "chunk_index": 10,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:26::0010",
@@ -15940,6 +16070,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 511,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:27::0000",
@@ -16029,6 +16160,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 481,
       "chunk_index": 1,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:27::0001",
@@ -16155,6 +16287,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 423,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:28::0000",
@@ -16221,6 +16354,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 375,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:29::0000",
@@ -16281,6 +16415,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 310,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:30::0000",
@@ -16365,6 +16500,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 353,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:31::0000",
@@ -16450,6 +16586,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 512,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0000",
@@ -16542,6 +16679,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 334,
       "chunk_index": 1,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0001",
@@ -16616,6 +16754,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 324,
       "chunk_index": 2,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0002",
@@ -16714,6 +16853,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 490,
       "chunk_index": 3,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0003",
@@ -16922,6 +17062,7 @@
         }
       ],
       "eligible_context_candidates": 4,
+      "repeated_lead_in": false,
       "estimated_tokens": 472,
       "chunk_index": 4,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0004",
@@ -17084,6 +17225,7 @@
         }
       ],
       "eligible_context_candidates": 3,
+      "repeated_lead_in": false,
       "estimated_tokens": 493,
       "chunk_index": 5,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0005",
@@ -17163,6 +17305,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 486,
       "chunk_index": 6,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0006",
@@ -17218,6 +17361,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 495,
       "chunk_index": 7,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0007",
@@ -17322,6 +17466,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 460,
       "chunk_index": 8,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0008",
@@ -17496,6 +17641,7 @@
         }
       ],
       "eligible_context_candidates": 3,
+      "repeated_lead_in": false,
       "estimated_tokens": 420,
       "chunk_index": 9,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0009",
@@ -17630,6 +17776,7 @@
         }
       ],
       "eligible_context_candidates": 4,
+      "repeated_lead_in": false,
       "estimated_tokens": 503,
       "chunk_index": 10,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0010",
@@ -17682,6 +17829,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 364,
       "chunk_index": 11,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0011",
@@ -17832,6 +17980,7 @@
         }
       ],
       "eligible_context_candidates": 3,
+      "repeated_lead_in": false,
       "estimated_tokens": 485,
       "chunk_index": 12,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0012",
@@ -18012,6 +18161,7 @@
         }
       ],
       "eligible_context_candidates": 3,
+      "repeated_lead_in": false,
       "estimated_tokens": 485,
       "chunk_index": 13,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0013",
@@ -18067,6 +18217,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 457,
       "chunk_index": 14,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0014",
@@ -18217,6 +18368,7 @@
         }
       ],
       "eligible_context_candidates": 3,
+      "repeated_lead_in": false,
       "estimated_tokens": 472,
       "chunk_index": 15,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0015",
@@ -18360,6 +18512,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 391,
       "chunk_index": 16,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0016",
@@ -18499,6 +18652,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 478,
       "chunk_index": 17,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0017",
@@ -18679,6 +18833,7 @@
         }
       ],
       "eligible_context_candidates": 3,
+      "repeated_lead_in": false,
       "estimated_tokens": 462,
       "chunk_index": 18,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0018",
@@ -18859,6 +19014,7 @@
         }
       ],
       "eligible_context_candidates": 3,
+      "repeated_lead_in": false,
       "estimated_tokens": 458,
       "chunk_index": 19,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0019",
@@ -19039,6 +19195,7 @@
         }
       ],
       "eligible_context_candidates": 3,
+      "repeated_lead_in": false,
       "estimated_tokens": 468,
       "chunk_index": 20,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0020",
@@ -19153,6 +19310,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 420,
       "chunk_index": 21,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0021",
@@ -19291,6 +19449,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 461,
       "chunk_index": 22,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0022",
@@ -19435,6 +19594,7 @@
         }
       ],
       "eligible_context_candidates": 3,
+      "repeated_lead_in": false,
       "estimated_tokens": 419,
       "chunk_index": 23,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0023",
@@ -19538,6 +19698,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 481,
       "chunk_index": 24,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0024",
@@ -19732,6 +19893,7 @@
         }
       ],
       "eligible_context_candidates": 5,
+      "repeated_lead_in": false,
       "estimated_tokens": 509,
       "chunk_index": 25,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0025",
@@ -19939,6 +20101,7 @@
         }
       ],
       "eligible_context_candidates": 7,
+      "repeated_lead_in": false,
       "estimated_tokens": 408,
       "chunk_index": 26,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0026",
@@ -20074,6 +20237,7 @@
         }
       ],
       "eligible_context_candidates": 4,
+      "repeated_lead_in": false,
       "estimated_tokens": 511,
       "chunk_index": 27,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0027",
@@ -20300,6 +20464,7 @@
         }
       ],
       "eligible_context_candidates": 8,
+      "repeated_lead_in": false,
       "estimated_tokens": 427,
       "chunk_index": 28,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0028",
@@ -20605,6 +20770,7 @@
         }
       ],
       "eligible_context_candidates": 22,
+      "repeated_lead_in": false,
       "estimated_tokens": 493,
       "chunk_index": 29,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0029",
@@ -20857,6 +21023,7 @@
         }
       ],
       "eligible_context_candidates": 8,
+      "repeated_lead_in": false,
       "estimated_tokens": 401,
       "chunk_index": 30,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0030",
@@ -21083,6 +21250,7 @@
         }
       ],
       "eligible_context_candidates": 8,
+      "repeated_lead_in": false,
       "estimated_tokens": 465,
       "chunk_index": 31,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0031",
@@ -21460,6 +21628,7 @@
         }
       ],
       "eligible_context_candidates": 28,
+      "repeated_lead_in": false,
       "estimated_tokens": 493,
       "chunk_index": 32,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0032",
@@ -21660,6 +21829,7 @@
         }
       ],
       "eligible_context_candidates": 6,
+      "repeated_lead_in": false,
       "estimated_tokens": 454,
       "chunk_index": 33,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0033",
@@ -21824,6 +21994,7 @@
         }
       ],
       "eligible_context_candidates": 6,
+      "repeated_lead_in": false,
       "estimated_tokens": 511,
       "chunk_index": 34,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0034",
@@ -22161,6 +22332,7 @@
         }
       ],
       "eligible_context_candidates": 26,
+      "repeated_lead_in": false,
       "estimated_tokens": 498,
       "chunk_index": 35,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0035",
@@ -22390,6 +22562,7 @@
         }
       ],
       "eligible_context_candidates": 13,
+      "repeated_lead_in": false,
       "estimated_tokens": 490,
       "chunk_index": 36,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0036",
@@ -22546,6 +22719,7 @@
         }
       ],
       "eligible_context_candidates": 5,
+      "repeated_lead_in": false,
       "estimated_tokens": 416,
       "chunk_index": 37,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:32::0037",
@@ -22636,6 +22810,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 346,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:33::0000",
@@ -22764,6 +22939,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 451,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:34::0000",
@@ -22831,6 +23007,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 452,
       "chunk_index": 1,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:34::0001",
@@ -22874,6 +23051,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 264,
       "chunk_index": 2,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:34::0002",
@@ -23057,6 +23235,7 @@
         }
       ],
       "eligible_context_candidates": 8,
+      "repeated_lead_in": false,
       "estimated_tokens": 498,
       "chunk_index": 3,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:34::0003",
@@ -23246,6 +23425,7 @@
         }
       ],
       "eligible_context_candidates": 7,
+      "repeated_lead_in": false,
       "estimated_tokens": 376,
       "chunk_index": 4,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:34::0004",
@@ -23324,6 +23504,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 323,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:35::0000",
@@ -23397,6 +23578,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 368,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:36::0000",
@@ -23612,6 +23794,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 628,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:37::0000",
@@ -23765,6 +23948,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 481,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:38::0000",
@@ -23862,6 +24046,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 474,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:39::0000",
@@ -23929,6 +24114,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 374,
       "chunk_index": 1,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:39::0001",
@@ -24058,6 +24244,7 @@
         }
       ],
       "eligible_context_candidates": 3,
+      "repeated_lead_in": false,
       "estimated_tokens": 471,
       "chunk_index": 2,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:39::0002",
@@ -24143,6 +24330,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 493,
       "chunk_index": 3,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:39::0003",
@@ -24216,6 +24404,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 496,
       "chunk_index": 4,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:39::0004",
@@ -24301,6 +24490,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 511,
       "chunk_index": 5,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:39::0005",
@@ -24510,6 +24700,7 @@
         }
       ],
       "eligible_context_candidates": 18,
+      "repeated_lead_in": false,
       "estimated_tokens": 508,
       "chunk_index": 6,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:39::0006",
@@ -24742,6 +24933,7 @@
         }
       ],
       "eligible_context_candidates": 16,
+      "repeated_lead_in": false,
       "estimated_tokens": 381,
       "chunk_index": 7,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:39::0007",
@@ -24856,6 +25048,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 473,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:40::0000",
@@ -24985,6 +25178,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 496,
       "chunk_index": 1,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:40::0001",
@@ -25096,6 +25290,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 464,
       "chunk_index": 2,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:40::0002",
@@ -25244,6 +25439,7 @@
         }
       ],
       "eligible_context_candidates": 7,
+      "repeated_lead_in": false,
       "estimated_tokens": 366,
       "chunk_index": 3,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:40::0003",
@@ -25601,6 +25797,7 @@
         }
       ],
       "eligible_context_candidates": 47,
+      "repeated_lead_in": false,
       "estimated_tokens": 470,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:41::0000",
@@ -26112,6 +26309,7 @@
         }
       ],
       "eligible_context_candidates": 42,
+      "repeated_lead_in": false,
       "estimated_tokens": 417,
       "chunk_index": 1,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:41::0001",
@@ -26927,6 +27125,7 @@
         }
       ],
       "eligible_context_candidates": 95,
+      "repeated_lead_in": false,
       "estimated_tokens": 505,
       "chunk_index": 2,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:41::0002",
@@ -27692,6 +27891,7 @@
         }
       ],
       "eligible_context_candidates": 52,
+      "repeated_lead_in": false,
       "estimated_tokens": 484,
       "chunk_index": 3,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:41::0003",
@@ -28417,6 +28617,7 @@
         }
       ],
       "eligible_context_candidates": 71,
+      "repeated_lead_in": false,
       "estimated_tokens": 509,
       "chunk_index": 4,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:41::0004",
@@ -28930,6 +29131,7 @@
         }
       ],
       "eligible_context_candidates": 31,
+      "repeated_lead_in": false,
       "estimated_tokens": 414,
       "chunk_index": 5,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:41::0005",
@@ -29174,6 +29376,7 @@
         }
       ],
       "eligible_context_candidates": 4,
+      "repeated_lead_in": false,
       "estimated_tokens": 483,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:42::0000",
@@ -29360,6 +29563,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 492,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:43::0000",
@@ -29630,6 +29834,7 @@
         }
       ],
       "eligible_context_candidates": 3,
+      "repeated_lead_in": false,
       "estimated_tokens": 482,
       "chunk_index": 1,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:43::0001",
@@ -29910,6 +30115,7 @@
         }
       ],
       "eligible_context_candidates": 3,
+      "repeated_lead_in": false,
       "estimated_tokens": 641,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:44::0000",
@@ -30121,6 +30327,7 @@
         }
       ],
       "eligible_context_candidates": 7,
+      "repeated_lead_in": false,
       "estimated_tokens": 495,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:45::0000",
@@ -30278,6 +30485,7 @@
         }
       ],
       "eligible_context_candidates": 3,
+      "repeated_lead_in": false,
       "estimated_tokens": 365,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:46::0000",
@@ -30369,6 +30577,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 359,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:47::0000",
@@ -30843,6 +31052,7 @@
         }
       ],
       "eligible_context_candidates": 26,
+      "repeated_lead_in": false,
       "estimated_tokens": 445,
       "chunk_index": 1,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:47::0001",
@@ -31306,6 +31516,7 @@
         }
       ],
       "eligible_context_candidates": 20,
+      "repeated_lead_in": false,
       "estimated_tokens": 481,
       "chunk_index": 2,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:47::0002",
@@ -31723,6 +31934,7 @@
         }
       ],
       "eligible_context_candidates": 11,
+      "repeated_lead_in": false,
       "estimated_tokens": 501,
       "chunk_index": 3,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:47::0003",
@@ -32179,6 +32391,7 @@
         }
       ],
       "eligible_context_candidates": 21,
+      "repeated_lead_in": false,
       "estimated_tokens": 492,
       "chunk_index": 4,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:47::0004",
@@ -32608,6 +32821,7 @@
         }
       ],
       "eligible_context_candidates": 14,
+      "repeated_lead_in": false,
       "estimated_tokens": 510,
       "chunk_index": 5,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:47::0005",
@@ -32881,6 +33095,7 @@
         }
       ],
       "eligible_context_candidates": 8,
+      "repeated_lead_in": false,
       "estimated_tokens": 452,
       "chunk_index": 6,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:47::0006",
@@ -33209,6 +33424,7 @@
         }
       ],
       "eligible_context_candidates": 10,
+      "repeated_lead_in": false,
       "estimated_tokens": 508,
       "chunk_index": 7,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:47::0007",
@@ -33519,6 +33735,7 @@
         }
       ],
       "eligible_context_candidates": 8,
+      "repeated_lead_in": false,
       "estimated_tokens": 411,
       "chunk_index": 8,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:47::0008",
@@ -33695,6 +33912,7 @@
         }
       ],
       "eligible_context_candidates": 4,
+      "repeated_lead_in": false,
       "estimated_tokens": 356,
       "chunk_index": 9,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:47::0009",
@@ -33860,6 +34078,7 @@
         }
       ],
       "eligible_context_candidates": 4,
+      "repeated_lead_in": false,
       "estimated_tokens": 435,
       "chunk_index": 10,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:47::0010",
@@ -34078,6 +34297,7 @@
         }
       ],
       "eligible_context_candidates": 12,
+      "repeated_lead_in": false,
       "estimated_tokens": 502,
       "chunk_index": 11,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:47::0011",
@@ -34360,6 +34580,7 @@
         }
       ],
       "eligible_context_candidates": 16,
+      "repeated_lead_in": false,
       "estimated_tokens": 419,
       "chunk_index": 12,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:47::0012",
@@ -34805,6 +35026,7 @@
         }
       ],
       "eligible_context_candidates": 30,
+      "repeated_lead_in": false,
       "estimated_tokens": 462,
       "chunk_index": 13,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:47::0013",
@@ -35115,6 +35337,7 @@
         }
       ],
       "eligible_context_candidates": 16,
+      "repeated_lead_in": false,
       "estimated_tokens": 490,
       "chunk_index": 14,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:47::0014",
@@ -35170,6 +35393,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 413,
       "chunk_index": 15,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:47::0015",
@@ -35320,6 +35544,7 @@
         }
       ],
       "eligible_context_candidates": 7,
+      "repeated_lead_in": false,
       "estimated_tokens": 442,
       "chunk_index": 16,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:47::0016",
@@ -35369,6 +35594,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 457,
       "chunk_index": 17,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:47::0017",
@@ -35477,6 +35703,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 430,
       "chunk_index": 18,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:47::0018",
@@ -35585,6 +35812,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 470,
       "chunk_index": 19,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:47::0019",
@@ -35645,6 +35873,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 446,
       "chunk_index": 20,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:47::0020",
@@ -36254,6 +36483,7 @@
         }
       ],
       "eligible_context_candidates": 38,
+      "repeated_lead_in": false,
       "estimated_tokens": 495,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:48::0000",
@@ -37088,6 +37318,7 @@
         }
       ],
       "eligible_context_candidates": 45,
+      "repeated_lead_in": false,
       "estimated_tokens": 470,
       "chunk_index": 1,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:48::0001",
@@ -37317,6 +37548,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 461,
       "chunk_index": 2,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:48::0002",
@@ -37392,6 +37624,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 484,
       "chunk_index": 3,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:48::0003",
@@ -37456,6 +37689,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 351,
       "chunk_index": 4,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:48::0004",
@@ -37552,6 +37786,7 @@
         }
       ],
       "eligible_context_candidates": 3,
+      "repeated_lead_in": false,
       "estimated_tokens": 496,
       "chunk_index": 5,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:48::0005",
@@ -37583,6 +37818,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 141,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:49::0000",
@@ -37650,6 +37886,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 452,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:50::0000",
@@ -37767,6 +38004,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 494,
       "chunk_index": 1,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:50::0001",
@@ -37792,6 +38030,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 263,
       "chunk_index": 2,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:50::0002",
@@ -37921,6 +38160,7 @@
         }
       ],
       "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
       "estimated_tokens": 478,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:51::0000",
@@ -37981,6 +38221,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 443,
       "chunk_index": 1,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:51::0001",
@@ -38045,6 +38286,7 @@
         }
       ],
       "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
       "estimated_tokens": 378,
       "chunk_index": 2,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:51::0002",
@@ -38265,6 +38507,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 480,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:52::0000",
@@ -38899,6 +39142,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 448,
       "chunk_index": 1,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:52::0001",
@@ -39340,6 +39584,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 497,
       "chunk_index": 2,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:52::0002",
@@ -40278,6 +40523,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 448,
       "chunk_index": 3,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:52::0003",
@@ -40911,6 +41157,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 437,
       "chunk_index": 4,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:52::0004",
@@ -41075,6 +41322,7 @@
         }
       ],
       "eligible_context_candidates": 4,
+      "repeated_lead_in": false,
       "estimated_tokens": 323,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:53::0000",
@@ -41112,6 +41360,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 149,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:54::0000",
@@ -41143,6 +41392,7 @@
       "article_context": [],
       "cross_reference_context": [],
       "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
       "estimated_tokens": 87,
       "chunk_index": 0,
       "id": "nghi_dinh_168_2024_nd_cp.docx::article:55::0000",
@@ -41150,5 +41400,5 @@
       "context_variant_index": 0
     }
   ],
-  "input_document_sha256": "89ea026bfaf9e2f8ede0171ea4a4e08a0e100a00cfcf15b53e983c75a1b9105b"
+  "input_document_sha256": "edca809bb79807aac3efbaede7660342ed0fd970dc32d2b34fc74dac0c415b96"
 }

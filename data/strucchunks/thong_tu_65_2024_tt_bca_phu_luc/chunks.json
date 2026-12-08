@@ -10,7 +10,7 @@
     "parent_filename": "thong_tu_65_2024_tt_bca.docx"
   },
   "input_schema_version": "0.1",
-  "input_extractor_version": "0.2.3",
+  "input_extractor_version": "0.4.0",
   "config": {
     "chunk_size": 512,
     "token_estimate": "ceil(characters/4)",
@@ -18,13 +18,15 @@
     "max_cross_refs": 3,
     "excerpt_chars": 200,
     "context_variants": false,
-    "breadcrumb_title_chars": 80
+    "breadcrumb_title_chars": 80,
+    "split_strategy": "length"
   },
   "summary": {
     "articles": 0,
     "chunks": 0,
     "source_chunks": 0,
     "extra_context_views": 0,
+    "chunks_with_repeated_lead_in": 0,
     "chunks_with_context": 0,
     "context_excerpts": 0,
     "chunks_over_1_5_limit": 0,
@@ -32,5 +34,5 @@
     "reference_occurrences": {}
   },
   "chunks": [],
-  "input_document_sha256": "d3fd9e24407174ba8f1a655564c68d870ad76a32e9dcc84a8106dd7495afd79a"
+  "input_document_sha256": "d671b5117fc0d1fc3dac90ec699fd79578639669e4b6a55f3e480341654909a5"
 }
