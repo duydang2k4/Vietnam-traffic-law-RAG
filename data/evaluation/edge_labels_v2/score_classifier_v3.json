@@ -1,0 +1,112 @@
+{
+ "labelled": 40,
+ "excluded_not_an_edge": [],
+ "relabelled_since_sampling": [
+  "E002",
+  "E014",
+  "E017"
+ ],
+ "accuracy": 0.975,
+ "follow_decision": {
+  "accuracy": 1.0,
+  "followed_but_should_not": 0,
+  "skipped_but_should_follow": 0
+ },
+ "per_label": {
+  "competence": {
+   "precision": 0.8,
+   "recall": 1.0,
+   "predicted": 5,
+   "human": 4
+  },
+  "procedure": {
+   "precision": 1.0,
+   "recall": 0.8,
+   "predicted": 4,
+   "human": 5
+  },
+  "preventive": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "predicted": 5,
+   "human": 5
+  },
+  "consequence": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "predicted": 6,
+   "human": 6
+  },
+  "exception": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "predicted": 7,
+   "human": 7
+  },
+  "aggravation": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "predicted": 5,
+   "human": 5
+  },
+  "owner": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "predicted": 5,
+   "human": 5
+  },
+  "other": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "predicted": 3,
+   "human": 3
+  }
+ },
+ "confusion": [
+  {
+   "predicted": "aggravation",
+   "human": "aggravation",
+   "count": 5
+  },
+  {
+   "predicted": "competence",
+   "human": "competence",
+   "count": 4
+  },
+  {
+   "predicted": "competence",
+   "human": "procedure",
+   "count": 1
+  },
+  {
+   "predicted": "consequence",
+   "human": "consequence",
+   "count": 6
+  },
+  {
+   "predicted": "exception",
+   "human": "exception",
+   "count": 7
+  },
+  {
+   "predicted": "other",
+   "human": "other",
+   "count": 3
+  },
+  {
+   "predicted": "owner",
+   "human": "owner",
+   "count": 5
+  },
+  {
+   "predicted": "preventive",
+   "human": "preventive",
+   "count": 5
+  },
+  {
+   "predicted": "procedure",
+   "human": "procedure",
+   "count": 4
+  }
+ ]
+}

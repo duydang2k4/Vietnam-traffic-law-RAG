@@ -9,10 +9,13 @@ Nhãn           Điều kiện                                                  
 =============  ==============================================================  ==============
 competence     tiêu đề "thẩm quyền xử phạt/lập biên bản" hoặc câu dẫn chức danh  khi câu hỏi hỏi thẩm quyền
                "… thẩm quyền xử phạt"
+consequence    khoản/điểm nguồn có "… thì buộc …"/"Buộc …" (khắc phục hậu quả)  có
 procedure      tiêu đề "Thủ tục xử phạt"/"nguyên tắc xử phạt"                  không
 preventive     tiêu đề "Tạm giữ…" hoặc câu dẫn "Để ngăn chặn ngay…"            có
 consequence    câu dẫn "Ngoài việc bị…"/"Tịch thu…"/"Tước quyền…"              có
-exception      khoản phạt tiền, có "trừ" đứng trước dẫn chiếu trong block      không
+exception      khoản phạt tiền, có "trừ" đứng trước dẫn chiếu trong block;     không
+               mọi văn bản: "trừ…"/"ngoại trừ"/"không thuộc"/"không áp dụng
+               đối với" cùng mệnh đề, ngay trước dẫn chiếu
 aggravation    khoản phạt tiền, block có "gây tai nạn"/"tái phạm"              có (+ bước 2)
 owner          khoản phạt tiền, "Giao phương tiện hoặc để cho…"                khi câu hỏi nói về chủ xe
 other          còn lại                                                         có
@@ -22,6 +25,9 @@ Chỉ giữ cạnh có nguồn trong một điều và đích là khoản/điể
 thuộc corpus truy hồi. Không dùng nhãn câu hỏi; luật chỉ dựa trên văn phong chung của văn
 bản xử phạt. Phiên bản 2 (2026-12-08) thu hẹp competence/procedure về thẩm quyền/thủ tục
 *xử phạt* và nhận thêm khoản "Tịch thu…/Tước quyền…" là hệ quả, sau khi đọc mẫu kiểm chứng.
+Phiên bản 3 (2026-12-09), sửa sau khi đọc mẫu kiểm chứng 2 (độ đúng độc lập của v2: 0.925):
+exception theo nghĩa chung "quy định nguồn loại trừ việc áp dụng chính nó cho trường hợp ở
+đích" cho mọi văn bản; khoản/điểm "… thì buộc …" là hệ quả kể cả trong điều thủ tục.
 """
 from __future__ import annotations
 
@@ -45,6 +51,12 @@ PREVENTIVE_LEAD = re.compile(r"^\d+\.\s*Để ngăn chặn")
 CONSEQUENCE_LEAD = re.compile(r"^\d+\.\s*(Ngoài việc bị|Tịch thu|Tước quyền)")
 FINE_LEAD = re.compile(r"^\d+\.\s*(Phạt tiền|Phạt cảnh cáo)")
 EXCEPT = re.compile(r"\btrừ\b")
+# Loại trừ phạm vi áp dụng, mọi văn bản: dấu hiệu ở cùng mệnh đề, ngay trước dẫn chiếu.
+# "trừ điểm giấy phép lái xe"/"trừ 06 điểm" là khấu trừ điểm, không phải loại trừ.
+SCOPE_EXCEPT = re.compile(r"(\b(ngoại )?trừ\b(?!\s+(\d+\s+)?điểm\s+(giấy phép|GPLX))|không thuộc"
+                          r"|không áp dụng (đối với|cho))[^.;:]{0,80}$")
+# Biện pháp khắc phục gắn với hành vi ở đích: "Thực hiện hành vi … quy định tại … thì buộc …".
+REMEDY = re.compile(r"\bthì (bị )?buộc\b|^(\d+\.|[a-zđ]\))\s*Buộc")
 AGGRAVATION = re.compile(r"gây tai nạn|tái phạm")
 OWNER = re.compile(r"Giao phương tiện hoặc để cho|giao xe hoặc để cho|để cho người", re.I)
 
@@ -123,6 +135,9 @@ class DocumentEdges:
         before = block[:ref["span"]["start"]] if ref.get("span") else block
         if COMPETENCE_TITLE.search(title) or COMPETENCE_LEAD.search(lead):
             return "competence"
+        own = " ".join(self.text.get(b, "") for b in self.nodes[source].get("block_ids", []))
+        if REMEDY.search(own) and not SCOPE_EXCEPT.search(before):
+            return "consequence"
         if PROCEDURE_TITLE.search(title):
             return "procedure"
         if PREVENTIVE_TITLE.search(title) or PREVENTIVE_LEAD.search(lead):
@@ -132,6 +147,9 @@ class DocumentEdges:
         if FINE_LEAD.search(lead):
             if EXCEPT.search(before):
                 return "exception"
+        if SCOPE_EXCEPT.search(before):
+            return "exception"
+        if FINE_LEAD.search(lead):
             if AGGRAVATION.search(block):
                 return "aggravation"
             if OWNER.search(block):

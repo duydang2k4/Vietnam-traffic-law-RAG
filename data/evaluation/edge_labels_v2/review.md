@@ -26,8 +26,8 @@ Dẫn chiếu: `khoản 3 Điều này`
 
 > 	Cơ quan có thẩm quyền quyết định đặt biển báo đối với các trường hợp quy định tại khoản 2 Điều này, bao gồm: / 	a) Cục Đường bộ Việt Nam, Cục Đường Cao tốc Việt Nam đối với đường cao tốc được Bộ Giao thông vận tải giao quản lý; / 	b) Cục Đường bộ Việt Nam đối với đường cao tốc do doanh nghiệp được Nhà nước giao quản lý, vận hành, khai thác; hệ thống quốc lộ và đường khác thuộc phạm vi quản lý của …
 
-Nhãn: 
-Ghi chú: 
+Nhãn: other
+Ghi chú: Nguồn quy định việc phối hợp, quyết định và đặt biển báo; đích xác định cơ quan quản lý có thẩm quyền. Không phải thẩm quyền xử phạt.
 
 ### E002: luat_35_2024_qh15_v1.docx
 
@@ -41,8 +41,8 @@ Dẫn chiếu: `các điểm a, b và c khoản này`
 
 > 1. Chiều rộng phần đất để bảo vệ, bảo trì đường bộ ngoài đô thị phụ thuộc vào cấp kỹ thuật của đường bộ và được xác định theo nguyên tắc sau đây:  / c) Đối với cầu, cống, rãnh, hố thu và các hạng mục công trình của đường bộ thì phần đất để bảo vệ, bảo trì đường bộ được xác định từ mép ngoài bộ phận kết cấu ngoài cùng của công trình trở ra; đối với cầu cạn, cầu vượt trên cao, phạm vi đất để bảo vệ, …
 
-Nhãn: 
-Ghi chú: 
+Nhãn: exception
+Ghi chú: Nguồn chỉ áp dụng cho trường hợp ngoài các điểm a, b, c; đích là một trường hợp bị loại khỏi phạm vi áp dụng. Hiểu ngoại lệ theo nghĩa phạm vi quy phạm, không riêng xử phạt.
 
 ### E003: nghi_dinh_168_2024_nd_cp.docx
 
@@ -56,8 +56,8 @@ Dẫn chiếu: `điểm a, điểm b, điểm c, điểm d khoản 9 Điều 8`
 
 > 9. Phạt tiền từ 18.000.000 đồng đến 20.000.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây: / d) Không chấp hành yêu cầu kiểm tra về chất ma túy hoặc chất kích thích khác mà pháp luật cấm sử dụng của người thi hành công vụ;
 
-Nhãn: 
-Ghi chú: 
+Nhãn: preventive
+Ghi chú: Cho phép tạm giữ phương tiện trước khi quyết định xử phạt hành vi ở đích.
 
 ### E004: nghi_dinh_168_2024_nd_cp.docx
 
@@ -71,8 +71,8 @@ Dẫn chiếu: `điểm b, điểm c, điểm đ khoản 3`
 
 > 3. Phạt tiền từ 800.000 đồng đến 1.000.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây: / đ) Điều khiển xe chạy dưới tốc độ tối thiểu trên đoạn đường bộ có quy định tốc độ tối thiểu cho phép.
 
-Nhãn: 
-Ghi chú: 
+Nhãn: competence
+Ghi chú: Xác định lực lượng công an có thẩm quyền xử phạt hành vi chạy dưới tốc độ tối thiểu.
 
 ### E005: luat_36_2024_qh15_v1.docx
 
@@ -86,8 +86,8 @@ Dẫn chiếu: `các điểm đ, e, g, h và i khoản này`
 
 > 2. Giấy phép lái xe được cấp trước ngày Luật này có hiệu lực thi hành nếu chưa thực hiện đổi, cấp lại theo quy định của Luật này có hiệu lực sử dụng như sau: / h) Giấy phép lái xe hạng C được tiếp tục điều khiển xe ô tô tải, máy kéo có trọng tải từ 3.500 kg trở lên và các loại xe quy định cho các giấy phép lái xe hạng B1, B2 quy định tại các điểm đ, e và g khoản này;
 
-Nhãn: 
-Ghi chú: 
+Nhãn: other
+Ghi chú: Dẫn chiếu để xác định phạm vi loại xe mà người có GPLX hạng E cũ được tiếp tục điều khiển, bao gồm loại xe của hạng C.
 
 ### E006: nghi_dinh_168_2024_nd_cp.docx
 
@@ -101,8 +101,8 @@ Dẫn chiếu: `điểm d khoản 13 Điều này`
 
 > 13. Phạt tiền từ 20.000.000 đồng đến 26.000.000 đồng đối với cá nhân, từ 40.000.000 đồng đến 52.000.000 đồng đối với tổ chức là chủ xe ô tô, xe máy chuyên dùng và các loại xe tương tự xe ô tô thực hiện một trong các hành vi vi phạm sau đây: / d) Đưa phương tiện gắn biển số không đúng với chứng nhận đăng ký xe hoặc gắn biển số không do cơ quan có thẩm quyền cấp (kể cả rơ moóc và sơ mi rơ moóc) tham …
 
-Nhãn: 
-Ghi chú: 
+Nhãn: consequence
+Ghi chú: Bổ sung hình thức tịch thu biển số hoặc thiết bị thay đổi biển số đối với hành vi ở đích.
 
 ### E007: nghi_dinh_168_2024_nd_cp.docx
 
@@ -116,8 +116,8 @@ Dẫn chiếu: `điểm b khoản 1`
 
 > 1. Phạt tiền từ 500.000 đồng đến 1.000.000 đồng đối với người điều khiển xe mô tô, xe gắn máy, các loại xe tương tự xe mô tô và các loại xe tương tự xe gắn máy thực hiện một trong các hành vi vi phạm sau đây: / b) Điều khiển xe không có phù hiệu kiểm soát theo quy định hoặc có nhưng đã hết giá trị sử dụng hoặc sử dụng phù hiệu không do cơ quan có thẩm quyền cấp.
 
-Nhãn: 
-Ghi chú: 
+Nhãn: consequence
+Ghi chú: Bổ sung việc thu hồi phù hiệu hết giá trị hoặc không do cơ quan có thẩm quyền cấp.
 
 ### E008: nghi_dinh_168_2024_nd_cp.docx
 
@@ -131,8 +131,8 @@ Dẫn chiếu: `điểm b, điểm c, điểm d, điểm đ, điểm e khoản 4
 
 > 4. Phạt tiền từ 1.000.000 đồng đến 2.000.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây: / e) Lùi xe ở đường một chiều, đường có biển “Cấm đi ngược chiều”, khu vực cấm dừng, trên phần đường dành cho người đi bộ qua đường, nơi đường bộ giao nhau, đường bộ giao nhau cùng mức với đường sắt, nơi tầm nhìn bị che khuất; lùi xe không quan sát hai bên và phía sau xe h …
 
-Nhãn: 
-Ghi chú: 
+Nhãn: competence
+Ghi chú: Xác định lực lượng công an có thẩm quyền xử phạt hành vi lùi xe không đúng quy định.
 
 ### E009: luat_35_2024_qh15_v1.docx
 
@@ -146,8 +146,8 @@ Dẫn chiếu: `các khoản 2, 3 và 4 Điều này`
 
 > 3. Trường hợp thỏa thuận được với nhà đầu tư, cơ quan có thẩm quyền thực hiện thủ tục điều chỉnh chủ trương đầu tư, dự án đầu tư theo quy định của Luật Đầu tư theo phương thức đối tác công tư và tổ chức đàm phán với nhà đầu tư hiện hữu để điều chỉnh hợp đồng. 
 
-Nhãn: 
-Ghi chú: 
+Nhãn: other
+Ghi chú: Giao Chính phủ quy định chi tiết nội dung tại khoản 3; đây là quan hệ giao quy định chi tiết, không phải nguyên tắc xử phạt.
 
 ### E010: nghi_dinh_168_2024_nd_cp.docx
 
@@ -161,8 +161,8 @@ Dẫn chiếu: `điểm b, điểm đ khoản 9`
 
 > 9. Phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng đối với cá nhân, từ 8.000.000 đồng đến 12.000.000 đồng đối với tổ chức là chủ xe ô tô, xe chở người bốn bánh có gắn động cơ, xe chở hàng bốn bánh có gắn động cơ, xe máy chuyên dùng và các loại xe tương tự xe ô tô thực hiện một trong các hành vi vi phạm sau đây: / b) Đưa xe cơ giới, xe máy chuyên dùng có giấy chứng nhận hoặc tem kiểm định an toàn kỹ …
 
-Nhãn: 
-Ghi chú: 
+Nhãn: procedure
+Ghi chú: Chọn quy định tương ứng tại Điều 32 khi chủ phương tiện trực tiếp điều khiển xe, tránh áp dụng trùng quy định.
 
 ### E011: nghi_dinh_168_2024_nd_cp.docx
 
@@ -176,8 +176,8 @@ Dẫn chiếu: `điểm b khoản 7`
 
 > 7. Phạt tiền từ 12.000.000 đồng đến 14.000.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây: / b) Điều khiển xe chở người bốn bánh có gắn động cơ, xe chở hàng bốn bánh có gắn động cơ đi vào đường cao tốc;
 
-Nhãn: 
-Ghi chú: 
+Nhãn: consequence
+Ghi chú: Bổ sung việc trừ 04 điểm GPLX cho hành vi ở đích.
 
 ### E012: nghi_dinh_168_2024_nd_cp.docx
 
@@ -191,8 +191,8 @@ Dẫn chiếu: `điểm a, điểm c, điểm d, điểm đ khoản 2`
 
 > 2. Phạt tiền từ 600.000 đồng đến 800.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây: / đ) Dừng xe không sát theo lề đường, vỉa hè phía bên phải theo chiều đi hoặc bánh xe gần nhất cách lề đường, vỉa hè quá 0,25 mét; dừng xe trên đường dành riêng cho xe buýt; dừng xe trên miệng cống thoát nước, miệng hầm của đường điện thoại, điện cao thế, chỗ dành riêng cho xe …
 
-Nhãn: 
-Ghi chú: 
+Nhãn: exception
+Ghi chú: Loại hành vi ở đích khỏi phạm vi xử phạt chung tại điểm a khoản 1 Điều 6.
 
 ### E013: nghi_dinh_168_2024_nd_cp.docx
 
@@ -206,8 +206,8 @@ Dẫn chiếu: `điểm a, điểm b, điểm c, điểm d khoản 9 Điều 8`
 
 > 9. Phạt tiền từ 18.000.000 đồng đến 20.000.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây: / c) Điều khiển xe trên đường mà trong cơ thể có chất ma túy hoặc chất kích thích khác mà pháp luật cấm sử dụng;
 
-Nhãn: 
-Ghi chú: 
+Nhãn: preventive
+Ghi chú: Cho phép tạm giữ phương tiện để ngăn chặn hành vi điều khiển xe khi có chất ma túy hoặc chất kích thích bị cấm trong cơ thể.
 
 ### E014: luat_35_2024_qh15_v1.docx
 
@@ -221,8 +221,8 @@ Dẫn chiếu: `điểm a khoản 1 Điều này`
 
 > 1. Việc đặt tên, số hiệu đường bộ được quy định như sau: / a) Tên đường bộ được đặt theo tên danh nhân, người có công với đất nước; di tích, sự kiện lịch sử, văn hóa; tên địa danh hoặc tên theo tập quán. Số hiệu đường bộ được đặt theo số tự nhiên hoặc số tự nhiên kèm theo chữ cái nếu cần thiết. Trường hợp đường đô thị trùng với đường khác thì sử dụng cả tên đường đô thị và tên, số hiệu của đường k …
 
-Nhãn: 
-Ghi chú: 
+Nhãn: exception
+Ghi chú: Loại trường hợp đường đô thị trùng đường khác theo điểm a khoản 1 khỏi nguyên tắc dùng tên, số hiệu của đường cấp quản lý cao hơn; ngoại lệ ngoài lĩnh vực xử phạt.
 
 ### E015: nghi_dinh_168_2024_nd_cp.docx
 
@@ -236,8 +236,8 @@ Dẫn chiếu: `điểm c, điểm d khoản 6`
 
 > 6. Phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng đối với cá nhân, từ 8.000.000 đồng đến 12.000.000 đồng đối với tổ chức kinh doanh vận tải thực hiện một trong các hành vi vi phạm sau đây: / d) Sử dụng xe ô tô kinh doanh vận tải chở trẻ em mầm non, học sinh, xe ô tô kinh doanh vận tải kết hợp với hoạt động đưa đón trẻ em mầm non, học sinh không có biển báo dấu hiệu nhận biết là xe chở trẻ em mầm n …
 
-Nhãn: 
-Ghi chú: 
+Nhãn: procedure
+Ghi chú: Chọn quy định tương ứng tại Điều 26 khi cá nhân kinh doanh vận tải trực tiếp điều khiển phương tiện.
 
 ### E016: nghi_dinh_168_2024_nd_cp.docx
 
@@ -251,8 +251,8 @@ Dẫn chiếu: `điểm a, điểm d, điểm e, điểm g, điểm h, điểm i
 
 > 2. Phạt tiền từ 400.000 đồng đến 600.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây: / d) Dừng xe, đỗ xe ở lòng đường gây cản trở giao thông; tụ tập từ 03 xe trở lên ở lòng đường, trong hầm đường bộ; đỗ, để xe ở lòng đường, vỉa hè trái phép;
 
-Nhãn: 
-Ghi chú: 
+Nhãn: competence
+Ghi chú: Xác định nhóm chức danh công an có thẩm quyền xử phạt hành vi ở đích.
 
 ### E017: nghi_dinh_168_2024_nd_cp.docx
 
@@ -266,8 +266,8 @@ Dẫn chiếu: `điểm a, điểm b khoản 16`
 
 > 16. Phạt tiền từ 65.000.000 đồng đến 75.000.000 đồng đối với cá nhân, từ 130.000.000 đồng đến 150.000.000 đồng đối với tổ chức là chủ xe ô tô, xe máy chuyên dùng và các loại xe tương tự xe ô tô khi thực hiện một trong các hành vi vi phạm sau đây: / a) Giao phương tiện hoặc để cho người làm công, người đại diện điều khiển phương tiện thực hiện hành vi vi phạm quy định tại điểm a khoản 5 Điều 34 của …
 
-Nhãn: 
-Ghi chú: 
+Nhãn: consequence
+Ghi chú: Điểm đ khoản 5 Điều 47 buộc hạ hàng quá tải hoặc dỡ hàng quá khổ tại nơi phát hiện vi phạm. Xếp theo hệ quả bắt buộc bổ sung; đây là biện pháp chấm dứt vi phạm, không đồng nhất với hình thức xử phạt bổ sung hay biện pháp khắc phục hậu quả chính thức.
 
 ### E018: nghi_dinh_168_2024_nd_cp.docx
 
@@ -281,8 +281,8 @@ Dẫn chiếu: `điểm a khoản 10 Điều 21`
 
 > 10. Phạt tiền từ 18.000.000 đồng đến 22.000.000 đồng đối với một trong các hành vi vi phạm sau đây: / a) Vận chuyển hàng hóa là phương tiện vận tải, máy móc, thiết bị kỹ thuật, hàng dạng trụ không chằng buộc hoặc chằng buộc không theo quy định (trừ việc vận chuyển máy móc khổ lớn (quá khổ) trên phương tiện chuyên dùng và phải có giấy phép lưu hành trên đường bộ);
 
-Nhãn: 
-Ghi chú: 
+Nhãn: owner
+Ghi chú: Quy định trách nhiệm xử phạt chủ xe khi giao, để người khác điều khiển hoặc trực tiếp điều khiển xe thực hiện hành vi ở đích.
 
 ### E019: nghi_dinh_168_2024_nd_cp.docx
 
@@ -296,8 +296,8 @@ Dẫn chiếu: `điểm b khoản 9 Điều này`
 
 > 9. Phạt tiền từ 18.000.000 đồng đến 20.000.000 đồng đối với người điều khiển xe ô tô và các loại xe tương tự xe ô tô, xe chở người bốn bánh có gắn động cơ, xe chở hàng bốn bánh có gắn động cơ vi phạm một trong các hành vi sau đây: / b) Không có giấy phép lái xe hoặc sử dụng giấy phép lái xe đã bị trừ hết điểm hoặc sử dụng giấy phép lái xe không do cơ quan có thẩm quyền cấp, giấy phép lái xe bị tẩy …
 
-Nhãn: 
-Ghi chú: 
+Nhãn: consequence
+Ghi chú: Bổ sung việc thu hồi GPLX không do cơ quan có thẩm quyền cấp hoặc không hợp lệ; không phải mọi trường hợp thuộc điểm b khoản 9 đều có GPLX để thu hồi.
 
 ### E020: nghi_dinh_168_2024_nd_cp.docx
 
@@ -311,8 +311,8 @@ Dẫn chiếu: `điểm b, điểm c, điểm d khoản 1 Điều này`
 
 > 1. Phạt tiền từ 800.000 đồng đến 1.000.000 đồng đối với một trong các hành vi vi phạm sau đây: / d) Điều khiển xe không có đủ đèn chiếu sáng; không có bộ phận giảm thanh, giảm khói hoặc có nhưng không có tác dụng, không bảo đảm quy chuẩn môi trường về khí thải, tiếng ồn;
 
-Nhãn: 
-Ghi chú: 
+Nhãn: consequence
+Ghi chú: Bổ sung biện pháp buộc lắp, thay thế hoặc khôi phục thiết bị đạt yêu cầu kỹ thuật.
 
 ### E021: nghi_dinh_168_2024_nd_cp.docx
 
@@ -326,8 +326,8 @@ Dẫn chiếu: `điểm a khoản 11`
 
 > 11. Phạt tiền từ 10.000.000 đồng đến 12.000.000 đồng đối với cá nhân, từ 20.000.000 đồng đến 24.000.000 đồng đối với tổ chức là chủ xe ô tô, xe chở người bốn bánh có gắn động cơ, xe chở hàng bốn bánh có gắn động cơ, xe máy chuyên dùng và các loại xe tương tự xe ô tô thực hiện một trong các hành vi vi phạm sau đây: / a) Đưa xe cơ giới, xe máy chuyên dùng không có giấy chứng nhận hoặc tem kiểm định  …
 
-Nhãn: 
-Ghi chú: 
+Nhãn: preventive
+Ghi chú: Cho phép tạm giữ phương tiện trước quyết định xử phạt đối với hành vi của chủ phương tiện ở đích.
 
 ### E022: nghi_dinh_168_2024_nd_cp.docx
 
@@ -341,8 +341,8 @@ Dẫn chiếu: `điểm h khoản 7 Điều 32`
 
 > 7. Phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng đối với cá nhân, từ 8.000.000 đồng đến 12.000.000 đồng đối với tổ chức là chủ xe ô tô (kể cả rơ moóc và sơ mi rơ moóc), xe chở người bốn bánh có gắn động cơ, xe chở hàng bốn bánh có gắn động cơ, xe máy chuyên dùng và các loại xe tương tự xe ô tô thực hiện một trong các hành vi vi phạm sau đây: / h) Không làm thủ tục cấp chứng nhận đăng ký xe, biển  …
 
-Nhãn: 
-Ghi chú: 
+Nhãn: procedure
+Ghi chú: Quy định phương thức xác minh, phát hiện hành vi vi phạm ở đích.
 
 ### E023: nghi_dinh_168_2024_nd_cp.docx
 
@@ -356,8 +356,8 @@ Dẫn chiếu: `điểm g khoản 4, khoản 8 Điều 6`
 
 > 4. Phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây: / g) Điều khiển xe có liên quan trực tiếp đến vụ tai nạn giao thông mà không dừng ngay phương tiện, không giữ nguyên hiện trường, không trợ giúp người bị nạn, trừ hành vi vi phạm quy định tại khoản 8 Điều này;
 
-Nhãn: 
-Ghi chú: 
+Nhãn: exception
+Ghi chú: Loại hành vi ở điểm g khoản 4 Điều 6 khỏi phạm vi xử phạt theo khoản 8 Điều 12.
 
 ### E024: nghi_dinh_168_2024_nd_cp.docx
 
@@ -371,8 +371,8 @@ Dẫn chiếu: `điểm b khoản 5`
 
 > 5. Phạt tiền từ 3.000.000 đồng đến 5.000.000 đồng đối với một trong các hành vi vi phạm sau đây: / b) Điều khiển xe ô tô kinh doanh vận tải quá thời gian quy định tại khoản 1 Điều 64 của Luật Trật tự, an toàn giao thông đường bộ; không thực hiện đúng quy định về thời gian nghỉ giữa hai lần lái xe liên tục của người lái xe;
 
-Nhãn: 
-Ghi chú: 
+Nhãn: procedure
+Ghi chú: Xác định áp dụng Điều 32 thay cho quy định tương ứng về người điều khiển khi chủ xe trực tiếp điều khiển phương tiện.
 
 ### E025: nghi_dinh_168_2024_nd_cp.docx
 
@@ -386,8 +386,8 @@ Dẫn chiếu: `điểm a, điểm b khoản 8`
 
 > 8. Phạt tiền từ 14.000.000 đồng đến 16.000.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây: / b) Điều khiển xe máy chuyên dùng có tốc độ thiết kế nhỏ hơn tốc độ tối thiểu quy định đối với đường cao tốc đi vào đường cao tốc, trừ phương tiện, thiết bị phục vụ việc quản lý, bảo trì đường cao tốc;
 
-Nhãn: 
-Ghi chú: 
+Nhãn: exception
+Ghi chú: Loại hành vi ở điểm b khoản 8 khỏi phạm vi xử phạt chung về không chấp hành biển báo, vạch kẻ đường.
 
 ### E026: nghi_dinh_168_2024_nd_cp.docx
 
@@ -401,8 +401,8 @@ Dẫn chiếu: `khoản 2, khoản 4 Điều 20`
 
 > 2. Phạt tiền từ 400.000 đồng đến 600.000 đồng trên mỗi người vượt quá quy định được phép chở của phương tiện nhưng tổng mức phạt tiền tối đa không vượt quá 75.000.000 đồng đối với người điều khiển xe ô tô chở hành khách, ô tô chở người (trừ xe buýt) thực hiện hành vi vi phạm chở quá số người quy định được phép chở của phương tiện, trừ các hành vi vi phạm quy định tại khoản 4 Điều này.
 
-Nhãn: 
-Ghi chú: 
+Nhãn: procedure
+Ghi chú: Quy định cách tính khung tiền phạt theo số người chở vượt mức để xác định thẩm quyền; không tạo tình tiết vi phạm mới.
 
 ### E027: nghi_dinh_168_2024_nd_cp.docx
 
@@ -416,8 +416,8 @@ Dẫn chiếu: `điểm a, điểm b khoản 3`
 
 > 3. Phạt tiền từ 8.000.000 đồng đến 10.000.000 đồng đối với một trong các hành vi vi phạm sau đây: / a) Chở hàng vượt khổ giới hạn của xe hoặc của đường bộ ghi trong giấy phép lưu hành;
 
-Nhãn: 
-Ghi chú: 
+Nhãn: exception
+Ghi chú: Loại hành vi chở hàng vượt khổ ghi trong giấy phép khỏi quy định xử phạt chung về không tuân thủ giấy phép lưu hành.
 
 ### E028: nghi_dinh_168_2024_nd_cp.docx
 
@@ -431,8 +431,8 @@ Dẫn chiếu: `điểm b, điểm c, điểm d khoản 3 Điều này`
 
 > 3. Phạt tiền từ 13.000.000 đồng đến 15.000.000 đồng đối với một trong các hành vi vi phạm sau đây: / b) Chở hàng siêu trường, siêu trọng có giấy phép lưu hành còn giá trị sử dụng nhưng tổng trọng lượng (sau khi đã xếp hàng lên xe) vượt quá quy định trong giấy phép lưu hành;
 
-Nhãn: 
-Ghi chú: 
+Nhãn: exception
+Ghi chú: Loại hành vi vượt tổng trọng lượng ghi trong giấy phép khỏi quy định xử phạt chung tại điểm b khoản 1.
 
 ### E029: nghi_dinh_168_2024_nd_cp.docx
 
@@ -446,8 +446,8 @@ Dẫn chiếu: `Điểm c khoản 6`
 
 > 6. Phạt tiền từ 3.000.000 đồng đến 5.000.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây: / c) Điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn nhưng chưa vượt quá 50 miligam/100 mililít máu hoặc chưa vượt quá 0,25 miligam/1 lít khí thở;
 
-Nhãn: 
-Ghi chú: 
+Nhãn: preventive
+Ghi chú: Cho phép tạm giữ phương tiện trước quyết định xử phạt hành vi vi phạm nồng độ cồn ở đích.
 
 ### E030: nghi_dinh_168_2024_nd_cp.docx
 
@@ -461,8 +461,8 @@ Dẫn chiếu: `điểm a, điểm b, điểm d khoản 12`
 
 > 12. Phạt tiền từ 16.000.000 đồng đến 18.000.000 đồng đối với cá nhân, từ 32.000.000 đồng đến 36.000.000 đồng đối với tổ chức là chủ xe ô tô, xe chở người bốn bánh có gắn động cơ, xe chở hàng bốn bánh có gắn động cơ, xe máy chuyên dùng và các loại xe tương tự xe ô tô, phương tiện giao thông thông minh thực hiện một trong các hành vi vi phạm sau đây: / b) Đưa phương tiện không gắn biển số (đối với l …
 
-Nhãn: 
-Ghi chú: 
+Nhãn: preventive
+Ghi chú: Cho phép tạm giữ phương tiện trước quyết định xử phạt hành vi của chủ phương tiện ở đích.
 
 ### E031: nghi_dinh_168_2024_nd_cp.docx
 
@@ -476,8 +476,8 @@ Dẫn chiếu: `điểm c, điểm d, điểm e, điểm h, điểm n, điểm o
 
 > 5. Phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây: / e) Xe không được quyền ưu tiên lắp đặt, sử dụng thiết bị phát tín hiệu của xe được quyền ưu tiên;
 
-Nhãn: 
-Ghi chú: 
+Nhãn: aggravation
+Ghi chú: Hành vi ở đích nếu gây tai nạn giao thông bị áp dụng khung tiền phạt riêng tại điểm b khoản 10.
 
 ### E032: nghi_dinh_168_2024_nd_cp.docx
 
@@ -491,8 +491,8 @@ Dẫn chiếu: `điểm a, điểm b khoản 3 Điều 3`
 
 > 3. Các biện pháp khắc phục hậu quả vi phạm hành chính về trật tự, an toàn giao thông trong lĩnh vực giao thông đường bộ bao gồm: / b) Buộc thực hiện biện pháp khắc phục tình trạng ô nhiễm môi trường do vi phạm hành chính gây ra;
 
-Nhãn: 
-Ghi chú: 
+Nhãn: competence
+Ghi chú: Quy định chức danh có quyền áp dụng biện pháp khắc phục ô nhiễm môi trường ở đích. Hiểu thẩm quyền xử lý vi phạm bao gồm quyền áp dụng biện pháp khắc phục; đích không phải một hành vi vi phạm độc lập.
 
 ### E033: nghi_dinh_168_2024_nd_cp.docx
 
@@ -506,8 +506,8 @@ Dẫn chiếu: `điểm b, điểm g, điểm h, điểm n, điểm o, điểm p
 
 > 3. Phạt tiền từ 800.000 đồng đến 1.000.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây: / n) Chạy trong hầm đường bộ không sử dụng đèn chiếu sáng gần;
 
-Nhãn: 
-Ghi chú: 
+Nhãn: aggravation
+Ghi chú: Hành vi chạy trong hầm không sử dụng đèn chiếu gần nếu gây tai nạn bị áp dụng khung tiền phạt riêng.
 
 ### E034: nghi_dinh_168_2024_nd_cp.docx
 
@@ -521,8 +521,8 @@ Dẫn chiếu: `điểm a, điểm c, điểm d khoản 4`
 
 > 4. Phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây: / c) Không thực hiện biện pháp bảo đảm an toàn theo quy định khi xe ô tô bị hư hỏng ngay tại nơi đường bộ giao nhau cùng mức với đường sắt;
 
-Nhãn: 
-Ghi chú: 
+Nhãn: aggravation
+Ghi chú: Hành vi không bảo đảm an toàn khi xe hư hỏng tại giao cắt đường sắt nếu gây tai nạn bị áp dụng khung tiền phạt riêng.
 
 ### E035: nghi_dinh_168_2024_nd_cp.docx
 
@@ -536,8 +536,8 @@ Dẫn chiếu: `khoản 4 Điều 21`
 
 > 4. Phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng đối với người điều khiển xe thực hiện hành vi chở hàng vượt quá chiều cao xếp hàng cho phép đối với xe ô tô tải (kể cả rơ moóc và sơ mi rơ moóc).
 
-Nhãn: 
-Ghi chú: 
+Nhãn: owner
+Ghi chú: Quy định trách nhiệm chủ xe khi giao, để người khác điều khiển hoặc trực tiếp điều khiển xe chở hàng vượt chiều cao cho phép.
 
 ### E036: nghi_dinh_168_2024_nd_cp.docx
 
@@ -551,8 +551,8 @@ Dẫn chiếu: `điểm b, điểm c, điểm d khoản 9 Điều này`
 
 > 9. Phạt tiền từ 18.000.000 đồng đến 20.000.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây: / c) Không chấp hành hiệu lệnh, hướng dẫn của người điều khiển giao thông hoặc người kiểm soát giao thông;
 
-Nhãn: 
-Ghi chú: 
+Nhãn: aggravation
+Ghi chú: Hành vi không chấp hành hiệu lệnh người điều khiển hoặc kiểm soát giao thông nếu gây tai nạn bị áp dụng khung tiền phạt riêng.
 
 ### E037: nghi_dinh_168_2024_nd_cp.docx
 
@@ -566,8 +566,8 @@ Dẫn chiếu: `điểm i khoản 5 Điều 20`
 
 > 5. Phạt tiền từ 1.000.000 đồng đến 2.000.000 đồng đối với một trong các hành vi vi phạm sau đây: / i) Chở hành lý, hàng hóa vượt quá trọng tải theo thiết kế của xe;
 
-Nhãn: 
-Ghi chú: 
+Nhãn: owner
+Ghi chú: Quy định trách nhiệm chủ xe khi giao, để người khác điều khiển hoặc trực tiếp điều khiển xe chở hành lý, hàng hóa vượt tải trọng thiết kế.
 
 ### E038: nghi_dinh_168_2024_nd_cp.docx
 
@@ -581,8 +581,8 @@ Dẫn chiếu: `điểm c khoản 4 Điều 34`
 
 > 4. Phạt tiền từ 13.000.000 đồng đến 15.000.000 đồng đối với một trong các hành vi vi phạm sau đây: / c) Điều khiển xe có giấy phép lưu hành còn giá trị sử dụng nhưng đi không đúng tuyến đường quy định trong giấy phép lưu hành.
 
-Nhãn: 
-Ghi chú: 
+Nhãn: owner
+Ghi chú: Quy định trách nhiệm chủ xe khi giao, để người khác điều khiển hoặc trực tiếp điều khiển xe đi sai tuyến ghi trong giấy phép lưu hành.
 
 ### E039: nghi_dinh_168_2024_nd_cp.docx
 
@@ -596,8 +596,8 @@ Dẫn chiếu: `điểm b khoản 2 Điều 21`
 
 > 2. Phạt tiền từ 800.000 đồng đến 1.000.000 đồng đối với một trong các hành vi vi phạm sau đây: / b) Chở hàng trên nóc thùng xe; chở hàng vượt quá bề rộng thùng xe (kể cả bề rộng rơ moóc và sơ mi rơ moóc); chở hàng vượt phía trước, phía sau thùng xe (kể cả rơ moóc và sơ mi rơ moóc) trên 1,1 lần chiều dài toàn bộ của xe theo thiết kế được ghi trong giấy chứng nhận kiểm định an toàn kỹ thuật và bảo v …
 
-Nhãn: 
-Ghi chú: 
+Nhãn: owner
+Ghi chú: Quy định trách nhiệm chủ xe khi giao, để người khác điều khiển hoặc trực tiếp điều khiển xe vi phạm quy định về phạm vi xếp hàng tại đích.
 
 ### E040: nghi_dinh_168_2024_nd_cp.docx
 
@@ -611,5 +611,5 @@ Dẫn chiếu: `điểm đ khoản 8, khoản 10 Điều này`
 
 > 8. Phạt tiền từ 8.000.000 đồng đến 12.000.000 đồng đối với một trong các hành vi sau đây: / đ) Vận chuyển hàng trên xe phải chằng buộc mà không chằng buộc hoặc có chằng buộc nhưng không bảo đảm an toàn theo quy định, trừ hành vi vi phạm quy định tại khoản 10 Điều này.
 
-Nhãn: 
-Ghi chú: 
+Nhãn: aggravation
+Ghi chú: Hành vi không chằng buộc hàng hoặc chằng buộc không an toàn nếu gây tai nạn bị áp dụng khung tiền phạt riêng tại khoản 11.

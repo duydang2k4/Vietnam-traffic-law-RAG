@@ -6,7 +6,7 @@ import unittest
 from pathlib import Path
 
 from scripts.legal_kg.graph import Graph, build_corpus, build_graph
-from scripts.struckg import ABLATIONS, MAIN, StrucKG, allowed, load_edges
+from scripts.struckg import ABLATIONS, MAIN, DocumentEdges, StrucKG, allowed, load_edges
 
 TEXTS = [
     "Điều 1. Xử phạt người điều khiển xe mô tô",                                                      # b0
@@ -119,6 +119,52 @@ class EdgeTests(unittest.TestCase):
         self.assertTrue(allowed("owner", "chủ xe giao xe cho người khác thì sao?"))
         self.assertFalse(allowed("owner", "tài xế (không phải chủ xe) bị phạt thế nào?"))
         self.assertTrue(allowed("exception", "bất kỳ", policy="all"))
+
+
+def mini_document(title: str, texts: list[str], refs: list[tuple[int, str, int]]) -> dict:
+    """One article whose clause ``i`` has text ``texts[i]``; refs are (source clause, cited text, target clause)."""
+    blocks = [{"id": "h", "type": "paragraph", "text": f"Điều 1. {title}", "numbering": None}]
+    blocks += [{"id": f"c{i}", "type": "paragraph", "text": t, "numbering": None} for i, t in enumerate(texts)]
+    nodes = [{"id": "document", "kind": "document", "parent_id": None, "title": "", "block_ids": []},
+             {"id": "article:1", "kind": "article", "parent_id": "document", "title": title, "block_ids": ["h"]}]
+    nodes += [{"id": f"article:1/clause:{i}", "kind": "clause", "parent_id": "article:1", "title": "",
+               "block_ids": [f"c{i}"]} for i in range(len(texts))]
+    references = []
+    for n, (src, value, dst) in enumerate(refs):
+        start = texts[src].index(value)
+        references.append({"id": f"r{n}", "source_node_id": f"article:1/clause:{src}", "source_block_id": f"c{src}",
+                           "span": {"start": start, "end": start + len(value)}, "text": value,
+                           "scope": "internal_explicit", "status": "resolved",
+                           "target_ids": [f"article:1/clause:{dst}"]})
+    return {"source": {"filename": "x.docx"}, "blocks": blocks, "structure": {"nodes": nodes},
+            "references": references}
+
+
+class EdgeRuleV3Tests(unittest.TestCase):
+    def label(self, title, texts, ref):
+        doc = DocumentEdges(mini_document(title, texts, [ref]))
+        return doc.edges[0]["label"]
+
+    def test_scope_exception_outside_penalty_clauses(self):
+        texts = ["1. Bộ Giao thông vận tải quản lý quốc lộ, trừ trường hợp quy định tại khoản 2 Điều này.",
+                 "2. Quốc lộ do địa phương quản lý.", "3. Đối với trường hợp không thuộc quy định tại khoản 2 Điều này, áp dụng khoản 1."]
+        self.assertEqual(self.label("Quản lý đường bộ", texts, (0, "khoản 2 Điều này", 1)), "exception")
+        self.assertEqual(self.label("Quản lý đường bộ", texts, (2, "khoản 2 Điều này", 1)), "exception")
+
+    def test_point_deduction_and_distant_except_are_not_exceptions(self):
+        texts = ["1. Ngoài việc bị phạt tiền, còn bị trừ điểm giấy phép lái xe theo khoản 2 Điều này.",
+                 "2. Phạt tiền đối với hành vi vượt đèn đỏ.",
+                 "3. Áp dụng cho mọi xe, trừ xe ưu tiên. Mức phạt theo khoản 2 Điều này."]
+        self.assertEqual(self.label("Xử phạt", texts, (0, "khoản 2 Điều này", 1)), "consequence")
+        self.assertEqual(self.label("Quy định chung", texts, (2, "khoản 2 Điều này", 1)), "other")
+
+    def test_remedy_inside_procedure_article_is_consequence(self):
+        texts = ["1. Thực hiện hành vi vi phạm quy định tại khoản 2 Điều này thì buộc hạ phần hàng quá tải.",
+                 "2. Phạt tiền đối với hành vi chở quá tải.",
+                 "3. Trường hợp vi phạm khoản 2 Điều này thì lập biên bản."]
+        title = "Thủ tục xử phạt, nguyên tắc xử phạt"
+        self.assertEqual(self.label(title, texts, (0, "khoản 2 Điều này", 1)), "consequence")
+        self.assertEqual(self.label(title, texts, (2, "khoản 2 Điều này", 1)), "procedure")
 
 
 class MethodTests(unittest.TestCase):

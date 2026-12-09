@@ -8299,8 +8299,8 @@
     "target_recall@5": 0.925,
     "targets_all@5": 0.925,
     "source@5": 0.9,
-    "words@5": 2699.0,
-    "raw_words@5": 3328.775,
+    "words@5": 2704.35,
+    "raw_words@5": 3334.125,
     "cite_article@5": 1.0,
     "cite_clause@5": 0.9655,
     "cite_point@5": 0.8947,
@@ -8310,8 +8310,8 @@
     "target_recall@10": 0.975,
     "targets_all@10": 0.975,
     "source@10": 0.975,
-    "words@10": 4185.85,
-    "raw_words@10": 5611.275,
+    "words@10": 4187.35,
+    "raw_words@10": 5612.775,
     "cite_article@10": 1.0,
     "cite_clause@10": 0.9828,
     "cite_point@10": 0.9474,
@@ -8321,7 +8321,7 @@
     "target_recall@500w": 0.8613,
     "targets_all@500w": 0.85,
     "source@500w": 0.925,
-    "words@500w": 486.7,
+    "words@500w": 486.1,
     "cite_article@500w": 0.9483,
     "cite_clause@500w": 0.8621,
     "cite_point@500w": 0.7895,
@@ -8331,7 +8331,7 @@
     "target_recall@1000w": 0.9575,
     "targets_all@1000w": 0.925,
     "source@1000w": 1.0,
-    "words@1000w": 989.6,
+    "words@1000w": 989.85,
     "cite_article@1000w": 1.0,
     "cite_clause@1000w": 0.9655,
     "cite_point@1000w": 0.8947,
@@ -8341,7 +8341,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": 1.0,
     "source@2000w": 1.0,
-    "words@2000w": 1926.425,
+    "words@2000w": 1923.95,
     "cite_article@2000w": 1.0,
     "cite_clause@2000w": 1.0,
     "cite_point@2000w": 1.0
@@ -8442,8 +8442,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": 1.0,
     "source@10": 1.0,
-    "words@10": 1402.25,
-    "raw_words@10": 2204.1875,
+    "words@10": 1392.625,
+    "raw_words@10": 2194.5625,
     "cite_article@10": 1.0,
     "cite_clause@10": 1.0,
     "cite_point@10": 1.0,
@@ -8463,7 +8463,7 @@
     "target_recall@1000w": 0.8938,
     "targets_all@1000w": 0.8125,
     "source@1000w": 1.0,
-    "words@1000w": 990.75,
+    "words@1000w": 991.125,
     "cite_article@1000w": 1.0,
     "cite_clause@1000w": 0.9286,
     "cite_point@1000w": 0.7778,
@@ -8473,7 +8473,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": 1.0,
     "source@2000w": 1.0,
-    "words@2000w": 1919.625,
+    "words@2000w": 1917.5625,
     "cite_article@2000w": 1.0,
     "cite_clause@2000w": 1.0,
     "cite_point@2000w": 1.0
@@ -8497,8 +8497,8 @@
     "target_recall@5": 0.9583,
     "targets_all@5": 0.9583,
     "source@5": 0.9167,
-    "words@5": 3960.25,
-    "raw_words@5": 4731.7083,
+    "words@5": 3969.1667,
+    "raw_words@5": 4740.625,
     "cite_article@5": 1.0,
     "cite_clause@5": 0.9667,
     "cite_point@5": 0.9,
@@ -8508,8 +8508,8 @@
     "target_recall@10": 0.9583,
     "targets_all@10": 0.9583,
     "source@10": 0.9583,
-    "words@10": 6041.5833,
-    "raw_words@10": 7882.6667,
+    "words@10": 6050.5,
+    "raw_words@10": 7891.5833,
     "cite_article@10": 1.0,
     "cite_clause@10": 0.9667,
     "cite_point@10": 0.9,
@@ -8519,7 +8519,7 @@
     "target_recall@500w": 0.9583,
     "targets_all@500w": 0.9583,
     "source@500w": 0.9167,
-    "words@500w": 486.0,
+    "words@500w": 485.0,
     "cite_article@500w": 1.0,
     "cite_clause@500w": 1.0,
     "cite_point@500w": 0.9,
@@ -8529,7 +8529,7 @@
     "target_recall@1000w": 1.0,
     "targets_all@1000w": 1.0,
     "source@1000w": 1.0,
-    "words@1000w": 988.8333,
+    "words@1000w": 989.0,
     "cite_article@1000w": 1.0,
     "cite_clause@1000w": 1.0,
     "cite_point@1000w": 1.0,
@@ -8539,7 +8539,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": 1.0,
     "source@2000w": 1.0,
-    "words@2000w": 1930.9583,
+    "words@2000w": 1928.2083,
     "cite_article@2000w": 1.0,
     "cite_clause@2000w": 1.0,
     "cite_point@2000w": 1.0
@@ -9097,8 +9097,8 @@
     "target_recall@5": 0.925,
     "targets_all@5": 0.925,
     "source@5": 0.9,
-    "words@5": 2699.0,
-    "raw_words@5": 3328.775,
+    "words@5": 2704.35,
+    "raw_words@5": 3334.125,
     "cite_article@5": 1.0,
     "cite_clause@5": 0.9655,
     "cite_point@5": 0.8947,
@@ -9108,8 +9108,8 @@
     "target_recall@10": 0.975,
     "targets_all@10": 0.975,
     "source@10": 0.975,
-    "words@10": 4185.85,
-    "raw_words@10": 5611.275,
+    "words@10": 4187.35,
+    "raw_words@10": 5612.775,
     "cite_article@10": 1.0,
     "cite_clause@10": 0.9828,
     "cite_point@10": 0.9474,
@@ -9119,7 +9119,7 @@
     "target_recall@500w": 0.8613,
     "targets_all@500w": 0.85,
     "source@500w": 0.925,
-    "words@500w": 486.7,
+    "words@500w": 486.1,
     "cite_article@500w": 0.9483,
     "cite_clause@500w": 0.8621,
     "cite_point@500w": 0.7895,
@@ -9129,7 +9129,7 @@
     "target_recall@1000w": 0.9575,
     "targets_all@1000w": 0.925,
     "source@1000w": 1.0,
-    "words@1000w": 989.6,
+    "words@1000w": 989.85,
     "cite_article@1000w": 1.0,
     "cite_clause@1000w": 0.9655,
     "cite_point@1000w": 0.8947,
@@ -9139,7 +9139,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": 1.0,
     "source@2000w": 1.0,
-    "words@2000w": 1926.425,
+    "words@2000w": 1923.95,
     "cite_article@2000w": 1.0,
     "cite_clause@2000w": 1.0,
     "cite_point@2000w": 1.0
@@ -9240,8 +9240,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": 1.0,
     "source@10": 1.0,
-    "words@10": 1402.25,
-    "raw_words@10": 2204.1875,
+    "words@10": 1392.625,
+    "raw_words@10": 2194.5625,
     "cite_article@10": 1.0,
     "cite_clause@10": 1.0,
     "cite_point@10": 1.0,
@@ -9261,7 +9261,7 @@
     "target_recall@1000w": 0.8938,
     "targets_all@1000w": 0.8125,
     "source@1000w": 1.0,
-    "words@1000w": 990.75,
+    "words@1000w": 991.125,
     "cite_article@1000w": 1.0,
     "cite_clause@1000w": 0.9286,
     "cite_point@1000w": 0.7778,
@@ -9271,7 +9271,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": 1.0,
     "source@2000w": 1.0,
-    "words@2000w": 1919.625,
+    "words@2000w": 1917.5625,
     "cite_article@2000w": 1.0,
     "cite_clause@2000w": 1.0,
     "cite_point@2000w": 1.0
@@ -9295,8 +9295,8 @@
     "target_recall@5": 0.9583,
     "targets_all@5": 0.9583,
     "source@5": 0.9167,
-    "words@5": 3960.25,
-    "raw_words@5": 4731.7083,
+    "words@5": 3969.1667,
+    "raw_words@5": 4740.625,
     "cite_article@5": 1.0,
     "cite_clause@5": 0.9667,
     "cite_point@5": 0.9,
@@ -9306,8 +9306,8 @@
     "target_recall@10": 0.9583,
     "targets_all@10": 0.9583,
     "source@10": 0.9583,
-    "words@10": 6041.5833,
-    "raw_words@10": 7882.6667,
+    "words@10": 6050.5,
+    "raw_words@10": 7891.5833,
     "cite_article@10": 1.0,
     "cite_clause@10": 0.9667,
     "cite_point@10": 0.9,
@@ -9317,7 +9317,7 @@
     "target_recall@500w": 0.9583,
     "targets_all@500w": 0.9583,
     "source@500w": 0.9167,
-    "words@500w": 486.0,
+    "words@500w": 485.0,
     "cite_article@500w": 1.0,
     "cite_clause@500w": 1.0,
     "cite_point@500w": 0.9,
@@ -9327,7 +9327,7 @@
     "target_recall@1000w": 1.0,
     "targets_all@1000w": 1.0,
     "source@1000w": 1.0,
-    "words@1000w": 988.8333,
+    "words@1000w": 989.0,
     "cite_article@1000w": 1.0,
     "cite_clause@1000w": 1.0,
     "cite_point@1000w": 1.0,
@@ -9337,7 +9337,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": 1.0,
     "source@2000w": 1.0,
-    "words@2000w": 1930.9583,
+    "words@2000w": 1928.2083,
     "cite_article@2000w": 1.0,
     "cite_clause@2000w": 1.0,
     "cite_point@2000w": 1.0
@@ -9363,8 +9363,8 @@
     "target_recall@5": 0.6,
     "targets_all@5": 0.575,
     "source@5": 0.9,
-    "words@5": 363.875,
-    "raw_words@5": 502.9,
+    "words@5": 369.225,
+    "raw_words@5": 508.25,
     "cite_article@5": 0.7069,
     "cite_clause@5": 0.5862,
     "cite_point@5": 0.3158,
@@ -9374,8 +9374,8 @@
     "target_recall@10": 0.7333,
     "targets_all@10": 0.725,
     "source@10": 0.95,
-    "words@10": 690.175,
-    "raw_words@10": 1005.15,
+    "words@10": 691.675,
+    "raw_words@10": 1006.65,
     "cite_article@10": 0.8103,
     "cite_clause@10": 0.6724,
     "cite_point@10": 0.6316,
@@ -9385,27 +9385,27 @@
     "target_recall@500w": 0.7,
     "targets_all@500w": 0.675,
     "source@500w": 0.925,
-    "words@500w": 487.05,
+    "words@500w": 486.55,
     "cite_article@500w": 0.7414,
     "cite_clause@500w": 0.6552,
     "cite_point@500w": 0.5789,
-    "coverage@1000w": 0.7523,
-    "targets_full@1000w": 0.6875,
-    "complete@1000w": 0.675,
-    "target_recall@1000w": 0.825,
-    "targets_all@1000w": 0.825,
+    "coverage@1000w": 0.7773,
+    "targets_full@1000w": 0.7125,
+    "complete@1000w": 0.7,
+    "target_recall@1000w": 0.85,
+    "targets_all@1000w": 0.85,
     "source@1000w": 0.95,
-    "words@1000w": 980.225,
+    "words@1000w": 980.3,
     "cite_article@1000w": 0.8621,
-    "cite_clause@1000w": 0.7414,
-    "cite_point@1000w": 0.7368,
+    "cite_clause@1000w": 0.7586,
+    "cite_point@1000w": 0.7895,
     "coverage@2000w": 0.8284,
     "targets_full@2000w": 0.8,
     "complete@2000w": 0.8,
     "target_recall@2000w": 0.875,
     "targets_all@2000w": 0.875,
-    "source@2000w": 1.0,
-    "words@2000w": 1740.675,
+    "source@2000w": 0.975,
+    "words@2000w": 1738.775,
     "cite_article@2000w": 0.8793,
     "cite_clause@2000w": 0.7759,
     "cite_point@2000w": 0.7895
@@ -9420,8 +9420,8 @@
      0.7364
     ],
     "coverage@1000w": [
-     0.6191,
-     0.8731
+     0.6494,
+     0.8924
     ],
     "coverage@2000w": [
      0.7103,
@@ -9436,8 +9436,8 @@
      0.625
     ],
     "complete@1000w": [
-     0.525,
-     0.825
+     0.55,
+     0.85
     ],
     "complete@2000w": [
      0.675,
@@ -9452,8 +9452,8 @@
      0.8375
     ],
     "target_recall@1000w": [
-     0.7,
-     0.925
+     0.725,
+     0.95
     ],
     "target_recall@2000w": [
      0.75,
@@ -9468,8 +9468,8 @@
      0.825
     ],
     "targets_all@1000w": [
-     0.7,
-     0.925
+     0.725,
+     0.95
     ],
     "targets_all@2000w": [
      0.75,
@@ -9506,8 +9506,8 @@
     "target_recall@10": 0.3958,
     "targets_all@10": 0.375,
     "source@10": 1.0,
-    "words@10": 731.9375,
-    "raw_words@10": 1084.6875,
+    "words@10": 722.3125,
+    "raw_words@10": 1075.0625,
     "cite_article@10": 0.6071,
     "cite_clause@10": 0.3571,
     "cite_point@10": 0.3333,
@@ -9521,23 +9521,23 @@
     "cite_article@500w": 0.4643,
     "cite_clause@500w": 0.3214,
     "cite_point@500w": 0.2222,
-    "coverage@1000w": 0.4437,
-    "targets_full@1000w": 0.3125,
-    "complete@1000w": 0.3125,
-    "target_recall@1000w": 0.5625,
-    "targets_all@1000w": 0.5625,
+    "coverage@1000w": 0.5062,
+    "targets_full@1000w": 0.375,
+    "complete@1000w": 0.375,
+    "target_recall@1000w": 0.625,
+    "targets_all@1000w": 0.625,
     "source@1000w": 0.9375,
-    "words@1000w": 969.1875,
+    "words@1000w": 969.5625,
     "cite_article@1000w": 0.7143,
-    "cite_clause@1000w": 0.4643,
-    "cite_point@1000w": 0.4444,
+    "cite_clause@1000w": 0.5,
+    "cite_point@1000w": 0.5556,
     "coverage@2000w": 0.6207,
     "targets_full@2000w": 0.5625,
     "complete@2000w": 0.5625,
     "target_recall@2000w": 0.6875,
     "targets_all@2000w": 0.6875,
     "source@2000w": 1.0,
-    "words@2000w": 1630.375,
+    "words@2000w": 1628.0625,
     "cite_article@2000w": 0.75,
     "cite_clause@2000w": 0.5357,
     "cite_point@2000w": 0.5556
@@ -9561,8 +9561,8 @@
     "target_recall@5": 0.7917,
     "targets_all@5": 0.75,
     "source@5": 0.9167,
-    "words@5": 346.2083,
-    "raw_words@5": 470.2917,
+    "words@5": 355.125,
+    "raw_words@5": 479.2083,
     "cite_article@5": 1.0,
     "cite_clause@5": 0.9,
     "cite_point@5": 0.5,
@@ -9572,8 +9572,8 @@
     "target_recall@10": 0.9583,
     "targets_all@10": 0.9583,
     "source@10": 0.9167,
-    "words@10": 662.3333,
-    "raw_words@10": 952.125,
+    "words@10": 671.25,
+    "raw_words@10": 961.0417,
     "cite_article@10": 1.0,
     "cite_clause@10": 0.9667,
     "cite_point@10": 0.9,
@@ -9583,7 +9583,7 @@
     "target_recall@500w": 0.9375,
     "targets_all@500w": 0.9167,
     "source@500w": 0.9167,
-    "words@500w": 484.9167,
+    "words@500w": 484.0833,
     "cite_article@500w": 1.0,
     "cite_clause@500w": 0.9667,
     "cite_point@500w": 0.9,
@@ -9593,7 +9593,7 @@
     "target_recall@1000w": 1.0,
     "targets_all@1000w": 1.0,
     "source@1000w": 0.9583,
-    "words@1000w": 987.5833,
+    "words@1000w": 987.4583,
     "cite_article@1000w": 1.0,
     "cite_clause@1000w": 1.0,
     "cite_point@1000w": 1.0,
@@ -9602,8 +9602,8 @@
     "complete@2000w": 0.9583,
     "target_recall@2000w": 1.0,
     "targets_all@2000w": 1.0,
-    "source@2000w": 1.0,
-    "words@2000w": 1814.2083,
+    "source@2000w": 0.9583,
+    "words@2000w": 1812.5833,
     "cite_article@2000w": 1.0,
     "cite_clause@2000w": 1.0,
     "cite_point@2000w": 1.0
@@ -9629,8 +9629,8 @@
     "target_recall@5": 0.975,
     "targets_all@5": 0.975,
     "source@5": 1.0,
-    "words@5": 3174.5,
-    "raw_words@5": 4364.875,
+    "words@5": 3179.85,
+    "raw_words@5": 4370.225,
     "cite_article@5": 1.0,
     "cite_clause@5": 0.9828,
     "cite_point@5": 1.0,
@@ -9640,8 +9640,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": 1.0,
     "source@10": 1.0,
-    "words@10": 4947.05,
-    "raw_words@10": 7365.275,
+    "words@10": 4948.55,
+    "raw_words@10": 7366.775,
     "cite_article@10": 1.0,
     "cite_clause@10": 1.0,
     "cite_point@10": 1.0,
@@ -9661,7 +9661,7 @@
     "target_recall@1000w": 0.9575,
     "targets_all@1000w": 0.925,
     "source@1000w": 0.975,
-    "words@1000w": 991.025,
+    "words@1000w": 991.225,
     "cite_article@1000w": 1.0,
     "cite_clause@1000w": 0.9655,
     "cite_point@1000w": 0.8947,
@@ -9671,7 +9671,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": 1.0,
     "source@2000w": 1.0,
-    "words@2000w": 1956.875,
+    "words@2000w": 1956.575,
     "cite_article@2000w": 1.0,
     "cite_clause@2000w": 1.0,
     "cite_point@2000w": 1.0
@@ -9772,8 +9772,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": 1.0,
     "source@10": 1.0,
-    "words@10": 2055.0625,
-    "raw_words@10": 3926.3125,
+    "words@10": 2045.4375,
+    "raw_words@10": 3916.6875,
     "cite_article@10": 1.0,
     "cite_clause@10": 1.0,
     "cite_point@10": 1.0,
@@ -9793,7 +9793,7 @@
     "target_recall@1000w": 0.8938,
     "targets_all@1000w": 0.8125,
     "source@1000w": 0.9375,
-    "words@1000w": 993.1875,
+    "words@1000w": 993.5625,
     "cite_article@1000w": 1.0,
     "cite_clause@1000w": 0.9286,
     "cite_point@1000w": 0.7778,
@@ -9803,7 +9803,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": 1.0,
     "source@2000w": 1.0,
-    "words@2000w": 1927.875,
+    "words@2000w": 1927.375,
     "cite_article@2000w": 1.0,
     "cite_clause@2000w": 1.0,
     "cite_point@2000w": 1.0
@@ -9827,8 +9827,8 @@
     "target_recall@5": 1.0,
     "targets_all@5": 1.0,
     "source@5": 1.0,
-    "words@5": 4443.7083,
-    "raw_words@5": 5749.0833,
+    "words@5": 4452.625,
+    "raw_words@5": 5758.0,
     "cite_article@5": 1.0,
     "cite_clause@5": 1.0,
     "cite_point@5": 1.0,
@@ -9838,8 +9838,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": 1.0,
     "source@10": 1.0,
-    "words@10": 6875.0417,
-    "raw_words@10": 9657.9167,
+    "words@10": 6883.9583,
+    "raw_words@10": 9666.8333,
     "cite_article@10": 1.0,
     "cite_clause@10": 1.0,
     "cite_point@10": 1.0,
@@ -9859,7 +9859,7 @@
     "target_recall@1000w": 1.0,
     "targets_all@1000w": 1.0,
     "source@1000w": 1.0,
-    "words@1000w": 989.5833,
+    "words@1000w": 989.6667,
     "cite_article@1000w": 1.0,
     "cite_clause@1000w": 1.0,
     "cite_point@1000w": 1.0,
@@ -9869,7 +9869,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": 1.0,
     "source@2000w": 1.0,
-    "words@2000w": 1976.2083,
+    "words@2000w": 1976.0417,
     "cite_article@2000w": 1.0,
     "cite_clause@2000w": 1.0,
     "cite_point@2000w": 1.0
@@ -9895,8 +9895,8 @@
     "target_recall@5": 0.8375,
     "targets_all@5": 0.825,
     "source@5": 0.85,
-    "words@5": 2937.0,
-    "raw_words@5": 3700.375,
+    "words@5": 2942.35,
+    "raw_words@5": 3705.725,
     "cite_article@5": 1.0,
     "cite_clause@5": 0.931,
     "cite_point@5": 0.7368,
@@ -9906,8 +9906,8 @@
     "target_recall@10": 0.925,
     "targets_all@10": 0.925,
     "source@10": 0.95,
-    "words@10": 4302.275,
-    "raw_words@10": 5736.725,
+    "words@10": 4308.85,
+    "raw_words@10": 5751.1,
     "cite_article@10": 1.0,
     "cite_clause@10": 0.9828,
     "cite_point@10": 0.8421,
@@ -9916,8 +9916,8 @@
     "complete@500w": 0.6,
     "target_recall@500w": 0.7737,
     "targets_all@500w": 0.75,
-    "source@500w": 0.775,
-    "words@500w": 492.575,
+    "source@500w": 0.75,
+    "words@500w": 492.6,
     "cite_article@500w": 0.9138,
     "cite_clause@500w": 0.8103,
     "cite_point@500w": 0.6316,
@@ -9927,7 +9927,7 @@
     "target_recall@1000w": 0.945,
     "targets_all@1000w": 0.925,
     "source@1000w": 0.95,
-    "words@1000w": 989.95,
+    "words@1000w": 989.825,
     "cite_article@1000w": 1.0,
     "cite_clause@1000w": 0.9828,
     "cite_point@1000w": 0.7368,
@@ -9937,7 +9937,7 @@
     "target_recall@2000w": 0.9875,
     "targets_all@2000w": 0.975,
     "source@2000w": 1.0,
-    "words@2000w": 1891.875,
+    "words@2000w": 1890.225,
     "cite_article@2000w": 1.0,
     "cite_clause@2000w": 1.0,
     "cite_point@2000w": 0.8947
@@ -10038,8 +10038,8 @@
     "target_recall@10": 0.875,
     "targets_all@10": 0.875,
     "source@10": 0.9375,
-    "words@10": 1196.875,
-    "raw_words@10": 1817.125,
+    "words@10": 1191.0625,
+    "raw_words@10": 1809.5625,
     "cite_article@10": 1.0,
     "cite_clause@10": 1.0,
     "cite_point@10": 0.7778,
@@ -10059,7 +10059,7 @@
     "target_recall@1000w": 0.8625,
     "targets_all@1000w": 0.8125,
     "source@1000w": 0.9375,
-    "words@1000w": 988.75,
+    "words@1000w": 988.5,
     "cite_article@1000w": 1.0,
     "cite_clause@1000w": 0.9643,
     "cite_point@1000w": 0.4444,
@@ -10069,7 +10069,7 @@
     "target_recall@2000w": 0.9688,
     "targets_all@2000w": 0.9375,
     "source@2000w": 1.0,
-    "words@2000w": 1837.125,
+    "words@2000w": 1835.5625,
     "cite_article@2000w": 1.0,
     "cite_clause@2000w": 1.0,
     "cite_point@2000w": 0.7778
@@ -10093,8 +10093,8 @@
     "target_recall@5": 0.8542,
     "targets_all@5": 0.8333,
     "source@5": 0.875,
-    "words@5": 4330.0417,
-    "raw_words@5": 5393.0417,
+    "words@5": 4338.9583,
+    "raw_words@5": 5401.9583,
     "cite_article@5": 1.0,
     "cite_clause@5": 0.9333,
     "cite_point@5": 0.7,
@@ -10104,8 +10104,8 @@
     "target_recall@10": 0.9583,
     "targets_all@10": 0.9583,
     "source@10": 0.9583,
-    "words@10": 6372.5417,
-    "raw_words@10": 8349.7917,
+    "words@10": 6387.375,
+    "raw_words@10": 8378.7917,
     "cite_article@10": 1.0,
     "cite_clause@10": 0.9667,
     "cite_point@10": 0.9,
@@ -10114,8 +10114,8 @@
     "complete@500w": 0.625,
     "target_recall@500w": 0.8542,
     "targets_all@500w": 0.8333,
-    "source@500w": 0.8333,
-    "words@500w": 492.8333,
+    "source@500w": 0.7917,
+    "words@500w": 492.875,
     "cite_article@500w": 0.9333,
     "cite_clause@500w": 0.9,
     "cite_point@500w": 0.7,
@@ -10125,7 +10125,7 @@
     "target_recall@1000w": 1.0,
     "targets_all@1000w": 1.0,
     "source@1000w": 0.9583,
-    "words@1000w": 990.75,
+    "words@1000w": 990.7083,
     "cite_article@1000w": 1.0,
     "cite_clause@1000w": 1.0,
     "cite_point@1000w": 1.0,
@@ -10135,7 +10135,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": 1.0,
     "source@2000w": 1.0,
-    "words@2000w": 1928.375,
+    "words@2000w": 1926.6667,
     "cite_article@2000w": 1.0,
     "cite_clause@2000w": 1.0,
     "cite_point@2000w": 1.0
@@ -10161,8 +10161,8 @@
     "target_recall@5": 0.95,
     "targets_all@5": 0.95,
     "source@5": 0.9,
-    "words@5": 1849.5,
-    "raw_words@5": 2431.925,
+    "words@5": 1854.85,
+    "raw_words@5": 2437.275,
     "cite_article@5": 1.0,
     "cite_clause@5": 0.9655,
     "cite_point@5": 0.9474,
@@ -10172,8 +10172,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": 1.0,
     "source@10": 1.0,
-    "words@10": 2666.125,
-    "raw_words@10": 3691.475,
+    "words@10": 2664.85,
+    "raw_words@10": 3687.85,
     "cite_article@10": 1.0,
     "cite_clause@10": 1.0,
     "cite_point@10": 1.0,
@@ -10182,8 +10182,8 @@
     "complete@500w": 0.725,
     "target_recall@500w": 0.855,
     "targets_all@500w": 0.825,
-    "source@500w": 0.95,
-    "words@500w": 489.6,
+    "source@500w": 0.925,
+    "words@500w": 488.45,
     "cite_article@500w": 0.9483,
     "cite_clause@500w": 0.8448,
     "cite_point@500w": 0.7895,
@@ -10193,7 +10193,7 @@
     "target_recall@1000w": 0.9575,
     "targets_all@1000w": 0.925,
     "source@1000w": 0.975,
-    "words@1000w": 990.475,
+    "words@1000w": 990.425,
     "cite_article@1000w": 1.0,
     "cite_clause@1000w": 0.9655,
     "cite_point@1000w": 0.9474,
@@ -10203,7 +10203,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": 1.0,
     "source@2000w": 1.0,
-    "words@2000w": 1957.3,
+    "words@2000w": 1958.875,
     "cite_article@2000w": 1.0,
     "cite_clause@2000w": 1.0,
     "cite_point@2000w": 1.0
@@ -10304,8 +10304,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": 1.0,
     "source@10": 1.0,
-    "words@10": 1534.75,
-    "raw_words@10": 2415.25,
+    "words@10": 1525.125,
+    "raw_words@10": 2405.625,
     "cite_article@10": 1.0,
     "cite_clause@10": 1.0,
     "cite_point@10": 1.0,
@@ -10325,7 +10325,7 @@
     "target_recall@1000w": 0.925,
     "targets_all@1000w": 0.875,
     "source@1000w": 0.9375,
-    "words@1000w": 986.75,
+    "words@1000w": 986.5,
     "cite_article@1000w": 1.0,
     "cite_clause@1000w": 0.9286,
     "cite_point@1000w": 1.0,
@@ -10335,7 +10335,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": 1.0,
     "source@2000w": 1.0,
-    "words@2000w": 1926.375,
+    "words@2000w": 1925.9375,
     "cite_article@2000w": 1.0,
     "cite_clause@2000w": 1.0,
     "cite_point@2000w": 1.0
@@ -10359,8 +10359,8 @@
     "target_recall@5": 0.9583,
     "targets_all@5": 0.9583,
     "source@5": 0.9167,
-    "words@5": 2367.5833,
-    "raw_words@5": 2954.2917,
+    "words@5": 2376.5,
+    "raw_words@5": 2963.2083,
     "cite_article@5": 1.0,
     "cite_clause@5": 0.9667,
     "cite_point@5": 0.9,
@@ -10370,8 +10370,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": 1.0,
     "source@10": 1.0,
-    "words@10": 3420.375,
-    "raw_words@10": 4542.2917,
+    "words@10": 3424.6667,
+    "raw_words@10": 4542.6667,
     "cite_article@10": 1.0,
     "cite_clause@10": 1.0,
     "cite_point@10": 1.0,
@@ -10380,8 +10380,8 @@
     "complete@500w": 0.8333,
     "target_recall@500w": 0.9792,
     "targets_all@500w": 0.9583,
-    "source@500w": 1.0,
-    "words@500w": 488.6667,
+    "source@500w": 0.9583,
+    "words@500w": 486.75,
     "cite_article@500w": 1.0,
     "cite_clause@500w": 1.0,
     "cite_point@500w": 0.9,
@@ -10391,7 +10391,7 @@
     "target_recall@1000w": 0.9792,
     "targets_all@1000w": 0.9583,
     "source@1000w": 1.0,
-    "words@1000w": 992.9583,
+    "words@1000w": 993.0417,
     "cite_article@1000w": 1.0,
     "cite_clause@1000w": 1.0,
     "cite_point@1000w": 0.9,
@@ -10401,7 +10401,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": 1.0,
     "source@2000w": 1.0,
-    "words@2000w": 1977.9167,
+    "words@2000w": 1980.8333,
     "cite_article@2000w": 1.0,
     "cite_clause@2000w": 1.0,
     "cite_point@2000w": 1.0
@@ -10438,8 +10438,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": 1.0,
     "source@10": 0.975,
-    "words@10": 2018.6,
-    "raw_words@10": 3111.35,
+    "words@10": 2016.775,
+    "raw_words@10": 3106.225,
     "cite_article@10": 1.0,
     "cite_clause@10": 1.0,
     "cite_point@10": 1.0,
@@ -10469,7 +10469,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": 1.0,
     "source@2000w": 1.0,
-    "words@2000w": 1966.325,
+    "words@2000w": 1965.525,
     "cite_article@2000w": 1.0,
     "cite_clause@2000w": 1.0,
     "cite_point@2000w": 1.0
@@ -10601,7 +10601,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": 1.0,
     "source@2000w": 1.0,
-    "words@2000w": 1985.5,
+    "words@2000w": 1985.4375,
     "cite_article@2000w": 1.0,
     "cite_clause@2000w": 1.0,
     "cite_point@2000w": 1.0
@@ -10636,8 +10636,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": 1.0,
     "source@10": 0.9583,
-    "words@10": 1791.2083,
-    "raw_words@10": 2609.1667,
+    "words@10": 1788.1667,
+    "raw_words@10": 2600.625,
     "cite_article@10": 1.0,
     "cite_clause@10": 1.0,
     "cite_point@10": 1.0,
@@ -10667,7 +10667,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": 1.0,
     "source@2000w": 1.0,
-    "words@2000w": 1953.5417,
+    "words@2000w": 1952.25,
     "cite_article@2000w": 1.0,
     "cite_clause@2000w": 1.0,
     "cite_point@2000w": 1.0
@@ -11236,8 +11236,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": 1.0,
     "source@10": 0.975,
-    "words@10": 2010.05,
-    "raw_words@10": 3095.6,
+    "words@10": 2008.225,
+    "raw_words@10": 3090.475,
     "cite_article@10": 1.0,
     "cite_clause@10": 1.0,
     "cite_point@10": 1.0,
@@ -11267,7 +11267,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": 1.0,
     "source@2000w": 1.0,
-    "words@2000w": 1966.325,
+    "words@2000w": 1965.525,
     "cite_article@2000w": 1.0,
     "cite_clause@2000w": 1.0,
     "cite_point@2000w": 1.0
@@ -11399,7 +11399,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": 1.0,
     "source@2000w": 1.0,
-    "words@2000w": 1985.5,
+    "words@2000w": 1985.4375,
     "cite_article@2000w": 1.0,
     "cite_clause@2000w": 1.0,
     "cite_point@2000w": 1.0
@@ -11434,8 +11434,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": 1.0,
     "source@10": 0.9583,
-    "words@10": 1786.4583,
-    "raw_words@10": 2600.4167,
+    "words@10": 1783.4167,
+    "raw_words@10": 2591.875,
     "cite_article@10": 1.0,
     "cite_clause@10": 1.0,
     "cite_point@10": 1.0,
@@ -11465,7 +11465,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": 1.0,
     "source@2000w": 1.0,
-    "words@2000w": 1953.5417,
+    "words@2000w": 1952.25,
     "cite_article@2000w": 1.0,
     "cite_clause@2000w": 1.0,
     "cite_point@2000w": 1.0
@@ -11502,8 +11502,8 @@
     "target_recall@10": 0.6,
     "targets_all@10": 0.575,
     "source@10": 0.975,
-    "words@10": 844.65,
-    "raw_words@10": 1133.075,
+    "words@10": 842.825,
+    "raw_words@10": 1127.95,
     "cite_article@10": 0.7931,
     "cite_clause@10": 0.5172,
     "cite_point@10": 0.5789,
@@ -11517,13 +11517,13 @@
     "cite_article@500w": 0.7931,
     "cite_clause@500w": 0.569,
     "cite_point@500w": 0.5263,
-    "coverage@1000w": 0.5613,
-    "targets_full@1000w": 0.4875,
-    "complete@1000w": 0.475,
+    "coverage@1000w": 0.5691,
+    "targets_full@1000w": 0.5125,
+    "complete@1000w": 0.5,
     "target_recall@1000w": 0.725,
     "targets_all@1000w": 0.7,
     "source@1000w": 0.975,
-    "words@1000w": 980.675,
+    "words@1000w": 980.1,
     "cite_article@1000w": 0.8103,
     "cite_clause@1000w": 0.6207,
     "cite_point@1000w": 0.5789,
@@ -11533,7 +11533,7 @@
     "target_recall@2000w": 0.7417,
     "targets_all@2000w": 0.7,
     "source@2000w": 1.0,
-    "words@2000w": 1822.45,
+    "words@2000w": 1825.025,
     "cite_article@2000w": 0.8793,
     "cite_clause@2000w": 0.7069,
     "cite_point@2000w": 0.6842
@@ -11548,8 +11548,8 @@
      0.6168
     ],
     "coverage@1000w": [
-     0.4285,
-     0.6998
+     0.4341,
+     0.7067
     ],
     "coverage@2000w": [
      0.5205,
@@ -11564,8 +11564,8 @@
      0.55
     ],
     "complete@1000w": [
-     0.325,
-     0.625
+     0.35,
+     0.65
     ],
     "complete@2000w": [
      0.475,
@@ -11665,7 +11665,7 @@
     "target_recall@2000w": 0.7292,
     "targets_all@2000w": 0.6875,
     "source@2000w": 1.0,
-    "words@2000w": 1816.0,
+    "words@2000w": 1821.1875,
     "cite_article@2000w": 0.75,
     "cite_clause@2000w": 0.6786,
     "cite_point@2000w": 0.5556
@@ -11700,8 +11700,8 @@
     "target_recall@10": 0.7292,
     "targets_all@10": 0.7083,
     "source@10": 0.9583,
-    "words@10": 857.75,
-    "raw_words@10": 1135.3333,
+    "words@10": 854.7083,
+    "raw_words@10": 1126.7917,
     "cite_article@10": 1.0,
     "cite_clause@10": 0.7,
     "cite_point@10": 0.8,
@@ -11715,13 +11715,13 @@
     "cite_article@500w": 1.0,
     "cite_clause@500w": 0.7333,
     "cite_point@500w": 0.7,
-    "coverage@1000w": 0.598,
-    "targets_full@1000w": 0.5,
-    "complete@1000w": 0.5,
+    "coverage@1000w": 0.611,
+    "targets_full@1000w": 0.5417,
+    "complete@1000w": 0.5417,
     "target_recall@1000w": 0.7708,
     "targets_all@1000w": 0.75,
     "source@1000w": 0.9583,
-    "words@1000w": 989.75,
+    "words@1000w": 988.7917,
     "cite_article@1000w": 1.0,
     "cite_clause@1000w": 0.7667,
     "cite_point@1000w": 0.7,
@@ -11731,7 +11731,7 @@
     "target_recall@2000w": 0.75,
     "targets_all@2000w": 0.7083,
     "source@2000w": 1.0,
-    "words@2000w": 1826.75,
+    "words@2000w": 1827.5833,
     "cite_article@2000w": 1.0,
     "cite_clause@2000w": 0.7333,
     "cite_point@2000w": 0.8
@@ -12034,8 +12034,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": 1.0,
     "source@10": 1.0,
-    "words@10": 3496.4,
-    "raw_words@10": 4833.425,
+    "words@10": 3491.05,
+    "raw_words@10": 4827.95,
     "cite_article@10": 1.0,
     "cite_clause@10": 1.0,
     "cite_point@10": 1.0,
@@ -12065,7 +12065,7 @@
     "target_recall@2000w": 0.9625,
     "targets_all@2000w": 0.95,
     "source@2000w": 0.975,
-    "words@2000w": 1934.5,
+    "words@2000w": 1933.475,
     "cite_article@2000w": 1.0,
     "cite_clause@2000w": 0.9828,
     "cite_point@2000w": 0.9474
@@ -12232,8 +12232,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": 1.0,
     "source@10": 1.0,
-    "words@10": 4802.5,
-    "raw_words@10": 6575.5833,
+    "words@10": 4793.5833,
+    "raw_words@10": 6566.4583,
     "cite_article@10": 1.0,
     "cite_clause@10": 1.0,
     "cite_point@10": 1.0,
@@ -12263,7 +12263,7 @@
     "target_recall@2000w": 0.9375,
     "targets_all@2000w": 0.9167,
     "source@2000w": 0.9583,
-    "words@2000w": 1903.5,
+    "words@2000w": 1901.7917,
     "cite_article@2000w": 1.0,
     "cite_clause@2000w": 0.9667,
     "cite_point@2000w": 0.9
@@ -12300,8 +12300,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": 1.0,
     "source@10": 1.0,
-    "words@10": 5700.825,
-    "raw_words@10": 8807.425,
+    "words@10": 5699.0,
+    "raw_words@10": 8802.3,
     "cite_article@10": 1.0,
     "cite_clause@10": 1.0,
     "cite_point@10": 1.0,
@@ -12321,7 +12321,7 @@
     "target_recall@1000w": 0.97,
     "targets_all@1000w": 0.95,
     "source@1000w": 0.975,
-    "words@1000w": 989.25,
+    "words@1000w": 989.125,
     "cite_article@1000w": 1.0,
     "cite_clause@1000w": 0.9828,
     "cite_point@1000w": 0.8947,
@@ -12331,7 +12331,7 @@
     "target_recall@2000w": 0.975,
     "targets_all@2000w": 0.975,
     "source@2000w": 1.0,
-    "words@2000w": 1984.325,
+    "words@2000w": 1983.675,
     "cite_article@2000w": 1.0,
     "cite_clause@2000w": 1.0,
     "cite_point@2000w": 0.8947
@@ -12498,8 +12498,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": 1.0,
     "source@10": 1.0,
-    "words@10": 4989.8333,
-    "raw_words@10": 7293.0,
+    "words@10": 4986.7917,
+    "raw_words@10": 7284.4583,
     "cite_article@10": 1.0,
     "cite_clause@10": 1.0,
     "cite_point@10": 1.0,
@@ -12519,7 +12519,7 @@
     "target_recall@1000w": 0.9583,
     "targets_all@1000w": 0.9583,
     "source@1000w": 0.9583,
-    "words@1000w": 987.9167,
+    "words@1000w": 987.7083,
     "cite_article@1000w": 1.0,
     "cite_clause@1000w": 1.0,
     "cite_point@1000w": 0.8,
@@ -12529,7 +12529,7 @@
     "target_recall@2000w": 0.9583,
     "targets_all@2000w": 0.9583,
     "source@2000w": 1.0,
-    "words@2000w": 1982.5417,
+    "words@2000w": 1981.4583,
     "cite_article@2000w": 1.0,
     "cite_clause@2000w": 1.0,
     "cite_point@2000w": 0.8
@@ -164345,7 +164345,7 @@
     "target_recall@1000w": 1.0,
     "targets_all@1000w": true,
     "source@1000w": true,
-    "words@1000w": 998,
+    "words@1000w": 997,
     "cite_article@1000w": [
      1,
      1
@@ -164364,7 +164364,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 1828,
+    "words@2000w": 1797,
     "cite_article@2000w": [
      1,
      1
@@ -164484,7 +164484,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 1567,
+    "words@2000w": 1536,
     "cite_article@2000w": [
      1,
      1
@@ -165506,8 +165506,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": true,
     "source@10": true,
-    "words@10": 1117,
-    "raw_words@10": 1830,
+    "words@10": 963,
+    "raw_words@10": 1676,
     "cite_article@10": [
      1,
      1
@@ -165545,7 +165545,7 @@
     "target_recall@1000w": 1.0,
     "targets_all@1000w": true,
     "source@1000w": true,
-    "words@1000w": 991,
+    "words@1000w": 997,
     "cite_article@1000w": [
      1,
      1
@@ -165564,7 +165564,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 1999,
+    "words@2000w": 1970,
     "cite_article@2000w": [
      1,
      1
@@ -165684,7 +165684,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 1983,
+    "words@2000w": 1979,
     "cite_article@2000w": [
      1,
      1
@@ -167286,8 +167286,8 @@
     "target_recall@5": 1.0,
     "targets_all@5": true,
     "source@5": true,
-    "words@5": 1057,
-    "raw_words@5": 1884,
+    "words@5": 1271,
+    "raw_words@5": 2098,
     "cite_article@5": [
      2,
      2
@@ -167306,8 +167306,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": true,
     "source@10": true,
-    "words@10": 1558,
-    "raw_words@10": 3310,
+    "words@10": 1772,
+    "raw_words@10": 3524,
     "cite_article@10": [
      2,
      2
@@ -167326,7 +167326,7 @@
     "target_recall@500w": 1.0,
     "targets_all@500w": true,
     "source@500w": true,
-    "words@500w": 496,
+    "words@500w": 472,
     "cite_article@500w": [
      2,
      2
@@ -167345,7 +167345,7 @@
     "target_recall@1000w": 1.0,
     "targets_all@1000w": true,
     "source@1000w": true,
-    "words@1000w": 984,
+    "words@1000w": 989,
     "cite_article@1000w": [
      2,
      2
@@ -167364,7 +167364,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 2000,
+    "words@2000w": 1996,
     "cite_article@2000w": [
      2,
      2
@@ -178751,7 +178751,7 @@
     "target_recall@1000w": 1.0,
     "targets_all@1000w": true,
     "source@1000w": true,
-    "words@1000w": 998,
+    "words@1000w": 997,
     "cite_article@1000w": [
      1,
      1
@@ -178770,7 +178770,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 1828,
+    "words@2000w": 1797,
     "cite_article@2000w": [
      1,
      1
@@ -178890,7 +178890,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 1567,
+    "words@2000w": 1536,
     "cite_article@2000w": [
      1,
      1
@@ -179912,8 +179912,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": true,
     "source@10": true,
-    "words@10": 1117,
-    "raw_words@10": 1830,
+    "words@10": 963,
+    "raw_words@10": 1676,
     "cite_article@10": [
      1,
      1
@@ -179951,7 +179951,7 @@
     "target_recall@1000w": 1.0,
     "targets_all@1000w": true,
     "source@1000w": true,
-    "words@1000w": 991,
+    "words@1000w": 997,
     "cite_article@1000w": [
      1,
      1
@@ -179970,7 +179970,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 1999,
+    "words@2000w": 1970,
     "cite_article@2000w": [
      1,
      1
@@ -180090,7 +180090,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 1983,
+    "words@2000w": 1979,
     "cite_article@2000w": [
      1,
      1
@@ -181692,8 +181692,8 @@
     "target_recall@5": 1.0,
     "targets_all@5": true,
     "source@5": true,
-    "words@5": 1057,
-    "raw_words@5": 1884,
+    "words@5": 1271,
+    "raw_words@5": 2098,
     "cite_article@5": [
      2,
      2
@@ -181712,8 +181712,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": true,
     "source@10": true,
-    "words@10": 1558,
-    "raw_words@10": 3310,
+    "words@10": 1772,
+    "raw_words@10": 3524,
     "cite_article@10": [
      2,
      2
@@ -181732,7 +181732,7 @@
     "target_recall@500w": 1.0,
     "targets_all@500w": true,
     "source@500w": true,
-    "words@500w": 496,
+    "words@500w": 472,
     "cite_article@500w": [
      2,
      2
@@ -181751,7 +181751,7 @@
     "target_recall@1000w": 1.0,
     "targets_all@1000w": true,
     "source@1000w": true,
-    "words@1000w": 984,
+    "words@1000w": 989,
     "cite_article@1000w": [
      2,
      2
@@ -181770,7 +181770,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 2000,
+    "words@2000w": 1996,
     "cite_article@2000w": [
      2,
      2
@@ -183553,7 +183553,7 @@
     "target_recall@1000w": 1.0,
     "targets_all@1000w": true,
     "source@1000w": true,
-    "words@1000w": 998,
+    "words@1000w": 997,
     "cite_article@1000w": [
      1,
      1
@@ -183572,7 +183572,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 1533,
+    "words@2000w": 1502,
     "cite_article@2000w": [
      1,
      1
@@ -183692,7 +183692,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 1547,
+    "words@2000w": 1516,
     "cite_article@2000w": [
      1,
      1
@@ -184714,8 +184714,8 @@
     "target_recall@10": 0.0,
     "targets_all@10": false,
     "source@10": true,
-    "words@10": 986,
-    "raw_words@10": 1180,
+    "words@10": 832,
+    "raw_words@10": 1026,
     "cite_article@10": [
      1,
      1
@@ -184747,23 +184747,23 @@
      0,
      1
     ],
-    "coverage@1000w": 0.0,
-    "targets_full@1000w": 0.0,
-    "complete@1000w": false,
-    "target_recall@1000w": 0.0,
-    "targets_all@1000w": false,
+    "coverage@1000w": 1.0,
+    "targets_full@1000w": 1.0,
+    "complete@1000w": true,
+    "target_recall@1000w": 1.0,
+    "targets_all@1000w": true,
     "source@1000w": true,
-    "words@1000w": 993,
+    "words@1000w": 999,
     "cite_article@1000w": [
      1,
      1
     ],
     "cite_clause@1000w": [
-     0,
+     1,
      1
     ],
     "cite_point@1000w": [
-     0,
+     1,
      1
     ],
     "coverage@2000w": 1.0,
@@ -184772,7 +184772,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 1999,
+    "words@2000w": 1970,
     "cite_article@2000w": [
      1,
      1
@@ -184892,7 +184892,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 1989,
+    "words@2000w": 1981,
     "cite_article@2000w": [
      1,
      1
@@ -186494,8 +186494,8 @@
     "target_recall@5": 1.0,
     "targets_all@5": true,
     "source@5": true,
-    "words@5": 356,
-    "raw_words@5": 482,
+    "words@5": 570,
+    "raw_words@5": 696,
     "cite_article@5": [
      2,
      2
@@ -186514,8 +186514,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": true,
     "source@10": true,
-    "words@10": 492,
-    "raw_words@10": 984,
+    "words@10": 706,
+    "raw_words@10": 1198,
     "cite_article@10": [
      2,
      2
@@ -186534,7 +186534,7 @@
     "target_recall@500w": 1.0,
     "targets_all@500w": true,
     "source@500w": true,
-    "words@500w": 492,
+    "words@500w": 472,
     "cite_article@500w": [
      2,
      2
@@ -186553,7 +186553,7 @@
     "target_recall@1000w": 1.0,
     "targets_all@1000w": true,
     "source@1000w": true,
-    "words@1000w": 990,
+    "words@1000w": 988,
     "cite_article@1000w": [
      2,
      2
@@ -186572,7 +186572,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 1998,
+    "words@2000w": 1995,
     "cite_article@2000w": [
      2,
      2
@@ -186691,8 +186691,8 @@
     "complete@2000w": true,
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
-    "source@2000w": true,
-    "words@2000w": 1945,
+    "source@2000w": false,
+    "words@2000w": 1971,
     "cite_article@2000w": [
      1,
      1
@@ -189516,8 +189516,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": true,
     "source@10": true,
-    "words@10": 2081,
-    "raw_words@10": 3633,
+    "words@10": 1927,
+    "raw_words@10": 3479,
     "cite_article@10": [
      1,
      1
@@ -189555,7 +189555,7 @@
     "target_recall@1000w": 1.0,
     "targets_all@1000w": true,
     "source@1000w": true,
-    "words@1000w": 991,
+    "words@1000w": 997,
     "cite_article@1000w": [
      1,
      1
@@ -189574,7 +189574,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 2000,
+    "words@2000w": 1992,
     "cite_article@2000w": [
      1,
      1
@@ -191296,8 +191296,8 @@
     "target_recall@5": 1.0,
     "targets_all@5": true,
     "source@5": true,
-    "words@5": 1241,
-    "raw_words@5": 2561,
+    "words@5": 1455,
+    "raw_words@5": 2775,
     "cite_article@5": [
      2,
      2
@@ -191316,8 +191316,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": true,
     "source@10": true,
-    "words@10": 1606,
-    "raw_words@10": 3987,
+    "words@10": 1820,
+    "raw_words@10": 4201,
     "cite_article@10": [
      2,
      2
@@ -191355,7 +191355,7 @@
     "target_recall@1000w": 1.0,
     "targets_all@1000w": true,
     "source@1000w": true,
-    "words@1000w": 997,
+    "words@1000w": 999,
     "cite_article@1000w": [
      2,
      2
@@ -191374,7 +191374,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 2000,
+    "words@2000w": 1996,
     "cite_article@2000w": [
      2,
      2
@@ -193176,7 +193176,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 1971,
+    "words@2000w": 1940,
     "cite_article@2000w": [
      1,
      1
@@ -193277,7 +193277,7 @@
     "target_recall@1000w": 1.0,
     "targets_all@1000w": true,
     "source@1000w": true,
-    "words@1000w": 1000,
+    "words@1000w": 999,
     "cite_article@1000w": [
      1,
      1
@@ -194357,7 +194357,7 @@
     "target_recall@1000w": 1.0,
     "targets_all@1000w": true,
     "source@1000w": true,
-    "words@1000w": 986,
+    "words@1000w": 990,
     "cite_article@1000w": [
      1,
      1
@@ -194376,7 +194376,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 1995,
+    "words@2000w": 1977,
     "cite_article@2000w": [
      1,
      1
@@ -194438,8 +194438,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": true,
     "source@10": true,
-    "words@10": 856,
-    "raw_words@10": 962,
+    "words@10": 763,
+    "raw_words@10": 841,
     "cite_article@10": [
      1,
      1
@@ -194477,7 +194477,7 @@
     "target_recall@1000w": 1.0,
     "targets_all@1000w": true,
     "source@1000w": true,
-    "words@1000w": 997,
+    "words@1000w": 989,
     "cite_article@1000w": [
      1,
      1
@@ -194496,7 +194496,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 2000,
+    "words@2000w": 1993,
     "cite_article@2000w": [
      1,
      1
@@ -194577,8 +194577,8 @@
     "complete@500w": true,
     "target_recall@500w": 1.0,
     "targets_all@500w": true,
-    "source@500w": true,
-    "words@500w": 488,
+    "source@500w": false,
+    "words@500w": 489,
     "cite_article@500w": [
      1,
      1
@@ -196098,8 +196098,8 @@
     "target_recall@5": 1.0,
     "targets_all@5": true,
     "source@5": true,
-    "words@5": 918,
-    "raw_words@5": 1678,
+    "words@5": 1132,
+    "raw_words@5": 1892,
     "cite_article@5": [
      2,
      2
@@ -196118,8 +196118,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": true,
     "source@10": true,
-    "words@10": 2012,
-    "raw_words@10": 3775,
+    "words@10": 2368,
+    "raw_words@10": 4471,
     "cite_article@10": [
      2,
      2
@@ -196176,7 +196176,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 2000,
+    "words@2000w": 1990,
     "cite_article@2000w": [
      2,
      2
@@ -197978,7 +197978,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 1924,
+    "words@2000w": 1982,
     "cite_article@2000w": [
      1,
      1
@@ -198880,8 +198880,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": true,
     "source@10": true,
-    "words@10": 1438,
-    "raw_words@10": 1822,
+    "words@10": 1327,
+    "raw_words@10": 1617,
     "cite_article@10": [
      1,
      1
@@ -198938,7 +198938,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 1999,
+    "words@2000w": 1983,
     "cite_article@2000w": [
      1,
      1
@@ -199120,8 +199120,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": true,
     "source@10": true,
-    "words@10": 1065,
-    "raw_words@10": 1716,
+    "words@10": 911,
+    "raw_words@10": 1562,
     "cite_article@10": [
      1,
      1
@@ -199159,7 +199159,7 @@
     "target_recall@1000w": 1.0,
     "targets_all@1000w": true,
     "source@1000w": true,
-    "words@1000w": 999,
+    "words@1000w": 995,
     "cite_article@1000w": [
      1,
      1
@@ -199178,7 +199178,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 1965,
+    "words@2000w": 1958,
     "cite_article@2000w": [
      1,
      1
@@ -199379,8 +199379,8 @@
     "complete@500w": true,
     "target_recall@500w": 1.0,
     "targets_all@500w": true,
-    "source@500w": true,
-    "words@500w": 497,
+    "source@500w": false,
+    "words@500w": 498,
     "cite_article@500w": [
      1,
      1
@@ -200900,8 +200900,8 @@
     "target_recall@5": 1.0,
     "targets_all@5": true,
     "source@5": true,
-    "words@5": 236,
-    "raw_words@5": 466,
+    "words@5": 450,
+    "raw_words@5": 680,
     "cite_article@5": [
      2,
      2
@@ -200920,8 +200920,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": true,
     "source@10": true,
-    "words@10": 2385,
-    "raw_words@10": 4420,
+    "words@10": 2599,
+    "raw_words@10": 4634,
     "cite_article@10": [
      2,
      2
@@ -200940,7 +200940,7 @@
     "target_recall@500w": 1.0,
     "targets_all@500w": true,
     "source@500w": true,
-    "words@500w": 497,
+    "words@500w": 450,
     "cite_article@500w": [
      2,
      2
@@ -200959,7 +200959,7 @@
     "target_recall@1000w": 1.0,
     "targets_all@1000w": true,
     "source@1000w": true,
-    "words@1000w": 997,
+    "words@1000w": 999,
     "cite_article@1000w": [
      2,
      2
@@ -201338,7 +201338,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 1969,
+    "words@2000w": 1997,
     "cite_article@2000w": [
      2,
      2
@@ -202780,7 +202780,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 1718,
+    "words@2000w": 1687,
     "cite_article@2000w": [
      1,
      1
@@ -203682,8 +203682,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": true,
     "source@10": true,
-    "words@10": 1395,
-    "raw_words@10": 1973,
+    "words@10": 1322,
+    "raw_words@10": 1768,
     "cite_article@10": [
      1,
      1
@@ -203980,7 +203980,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 2000,
+    "words@2000w": 1999,
     "cite_article@2000w": [
      1,
      1
@@ -217186,7 +217186,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 1718,
+    "words@2000w": 1687,
     "cite_article@2000w": [
      1,
      1
@@ -218088,8 +218088,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": true,
     "source@10": true,
-    "words@10": 1395,
-    "raw_words@10": 1973,
+    "words@10": 1322,
+    "raw_words@10": 1768,
     "cite_article@10": [
      1,
      1
@@ -218386,7 +218386,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 2000,
+    "words@2000w": 1999,
     "cite_article@2000w": [
      1,
      1
@@ -221969,7 +221969,7 @@
     "target_recall@1000w": 1.0,
     "targets_all@1000w": true,
     "source@1000w": true,
-    "words@1000w": 998,
+    "words@1000w": 981,
     "cite_article@1000w": [
      1,
      1
@@ -221988,7 +221988,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 1643,
+    "words@2000w": 1612,
     "cite_article@2000w": [
      1,
      1
@@ -222890,8 +222890,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": true,
     "source@10": true,
-    "words@10": 1047,
-    "raw_words@10": 1514,
+    "words@10": 974,
+    "raw_words@10": 1309,
     "cite_article@10": [
      1,
      1
@@ -222923,13 +222923,13 @@
      0,
      0
     ],
-    "coverage@1000w": 0.6885245901639344,
-    "targets_full@1000w": 0.0,
-    "complete@1000w": false,
+    "coverage@1000w": 1.0,
+    "targets_full@1000w": 1.0,
+    "complete@1000w": true,
     "target_recall@1000w": 1.0,
     "targets_all@1000w": true,
     "source@1000w": true,
-    "words@1000w": 999,
+    "words@1000w": 993,
     "cite_article@1000w": [
      1,
      1
@@ -222948,7 +222948,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 1952,
+    "words@2000w": 1948,
     "cite_article@2000w": [
      1,
      1
@@ -223188,7 +223188,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 1989,
+    "words@2000w": 1967,
     "cite_article@2000w": [
      1,
      1
@@ -224748,7 +224748,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 1894,
+    "words@2000w": 1999,
     "cite_article@2000w": [
      1,
      1
@@ -225108,7 +225108,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 1941,
+    "words@2000w": 1996,
     "cite_article@2000w": [
      1,
      1
@@ -231592,7 +231592,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 1463,
+    "words@2000w": 1432,
     "cite_article@2000w": [
      1,
      1
@@ -232374,8 +232374,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": true,
     "source@10": true,
-    "words@10": 8577,
-    "raw_words@10": 8756,
+    "words@10": 8363,
+    "raw_words@10": 8537,
     "cite_article@10": [
      1,
      1
@@ -232432,7 +232432,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 1994,
+    "words@2000w": 1984,
     "cite_article@2000w": [
      1,
      1
@@ -236394,7 +236394,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 1922,
+    "words@2000w": 1891,
     "cite_article@2000w": [
      1,
      1
@@ -237296,8 +237296,8 @@
     "target_recall@10": 1.0,
     "targets_all@10": true,
     "source@10": true,
-    "words@10": 1196,
-    "raw_words@10": 1696,
+    "words@10": 1123,
+    "raw_words@10": 1491,
     "cite_article@10": [
      1,
      1
@@ -237335,7 +237335,7 @@
     "target_recall@1000w": 1.0,
     "targets_all@1000w": true,
     "source@1000w": true,
-    "words@1000w": 994,
+    "words@1000w": 989,
     "cite_article@1000w": [
      1,
      1
@@ -239514,7 +239514,7 @@
     "target_recall@2000w": 1.0,
     "targets_all@2000w": true,
     "source@2000w": true,
-    "words@2000w": 1981,
+    "words@2000w": 1986,
     "cite_article@2000w": [
      1,
      1
