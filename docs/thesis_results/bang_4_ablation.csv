@@ -1,0 +1,9 @@
+﻿Biến thể,Mã,cov@1000w dev,cov@1000w test,complete@1000w dev,complete@1000w test
+Cấu hình đầy đủ,`full`,0.941,0.951,0.933,0.855
+Bỏ mở rộng ngược,`no_reverse`,0.714,0.778,0.467,0.532
+Không lọc nhãn cạnh,`no_filter`,0.929,0.976,0.900,0.935
+Bỏ bước 2,`no_second_hop`,0.941,0.951,0.933,0.855
+Bỏ mở rộng xuôi,`no_forward`,0.955,0.964,0.900,0.871
+Thêm mở rộng cha,`with_parent`,0.933,0.919,0.900,0.823
+Chỉ dense (bỏ BM25),`dense_only`,0.924,0.951,0.900,0.887
+Nhúng không breadcrumb,`no_breadcrumb_embedding`,0.917,0.952,0.900,0.887
