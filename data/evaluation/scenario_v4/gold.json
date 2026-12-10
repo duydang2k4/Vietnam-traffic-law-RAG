@@ -1,0 +1,1187 @@
+{
+ "note": "Nhãn v4 (60 câu, 121 node), soạn bằng cách đọc văn bản theo preregistration.md mục 4 và hai sửa đổi 10/12/2026. 15 câu mù: nhãn cuối sau đối chiếu với blind_labelling.md (bản nháp mù của Claude ở gold_draft.json). 45 câu còn lại: nháp của Claude. Người dùng đã duyệt đủ 60 câu (review.md, 10/12/2026). Nhãn theo nội dung corpus (snapshot văn bản trong data/raw); sửa đổi ngoài corpus ghi ở review.md, không đổi nhãn.",
+ "label_status": "reviewed_by_user_2026-12-10",
+ "doc_codes": {
+  "168": "nghi_dinh_168_2024_nd_cp",
+  "151": "nghi_dinh_151_2024_nd_cp",
+  "94": "nghi_dinh_94_2026_nd_cp",
+  "L35": "luat_35_2024_qh15_v1",
+  "L36": "luat_36_2024_qh15_v1",
+  "TT38": "thong_tu_38_2024_tt_bgtvt",
+  "TT65": "thong_tu_65_2024_tt_bca"
+ },
+ "questions": {
+  "V4-001": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:21/clause:8/point:đ",
+     "role": "hành vi + mức phạt"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:21/clause:13/point:b",
+     "role": "trừ 04 điểm"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:47/clause:5/point:h",
+     "role": "khắc phục: buộc chằng buộc hàng hóa"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "168",
+     "node_id": "article:21/clause:11",
+     "reason": "chỉ khi gây tai nạn; câu hỏi không nêu"
+    }
+   ],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-002": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:18/clause:3/point:c",
+     "role": "hành vi + mức phạt (không mang theo giấy kiểm định, xe kinh doanh vận tải)"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:48/clause:3/point:a",
+     "role": "không xuất trình được giấy tờ: lập biên bản, tạm giữ phương tiện"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:48/clause:3/point:b",
+     "role": "xuất trình trong thời hạn hẹn: phạt lỗi không mang theo, không phạt chủ xe"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "168",
+     "node_id": "article:48/clause:1/point:i",
+     "reason": "danh sách tạm giữ của Điều 18 không gồm khoản 3"
+    }
+   ],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)",
+   "decided": "Điều 48 khoản 3 (xử lý khi không xuất trình được giấy tờ) chưa có trong quy tắc đã chốt; mình đưa vào vì đây đúng là thủ tục áp dụng cho tình huống quên giấy tờ và có tạm giữ phương tiện."
+  },
+  "V4-003": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:12/clause:2/point:e",
+     "role": "hành vi + mức phạt"
+    }
+   ],
+   "excluded": [],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-004": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:10/clause:1/point:b",
+     "role": "hành vi + mức phạt"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "168",
+     "node_id": "article:10/clause:2/point:a",
+     "reason": "ngoại trừ (đi vào cao tốc), không liên quan"
+    }
+   ],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-005": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:18/clause:3/point:a",
+     "role": "hành vi + mức phạt (không mang theo giấy phép lái xe, xe kinh doanh vận tải)"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:48/clause:3/point:a",
+     "role": "không xuất trình được giấy tờ: lập biên bản, tạm giữ phương tiện"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:48/clause:3/point:b",
+     "role": "xuất trình trong thời hạn hẹn: phạt lỗi không mang theo"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "168",
+     "node_id": "article:48/clause:1/point:i",
+     "reason": "danh sách tạm giữ của Điều 18 không gồm khoản 3"
+    }
+   ],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)",
+   "decided": "Như V4-002."
+  },
+  "V4-006": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:16/clause:1/point:c",
+     "role": "hành vi + mức phạt"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:16/clause:5/point:a",
+     "role": "khắc phục: buộc lắp/thay thế thiết bị hoặc khôi phục tính năng"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "168",
+     "node_id": "article:48/clause:1/point:h",
+     "reason": "danh sách tạm giữ không gồm điểm c khoản 1"
+    }
+   ],
+   "source": "nhãn mù đã đối chiếu (Claude + người dùng), áp dụng quy tắc 10/12; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-007": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:20/clause:5/point:a",
+     "role": "hành vi + mức phạt"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:20/clause:10/point:a",
+     "role": "trừ 02 điểm"
+    }
+   ],
+   "excluded": [],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-008": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:8/clause:5/point:e",
+     "role": "hành vi + mức phạt"
+    }
+   ],
+   "excluded": [],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-009": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:20/clause:3/point:c",
+     "role": "hành vi + mức phạt"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:20/clause:10/point:a",
+     "role": "trừ 02 điểm"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "168",
+     "node_id": "article:47/clause:3/point:r",
+     "reason": "chỉ khi người lái đồng thời là chủ xe/cá nhân kinh doanh vận tải; câu hỏi không nêu"
+    }
+   ],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-010": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:40/clause:2/point:b",
+     "role": "hành vi + mức phạt (cơ sở đăng kiểm)"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:40/clause:6/point:b",
+     "role": "bổ sung: tước giấy chứng nhận đủ điều kiện hoạt động 1-3 tháng"
+    }
+   ],
+   "excluded": [],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-011": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:32/clause:8/point:d",
+     "role": "hành vi + mức phạt (chủ xe mô tô)"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:32/clause:19/point:g",
+     "role": "khắc phục: buộc làm thủ tục thu hồi chứng nhận đăng ký, biển số"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "168",
+     "node_id": "article:32/clause:21/point:a",
+     "reason": "trừ điểm chỉ áp dụng cho điểm đ, e khoản 8"
+    },
+    {
+     "doc": "L36",
+     "node_id": "article:39/clause:6/point:a",
+     "reason": "nghĩa vụ ở văn bản khác (quy tắc 10/12: không tính)"
+    },
+    {
+     "doc": "L36",
+     "node_id": "article:43/clause:2/point:a",
+     "reason": "nghĩa vụ ở văn bản khác (quy tắc 10/12: không tính)"
+    }
+   ],
+   "source": "nhãn mù đã đối chiếu (Claude + người dùng), áp dụng quy tắc 10/12; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-012": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:14/clause:1/point:đ",
+     "role": "hành vi + mức phạt"
+    }
+   ],
+   "excluded": [],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-013": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:16/clause:2/point:d",
+     "role": "hành vi + mức phạt"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:16/clause:4/point:a",
+     "role": "bổ sung: tịch thu biển số"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:48/clause:1/point:h",
+     "role": "tạm giữ phương tiện"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "168",
+     "node_id": "article:47/clause:3/point:a",
+     "reason": "câu hỏi không nói người lái là chủ xe"
+    }
+   ],
+   "source": "nhãn mù đã đối chiếu (Claude + người dùng), áp dụng quy tắc 10/12; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-014": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:12/clause:5/point:a",
+     "role": "hành vi + mức phạt (người được chở)"
+    }
+   ],
+   "excluded": [],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-015": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:40/clause:1/point:a",
+     "role": "hành vi + mức phạt (đăng kiểm viên)"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:40/clause:6/point:a",
+     "role": "bổ sung: tước chứng chỉ đăng kiểm viên 1-3 tháng"
+    }
+   ],
+   "excluded": [],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-016": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:26/clause:7/point:g",
+     "role": "hành vi + mức phạt (tổ chức)"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:26/clause:12",
+     "role": "bổ sung: tước phù hiệu 1-3 tháng"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:26/clause:13/point:c",
+     "role": "khắc phục: buộc lắp thiết bị ghi nhận hình ảnh người lái"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "L36",
+     "node_id": "article:35/clause:2",
+     "reason": "nghĩa vụ ở văn bản khác (quy tắc 10/12: không tính)"
+    }
+   ],
+   "source": "nhãn mù đã đối chiếu (Claude + người dùng), áp dụng quy tắc 10/12; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-017": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:32/clause:8/point:e",
+     "role": "hành vi + mức phạt (chủ xe mô tô)"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:32/clause:18/point:b",
+     "role": "bổ sung: tịch thu phương tiện khi không chứng minh được nguồn gốc"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:32/clause:19/point:i",
+     "role": "khắc phục: buộc nộp lại chứng nhận đăng ký bị tẩy xóa"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:48/clause:1/point:l",
+     "role": "tạm giữ phương tiện"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:32/clause:21/point:a",
+     "role": "trừ 02 điểm khi chủ xe trực tiếp điều khiển"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:47/clause:3/point:a",
+     "role": "chủ xe trực tiếp điều khiển: xử phạt theo Điều 32"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "168",
+     "node_id": "article:32/clause:20",
+     "reason": "khoản 20 thu hồi hồ sơ đăng ký tẩy xóa/giấy tờ không do cơ quan có thẩm quyền cấp, không gồm chứng nhận bị tẩy xóa (bạn đúng)"
+    }
+   ],
+   "source": "nhãn mù đã đối chiếu (Claude + người dùng), áp dụng quy tắc 10/12; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-018": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:6/clause:3/point:o",
+     "role": "hành vi + mức phạt"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn mù đã đối chiếu (Claude + người dùng), áp dụng quy tắc 10/12; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-019": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:27/clause:3/point:c",
+     "role": "hành vi + mức phạt"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:27/clause:4",
+     "role": "trừ 02 điểm"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "151",
+     "node_id": "article:30/clause:1",
+     "reason": "nghĩa vụ ở văn bản khác (quy tắc 10/12: không tính)"
+    },
+    {
+     "doc": "L36",
+     "node_id": "article:46/clause:1/point:a",
+     "reason": "nghĩa vụ ở văn bản khác (quy tắc 10/12: không tính)"
+    }
+   ],
+   "source": "nhãn mù đã đối chiếu (Claude + người dùng), áp dụng quy tắc 10/12; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-020": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:21/clause:2/point:d",
+     "role": "hành vi + mức phạt"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:47/clause:5/point:c",
+     "role": "khắc phục: buộc hạ phần hàng quá tải (liệt kê điểm d khoản 2 Điều 21)"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn mù đã đối chiếu (Claude + người dùng), áp dụng quy tắc 10/12; người dùng đã duyệt 10/12/2026 (review.md)",
+   "decided": "Nhãn mù của bạn thiếu điểm c khoản 5 Điều 47. Điểm này liệt kê đích danh điểm d khoản 2 Điều 21 và buộc hạ phần hàng quá tải. Bạn xác nhận giúp."
+  },
+  "V4-021": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:26/clause:6/point:c",
+     "role": "hành vi + mức phạt (doanh nghiệp)"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:26/clause:13/point:đ",
+     "role": "khắc phục: buộc thực hiện đúng quy định về màu sơn"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "168",
+     "node_id": "article:26/clause:14/point:a",
+     "reason": "chỉ khi cá nhân kinh doanh vận tải trực tiếp lái"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:47/clause:3/point:n",
+     "reason": "trùng đối tượng chỉ khi cá nhân kinh doanh trực tiếp lái"
+    }
+   ],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-022": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:10/clause:2/point:a",
+     "role": "hành vi + mức phạt"
+    }
+   ],
+   "excluded": [],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-023": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:14/clause:1/point:a",
+     "role": "hành vi + mức phạt"
+    }
+   ],
+   "excluded": [],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-024": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:6/clause:9/point:b",
+     "role": "hành vi + mức phạt"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:6/clause:16/point:b",
+     "role": "trừ 04 điểm"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "168",
+     "node_id": "article:6/clause:10/point:b",
+     "reason": "chỉ khi gây tai nạn"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:48/clause:1/point:a",
+     "reason": "danh sách tạm giữ chỉ gồm điểm a khoản 9"
+    }
+   ],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-025": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:25/clause:1",
+     "role": "hành vi + mức phạt"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:25/clause:2",
+     "role": "trừ 02 điểm"
+    }
+   ],
+   "excluded": [],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-026": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:37/clause:4/point:a",
+     "role": "hành vi + mức phạt"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:37/clause:7",
+     "role": "khắc phục: buộc tái xuất phương tiện"
+    }
+   ],
+   "excluded": [],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-027": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:33/clause:2/point:b",
+     "role": "hành vi + mức phạt"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "168",
+     "node_id": "article:33/clause:4",
+     "reason": "chỉ áp dụng cho điểm a khoản 2"
+    }
+   ],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-028": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:36/clause:2/point:c",
+     "role": "hành vi + mức phạt"
+    }
+   ],
+   "excluded": [],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-029": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:8/clause:9/point:e",
+     "role": "hành vi + mức phạt"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:8/clause:8/point:b",
+     "role": "hành vi gốc được điểm e khoản 9 dẫn chiếu (không cộng mức phạt của hành vi gốc)"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "168",
+     "node_id": "article:48/clause:1/point:c",
+     "reason": "danh sách tạm giữ nêu điểm b khoản 8, không nêu điểm e khoản 9 (người dùng chốt: không là gold bắt buộc)"
+    }
+   ],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)",
+   "decided": "Không chắc: hành vi gốc (điểm b khoản 8) thuộc diện tạm giữ, nhưng khi gây tai nạn thì bị phạt theo điểm e khoản 9, điểm này không có trong danh sách. Mình đang để ngoài nhãn."
+  },
+  "V4-030": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:23/clause:3",
+     "role": "hành vi + mức phạt"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:23/clause:7/point:a",
+     "role": "trừ 02 điểm"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "168",
+     "node_id": "article:23/clause:6",
+     "reason": "chỉ áp dụng cho khoản 4, 5"
+    }
+   ],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-031": {
+   "gold": [
+    {
+     "doc": "L35",
+     "node_id": "article:66/clause:1",
+     "role": "phải theo Luật Đường bộ và pháp luật về trật tự, an toàn giao thông"
+    },
+    {
+     "doc": "L35",
+     "node_id": "article:66/clause:2",
+     "role": "điều kiện: được thành lập và có giấy phép kinh doanh vận tải"
+    }
+   ],
+   "excluded": [],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-032": {
+   "gold": [
+    {
+     "doc": "L35",
+     "node_id": "article:50/clause:3",
+     "role": "Chính phủ quy định điều kiện, thời điểm thu phí, kể cả cao tốc chưa đáp ứng yêu cầu"
+    }
+   ],
+   "excluded": [],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-033": {
+   "gold": [
+    {
+     "doc": "L35",
+     "node_id": "article:59/clause:3",
+     "role": "không được từ chối, gây khó khăn cho người cao tuổi; không chuyển xe khi chưa được đồng ý"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "L35",
+     "node_id": "article:59/clause:1",
+     "reason": "các lý do được từ chối; không liên quan đến hành khách cao tuổi"
+    }
+   ],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-034": {
+   "gold": [
+    {
+     "doc": "L35",
+     "node_id": "article:51/clause:4/point:d",
+     "role": "cứu nạn, cứu hộ khi tạm dừng khai thác"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "L35",
+     "node_id": "article:51/clause:3/point:c",
+     "reason": "trường hợp phát hiện nguy cơ, không phải tạm dừng khai thác"
+    }
+   ],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-035": {
+   "gold": [
+    {
+     "doc": "L35",
+     "node_id": "article:18/clause:4/point:a",
+     "role": "trách nhiệm: đáp ứng khoản 1, 2, 3"
+    },
+    {
+     "doc": "L35",
+     "node_id": "article:18/clause:4/point:b",
+     "role": "trách nhiệm khi tháo dỡ"
+    },
+    {
+     "doc": "L35",
+     "node_id": "article:18/clause:4/point:c",
+     "role": "tuân thủ pháp luật khác"
+    },
+    {
+     "doc": "L35",
+     "node_id": "article:18/clause:1/point:a",
+     "role": "(khoản 4 điểm a dẫn tới) vị trí được lắp đặt"
+    },
+    {
+     "doc": "L35",
+     "node_id": "article:18/clause:1/point:b",
+     "role": "(khoản 4 điểm a dẫn tới) vị trí tại nút giao"
+    },
+    {
+     "doc": "L35",
+     "node_id": "article:18/clause:2/point:a",
+     "role": "(khoản 4 điểm a dẫn tới) yêu cầu"
+    },
+    {
+     "doc": "L35",
+     "node_id": "article:18/clause:2/point:b",
+     "role": "(khoản 4 điểm a dẫn tới) yêu cầu"
+    },
+    {
+     "doc": "L35",
+     "node_id": "article:18/clause:2/point:c",
+     "role": "(khoản 4 điểm a dẫn tới) yêu cầu"
+    },
+    {
+     "doc": "L35",
+     "node_id": "article:18/clause:3",
+     "role": "(khoản 4 điểm a dẫn tới) phải được chấp thuận"
+    }
+   ],
+   "excluded": [],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)",
+   "decided": "Điểm a khoản 4 chỉ dẫn chiếu khoản 1, 2, 3. Mình tính các khoản này vào nhãn để câu trả lời đầy đủ. Nếu bạn cho rằng chỉ cần khoản 4 thì bỏ 6 node dẫn tới."
+  },
+  "V4-036": {
+   "gold": [
+    {
+     "doc": "L36",
+     "node_id": "article:57/clause:5/point:c",
+     "role": "thời hạn 05 năm"
+    }
+   ],
+   "excluded": [],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-037": {
+   "gold": [
+    {
+     "doc": "L36",
+     "node_id": "article:41/clause:2/point:a",
+     "role": "kiểm tra, thử nghiệm, chứng nhận"
+    },
+    {
+     "doc": "L36",
+     "node_id": "article:41/clause:2/point:c",
+     "role": "kiểm tra, đánh giá, giám sát cơ sở sản xuất, lắp ráp"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "L36",
+     "node_id": "article:41/clause:2/point:b",
+     "reason": "công nhận cơ sở thử nghiệm, không phải việc xác nhận một xe"
+    }
+   ],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-038": {
+   "gold": [
+    {
+     "doc": "L36",
+     "node_id": "article:10/clause:3",
+     "role": "không ngồi cùng hàng ghế người lái; dùng thiết bị an toàn"
+    }
+   ],
+   "excluded": [],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-039": {
+   "gold": [
+    {
+     "doc": "L36",
+     "node_id": "article:86/clause:4",
+     "role": "quản lý phương tiện là nội dung quản lý nhà nước"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn mù đã đối chiếu (Claude + người dùng), áp dụng quy tắc 10/12; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-040": {
+   "gold": [
+    {
+     "doc": "L36",
+     "node_id": "article:38/clause:2/point:b",
+     "role": "thời hạn 12 tháng (+6); quá hạn thì đấu giá lại, không hoàn tiền"
+    }
+   ],
+   "excluded": [],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-041": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:32/clause:8/point:e",
+     "role": "hành vi + mức phạt (chứng nhận đăng ký không do cơ quan có thẩm quyền cấp)"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:32/clause:18/point:b",
+     "role": "bổ sung: tịch thu phương tiện khi không chứng minh được nguồn gốc"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "168",
+     "node_id": "article:32/clause:20",
+     "reason": "thu hồi giấy tờ: câu hỏi chỉ hỏi về tịch thu xe"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:47/clause:3/point:a",
+     "reason": "câu hỏi chỉ hỏi về tịch thu xe"
+    }
+   ],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-042": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:44/clause:4/point:a",
+     "role": "phạt cảnh cáo"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:44/clause:4/point:b",
+     "role": "phạt tiền đến 75 triệu"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:44/clause:4/point:c",
+     "role": "tước giấy phép/đình chỉ"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:44/clause:4/point:d",
+     "role": "tịch thu tang vật, phương tiện"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:45/clause:2",
+     "role": "thẩm quyền phạt tiền tính theo cá nhân; với tổ chức gấp 2 lần (nhãn của bạn)"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "168",
+     "node_id": "article:44/clause:4/point:đ",
+     "reason": "khắc phục hậu quả không phải hình thức xử phạt (bạn đúng)"
+    }
+   ],
+   "source": "nhãn mù đã đối chiếu (Claude + người dùng), áp dụng quy tắc 10/12; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-043": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:31/clause:2",
+     "role": "hành vi + mức phạt (sản xuất, lắp ráp trái phép)"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:31/clause:4",
+     "role": "khắc phục: buộc nộp lại số lợi bất hợp pháp"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "168",
+     "node_id": "article:31/clause:3",
+     "reason": "tịch thu là hình thức xử phạt bổ sung; câu hỏi chỉ hỏi biện pháp khắc phục"
+    }
+   ],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-044": {
+   "gold": [
+    {
+     "doc": "168",
+     "node_id": "article:26/clause:14/point:a",
+     "role": "trừ 02 điểm khi cá nhân kinh doanh vận tải trực tiếp lái"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:26/clause:7/point:i",
+     "role": "hành vi niên hạn (được khoản 14 dẫn chiếu)"
+    },
+    {
+     "doc": "168",
+     "node_id": "article:47/clause:3/point:đ",
+     "role": "trùng đối tượng: xử phạt theo điểm i khoản 7 Điều 26"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn mù đã đối chiếu (Claude + người dùng), áp dụng quy tắc 10/12; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-045": {
+   "gold": [
+    {
+     "doc": "151",
+     "node_id": "article:32/clause:5/point:a",
+     "role": "điều kiện hộ chiếu khi miễn thị thực đơn phương"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn mù đã đối chiếu (Claude + người dùng), áp dụng quy tắc 10/12; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-046": {
+   "gold": [
+    {
+     "doc": "151",
+     "node_id": "article:12/clause:5/point:a",
+     "role": "nguồn: các CSDL ở khoản 1, 2, 4"
+    },
+    {
+     "doc": "151",
+     "node_id": "article:12/clause:5/point:b",
+     "role": "CSDL hành trình, hình ảnh người lái"
+    },
+    {
+     "doc": "151",
+     "node_id": "article:12/clause:5/point:c",
+     "role": "CSDL thời gian lái"
+    },
+    {
+     "doc": "151",
+     "node_id": "article:12/clause:5/point:d",
+     "role": "CSDL tai nạn"
+    },
+    {
+     "doc": "151",
+     "node_id": "article:12/clause:5/point:đ",
+     "role": "CSDL xử lý vi phạm hành chính"
+    },
+    {
+     "doc": "151",
+     "node_id": "article:12/clause:1/point:a",
+     "role": "(điểm a khoản 5 dẫn tới) CSDL dân cư"
+    },
+    {
+     "doc": "151",
+     "node_id": "article:12/clause:1/point:b",
+     "role": "(dẫn tới) CSDL đăng kiểm"
+    },
+    {
+     "doc": "151",
+     "node_id": "article:12/clause:1/point:d",
+     "role": "(dẫn tới) CSDL đăng ký xe"
+    },
+    {
+     "doc": "151",
+     "node_id": "article:12/clause:1/point:đ",
+     "role": "(dẫn tới) CSDL khác"
+    },
+    {
+     "doc": "151",
+     "node_id": "article:12/clause:2/point:a",
+     "role": "(dẫn tới) CSDL đào tạo, sát hạch (Bộ GTVT)"
+    },
+    {
+     "doc": "151",
+     "node_id": "article:12/clause:2/point:b",
+     "role": "(dẫn tới) CSDL đào tạo, sát hạch (Bộ Công an)"
+    },
+    {
+     "doc": "151",
+     "node_id": "article:12/clause:4/point:b",
+     "role": "(dẫn tới) CSDL bảo hiểm bắt buộc"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "151",
+     "node_id": "article:11/clause:9",
+     "reason": "nội dung thông tin, không phải nguồn"
+    }
+   ],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)",
+   "decided": "Như V4-035: điểm a khoản 5 chỉ dẫn chiếu. Mình tính 7 node dẫn tới vào nhãn để liệt kê đủ nguồn. Bỏ chúng nếu bạn thấy không cần."
+  },
+  "V4-047": {
+   "gold": [
+    {
+     "doc": "151",
+     "node_id": "article:35/clause:1",
+     "role": "thủ tục mời, bảo lãnh nhập cảnh, xuất cảnh, cư trú"
+    }
+   ],
+   "excluded": [],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-048": {
+   "gold": [
+    {
+     "doc": "151",
+     "node_id": "article:15/clause:3",
+     "role": "UBND cấp tỉnh quản lý nhà nước về CSDL"
+    }
+   ],
+   "excluded": [],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-049": {
+   "gold": [
+    {
+     "doc": "94",
+     "node_id": "article:13/clause:2/point:a",
+     "role": "nơi nộp và hình thức nộp hồ sơ"
+    }
+   ],
+   "excluded": [],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-050": {
+   "gold": [
+    {
+     "doc": "94",
+     "node_id": "article:20/clause:1/point:c",
+     "role": "trả bản điện tử; được cấp bổ sung bản giấy nếu có nhu cầu"
+    }
+   ],
+   "excluded": [],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-051": {
+   "gold": [
+    {
+     "doc": "94",
+     "node_id": "article:21/clause:1/point:d",
+     "role": "thu hồi khi cấp không đúng thẩm quyền"
+    }
+   ],
+   "excluded": [],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-052": {
+   "gold": [
+    {
+     "doc": "94",
+     "node_id": "article:33/clause:1",
+     "role": "thành phần hồ sơ, cách gửi"
+    },
+    {
+     "doc": "94",
+     "node_id": "article:32/clause:1",
+     "role": "cơ quan có thẩm quyền: Phòng Cảnh sát giao thông"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn mù đã đối chiếu (Claude + người dùng), áp dụng quy tắc 10/12; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-053": {
+   "gold": [
+    {
+     "doc": "TT38",
+     "node_id": "article:5/clause:4",
+     "role": "theo QCVN 07-4:2023/BXD"
+    }
+   ],
+   "excluded": [],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-054": {
+   "gold": [
+    {
+     "doc": "TT38",
+     "node_id": "article:4/clause:2",
+     "role": "thực hiện theo Điều 6, 7, 8, 11 Thông tư"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "TT38",
+     "node_id": "article:6",
+     "reason": "câu hỏi hỏi 'theo quy định nào'; khoản 2 Điều 4 đã trả lời bằng dẫn chiếu"
+    },
+    {
+     "doc": "TT38",
+     "node_id": "article:7",
+     "reason": "như trên"
+    },
+    {
+     "doc": "TT38",
+     "node_id": "article:8",
+     "reason": "như trên"
+    },
+    {
+     "doc": "TT38",
+     "node_id": "article:11",
+     "reason": "như trên"
+    }
+   ],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-055": {
+   "gold": [
+    {
+     "doc": "TT38",
+     "node_id": "article:10/clause:3/point:b",
+     "role": "Cục Đường bộ Việt Nam với quốc lộ thuộc Bộ GTVT"
+    }
+   ],
+   "excluded": [],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-056": {
+   "gold": [
+    {
+     "doc": "TT38",
+     "node_id": "article:9/clause:2",
+     "role": "120 km/h"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "TT38",
+     "node_id": "article:9/clause:4",
+     "reason": "trị số cụ thể theo phương án tổ chức giao thông; có thể thêm nếu bạn muốn"
+    }
+   ],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-057": {
+   "gold": [
+    {
+     "doc": "TT65",
+     "node_id": "article:7/clause:3",
+     "role": "nơi đăng ký kiểm tra lại; chỉ gửi đơn nếu giấy khám sức khỏe còn giá trị"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "TT65",
+     "node_id": "article:6/clause:5/point:b",
+     "reason": "thời điểm được kiểm tra lại (sau 07 ngày làm việc), câu hỏi không hỏi"
+    }
+   ],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-058": {
+   "gold": [
+    {
+     "doc": "TT65",
+     "node_id": "article:6/clause:1/point:a",
+     "role": "kiểm tra lý thuyết"
+    },
+    {
+     "doc": "TT65",
+     "node_id": "article:6/clause:1/point:b",
+     "role": "kiểm tra theo mô phỏng"
+    }
+   ],
+   "excluded": [],
+   "source": "nháp của Claude, chờ người dùng duyệt; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-059": {
+   "gold": [
+    {
+     "doc": "TT65",
+     "node_id": "article:8/clause:4",
+     "role": "tần suất tổ chức (nhãn của bạn)"
+    },
+    {
+     "doc": "TT65",
+     "node_id": "article:8/clause:5",
+     "role": "công khai lịch kiểm tra"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn mù đã đối chiếu (Claude + người dùng), áp dụng quy tắc 10/12; người dùng đã duyệt 10/12/2026 (review.md)"
+  },
+  "V4-060": {
+   "gold": [
+    {
+     "doc": "TT65",
+     "node_id": "article:5/clause:1/point:b",
+     "role": "yêu cầu hệ thống camera"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn mù đã đối chiếu (Claude + người dùng), áp dụng quy tắc 10/12; người dùng đã duyệt 10/12/2026 (review.md)"
+  }
+ }
+}

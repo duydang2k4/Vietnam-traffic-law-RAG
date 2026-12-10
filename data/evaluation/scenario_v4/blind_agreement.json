@@ -1,0 +1,123 @@
+{
+  "questions": 15,
+  "exact_match": 7,
+  "claude_nodes": 37,
+  "user_nodes": 39,
+  "common": 32,
+  "dice": 0.842,
+  "claude_precision_vs_user": 0.865,
+  "claude_recall_vs_user": 0.821,
+  "per_question": [
+    {
+      "id": "V4-006",
+      "only_claude": [],
+      "only_user": [],
+      "common": 2
+    },
+    {
+      "id": "V4-011",
+      "only_claude": [],
+      "only_user": [
+        "L36|article:39/clause:6/point:a",
+        "L36|article:43/clause:2/point:a"
+      ],
+      "common": 2
+    },
+    {
+      "id": "V4-013",
+      "only_claude": [
+        "168|article:48/clause:1/point:h"
+      ],
+      "only_user": [],
+      "common": 2
+    },
+    {
+      "id": "V4-016",
+      "only_claude": [],
+      "only_user": [
+        "L36|article:35/clause:2"
+      ],
+      "common": 3
+    },
+    {
+      "id": "V4-017",
+      "only_claude": [
+        "168|article:32/clause:20",
+        "168|article:48/clause:1/point:l"
+      ],
+      "only_user": [],
+      "common": 5
+    },
+    {
+      "id": "V4-018",
+      "only_claude": [],
+      "only_user": [],
+      "common": 1
+    },
+    {
+      "id": "V4-019",
+      "only_claude": [],
+      "only_user": [
+        "151|article:30/clause:1",
+        "L36|article:46/clause:1/point:a"
+      ],
+      "common": 2
+    },
+    {
+      "id": "V4-020",
+      "only_claude": [
+        "168|article:47/clause:5/point:c"
+      ],
+      "only_user": [],
+      "common": 1
+    },
+    {
+      "id": "V4-039",
+      "only_claude": [],
+      "only_user": [],
+      "common": 1
+    },
+    {
+      "id": "V4-042",
+      "only_claude": [
+        "168|article:44/clause:4/point:đ"
+      ],
+      "only_user": [
+        "168|article:45/clause:2"
+      ],
+      "common": 4
+    },
+    {
+      "id": "V4-044",
+      "only_claude": [],
+      "only_user": [],
+      "common": 3
+    },
+    {
+      "id": "V4-045",
+      "only_claude": [],
+      "only_user": [],
+      "common": 1
+    },
+    {
+      "id": "V4-052",
+      "only_claude": [],
+      "only_user": [],
+      "common": 3
+    },
+    {
+      "id": "V4-059",
+      "only_claude": [],
+      "only_user": [
+        "TT65|article:8/clause:4"
+      ],
+      "common": 1
+    },
+    {
+      "id": "V4-060",
+      "only_claude": [],
+      "only_user": [],
+      "common": 1
+    }
+  ]
+}

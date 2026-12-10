@@ -1,0 +1,246 @@
+{
+  "note": "Câu hỏi v4, soạn trước khi gán nhãn (10/12/2026). Tầng xu_phat dùng chung khuôn kết thúc TEMPLATE. Nhãn (gold) được bổ sung ở bước sau.",
+  "template_xu_phat": "… bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?",
+  "questions": [
+    {
+      "id": "V4-001",
+      "question": "Một tài xế xe tải chở loại hàng bắt buộc phải chằng buộc nhưng cứ để hàng nằm tự do trên thùng xe, không buộc gì cả. Tài xế này bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?"
+    },
+    {
+      "id": "V4-002",
+      "question": "Tài xế một xe ô tô kinh doanh vận tải bị dừng kiểm tra và không xuất trình được giấy chứng nhận đăng kiểm của xe vì để quên ở nhà. Tài xế này bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?"
+    },
+    {
+      "id": "V4-003",
+      "question": "Một người bày bán hàng rong trên vỉa hè của tuyến phố đã có quy định cấm bán hàng. Người này bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?"
+    },
+    {
+      "id": "V4-004",
+      "question": "Một người đi bộ băng qua đường đúng lúc đèn tín hiệu dành cho người đi bộ đang báo đỏ. Người này bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?"
+    },
+    {
+      "id": "V4-005",
+      "question": "Một tài xế taxi đang chở khách thì bị kiểm tra và phát hiện quên mang bằng lái theo người. Tài xế này bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?"
+    },
+    {
+      "id": "V4-006",
+      "question": "Một người lái máy xúc di chuyển trên đường trong khi gầu xúc và các bộ phận chuyên dùng được gắn lệch chỗ, có nguy cơ mất an toàn. Người lái bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?"
+    },
+    {
+      "id": "V4-007",
+      "question": "Một tài xế xe khách để hành khách nhảy lên, nhảy xuống trong lúc xe vẫn đang lăn bánh. Tài xế này bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?"
+    },
+    {
+      "id": "V4-008",
+      "question": "Một người lái xe máy chuyên dùng rẽ trái tại giao lộ mà không nhường đường cho xe đang chạy tới từ hướng ngược lại. Người lái bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?"
+    },
+    {
+      "id": "V4-009",
+      "question": "Một tài xế xe khách bỏ lộ trình đã được cấp phép để đi theo một tuyến đường khác cho nhanh. Tài xế này bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?"
+    },
+    {
+      "id": "V4-010",
+      "question": "Trong vòng một năm, một trung tâm đăng kiểm có hai đăng kiểm viên lần lượt bị xử phạt vì làm sai quy trình kiểm định xe. Trung tâm đăng kiểm này bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?"
+    },
+    {
+      "id": "V4-011",
+      "question": "Một người đã bán chiếc xe máy của mình làm phế liệu nhưng không đi làm thủ tục thu hồi giấy đăng ký và biển số xe. Người chủ xe này bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?"
+    },
+    {
+      "id": "V4-012",
+      "question": "Một người đi xe máy tự gắn thêm một bóng đèn chiếu sáng rọi về phía sau xe. Người này bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?"
+    },
+    {
+      "id": "V4-013",
+      "question": "Một người lái xe máy chuyên dùng gắn biển số có số khác với số ghi trong giấy đăng ký của xe. Người lái bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?"
+    },
+    {
+      "id": "V4-014",
+      "question": "Người ngồi sau một chiếc xe máy vừa đi vừa dùng tay kéo theo một chiếc xe đạp bị hỏng. Người ngồi sau bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?"
+    },
+    {
+      "id": "V4-015",
+      "question": "Một đăng kiểm viên bỏ qua một số bước bắt buộc trong quy trình khi kiểm định một chiếc ô tô. Đăng kiểm viên này bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?"
+    },
+    {
+      "id": "V4-016",
+      "question": "Một công ty vận tải cho chạy xe khách thuộc loại bắt buộc phải có camera ghi hình người lái nhưng xe không lắp camera này. Công ty bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?"
+    },
+    {
+      "id": "V4-017",
+      "question": "Một người đưa chiếc xe máy của mình ra đường với giấy đăng ký xe đã bị tẩy xóa. Người chủ xe này bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?"
+    },
+    {
+      "id": "V4-018",
+      "question": "Một tài xế ô tô chạy chậm hơn mức tốc độ thấp nhất ghi trên biển báo tại đoạn đường có quy định tốc độ tối thiểu. Tài xế bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?"
+    },
+    {
+      "id": "V4-019",
+      "question": "Một tài xế lái xe ô tô kinh doanh vận tải đưa đón học sinh nhưng chiếc xe không được sơn màu theo quy định dành cho xe chở học sinh. Tài xế bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?"
+    },
+    {
+      "id": "V4-020",
+      "question": "Một tài xế xe đầu kéo kéo sơ mi rơ moóc có tổng khối lượng vượt khoảng 20% so với mức được phép kéo theo ghi trong giấy kiểm định của xe. Tài xế bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?"
+    },
+    {
+      "id": "V4-021",
+      "question": "Một doanh nghiệp vận tải dùng xe ô tô chưa sơn màu theo quy định để chở học sinh. Doanh nghiệp bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?"
+    },
+    {
+      "id": "V4-022",
+      "question": "Một người dân (không phải nhân viên quản lý, bảo trì đường) đi bộ vào đường cao tốc. Người này bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?"
+    },
+    {
+      "id": "V4-023",
+      "question": "Một người đi xe máy không có gương chiếu hậu bên trái. Người này bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?"
+    },
+    {
+      "id": "V4-024",
+      "question": "Một tài xế ô tô vượt đèn đỏ tại ngã tư. Tài xế bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?"
+    },
+    {
+      "id": "V4-025",
+      "question": "Một tài xế xe chở phế thải chạy trong nội đô ngoài khung giờ và tuyến đường được phép. Tài xế bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?"
+    },
+    {
+      "id": "V4-026",
+      "question": "Một người lái xe mang biển số nước ngoài, thuộc diện phải gắn biển số tạm thời khi lưu hành ở Việt Nam, nhưng không gắn. Người lái bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?"
+    },
+    {
+      "id": "V4-027",
+      "question": "Một hành khách trên xe khách tự ý mở cửa xe khi xe đang chạy. Hành khách này bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?"
+    },
+    {
+      "id": "V4-028",
+      "question": "Một người dùng xe máy chở cát và để cát rơi vãi xuống mặt đường suốt dọc đường đi. Người này bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?"
+    },
+    {
+      "id": "V4-029",
+      "question": "Một người lái xe máy chuyên dùng có tốc độ thiết kế thấp hơn tốc độ tối thiểu của đường cao tốc vẫn đi vào cao tốc và gây tai nạn giao thông. Người lái bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?"
+    },
+    {
+      "id": "V4-030",
+      "question": "Một tài xế ô tô chở xăng dầu nhưng xe không dán biểu trưng nhận diện hàng nguy hiểm. Tài xế bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?"
+    },
+    {
+      "id": "V4-031",
+      "question": "Một hộ kinh doanh muốn dùng xe bốn bánh chạy điện để chở khách tham quan có thu tiền. Hoạt động này phải tuân theo những quy định nào?"
+    },
+    {
+      "id": "V4-032",
+      "question": "Cơ quan nào quy định điều kiện và thời điểm thu phí sử dụng đường cao tốc, kể cả với những tuyến cao tốc chưa đáp ứng đủ yêu cầu về đường gom, trạm dừng nghỉ?"
+    },
+    {
+      "id": "V4-033",
+      "question": "Nhà xe khách có được từ chối chở một hành khách cao tuổi, hoặc tự ý chuyển hành khách sang xe khác giữa đường khi khách không đồng ý không?"
+    },
+    {
+      "id": "V4-034",
+      "question": "Khi một tuyến cao tốc bị tạm dừng khai thác, việc cứu nạn, cứu hộ trên tuyến đó được thực hiện theo những quy định nào?"
+    },
+    {
+      "id": "V4-035",
+      "question": "Một công ty dựng biển quảng cáo trong phạm vi bảo vệ kết cấu hạ tầng đường bộ phải có những trách nhiệm gì?"
+    },
+    {
+      "id": "V4-036",
+      "question": "Bằng lái xe hạng C dùng để lái xe tải có thời hạn bao lâu?"
+    },
+    {
+      "id": "V4-037",
+      "question": "Khi một nhà máy lắp ráp ô tô trong nước, cơ quan chứng nhận phải làm những việc gì để xác nhận xe đạt yêu cầu về an toàn kỹ thuật và khí thải?"
+    },
+    {
+      "id": "V4-038",
+      "question": "Khi chở một bé 7 tuổi cao 1,2 mét bằng ô tô năm chỗ, tài xế có được cho bé ngồi ghế trước cạnh mình không, và phải làm gì để bảo đảm an toàn cho bé?"
+    },
+    {
+      "id": "V4-039",
+      "question": "Việc quản lý xe cộ tham gia giao thông có phải là một trong các nội dung mà Nhà nước quản lý trong lĩnh vực bảo đảm an toàn giao thông đường bộ không?"
+    },
+    {
+      "id": "V4-040",
+      "question": "Người trúng đấu giá biển số xe phải đăng ký xe để gắn biển trong thời hạn bao lâu, và nếu quá hạn mà không đăng ký thì sao?"
+    },
+    {
+      "id": "V4-041",
+      "question": "Một người đưa xe máy của mình ra đường với giấy đăng ký xe làm giả và không chứng minh được nguồn gốc chiếc xe. Ngoài bị phạt tiền, chiếc xe có bị tịch thu không?"
+    },
+    {
+      "id": "V4-042",
+      "question": "Người đứng đầu Cục Đăng kiểm Việt Nam được áp dụng những hình thức xử phạt nào đối với vi phạm hành chính về giao thông đường bộ?"
+    },
+    {
+      "id": "V4-043",
+      "question": "Một xưởng tự lắp ráp xe ba bánh gắn động cơ để bán mà không được phép. Ngoài bị phạt tiền, xưởng này còn phải chịu biện pháp khắc phục hậu quả nào?"
+    },
+    {
+      "id": "V4-044",
+      "question": "Một cá nhân kinh doanh vận tải tự mình lái chiếc xe đã quá niên hạn sử dụng so với loại hình kinh doanh đã đăng ký. Ngoài bị phạt tiền, người này có bị trừ điểm giấy phép lái xe không?"
+    },
+    {
+      "id": "V4-045",
+      "question": "Một du khách nước ngoài được miễn thị thực theo chính sách đơn phương của Việt Nam muốn tự lái chiếc ô tô của mình vào Việt Nam. Hộ chiếu của người này cần đáp ứng điều kiện gì?"
+    },
+    {
+      "id": "V4-046",
+      "question": "Thông tin về xử lý vi phạm hành chính trong cơ sở dữ liệu về an toàn giao thông đường bộ được thu thập từ những nguồn nào?"
+    },
+    {
+      "id": "V4-047",
+      "question": "Doanh nghiệp lữ hành quốc tế đưa người nước ngoài tự lái xe ô tô của họ vào Việt Nam có trách nhiệm gì về thủ tục nhập cảnh, cư trú cho những người lái xe này?"
+    },
+    {
+      "id": "V4-048",
+      "question": "Ở cấp tỉnh, cơ quan nào chịu trách nhiệm quản lý nhà nước đối với cơ sở dữ liệu về an toàn giao thông đường bộ?"
+    },
+    {
+      "id": "V4-049",
+      "question": "Giáo viên dạy thực hành lái xe bị mất giấy chứng nhận muốn xin cấp lại thì nộp hồ sơ ở đâu và bằng những cách nào?"
+    },
+    {
+      "id": "V4-050",
+      "question": "Một trung tâm đào tạo lái xe ô tô chuyển sang địa điểm mới và xin điều chỉnh giấy phép đào tạo. Giấy phép mới được trả cho trung tâm dưới dạng nào, có thể yêu cầu nhận bản in trên giấy không?"
+    },
+    {
+      "id": "V4-051",
+      "question": "Một trung tâm dạy lái ô tô được cấp phép đào tạo bởi cơ quan không có thẩm quyền cấp. Giấy phép đó có bị thu hồi không?"
+    },
+    {
+      "id": "V4-052",
+      "question": "Chủ một sân tập lái muốn được chấp thuận dùng sân để sát hạch lái xe mô tô thì phải nộp những giấy tờ gì và gửi cho cơ quan nào?"
+    },
+    {
+      "id": "V4-053",
+      "question": "Tốc độ thiết kế của đường trong khu vực đô thị được xác định dựa trên căn cứ nào?"
+    },
+    {
+      "id": "V4-054",
+      "question": "Trên đoạn đường không có biển báo tốc độ tối đa và cũng không có biển báo khoảng cách giữa hai xe, tài xế phải chạy tốc độ và giữ khoảng cách theo quy định nào?"
+    },
+    {
+      "id": "V4-055",
+      "question": "Cơ quan nào quyết định đặt biển báo tốc độ khai thác trên quốc lộ do Bộ Giao thông vận tải quản lý?"
+    },
+    {
+      "id": "V4-056",
+      "question": "Tốc độ tối đa được phép chạy trên đường cao tốc là bao nhiêu?"
+    },
+    {
+      "id": "V4-057",
+      "question": "Một người đi kiểm tra kiến thức pháp luật để được phục hồi điểm giấy phép lái xe nhưng không đạt. Muốn kiểm tra lại thì đăng ký ở đâu và có phải nộp lại đầy đủ hồ sơ không?"
+    },
+    {
+      "id": "V4-058",
+      "question": "Bài kiểm tra kiến thức pháp luật để phục hồi điểm giấy phép lái xe gồm những phần nội dung gì?"
+    },
+    {
+      "id": "V4-059",
+      "question": "Cơ quan có thẩm quyền phải tổ chức các đợt kiểm tra kiến thức pháp luật về giao thông thường xuyên đến mức nào và thông báo lịch kiểm tra ở đâu?"
+    },
+    {
+      "id": "V4-060",
+      "question": "Phòng tổ chức kiểm tra kiến thức pháp luật về giao thông phải có hệ thống camera đáp ứng yêu cầu gì?"
+    }
+  ]
+}
