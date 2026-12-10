@@ -1,0 +1,486 @@
+{
+ "note": "StrucKG − baseline, bootstrap ghép cặp; preregistration.md mục 6.",
+ "v4": {
+  "n": 60,
+  "systems": {
+   "naive100w": {
+    "coverage@500w": 0.5838,
+    "coverage@1000w": 0.7077,
+    "coverage@2000w": 0.7687,
+    "complete@1000w": 0.55,
+    "ci95_coverage@1000w": [
+     0.6198,
+     0.7981
+    ]
+   },
+   "strucchunk": {
+    "coverage@500w": 0.4429,
+    "coverage@1000w": 0.7645,
+    "coverage@2000w": 0.8437,
+    "complete@1000w": 0.6333,
+    "ci95_coverage@1000w": [
+     0.6702,
+     0.8506
+    ]
+   },
+   "legal_kg": {
+    "coverage@500w": 0.7181,
+    "coverage@1000w": 0.7905,
+    "coverage@2000w": 0.8661,
+    "complete@1000w": 0.6667,
+    "ci95_coverage@1000w": [
+     0.7057,
+     0.871
+    ]
+   },
+   "struckg": {
+    "coverage@500w": 0.7685,
+    "coverage@1000w": 0.8498,
+    "coverage@2000w": 0.9081,
+    "complete@1000w": 0.7833,
+    "ci95_coverage@1000w": [
+     0.7653,
+     0.9276
+    ]
+   }
+  },
+  "struckg_minus": {
+   "naive100w": {
+    "coverage@1000w": {
+     "diff": 0.1421,
+     "ci95": [
+      0.0525,
+      0.2283
+     ],
+     "p_le_0": 0.0
+    },
+    "complete@1000w": {
+     "diff": 0.2333,
+     "ci95": [
+      0.1167,
+      0.35
+     ],
+     "p_le_0": 0.0
+    }
+   },
+   "strucchunk": {
+    "coverage@1000w": {
+     "diff": 0.0853,
+     "ci95": [
+      0.0217,
+      0.1544
+     ],
+     "p_le_0": 0.005
+    },
+    "complete@1000w": {
+     "diff": 0.15,
+     "ci95": [
+      0.05,
+      0.25
+     ],
+     "p_le_0": 0.0015
+    }
+   },
+   "legal_kg": {
+    "coverage@1000w": {
+     "diff": 0.0593,
+     "ci95": [
+      -0.0008,
+      0.1244
+     ],
+     "p_le_0": 0.026
+    },
+    "complete@1000w": {
+     "diff": 0.1167,
+     "ci95": [
+      0.0333,
+      0.2167
+     ],
+     "p_le_0": 0.005
+    }
+   }
+  }
+ },
+ "v4_xu_phat": {
+  "n": 30,
+  "systems": {
+   "naive100w": {
+    "coverage@500w": 0.3833,
+    "coverage@1000w": 0.5061,
+    "coverage@2000w": 0.6113,
+    "complete@1000w": 0.2667,
+    "ci95_coverage@1000w": [
+     0.3806,
+     0.639
+    ]
+   },
+   "strucchunk": {
+    "coverage@500w": 0.453,
+    "coverage@1000w": 0.6489,
+    "coverage@2000w": 0.7388,
+    "complete@1000w": 0.4333,
+    "ci95_coverage@1000w": [
+     0.5163,
+     0.7733
+    ]
+   },
+   "legal_kg": {
+    "coverage@500w": 0.6225,
+    "coverage@1000w": 0.6682,
+    "coverage@2000w": 0.7833,
+    "complete@1000w": 0.5,
+    "ci95_coverage@1000w": [
+     0.5268,
+     0.8
+    ]
+   },
+   "struckg": {
+    "coverage@500w": 0.7468,
+    "coverage@1000w": 0.7998,
+    "coverage@2000w": 0.8857,
+    "complete@1000w": 0.7333,
+    "ci95_coverage@1000w": [
+     0.653,
+     0.9257
+    ]
+   }
+  },
+  "struckg_minus": {
+   "naive100w": {
+    "coverage@1000w": {
+     "diff": 0.2938,
+     "ci95": [
+      0.1588,
+      0.4199
+     ],
+     "p_le_0": 0.0
+    },
+    "complete@1000w": {
+     "diff": 0.4667,
+     "ci95": [
+      0.3,
+      0.6333
+     ],
+     "p_le_0": 0.0
+    }
+   },
+   "strucchunk": {
+    "coverage@1000w": {
+     "diff": 0.1509,
+     "ci95": [
+      0.0508,
+      0.2597
+     ],
+     "p_le_0": 0.001
+    },
+    "complete@1000w": {
+     "diff": 0.3,
+     "ci95": [
+      0.1333,
+      0.4667
+     ],
+     "p_le_0": 0.0
+    }
+   },
+   "legal_kg": {
+    "coverage@1000w": {
+     "diff": 0.1316,
+     "ci95": [
+      0.0521,
+      0.2196
+     ],
+     "p_le_0": 0.0
+    },
+    "complete@1000w": {
+     "diff": 0.2333,
+     "ci95": [
+      0.1,
+      0.4
+     ],
+     "p_le_0": 0.0
+    }
+   }
+  }
+ },
+ "v4_khac": {
+  "n": 30,
+  "systems": {
+   "naive100w": {
+    "coverage@500w": 0.7843,
+    "coverage@1000w": 0.9094,
+    "coverage@2000w": 0.9261,
+    "complete@1000w": 0.8333,
+    "ci95_coverage@1000w": [
+     0.8177,
+     0.9827
+    ]
+   },
+   "strucchunk": {
+    "coverage@500w": 0.4327,
+    "coverage@1000w": 0.8801,
+    "coverage@2000w": 0.9487,
+    "complete@1000w": 0.8333,
+    "ci95_coverage@1000w": [
+     0.7587,
+     0.9746
+    ]
+   },
+   "legal_kg": {
+    "coverage@500w": 0.8137,
+    "coverage@1000w": 0.9128,
+    "coverage@2000w": 0.9489,
+    "complete@1000w": 0.8333,
+    "ci95_coverage@1000w": [
+     0.8128,
+     0.9889
+    ]
+   },
+   "struckg": {
+    "coverage@500w": 0.7902,
+    "coverage@1000w": 0.8998,
+    "coverage@2000w": 0.9305,
+    "complete@1000w": 0.8333,
+    "ci95_coverage@1000w": [
+     0.7967,
+     0.9853
+    ]
+   }
+  },
+  "struckg_minus": {
+   "naive100w": {
+    "coverage@1000w": {
+     "diff": -0.0096,
+     "ci95": [
+      -0.0869,
+      0.0808
+     ],
+     "p_le_0": 0.6295
+    },
+    "complete@1000w": {
+     "diff": 0.0,
+     "ci95": [
+      -0.1,
+      0.1
+     ],
+     "p_le_0": 0.6645
+    }
+   },
+   "strucchunk": {
+    "coverage@1000w": {
+     "diff": 0.0197,
+     "ci95": [
+      -0.0546,
+      0.1157
+     ],
+     "p_le_0": 0.3315
+    },
+    "complete@1000w": {
+     "diff": 0.0,
+     "ci95": [
+      -0.1,
+      0.1
+     ],
+     "p_le_0": 0.6525
+    }
+   },
+   "legal_kg": {
+    "coverage@1000w": {
+     "diff": -0.013,
+     "ci95": [
+      -0.0915,
+      0.0759
+     ],
+     "p_le_0": 0.647
+    },
+    "complete@1000w": {
+     "diff": 0.0,
+     "ci95": [
+      -0.1,
+      0.1
+     ],
+     "p_le_0": 0.656
+    }
+   }
+  }
+ },
+ "v3_test_plus_v4": {
+  "n": 122,
+  "systems": {
+   "naive100w": {
+    "coverage@500w": 0.5842,
+    "coverage@1000w": 0.7113,
+    "coverage@2000w": 0.7648,
+    "complete@1000w": 0.5,
+    "ci95_coverage@1000w": [
+     0.6497,
+     0.7711
+    ]
+   },
+   "strucchunk": {
+    "coverage@500w": 0.4829,
+    "coverage@1000w": 0.7222,
+    "coverage@2000w": 0.8376,
+    "complete@1000w": 0.541,
+    "ci95_coverage@1000w": [
+     0.6564,
+     0.7862
+    ]
+   },
+   "legal_kg": {
+    "coverage@500w": 0.7082,
+    "coverage@1000w": 0.7828,
+    "coverage@2000w": 0.8432,
+    "complete@1000w": 0.623,
+    "ci95_coverage@1000w": [
+     0.7258,
+     0.8372
+    ]
+   },
+   "struckg": {
+    "coverage@500w": 0.8259,
+    "coverage@1000w": 0.9014,
+    "coverage@2000w": 0.9448,
+    "complete@1000w": 0.8197,
+    "ci95_coverage@1000w": [
+     0.8516,
+     0.9425
+    ]
+   }
+  },
+  "struckg_minus": {
+   "naive100w": {
+    "coverage@1000w": {
+     "diff": 0.1902,
+     "ci95": [
+      0.1306,
+      0.2556
+     ],
+     "p_le_0": 0.0
+    },
+    "complete@1000w": {
+     "diff": 0.3197,
+     "ci95": [
+      0.2295,
+      0.4098
+     ],
+     "p_le_0": 0.0
+    }
+   },
+   "strucchunk": {
+    "coverage@1000w": {
+     "diff": 0.1792,
+     "ci95": [
+      0.1212,
+      0.24
+     ],
+     "p_le_0": 0.0
+    },
+    "complete@1000w": {
+     "diff": 0.2787,
+     "ci95": [
+      0.1885,
+      0.3689
+     ],
+     "p_le_0": 0.0
+    }
+   },
+   "legal_kg": {
+    "coverage@1000w": {
+     "diff": 0.1187,
+     "ci95": [
+      0.0723,
+      0.1702
+     ],
+     "p_le_0": 0.0
+    },
+    "complete@1000w": {
+     "diff": 0.1967,
+     "ci95": [
+      0.1148,
+      0.2787
+     ],
+     "p_le_0": 0.0
+    }
+   }
+  }
+ },
+ "v4_ablations_minus_full": {
+  "dense_only": {
+   "coverage@1000w": 0.8632,
+   "diff_vs_full": {
+    "diff": 0.0134,
+    "ci95": [
+     -0.0166,
+     0.0473
+    ],
+    "p_le_0": 0.207
+   }
+  },
+  "no_breadcrumb_embedding": {
+   "coverage@1000w": 0.8842,
+   "diff_vs_full": {
+    "diff": 0.0344,
+    "ci95": [
+     0.0013,
+     0.0801
+    ],
+    "p_le_0": 0.0105
+   }
+  },
+  "no_filter": {
+   "coverage@1000w": 0.8554,
+   "diff_vs_full": {
+    "diff": 0.0056,
+    "ci95": [
+     0.0,
+     0.0167
+    ],
+    "p_le_0": 0.356
+   }
+  },
+  "no_forward": {
+   "coverage@1000w": 0.8749,
+   "diff_vs_full": {
+    "diff": 0.0251,
+    "ci95": [
+     0.0043,
+     0.0545
+    ],
+    "p_le_0": 0.0125
+   }
+  },
+  "no_reverse": {
+   "coverage@1000w": 0.8055,
+   "diff_vs_full": {
+    "diff": -0.0443,
+    "ci95": [
+     -0.0977,
+     0.0125
+    ],
+    "p_le_0": 0.9425
+   }
+  },
+  "no_second_hop": {
+   "coverage@1000w": 0.8498,
+   "diff_vs_full": {
+    "diff": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p_le_0": 1.0
+   }
+  },
+  "with_parent": {
+   "coverage@1000w": 0.8417,
+   "diff_vs_full": {
+    "diff": -0.0081,
+    "ci95": [
+     -0.0494,
+     0.0314
+    ],
+    "p_le_0": 0.664
+   }
+  }
+ }
+}
