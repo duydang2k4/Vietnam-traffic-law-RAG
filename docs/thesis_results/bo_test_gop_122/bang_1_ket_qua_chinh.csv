@@ -1,0 +1,5 @@
+﻿Hệ thống,Cấu hình,cov@500w,cov@1000w,KTC 95%,cov@2000w,complete@1000w,KTC 95%
+Naive 100 từ,legal_kg|naive100w|dense|base,0.584,0.711,[0.650; 0.771],0.765,0.500,[0.410; 0.590]
+StrucChunk,strucchunk|article|hybrid|plain,0.483,0.722,[0.656; 0.786],0.838,0.541,[0.451; 0.631]
+Legal KG,legal_kg|point|dense|combined,0.708,0.783,[0.726; 0.837],0.843,0.623,[0.541; 0.713]
+StrucKG (đề xuất),struckg|point|full,0.826,0.901,[0.852; 0.943],0.945,0.820,[0.746; 0.885]

@@ -26,8 +26,10 @@ FIELD = "question_no_quote"
 SYSTEMS = ["naive100w", "strucchunk", "legal_kg", "struckg"]
 NAMES = {"naive100w": "Naive 100 từ", "strucchunk": "StrucChunk", "legal_kg": "Legal KG",
          "struckg": "StrucKG (đề xuất)"}
-# Bảng màu phân loại đã kiểm định (CVD ΔE ≥ 12.6); màu đi theo hệ thống, không theo thứ hạng.
-COLORS = {"naive100w": "#00b894", "strucchunk": "#f47230", "legal_kg": "#6a4ce2", "struckg": "#257de0"}
+# Bảng màu phân loại (4 ô đầu của bảng tham chiếu), kiểm định theo thứ tự vẽ: CVD ΔE cặp kề ≥ 11.8,
+# thị giác thường ≥ 23.8. Bộ cũ (tím #6a4ce2 cho Legal KG) chỉ đạt ΔE 4.9 với StrucKG khi mù màu đỏ-lục.
+# Màu đi theo hệ thống, không theo thứ hạng. Vàng/xanh ngọc/cam < 3:1 trên nền trắng nên luôn kèm nhãn số.
+COLORS = {"naive100w": "#f2a600", "strucchunk": "#00b894", "legal_kg": "#f47230", "struckg": "#257de0"}
 MARKERS = {"naive100w": "s", "strucchunk": "^", "legal_kg": "D", "struckg": "o"}
 TEXT, TEXT2, GRID = "#191919", "#666666", "#e5e5e5"
 TYPES = {"R": "R: dẫn chiếu ngược", "F": "F: dẫn chiếu xuôi", "S": "S: một quy định"}
@@ -192,9 +194,9 @@ def fig_ablation(dev: dict, test: dict, out: Path) -> None:
         d, t = delta(dev, k), delta(test, k)
         ax.plot([d, t], [y, y], color=GRID, linewidth=2, zorder=1)
     # dev: ô vuông rỗng, lớn hơn, để không bị điểm test che khi hai giá trị trùng nhau.
-    ax.scatter([delta(dev, k) for k in keys], list(ys), s=110, facecolor="white", edgecolor="#6a4ce2",
+    ax.scatter([delta(dev, k) for k in keys], list(ys), s=110, facecolor="white", edgecolor=TEXT2,
                linewidth=2, marker="s", zorder=2, label="dev v3 (n = 30)")
-    ax.scatter([delta(test, k) for k in keys], list(ys), s=55, color="#257de0", marker="o", edgecolor="white",
+    ax.scatter([delta(test, k) for k in keys], list(ys), s=55, color=COLORS["struckg"], marker="o", edgecolor="white",
                linewidth=1.2, zorder=3, label="test v3 (n = 62)")
 
     def sig(v: float) -> str:

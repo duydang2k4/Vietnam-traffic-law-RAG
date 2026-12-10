@@ -61,6 +61,12 @@ Quy tắc bổ sung, áp dụng thống nhất cho 60 câu (chi tiết và ngu�
 
 Người dùng đã duyệt đủ 60 câu (`review.md`): 121/121 node được giữ, không thêm hoặc bỏ node nào ngoài các quyết định ở sửa đổi lần 2. `gold.json` và `reference_questions_v4.json` có `label_status = reviewed_by_user_2026-12-10`. Nhãn là đáp án theo **corpus** (snapshot văn bản đang dùng). Các câu mà đáp án theo pháp luật hiện hành khác corpus (V4-012, 023, 038, 042, 055, 058) được ghi trong `review.md` và chỉ dùng để mô tả hạn chế, không dùng để chấm điểm. Từ thời điểm này không sửa nhãn nữa.
 
+### Chạy và chọn bộ test cuối cùng (10/12/2026, sau khi có kết quả)
+
+- Đã chạy một lần trên commit `0d86af3` (`comparison_v4.json`). Lần chạy đầu lỗi trước khi ghi kết quả: script tìm báo cáo dev qua tên tệp đầu ra. Không có kết quả nào được xem ở lần đó.
+- Người dùng chọn **bộ gộp test v3 + v4 (122 câu)** làm bộ test cuối cùng của luận văn. Quyết định này đưa ra **sau khi** đã thấy kết quả v4, và bộ gộp cho hiệu số StrucKG − Legal KG lớn hơn v4 riêng (+0.119 so với +0.059). Vì vậy báo cáo luôn trình bày kèm hai thành phần và các tầng (`docs/thesis_results/bo_test_gop_122/bao_cao.md`).
+- Tầng của bộ gộp dùng một quy tắc thống nhất theo tiêu đề điều (63 câu xử phạt / 59 câu khác). Báo cáo v4 riêng (`report_v4.json`) vẫn dùng tầng đã đăng ký trước (30/30).
+
 ## 5. Hệ thống và chạy
 
 Chạy **một lần** sau khi chốt nhãn, bằng `scripts/evaluation/compare_strucchunk_legal_kg.py` không sửa đổi:
