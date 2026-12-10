@@ -15,7 +15,7 @@ Mỗi bằng chứng (evidence) gồm block của node và hậu duệ; với đ
 khoản cha (nơi ghi mức phạt), vì không có nó thì không trả lời được.
 
 Chạy tại thư mục gốc:
-    python data/evaluation/scenario_v3/build_candidates.py
+    python -m scripts.evaluation.scenario_v3.build_candidates
 """
 from __future__ import annotations
 
@@ -27,10 +27,10 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[3]
-sys.path.insert(0, str(ROOT))
+from ...legal_extractor.docx_reader import iter_paragraphs
 
-from scripts.legal_extractor.docx_reader import iter_paragraphs  # noqa: E402
+ROOT = Path(__file__).resolve().parents[3]
+DATA = ROOT / "data/evaluation/scenario_v3"
 
 DOCS = ("nghi_dinh_168_2024_nd_cp", "luat_36_2024_qh15_v1", "luat_35_2024_qh15_v1", "nghi_dinh_151_2024_nd_cp",
         "nghi_dinh_94_2026_nd_cp", "thong_tu_38_2024_tt_bgtvt", "thong_tu_65_2024_tt_bca")
@@ -208,7 +208,7 @@ def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--counts", default="R=14,F=8,S=8")
     parser.add_argument("--seed", default="v3")
-    parser.add_argument("--output", type=Path, default=Path(__file__).with_name("candidates.json"))
+    parser.add_argument("--output", type=Path, default=DATA / "candidates.json")
     parser.add_argument("--exclude", type=Path, action="append", default=[],
                         help="File ứng viên đã dùng: bỏ các anchor trong đó.")
     parser.add_argument("--start-id", type=int, default=1)

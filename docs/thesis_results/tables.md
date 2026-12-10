@@ -1,6 +1,6 @@
 # Bảng kết quả chương thực nghiệm
 
-Sinh tự động bởi `data/evaluation/make_thesis_figures.py`; mô hình nhúng BAAI/bge-m3 (revision 5617a9f61b…).
+Sinh tự động bởi `scripts/evaluation/make_thesis_figures.py`; mô hình nhúng BAAI/bge-m3 (revision 5617a9f61b…).
 
 ### Bảng 1. Kết quả chính trên tập test v3 (n = 62)
 

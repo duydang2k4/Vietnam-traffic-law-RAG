@@ -12,7 +12,7 @@ Kiểm tra cho từng câu:
 ``source_target_chunk_overlap`` = True khi một chunk StrucChunk chứa được toàn bộ nhãn.
 
 Chạy tại thư mục gốc:
-    python data/evaluation/scenario_v3/build_questions.py
+    python -m scripts.evaluation.scenario_v3.build_questions
 """
 from __future__ import annotations
 
@@ -22,11 +22,7 @@ import re
 import sys
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[2]
-sys.path.insert(0, str(HERE))
-
-from build_candidates import Doc  # noqa: E402
+from .build_candidates import DATA, ROOT, Doc
 
 NUMBERED = re.compile(r"\b(?:Điều|khoản|điểm)\s+(?:\d+|[a-zđ]\b)", re.IGNORECASE)
 WORD = re.compile(r"[^\W_]+", re.UNICODE)
@@ -55,9 +51,9 @@ def chunk_blocks(stem: str) -> list[set[str]]:
 
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("--draft", type=Path, default=HERE / "questions_draft.json")
+    parser.add_argument("--draft", type=Path, default=DATA / "questions_draft.json")
     parser.add_argument("--output", type=Path, default=ROOT / "data/evaluation/reference_questions_v3.json")
-    parser.add_argument("--review", type=Path, default=HERE / "review.md")
+    parser.add_argument("--review", type=Path, default=DATA / "review.md")
     parser.add_argument("--max-copy", type=int, default=8)
     args = parser.parse_args(argv)
     draft = json.loads(args.draft.read_text(encoding="utf-8"))

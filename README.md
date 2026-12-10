@@ -84,7 +84,7 @@ Cỡ chunk mặc định là 512 token **ước lượng** theo số ký tự ch
 Sau khi xây dựng index:
 
 ```powershell
-python data/evaluation/build_reference_questions.py
+python -m scripts.evaluation.build_reference_questions
 python -m scripts.legal_extractor.evaluate --output data/evaluation/report_v2.json
 ```
 

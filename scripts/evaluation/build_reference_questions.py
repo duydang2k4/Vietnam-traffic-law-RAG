@@ -1,4 +1,7 @@
-"""Build a reproducible, source-grounded cross-reference retrieval set."""
+"""Build a reproducible, source-grounded cross-reference retrieval set.
+
+    python -m scripts.evaluation.build_reference_questions
+"""
 import json
 import re
 from collections import Counter
@@ -158,7 +161,7 @@ def main():
         'evaluation_note': 'Câu hỏi đã cung cấp nguyên văn đoạn nguồn, đánh giá chính là tìm đủ các đích được dẫn (gold_evidence); có thể báo cáo thêm độ phủ nguồn. Một block dài có thể nằm trong nhiều chunk: danh sách chunk là ứng viên chứa block, không phải tất cả đều bắt buộc. Xem source_target_chunk_overlap để tách các ca cùng chunk.',
         'questions': result,
     }
-    dest = Path(__file__).with_name('reference_questions_v2.json')
+    dest = ROOT / 'data/evaluation/reference_questions_v2.json'
     dest.write_text(json.dumps(output, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print(json.dumps({'questions': len(result), 'by_document': dict(Counter(x['document']['id'] for x in result)),
                       'same_chunk': sum(x['source_target_chunk_overlap'] for x in result),

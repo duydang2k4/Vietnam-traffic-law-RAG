@@ -1,6 +1,6 @@
 """Bảng và hình cho chương thực nghiệm, sinh lại hoàn toàn từ các báo cáo đã ghi.
 
-    python data/evaluation/make_thesis_figures.py [--output docs/thesis_results]
+    python -m scripts.evaluation.make_thesis_figures [--output docs/thesis_results]
 
 Chỉ đọc ``chunking_comparison/comparison_*.json`` và điểm kiểm chứng bộ phân loại cạnh; không
 chạy lại truy hồi. Ghi ``tables.md`` (Markdown), mỗi bảng một ``.csv`` và mỗi hình ``.png``
@@ -307,7 +307,7 @@ def main() -> None:
 
     tb = Tables(args.output)
     tables(tb, dev3, test3, test2, counts)
-    tb.write("# Bảng kết quả chương thực nghiệm\n\nSinh tự động bởi `data/evaluation/make_thesis_figures.py`; "
+    tb.write("# Bảng kết quả chương thực nghiệm\n\nSinh tự động bởi `scripts/evaluation/make_thesis_figures.py`; "
              f"mô hình nhúng {test3['model']} (revision {test3['revision'][:10]}…).")
     print(f"Đã ghi bảng và hình vào {args.output}")
 

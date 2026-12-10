@@ -7,7 +7,7 @@
   luôn cho cùng kết quả, không phụ thuộc thứ tự trong file.
 
 Chạy tại thư mục gốc:
-    python data/evaluation/make_split.py
+    python -m scripts.evaluation.make_split
 """
 from __future__ import annotations
 

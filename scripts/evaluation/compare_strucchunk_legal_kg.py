@@ -36,8 +36,8 @@ của Legal KG, cùng BM25 và encoder; mỗi biến thể ablation là một c�
 ``struckg|point|<biến thể>``.
 
 Chạy tại thư mục gốc:
-    python data/evaluation/compare_strucchunk_legal_kg.py            # dev
-    python data/evaluation/compare_strucchunk_legal_kg.py --split test
+    python -m scripts.evaluation.compare_strucchunk_legal_kg            # dev
+    python -m scripts.evaluation.compare_strucchunk_legal_kg --split test
 """
 from __future__ import annotations
 
@@ -49,10 +49,9 @@ import time
 from collections import defaultdict
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT))
+from ..legal_extractor.docx_reader import iter_paragraphs
 
-from scripts.legal_extractor.docx_reader import iter_paragraphs  # noqa: E402
+ROOT = Path(__file__).resolve().parents[2]
 
 KS = (1, 5, 10)
 BUDGETS = (500, 1000, 2000)
@@ -292,13 +291,13 @@ class STAdapter:
 
 def SharedBM25(texts: list[str]):
     """bm25s with the same defaults and tokenizer as the StrucChunk index (shared with StrucKG)."""
-    from scripts.struckg import BM25
+    from ..struckg import BM25
     return BM25(texts)
 
 
 def evaluate_struckg(graph, corpus, dense, encoder, meta, bm25, questions, fields, args, texts, per_config):
-    from scripts.struckg import ABLATIONS, StrucKG, load_edges
-    from scripts.struckg.contextual import load_contextual_dense
+    from ..struckg import ABLATIONS, StrucKG, load_edges
+    from ..struckg.contextual import load_contextual_dense
     breadcrumb = load_contextual_dense(args.kg_dir)
     if breadcrumb is None:
         raise ValueError("Thiếu chỉ mục nhúng breadcrumb của StrucKG: python -m scripts.struckg index-contextual")
@@ -328,7 +327,7 @@ def load_split(path: Path, questions_path: Path, split: str) -> set[str] | None:
         return None
     data = json.loads(path.read_text(encoding="utf-8"))
     if data["questions_sha256"] != hashlib.sha256(questions_path.read_bytes()).hexdigest():
-        raise ValueError(f"{path} được tạo cho bộ câu hỏi khác; chạy lại make_split.py.")
+        raise ValueError(f"{path} được tạo cho bộ câu hỏi khác; chạy lại python -m scripts.evaluation.make_split.")
     return set(data[split])
 
 
@@ -351,9 +350,9 @@ def main(argv=None) -> int:
     args = parser.parse_args(argv)
     output = args.output or ROOT / f"data/evaluation/chunking_comparison/comparison_{args.split}.json"
 
-    from scripts.legal_extractor.retrieval import load_encoder_for_index, load_index
-    from scripts.legal_kg.graph import expand
-    from scripts.legal_kg.retrieval import KGIndex, load_artifacts, load_dense
+    from ..legal_extractor.retrieval import load_encoder_for_index, load_index
+    from ..legal_kg.graph import expand
+    from ..legal_kg.retrieval import KGIndex, load_artifacts, load_dense
 
     questions = json.loads(args.questions.read_text(encoding="utf-8"))["questions"]
     keep = load_split(args.split_file, args.questions, args.split)
