@@ -1,9 +1,9 @@
-﻿Biến thể,Mã,dev v3,test v3,v4,gộp,Δ gộp so với đầy đủ,KTC 95%
-Cấu hình đầy đủ,full,0.941,0.951,0.850,0.901,,
-Bỏ mở rộng ngược,no_reverse,0.714,0.778,0.805,0.791,-0.110,[-0.153; -0.067]
-Không lọc nhãn cạnh,no_filter,0.929,0.976,0.855,0.917,+0.015,[-0.001; 0.034]
-Bỏ bước 2,no_second_hop,0.941,0.951,0.850,0.901,+0.000,[0.000; 0.000]
-Bỏ mở rộng xuôi,no_forward,0.955,0.964,0.875,0.920,+0.019,[0.006; 0.036]
-Thêm mở rộng cha,with_parent,0.933,0.919,0.842,0.881,-0.020,[-0.047; 0.004]
-Chỉ dense (bỏ BM25),dense_only,0.924,0.951,0.863,0.908,+0.006,[-0.015; 0.029]
-Nhúng không breadcrumb,no_breadcrumb_embedding,0.917,0.952,0.884,0.918,+0.017,[-0.006; 0.043]
+﻿Biến thể,Mã,dev cov@1000w,dev complete@1000w,test cov@1000w,test complete@1000w,Δ test so với đầy đủ,KTC 95%
+Cấu hình đầy đủ,full,0.941,0.933,0.901,0.820,,
+Bỏ mở rộng ngược,no_reverse,0.714,0.467,0.791,0.607,-0.110,[-0.153; -0.067]
+Không lọc nhãn cạnh,no_filter,0.929,0.900,0.917,0.861,+0.015,[-0.001; 0.034]
+Bỏ bước 2,no_second_hop,0.941,0.933,0.901,0.820,+0.000,[0.000; 0.000]
+Bỏ mở rộng xuôi,no_forward,0.955,0.900,0.920,0.836,+0.019,[0.006; 0.036]
+Thêm mở rộng cha,with_parent,0.933,0.900,0.881,0.803,-0.020,[-0.047; 0.004]
+Chỉ dense (bỏ BM25),dense_only,0.924,0.900,0.908,0.836,+0.006,[-0.015; 0.029]
+Nhúng không breadcrumb,no_breadcrumb_embedding,0.917,0.900,0.918,0.853,+0.017,[-0.006; 0.043]
