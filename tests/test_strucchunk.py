@@ -7,7 +7,8 @@ from pathlib import Path
 
 from scripts.legal_extractor.references import extract_references
 from scripts.legal_extractor.structure import build_structure
-from scripts.strucchunk import StructureChunker, main
+from scripts.strucchunk import StructureChunker
+from scripts.strucchunk.__main__ import main
 
 
 def document(lines: list[str]) -> dict:

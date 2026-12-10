@@ -1,5 +1,5 @@
-"""Public API for structure-aware document chunking."""
+"""StrucChunk: chunk theo điều, có breadcrumb và trích đoạn dẫn chiếu nội bộ."""
 
-from .core import StructureChunker, is_context_eligible, main
+from .chunker import SPLIT_STRATEGIES, StructureChunker, build_chunks, is_context_eligible
 
-__all__ = ["StructureChunker", "is_context_eligible", "main"]
+__all__ = ["SPLIT_STRATEGIES", "StructureChunker", "build_chunks", "is_context_eligible"]

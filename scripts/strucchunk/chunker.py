@@ -5,7 +5,6 @@ decisions; it does not infer legal validity or create cross-document links.
 """
 from __future__ import annotations
 
-import argparse
 import hashlib
 import json
 import math
@@ -14,6 +13,7 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
+from ..legal_extractor.__main__ import write_json
 from ..legal_extractor.docx_reader import displayed_text, iter_paragraphs
 
 
@@ -489,57 +489,36 @@ class StructureChunker:
                 "chunks": chunks}
 
 
-def main(argv=None) -> int:
-    from ..legal_extractor.__main__ import configure_console, write_json
+def build_chunks(input_dir: Path, output_dir: Path, chunk_size: int = 512, overlap: float = 0.15,
+                 max_cross_refs: int = 3, excerpt_chars: int = 200, context_variants: bool = False,
+                 split_strategy: str = "structural") -> dict:
+    """Chunk every */document.json under input_dir; write chunks.json files and a manifest.
 
-    configure_console()
-    parser = argparse.ArgumentParser(description="Tạo chunk theo điều và bổ sung trích đoạn dẫn chiếu nội bộ.")
-    parser.add_argument("--input", type=Path, default=Path("data/extracted"))
-    parser.add_argument("--output", type=Path, default=Path("data/strucchunks"))
-    parser.add_argument("--chunk-size", type=int, default=512, help="Giới hạn token ước lượng; 4 ký tự/token.")
-    parser.add_argument("--overlap", type=float, default=0.15)
-    parser.add_argument("--max-cross-refs", type=int, default=3)
-    parser.add_argument("--excerpt-chars", type=int, default=200)
-    parser.add_argument("--context-variants", action="store_true",
-                        help="Tạo thêm bản ngữ cảnh cho các đích vượt --max-cross-refs (lặp lại nội dung chunk).")
-    parser.add_argument("--split-strategy", choices=SPLIT_STRATEGIES, default="structural",
-                        help="Cách chia điều dài: structural = theo khoản/điểm, lặp câu dẫn khoản; "
-                             "length = theo độ dài với overlap (cách cũ, để so sánh).")
-    args = parser.parse_args(argv)
-    if args.input.resolve() == args.output.resolve():
-        print("Thư mục đầu ra phải khác thư mục đầu vào.", file=sys.stderr)
-        return 2
-    files = sorted(args.input.glob("*/document.json"))
+    A failing document is recorded in the manifest's errors and the rest are still processed.
+    """
+    if input_dir.resolve() == output_dir.resolve():
+        raise ValueError("Thư mục đầu ra phải khác thư mục đầu vào.")
+    files = sorted(input_dir.glob("*/document.json"))
     if not files:
-        print(f"Không tìm thấy */document.json trong {args.input}", file=sys.stderr)
-        return 2
-    try:
-        if args.chunk_size < 32 or not 0 <= args.overlap < 1 or args.max_cross_refs < 0 or args.excerpt_chars < 1:
-            raise ValueError("Tham số chunk không hợp lệ.")
-        manifest = {"method": "strucchunk-inspired", "split_strategy": args.split_strategy, "documents": [], "errors": []}
-        for path in files:
-            try:
-                source_bytes = path.read_bytes()
-                document = json.loads(source_bytes.decode("utf-8"))
-                result = StructureChunker(document, args.chunk_size, args.overlap,
-                                          args.max_cross_refs, args.excerpt_chars,
-                                          args.context_variants, args.split_strategy).chunk()
-                result["input_document_sha256"] = hashlib.sha256(source_bytes).hexdigest()
-                write_json(args.output / path.parent.name / "chunks.json", result)
-                manifest["documents"].append({"source": document["source"]["filename"],
-                                              "output": f"{path.parent.name}/chunks.json",
-                                              "input_document_sha256": result["input_document_sha256"],
-                                              **result["summary"]})
-                print(f"{path.parent.name}: {result['summary']['chunks']} chunk")
-            except (OSError, ValueError, KeyError, TypeError) as exc:
-                manifest["errors"].append({"source": str(path), "error": f"{type(exc).__name__}: {exc}"})
-                print(f"LỖI {path}: {exc}", file=sys.stderr)
-        write_json(args.output / "manifest.json", manifest)
-        return 1 if manifest["errors"] else 0
-    except (OSError, ValueError) as exc:
-        print(str(exc), file=sys.stderr)
-        return 2
-
-
-if __name__ == "__main__":
-    raise SystemExit(main())
+        raise ValueError(f"Không tìm thấy */document.json trong {input_dir}")
+    if chunk_size < 32 or not 0 <= overlap < 1 or max_cross_refs < 0 or excerpt_chars < 1:
+        raise ValueError("Tham số chunk không hợp lệ.")
+    manifest = {"method": "strucchunk-inspired", "split_strategy": split_strategy, "documents": [], "errors": []}
+    for path in files:
+        try:
+            source_bytes = path.read_bytes()
+            document = json.loads(source_bytes.decode("utf-8"))
+            result = StructureChunker(document, chunk_size, overlap, max_cross_refs, excerpt_chars,
+                                      context_variants, split_strategy).chunk()
+            result["input_document_sha256"] = hashlib.sha256(source_bytes).hexdigest()
+            write_json(output_dir / path.parent.name / "chunks.json", result)
+            manifest["documents"].append({"source": document["source"]["filename"],
+                                          "output": f"{path.parent.name}/chunks.json",
+                                          "input_document_sha256": result["input_document_sha256"],
+                                          **result["summary"]})
+            print(f"{path.parent.name}: {result['summary']['chunks']} chunk")
+        except (OSError, ValueError, KeyError, TypeError) as exc:
+            manifest["errors"].append({"source": str(path), "error": f"{type(exc).__name__}: {exc}"})
+            print(f"LỖI {path}: {exc}", file=sys.stderr)
+    write_json(output_dir / "manifest.json", manifest)
+    return manifest
