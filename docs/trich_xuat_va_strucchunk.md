@@ -1,4 +1,6 @@
-# Trích xuất và tìm kiếm văn bản pháp luật giao thông
+# Trích xuất văn bản và StrucChunk: hướng dẫn kỹ thuật
+
+*Tài liệu tham khảo chi tiết cho `scripts/legal_extractor` và `scripts/strucchunk` (trước đây là README của dự án). Tổng quan đồ án và cách tái lập kết quả: [README](../README.md), [tai_lap.md](tai_lap.md).*
 
 Bộ công cụ đọc DOCX, dựng cấu trúc phần/chương/mục/điều/khoản/điểm, phát hiện dẫn chiếu và tạo chunk có thể đối chiếu nguồn. Tìm kiếm tùy chọn kết hợp BM25, BGE-M3 và RRF. Dự án **chưa sinh câu trả lời bằng LLM, xác định hiệu lực hoặc hợp nhất văn bản**.
 
@@ -16,8 +18,10 @@ Chạy các lệnh tại thư mục gốc dự án:
 # Trích xuất DOCX và dẫn chiếu
 python -m scripts.legal_extractor --input data/raw --output data/extracted
 
-# Tạo chunk theo cấu trúc và dẫn chiếu nội bộ
-python -m scripts.strucchunk --input data/extracted --output data/strucchunks
+# Tạo chunk theo cấu trúc và dẫn chiếu nội bộ.
+# Baseline StrucChunk trong luận văn dùng --split-strategy length (cách tách của bài gốc);
+# mặc định của CLI (structural) cho chunk khác và KHÔNG phải baseline đã đánh giá.
+python -m scripts.strucchunk --input data/extracted --output data/strucchunks --split-strategy length
 
 # Kiểm thử
 python -m unittest discover -s tests -v
@@ -44,7 +48,7 @@ Dùng `--mode bm25` hoặc `--mode dense` để so sánh từng nhánh, `--json`
 
 ### Retrieval độc lập bằng đồ thị pháp luật
 
-Dự án còn có pipeline retrieval theo [Verifiable Retrieval for Legal Reasoning through Structure-driven Knowledge Graph](https://arxiv.org/html/2610.13695). Pipeline này dùng lại kết quả trích xuất nhưng tự dựng đồ thị, corpus và chỉ mục riêng, không dùng chunk hay chỉ mục StrucChunk. Xem [hướng dẫn Legal KG](docs/legal_kg_retrieval.md) để xây dựng, tìm kiếm và đánh giá.
+Dự án còn có pipeline retrieval theo [Verifiable Retrieval for Legal Reasoning through Structure-driven Knowledge Graph](https://arxiv.org/html/2610.13695). Pipeline này dùng lại kết quả trích xuất nhưng tự dựng đồ thị, corpus và chỉ mục riêng, không dùng chunk hay chỉ mục StrucChunk. Xem [hướng dẫn Legal KG](legal_kg_retrieval.md) để xây dựng, tìm kiếm và đánh giá.
 
 ### Gemini tùy chọn
 
@@ -79,13 +83,15 @@ Trong `document.json`, `source` chứa tên và SHA-256; `blocks` lưu đoạn/b
 
 Cỡ chunk mặc định là 512 token **ước lượng** theo số ký tự chia 4, không phải tokenizer của model; cấu hình bằng `--chunk-size`, `--overlap`, `--max-cross-refs` và `--excerpt-chars`. `--max-cross-refs 0` tắt trích đoạn; `--context-variants` tạo thêm bản ngữ cảnh và lặp nội dung, có thể ảnh hưởng thống kê BM25. Bước tạo chunk hiện tập trung vào điều, chưa tạo chunk cho phần đầu, phần ký hoặc phụ lục.
 
-## Đánh giá
+## Đánh giá (giai đoạn đầu, đã lưu trữ)
+
+*Phần này mô tả bộ đánh giá đầu tiên của StrucChunk. Kết quả của luận văn dùng bộ so sánh chung `scripts/evaluation/compare_strucchunk_legal_kg.py`, xem [tai_lap.md](tai_lap.md). Báo cáo cũ được chuyển vào `data/evaluation/archive/`.*
 
 Sau khi xây dựng index:
 
 ```powershell
-python -m scripts.evaluation.build_reference_questions
-python -m scripts.legal_extractor.evaluate --output data/evaluation/report_v2.json
+python -m scripts.evaluation.build_reference_questions   # ghi đè reference_questions_v2.json: chỉ chạy khi cần dựng lại v2
+python -m scripts.legal_extractor.evaluate --output data/evaluation/archive/report_v2.json
 ```
 
 Bộ câu hỏi gồm 120 câu theo mẫu; báo cáo phân biệt câu có đích nằm cùng chunk và khác chunk. Nhãn được tạo từ chính bộ phân giải của dự án, chưa được chuyên gia rà độc lập. Do đó, kết quả mở rộng dẫn chiếu không phải phép đo độc lập độ chính xác của bộ phân giải.

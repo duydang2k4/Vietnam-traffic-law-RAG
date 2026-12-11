@@ -1,0 +1,19 @@
+% Bảng so sánh bốn kiến trúc. Cần \usepackage{booktabs,array}.
+% Cả bốn hệ thống ghép ngữ cảnh giống nhau (theo thứ hạng, ngân sách 1000 từ): ghi trong chú thích bảng.
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.1cm}
+                >{\raggedright\arraybackslash}p{2.6cm}
+                >{\raggedright\arraybackslash}p{2.7cm}
+                >{\raggedright\arraybackslash}p{2.4cm}
+                >{\raggedright\arraybackslash}p{3.2cm}@{}}
+\toprule
+Hệ thống & Đơn vị truy hồi & Văn bản nhúng & Truy hồi & Mở rộng sau truy hồi \\
+\midrule
+Naive 100 từ & Cửa sổ $\sim$100 từ & Văn bản chunk & Dense & Không \\
+\addlinespace
+StrucChunk & Điều (kèm tối đa 3 trích đoạn dẫn chiếu) & Breadcrumb + văn bản Điều & Hybrid (BM25 + dense, RRF) & Không \\
+\addlinespace
+Legal KG & Điểm hoặc khoản & Văn bản đơn vị & Dense & Một bước: cha + đích dẫn chiếu (xuôi) \\
+\addlinespace
+StrucKG & Điểm hoặc khoản & Breadcrumb + văn bản đơn vị & Hybrid (BM25 + dense, RRF) & Ngược (lọc theo nhãn cạnh) + bước 2 từ \textit{aggravation} + xuôi \\
+\bottomrule
+\end{tabular}

@@ -21,6 +21,7 @@ import json
 import sys
 from pathlib import Path
 
+from ..safe_io import write_human_file
 from ..scenario_v3.build_candidates import ROOT, Doc
 from ..scenario_v3.build_questions import chunk_blocks, longest_common_run, words
 
@@ -33,6 +34,8 @@ def main(argv=None) -> int:
     parser.add_argument("--questions", type=Path, default=DATA / "questions_draft.json")
     parser.add_argument("--output", type=Path, default=ROOT / "data/evaluation/reference_questions_v4.json")
     parser.add_argument("--review", type=Path, default=DATA / "review.md")
+    parser.add_argument("--overwrite-review", action="store_true",
+                        help="Ghi đè phiếu duyệt đã có (mặc định giữ nguyên vì có thể chứa nhãn đã duyệt).")
     parser.add_argument("--max-copy", type=int, default=8)
     args = parser.parse_args(argv)
     gold = json.loads(args.gold.read_text(encoding="utf-8"))
@@ -85,7 +88,7 @@ def main(argv=None) -> int:
     header = ("# Duyệt nhãn bộ câu hỏi v4 (60 câu)\n\n"
               "Quy tắc nhãn: preregistration.md mục 4 và sửa đổi 10/12/2026. Với mỗi câu: tick nhãn đúng và cần; "
               "ghi nhãn thiếu, nhãn thừa, hoặc node bị loại nhưng thực ra cần. Các câu có ⚠ cần bạn quyết.\n\n---\n")
-    args.review.write_text(header + "\n".join(review) + "\n", encoding="utf-8")
+    write_human_file(args.review, header + "\n".join(review) + "\n", overwrite=args.overwrite_review)
     print(json.dumps({"questions": len(out), "gold_nodes": sum(len(q["gold_evidence"]) for q in out),
                       "needs_decision": [k for k, v in gold["questions"].items() if "needs_decision" in v],
                       "single_chunk": sum(q["source_target_chunk_overlap"] for q in out),

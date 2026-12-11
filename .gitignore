@@ -7,4 +7,23 @@ __pycache__/
 data/**/.gemini-cache.json
 data/retrieval_index/
 data/legal_kg/
-SOICT_DATN_Research_VIE_Template__Copy_
+# Bản dựng LaTeX của luận văn (mã nguồn thesis/ được theo dõi)
+thesis/**/*.aux
+thesis/**/*.log
+thesis/**/*.out
+thesis/**/*.toc
+thesis/**/*.lof
+thesis/**/*.lot
+thesis/**/*.bbl
+thesis/**/*.blg
+thesis/**/*.synctex.gz
+thesis/**/*.fdb_latexmk
+thesis/**/*.fls
+thesis/**/*.glo
+thesis/**/*.gls
+thesis/**/*.glg
+thesis/**/*.ist
+thesis/**/*.acn
+thesis/**/*.acr
+thesis/**/*.alg
+thesis/DoAn.pdf

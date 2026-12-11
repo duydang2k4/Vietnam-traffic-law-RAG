@@ -1,0 +1,16 @@
+% Tệp sinh tự động từ docs/thesis_results/bo_test_gop_122/bang_4_ablation.csv bởi `python -m scripts.sync_thesis_assets`. Không sửa tay.
+
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+Biến thể & Mã & dev cov@1000w & dev complete@1000w & test cov@1000w & test complete@1000w & $\Delta$ test so với đầy đủ & KTC 95\% \\
+\midrule
+Cấu hình đầy đủ & full & 0.941 & 0.933 & 0.901 & 0.820 &  &  \\
+Bỏ mở rộng ngược & \texttt{no\_reverse} & 0.714 & 0.467 & 0.791 & 0.607 & $-$0.110 & {}[-0.153; -0.067] \\
+Không lọc nhãn cạnh & \texttt{no\_filter} & 0.929 & 0.900 & 0.917 & 0.861 & +0.015 & {}[-0.001; 0.034] \\
+Bỏ bước 2 & \texttt{no\_second\_hop} & 0.941 & 0.933 & 0.901 & 0.820 & +0.000 & {}[0.000; 0.000] \\
+Bỏ mở rộng xuôi & \texttt{no\_forward} & 0.955 & 0.900 & 0.920 & 0.836 & +0.019 & {}[0.006; 0.036] \\
+Thêm mở rộng cha & \texttt{with\_parent} & 0.933 & 0.900 & 0.881 & 0.803 & $-$0.020 & {}[-0.047; 0.004] \\
+Chỉ dense (bỏ BM25) & \texttt{dense\_only} & 0.924 & 0.900 & 0.908 & 0.836 & +0.006 & {}[-0.015; 0.029] \\
+Nhúng không breadcrumb & \texttt{no\_breadcrumb\_embedding} & 0.917 & 0.900 & 0.918 & 0.853 & +0.017 & {}[-0.006; 0.043] \\
+\bottomrule
+\end{tabular}

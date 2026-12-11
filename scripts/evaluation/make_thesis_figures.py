@@ -1,10 +1,14 @@
-"""Bảng và hình cho chương thực nghiệm, sinh lại hoàn toàn từ các báo cáo đã ghi.
+"""Bảng và hình trên test v3 (62 câu), kèm hồi quy v2 và kiểm chứng nhãn cạnh; sinh lại từ báo cáo đã ghi.
 
-    python -m scripts.evaluation.make_thesis_figures [--output docs/thesis_results]
+Kết quả chính của luận văn là bộ test gộp 122 câu (``scenario_v4.make_figures``). Script này giữ
+bảng/hình của test v3 riêng (thành phần của bộ gộp) và hai bảng không có ở bộ gộp: hồi quy v2 (bảng 5)
+và kiểm chứng bộ phân loại cạnh (bảng 6).
+
+    python -m scripts.evaluation.make_thesis_figures [--output docs/thesis_results/v3_test_62]
 
 Chỉ đọc ``chunking_comparison/comparison_*.json`` và điểm kiểm chứng bộ phân loại cạnh; không
 chạy lại truy hồi. Ghi ``tables.md`` (Markdown), mỗi bảng một ``.csv`` và mỗi hình ``.png``
-(300 dpi) + ``.svg``.
+(300 dpi) + ``.svg`` + ``.pdf``.
 """
 from __future__ import annotations
 
@@ -45,7 +49,11 @@ plt.rcParams.update({
     "xtick.color": TEXT2, "ytick.color": TEXT2, "axes.spines.top": False, "axes.spines.right": False,
     "axes.grid": True, "grid.color": GRID, "grid.linewidth": 0.8, "axes.axisbelow": True,
     "svg.fonttype": "none", "savefig.dpi": 300, "savefig.bbox": "tight",
+    # Tái lập từng byte: ID trong SVG không ngẫu nhiên; font TrueType nhúng trong PDF.
+    "svg.hashsalt": "vn-traffic-law-rag", "pdf.fonttype": 42,
 })
+# Bỏ ngày tạo khỏi metadata để chạy lại cho đúng cùng tệp (kiểm tra bằng git diff).
+_NO_DATE = {"svg": {"Date": None}, "pdf": {"CreationDate": None, "ModDate": None}, "png": {}}
 
 
 def load(name: str) -> dict:
@@ -96,8 +104,9 @@ def type_counts(questions: Path, split: Path, part: str) -> dict[str, int]:
 
 
 def save(fig, out: Path, slug: str) -> None:
-    fig.savefig(out / f"{slug}.png")
-    fig.savefig(out / f"{slug}.svg")
+    """Ghi PNG (300 dpi, xem nhanh), SVG và PDF (vector, chèn vào LaTeX bằng \\includegraphics)."""
+    for ext in ("png", "svg", "pdf"):
+        fig.savefig(out / f"{slug}.{ext}", metadata=_NO_DATE[ext])
     plt.close(fig)
 
 
@@ -296,7 +305,7 @@ def tables(tb: Tables, dev3: dict, test3: dict, test2: dict, counts: dict[str, i
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--output", type=Path, default=ROOT / "docs/thesis_results")
+    parser.add_argument("--output", type=Path, default=ROOT / "docs/thesis_results/v3_test_62")
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
     dev3, test3, test2 = load("comparison_v3_dev.json"), load("comparison_v3_test.json"), load("comparison_test.json")

@@ -1,0 +1,65 @@
+\documentclass[../DoAn.tex]{subfiles}
+\begin{document}
+
+\textcolor{red}{Chú ý: Chương này là không bắt buộc. Nếu nghiên cứu chỉ có phân tích lý thuyết mà không có thực nghiệm thì sinh viên không cần trình bày chương này }
+
+\section{Các tham số đánh giá}
+
+Sinh viên trình bày cụ thể về các tham số dùng trong đánh giá 
+
+\section{Phương pháp thí nghiệm}
+
+% Hướng dẫn của mẫu (giữ lại để viết các phần còn lại):
+% Sinh viên trình bày chi tiết cách thức tiến hành thí nghiệm, ví dụ: các baseline chọn để so sánh là gì? tại sao lại chọn các baseline đấy? Tiến hành bao nhiêu thí nghiệm? mỗi thí nghiệm được thực hiện bao nhiêu lần? Các tham số của thuật toán được chọn như thế nào? Kịch bản thí nghiệm được tạo ra sao? Dữ liệu xử lý thế nào? … Có thể chia  chương này thành các chương nhỏ hơn để tiện trình bày.
+
+\subsection{Các hệ thống so sánh}
+\label{subsec:he-thong-so-sanh}
+
+StrucKG được so sánh với ba hệ thống. Cả bốn hệ thống dùng chung kết quả trích xuất (Hình~\ref{fig:kt-tien-xu-ly}), chung mô hình mã hoá dense BGE-M3 với phiên bản cố định, và chung quy tắc ghép ngữ cảnh theo ngân sách (Mục~\ref{sec:tong-quan-struckg}). Vì vậy, chênh lệch kết quả giữa các hệ thống chỉ đến từ cách chia đơn vị, cách truy hồi và cách mở rộng. Bảng~\ref{tab:kt-so-sanh} tóm tắt các khác biệt này.
+
+\textbf{Naive 100 từ} (Hình~\ref{fig:kt-naive}). Văn bản được cắt thành các cửa sổ liên tiếp khoảng 100 từ. Ranh giới cắt luôn nằm giữa hai câu, nhưng không theo ranh giới Điều, Khoản. Câu hỏi được truy hồi bằng chỉ mục dense và không có bước mở rộng. Hệ thống này cho biết mức sàn mà một hệ thống RAG không dùng cấu trúc văn bản đạt được.
+
+\begin{figure}[htbp]
+  \centering
+  \input{Hinh_ve/kien_truc/so_do_1_naive_100_tu}
+  \caption{Kiến trúc Naive 100 từ. Khối viền màu là bước đặc trưng của hệ thống; khối nét đứt là
+    bước không có; hình trụ là dữ liệu và chỉ mục.}
+  \label{fig:kt-naive}
+\end{figure}
+
+\textbf{StrucChunk}~\cite{strucchunk} (Hình~\ref{fig:kt-strucchunk}). Mỗi chunk là một Điều; Điều quá dài được tách theo độ dài. Đầu chunk có breadcrumb ``văn bản $>$ chương $>$ Điều N: tiêu đề''. Cuối chunk có tối đa ba trích đoạn, mỗi đoạn 200 ký tự, lấy từ các quy định mà Điều đó dẫn chiếu tới. Truy hồi là lai: BM25 và dense, hợp nhất bằng RRF theo công thức~\eqref{eq:rrf}. Hệ thống không mở rộng sau truy hồi. Đồ án dùng cấu hình chính của bài báo gốc, tức chunk theo cấu trúc kết hợp truy hồi lai. StrucChunk đại diện cho hướng đưa cấu trúc văn bản vào chính chunk.
+
+\begin{figure}[htbp]
+  \centering
+  \input{Hinh_ve/kien_truc/so_do_2_strucchunk}
+  \caption{Kiến trúc StrucChunk. Thông tin dẫn chiếu chỉ có dưới dạng trích đoạn ngắn trong chunk;
+    hệ thống không nạp toàn văn quy định đích.}
+  \label{fig:kt-strucchunk}
+\end{figure}
+
+\textbf{Legal KG}~\cite{siddig2026legalkg} (Hình~\ref{fig:kt-legal-kg}). Văn bản được biểu diễn thành đồ thị với nút điều, khoản, điểm, câu; cạnh \texttt{has\_*} nối nút cha với nút con, cạnh \texttt{cites\_*} nối nguồn dẫn chiếu với đích. Sau truy hồi dense, mỗi đơn vị được mở rộng một bước theo chiều xuôi. Đơn vị truy hồi và chế độ mở rộng được chọn trên tập phát triển, trong các ứng viên mà bài báo nêu là mạnh nhất: cấp câu hoặc cấp điểm, mở rộng tới đích dẫn chiếu (\textit{cited}) hoặc tới cả nút cha lẫn đích dẫn chiếu (\textit{combined}). Cấu hình được chọn là cấp điểm với chế độ \textit{combined}. Bài báo gốc dùng mô hình nhúng KaLM-Embedding-Gemma3-12B. Đồ án thay bằng BGE-M3 vì mô hình 12B không chạy được trên GPU 4~GB, nên kết quả ở đây không phải tái lập trực tiếp số liệu của bài báo. StrucKG xây dựng trên chính đồ thị này, nên so sánh với Legal KG cho thấy trực tiếp đóng góp của các thành phần mới.
+
+\begin{figure}[htbp]
+  \centering
+  \input{Hinh_ve/kien_truc/so_do_3_legal_kg}
+  \caption{Kiến trúc Legal KG. Hệ thống truy hồi đơn vị cấp điểm rồi mở rộng một bước theo chiều
+    xuôi, tới nút cha và đích của các cạnh dẫn chiếu.}
+  \label{fig:kt-legal-kg}
+\end{figure}
+
+\begin{table}[htbp]
+  \centering
+  \caption{So sánh bốn hệ thống theo từng bước. Cả bốn ghép ngữ cảnh theo thứ hạng trong cùng
+    ngân sách từ.}
+  \label{tab:kt-so-sanh}
+  \small
+  \input{Hinh_ve/kien_truc/bang_so_sanh_bon_kien_truc}
+\end{table}
+
+\section{Tên của kết quả thí nghiệm 1}
+
+Các chương tiếp theo sinh viên trình bày các kết quả thí nghiệm thu được. Mỗi kết quả nên cho vào một chương. Đối với mỗi kết quả thí nghiệm, cần trình bày các bảng biểu, đồ thị minh hoạ cho kết quả thí nghiệm. Sinh viên cần nêu nhận xét chi tiết về kết quả thí nghiệm, so sánh các phương pháp với nhau, giải thích tại sao kết quả lại như vậy. 
+
+\section{Tên của kết quả thí nghiệm 2}
+
+\end{document}

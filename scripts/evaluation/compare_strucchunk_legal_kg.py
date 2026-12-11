@@ -347,6 +347,9 @@ def main(argv=None) -> int:
     parser.add_argument("--resamples", type=int, default=2000)
     parser.add_argument("--device", default="auto")
     parser.add_argument("--output", type=Path)
+    parser.add_argument("--dev-report", type=Path,
+                        help="Báo cáo dev chứa cấu hình đã chọn (khi --split test/all). Mặc định: tên --output "
+                             "với _<split> đổi thành _dev.")
     args = parser.parse_args(argv)
     output = args.output or ROOT / f"data/evaluation/chunking_comparison/comparison_{args.split}.json"
 
@@ -443,7 +446,7 @@ def main(argv=None) -> int:
         if candidates:
             systems["legal_kg"] = max(candidates, key=lambda c: (candidates[c], c))
     else:
-        dev_report = output.with_name(output.name.replace(f"_{args.split}", "_dev"))
+        dev_report = args.dev_report or output.with_name(output.name.replace(f"_{args.split}", "_dev"))
         if not dev_report.is_file():
             raise ValueError(f"Cần {dev_report} để dùng lại cấu hình đã chọn trên dev.")
         systems.update(json.loads(dev_report.read_text(encoding="utf-8"))["systems"])

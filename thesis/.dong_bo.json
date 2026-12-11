@@ -1,0 +1,21 @@
+{
+ "Bang/ket_qua/bang_1_ket_qua_chinh.tex": "34941e8ce58296686a851ce7ccd9d22c2d3485cf551148634f9f0c64ae11e2b7",
+ "Bang/ket_qua/bang_2_theo_tang.tex": "e05ab80f0ed35a5802ae29eb5f12ccfbae315e95160e17317ac019b123971178",
+ "Bang/ket_qua/bang_3_hieu_so_cap.tex": "44d7b3cc881b754dae70b6ffeb7433726119d46abd4b9eca844f79f38b774c7e",
+ "Bang/ket_qua/bang_4_ablation.tex": "38d6aca8ebf9246a5c5e9a424284bda06290310c5dcec281b1217dd1c0e2fe21",
+ "Bang/ket_qua/bang_kiem_chung_nhan_canh.tex": "67e31811c9ca10d265241652d32515bf16801385529f07ce2b7d05f6a41e5f0f",
+ "Hinh_ve/ket_qua/hinh_1_ket_qua_chinh.pdf": "e969760edea7149d32f6fa55e13832fad073c2c99f562a6b9c32ae82f1e9f63a",
+ "Hinh_ve/ket_qua/hinh_2_theo_ngan_sach.pdf": "31c756a5a39d9667fdec1720df52a55304da57487c4458284c6b7af6a3c8b497",
+ "Hinh_ve/ket_qua/hinh_3_theo_tang.pdf": "52afa40b9a9b2169fc8c8dcb16b333f05a7f2692c7f541b1412b68db9bf0633c",
+ "Hinh_ve/ket_qua/hinh_4_hieu_so.pdf": "d48dc7665376e406ba66c5242bda92fd00981f78e22c38eb9ae6ade219aa6cd5",
+ "Hinh_ve/ket_qua/hinh_5_ablation.pdf": "42ee96364f5f28e3da2b519da6b88816d83065811a14380291982a5d4a25936d",
+ "Hinh_ve/ket_qua/hinh_6_tung_cau.pdf": "14fb9dea009ec39db4265fdcb769ac0280be8a0431cb0ce7e2185c4ea723792a",
+ "Hinh_ve/kien_truc/bang_so_sanh_bon_kien_truc.tex": "8c43dfaa182415dc0028156f40ca6465e52acf0f229c91f3bcae414ef7f27679",
+ "Hinh_ve/kien_truc/kieu_so_do.tex": "c90e2f145583cd6e24c0bc48aa895c3c289d74212b35b51328e10bca6169ad23",
+ "Hinh_ve/kien_truc/so_do_0_tien_xu_ly_chung.tex": "aa122e19fb5fe442f6a6c9e728fac673f609612be50471503d8500264ebf001b",
+ "Hinh_ve/kien_truc/so_do_1_naive_100_tu.tex": "efd04bd9f4ee3af3a952e24e1f695ba678d89698d715f9d1cbb8bee9e43f058c",
+ "Hinh_ve/kien_truc/so_do_2_strucchunk.tex": "6528f4cb37bf27d88c962555b4687fd0d395e6ac92466e0a501779afd0c375ff",
+ "Hinh_ve/kien_truc/so_do_3_legal_kg.tex": "0b53b621544802b862c7d0f14632d75401d52fb56254ee1fb063299692506dfe",
+ "Hinh_ve/kien_truc/so_do_4_struckg.tex": "69e8060b43e74d624570140cbb917c2ef8ea478c3f7b98dad4e400e04632a833",
+ "Hinh_ve/kien_truc/so_do_5_struckg_mo_rong_nguoc.tex": "24f2ff906b7723655dedcd32c73f13f4f5221ebd6bb47bf83a02e6c97dd839dd"
+}

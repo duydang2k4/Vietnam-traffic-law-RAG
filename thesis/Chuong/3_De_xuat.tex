@@ -1,0 +1,104 @@
+\documentclass[../DoAn.tex]{subfiles}
+\begin{document}
+
+Chương này trình bày StrucKG, phương pháp truy hồi đề xuất cho hệ thống hỏi đáp pháp luật giao thông đường bộ. Mục~\ref{sec:tong-quan-struckg} nêu bài toán, khó khăn đặc thù của văn bản xử phạt và tổng quan hai giai đoạn của phương pháp. Mục~\ref{sec:mo-rong-nguoc} trình bày chi tiết thành phần chính: mở rộng dẫn chiếu ngược có lọc theo nhãn cạnh.
+
+\section{Tổng quan giải pháp}
+\label{sec:tong-quan-struckg}
+
+\textbf{Bài toán.} Đầu vào là một câu hỏi tình huống bằng tiếng Việt về giao thông đường bộ. Bộ truy hồi cần trả về một đoạn ngữ cảnh dài không quá $B$ từ, chứa đủ các quy định cần thiết để trả lời trọn vẹn câu hỏi; trong thực nghiệm chính $B = 1000$. Đoạn ngữ cảnh này sau đó được đưa cho mô hình ngôn ngữ lớn để sinh câu trả lời. Đồ án tập trung vào bước truy hồi; bước sinh câu trả lời nằm ngoài phạm vi đánh giá.
+
+\textbf{Khó khăn đặc thù.} Một câu trả lời đầy đủ cho câu hỏi về xử phạt thường cần nhiều quy định nằm ở các vị trí khác nhau trong văn bản:
+\begin{itemize}
+  \item điểm mô tả hành vi vi phạm, cùng câu dẫn của khoản ghi mức phạt tiền;
+  \item khoản quy định hình thức xử phạt bổ sung, như tước quyền sử dụng giấy phép lái xe hoặc tịch thu phương tiện;
+  \item khoản quy định biện pháp khắc phục hậu quả;
+  \item điều quy định tạm giữ phương tiện.
+\end{itemize}
+Các quy định ở ba nhóm sau thường không nhắc lại nội dung hành vi mà chỉ dẫn chiếu tới điểm mô tả hành vi, theo mẫu ``Ngoài việc bị phạt tiền, người điều khiển xe thực hiện hành vi quy định tại điểm \ldots{} khoản \ldots{} Điều này còn bị \ldots''. Điều này gây ra hai hệ quả. Thứ nhất, các quy định đó ít trùng từ với câu hỏi nên khó được truy hồi trực tiếp. Thứ hai, cạnh dẫn chiếu đi \emph{từ} quy định hệ quả \emph{tới} điểm hành vi. Các phương pháp chỉ mở rộng theo chiều xuôi, như Legal KG~\cite{siddig2026legalkg}, đi từ đơn vị được truy hồi tới các đích mà nó dẫn chiếu, nên không với tới được các quy định này.
+
+\textbf{Ý tưởng.} StrucKG mở rộng theo cả chiều ngược: sau khi truy hồi được điểm mô tả hành vi, phương pháp nạp thêm các quy định dẫn chiếu tới điểm đó. Tuy nhiên, không phải mọi quy định dẫn chiếu tới một hành vi đều giúp trả lời câu hỏi về hành vi đó. Quy định về thủ tục xử phạt hay quy định loại trừ phạm vi áp dụng chỉ chiếm chỗ trong ngân sách ngữ cảnh. Vì vậy, mỗi cạnh dẫn chiếu được gán một nhãn theo vai trò của quy định nguồn, và chỉ những nhãn mang hậu quả pháp lý mới được đi theo.
+
+\textbf{Giai đoạn ngoại tuyến.} Hình~\ref{fig:kt-tien-xu-ly} mô tả bước tiền xử lý. Các văn bản luật dạng \texttt{.docx} được trích xuất một lần thành cấu trúc cây Phần, Chương, Mục, Điều, Khoản, Điểm. Các dẫn chiếu nội bộ (``quy định tại điểm a khoản 1 Điều này'') được phân giải thành cạnh nguồn $\rightarrow$ đích, chủ yếu bằng luật; mô hình Gemini chỉ được dùng cho các ca mơ hồ mà luật không phân giải được. Từ kết quả trích xuất chung này, StrucKG dựng ba thành phần:
+\begin{itemize}
+  \item corpus đơn vị cấp điểm của đồ thị Legal KG, trong đó mỗi điểm đi kèm câu dẫn của khoản chứa nó;
+  \item chỉ mục lai gồm BM25 trên văn bản đơn vị và chỉ mục dense BGE-M3 trên văn bản đơn vị có thêm breadcrumb;
+  \item chỉ mục dẫn chiếu ngược, trong đó mỗi cạnh mang một trong tám nhãn (Mục~\ref{sec:mo-rong-nguoc}).
+\end{itemize}
+
+\begin{figure}[htbp]
+  \centering
+  \input{Hinh_ve/kien_truc/so_do_0_tien_xu_ly_chung}
+  \caption{Tiền xử lý ngoại tuyến dùng chung. Văn bản luật được trích xuất một lần thành
+    \texttt{document.json}; từ đó mỗi hệ thống tạo đơn vị và chỉ mục riêng, với cùng bộ mã hoá.}
+  \label{fig:kt-tien-xu-ly}
+\end{figure}
+
+\textbf{Giai đoạn trực tuyến.} Hình~\ref{fig:kt-struckg} mô tả các bước xử lý một câu hỏi.
+
+\begin{figure}[htbp]
+  \centering
+  \input{Hinh_ve/kien_truc/so_do_4_struckg}
+  \caption{Kiến trúc StrucKG. Khối viền màu là thành phần khác với Legal KG: vector dense nhúng kèm
+    breadcrumb, truy hồi lai và mở rộng hai chiều. Hình trụ biểu diễn dữ liệu và chỉ mục.}
+  \label{fig:kt-struckg}
+\end{figure}
+
+\begin{enumerate}
+  \item \textbf{Truy hồi lai cấp điểm.} Đơn vị truy hồi là điểm, hoặc khoản nếu khoản không có điểm. Đơn vị nhỏ giúp tiết kiệm ngân sách so với chunk cấp Điều. Văn bản đem nhúng là breadcrumb (văn bản $>$ chương $>$ Điều N $>$ khoản $>$ điểm) ghép với văn bản đơn vị, để vector mang thông tin vị trí của điểm trong văn bản; văn bản đưa vào BM25 và vào ngữ cảnh giữ nguyên. Mỗi nhánh BM25 và dense lấy $2k$ ứng viên, rồi hai danh sách được hợp nhất bằng Reciprocal Rank Fusion:
+  \begin{equation}
+    \mathrm{RRF}(d) = \sum_{r \in \{\text{BM25},\, \text{dense}\}} \frac{1}{c + \mathrm{rank}_r(d)},
+    \label{eq:rrf}
+  \end{equation}
+  với $c = 60$, trong đó $\mathrm{rank}_r(d)$ là thứ hạng của đơn vị $d$ trong danh sách $r$. Phương pháp giữ $k = 30$ đơn vị có điểm cao nhất.
+  \item \textbf{Mở rộng hai chiều.} Với mỗi đơn vị được truy hồi, phương pháp lần lượt nạp các phần mở rộng sau:
+  \begin{itemize}
+    \item mở rộng ngược theo nhãn cạnh, gồm cả bước thứ hai từ cạnh tăng nặng (Mục~\ref{sec:mo-rong-nguoc});
+    \item mở rộng xuôi tới các đích mà đơn vị dẫn chiếu, như Legal KG.
+  \end{itemize}
+  Mỗi phần mở rộng được hiển thị kèm câu dẫn của khoản chứa nó, nơi thường ghi mức phạt. Mở rộng lên nút cha (khoản, điều chứa đơn vị) không được dùng: phần này tốn ngân sách mà không cải thiện kết quả trên tập phát triển.
+  \item \textbf{Ghép ngữ cảnh theo ngân sách.} Các đơn vị được xét theo thứ hạng. Một đơn vị được thêm vào nếu còn đủ ngân sách; ngay sau đó, các phần mở rộng của nó được thêm vào theo thứ tự trên, mỗi phần chỉ khi còn vừa ngân sách. Đơn vị không vừa thì bị bỏ qua, và phương pháp xét tiếp đơn vị sau. Câu đã có trong ngữ cảnh không bị tính lại. Cuối cùng, các câu được chọn được trình bày gom theo văn bản và theo điều, đúng thứ tự trong văn bản gốc.
+\end{enumerate}
+
+\section{Mở rộng dẫn chiếu ngược theo nhãn cạnh}
+\label{sec:mo-rong-nguoc}
+
+\textbf{Gán nhãn cạnh.} Xét mọi dẫn chiếu nội bộ đã phân giải $s \rightarrow t$ có nguồn $s$ nằm trong một điều và đích $t$ là khoản hoặc điểm. Mỗi cạnh được gán một nhãn $\ell(s \rightarrow t)$ theo vai trò của quy định nguồn $s$. Nhãn được gán bằng luật trên ba tín hiệu: tiêu đề điều chứa $s$, câu dẫn của khoản chứa $s$, và đoạn văn bản ngay trước dẫn chiếu. Các luật được xét theo thứ tự; luật khớp đầu tiên quyết định nhãn. Luật chỉ dựa vào văn phong chung của văn bản xử phạt, không dùng nhãn của bộ câu hỏi đánh giá. Bảng~\ref{tab:nhan-canh} liệt kê tám nhãn và chính sách mở rộng tương ứng.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Nhãn cạnh dẫn chiếu và chính sách mở rộng ngược}
+  \label{tab:nhan-canh}
+  \small
+  \begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.3cm}
+                  >{\raggedright\arraybackslash}p{7.2cm}
+                  >{\raggedright\arraybackslash}p{4.3cm}@{}}
+    \toprule
+    Nhãn & Quy định nguồn & Mở rộng ngược \\
+    \midrule
+    \textit{consequence} & Khoản ``Ngoài việc bị phạt tiền\ldots'', ``Tịch thu\ldots'', ``Tước quyền\ldots'', hoặc khoản, điểm có ``\ldots{} thì buộc\ldots'' & Luôn đi theo \\
+    \textit{preventive} & Điều ``Tạm giữ phương tiện\ldots'' hoặc câu dẫn ``Để ngăn chặn ngay\ldots'' & Luôn đi theo \\
+    \textit{aggravation} & Khoản phạt tiền có ``gây tai nạn'' hoặc ``tái phạm'' & Luôn đi theo, thêm bước thứ hai \\
+    \textit{other} & Không khớp luật nào & Luôn đi theo \\
+    \textit{competence} & Thẩm quyền xử phạt hoặc lập biên bản & Chỉ khi câu hỏi hỏi về thẩm quyền \\
+    \textit{owner} & Khoản phạt tiền ``Giao phương tiện hoặc để cho\ldots'' & Chỉ khi câu hỏi nói về chủ xe \\
+    \textit{procedure} & Thủ tục, nguyên tắc xử phạt & Không \\
+    \textit{exception} & ``trừ\ldots'', ``không áp dụng đối với\ldots'' ngay trước dẫn chiếu & Không \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\textbf{Mở rộng ngược.} Chỉ mục ngược lưu, với mỗi đích $t$, tập các cặp $(s, \ell)$ gồm nguồn dẫn chiếu tới $t$ và nhãn của cạnh. Khi đơn vị $u$ được truy hồi, phương pháp xét các dẫn chiếu trong cùng văn bản tới chính $u$, tới khoản chứa $u$, hoặc tới các điểm con của $u$. Nguồn $s$ được nạp nếu nhãn của cạnh cho phép theo Bảng~\ref{tab:nhan-canh}. Hai nhãn \textit{competence} và \textit{owner} phụ thuộc câu hỏi: chúng chỉ được đi theo khi câu hỏi chứa từ khoá tương ứng, chẳng hạn ``thẩm quyền'' hoặc ``chủ xe''. Hình~\ref{fig:kt-mo-rong-nguoc} minh hoạ chính sách này.
+
+\begin{figure}[htbp]
+  \centering
+  \input{Hinh_ve/kien_truc/so_do_5_struckg_mo_rong_nguoc}
+  \caption{Mở rộng ngược theo nhãn cạnh (minh hoạ). Mũi tên theo chiều mở rộng, từ đơn vị được
+    truy hồi tới quy định dẫn chiếu tới nó; nhãn của cạnh quyết định quy định đó có được nạp vào
+    ngữ cảnh hay không.}
+  \label{fig:kt-mo-rong-nguoc}
+\end{figure}
+
+\textbf{Bước thứ hai từ cạnh tăng nặng.} Khoản tăng nặng (gây tai nạn, tái phạm) thường có hình thức xử phạt bổ sung và biện pháp khắc phục riêng, được quy định ở một khoản khác dẫn chiếu tới chính khoản tăng nặng. Vì vậy, khi đi theo một cạnh \textit{aggravation} tới nguồn $s$, phương pháp mở rộng ngược thêm một bước từ $s$, chỉ giữ các nguồn có nhãn \textit{consequence} hoặc \textit{preventive}. Phương pháp dừng ở bước thứ hai.
+
+\end{document}

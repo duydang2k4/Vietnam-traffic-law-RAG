@@ -3,5 +3,6 @@ bm25s==0.3.17
 faiss-cpu==1.16.0
 sentence-transformers==6.3.0
 
-# Thesis figures (data/evaluation/make_thesis_figures.py).
+# Hình/bảng luận văn (scripts/evaluation/make_thesis_figures.py, scenario_v4/make_figures.py).
+# Phiên bản đầy đủ của môi trường đã chạy: requirements-lock.txt.
 matplotlib==3.11.2

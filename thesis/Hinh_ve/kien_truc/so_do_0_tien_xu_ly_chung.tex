@@ -1,0 +1,31 @@
+% Sơ đồ 0: tiền xử lý ngoại tuyến dùng chung cho bốn hệ thống. Cần kieu_so_do.tex.
+\begin{tikzpicture}[sodo]
+  % Hàng trên: trích xuất một lần
+  \node[vaora=3.0cm] (docx) at (1.6,3.6)
+    {\textbf{Văn bản luật (.docx)}\\Luật 35, 36/2024; NĐ 151, 168/2024; NĐ 94/2026; TT 38/2024, TT 65/2024 (kèm phụ lục)};
+  \node[buoc=3.0cm] (ext) at (5.15,3.6)
+    {\textbf{legal\_extractor}\\đọc cây Phần, Chương, Mục, Điều, Khoản, Điểm; phân giải dẫn chiếu bằng luật, Gemini cho ca mơ hồ};
+  \node[dulieu=3.0cm] (doc) at (8.7,3.6)
+    {\textbf{document.json}\\khối văn bản + cây cấu trúc + dẫn chiếu nguồn $\rightarrow$ đích};
+  \node[ghichu=3.0cm] (enc) at (12.25,3.6)
+    {\textbf{Mã hoá dùng chung}\\dense: \mbox{BGE-M3} (revision 5617a9f6) + FAISS\\BM25: bm25s};
+  \draw[mui] (docx) -- (ext);
+  \draw[mui] (ext) -- (doc);
+
+  % Hàng dưới: mỗi hệ thống tạo đơn vị riêng
+  \node[buoc=3.0cm, rieng=sdNaive, minimum height=1.9cm] (b1) at (1.6,0)
+    {\textbf{Cắt chunk 100 từ}\\cửa sổ $\sim$100 từ liên tiếp, cắt giữa các câu};
+  \node[buoc=3.0cm, rieng=sdStrucChunk, minimum height=1.9cm] (b2) at (5.15,0)
+    {\textbf{Cắt chunk theo Điều}\\breadcrumb + tối đa 3 trích đoạn đích dẫn chiếu};
+  \node[buoc=3.0cm, rieng=sdLegalKG, minimum height=1.9cm] (b3) at (8.7,0)
+    {\textbf{Dựng đồ thị Legal KG}\\nút điều, khoản, điểm, câu; cạnh \texttt{has\_*}, \texttt{cites\_*}};
+  \node[buoc=3.0cm, rieng=sdStrucKG, minimum height=1.9cm] (b4) at (12.25,0)
+    {\textbf{Phân loại cạnh dẫn chiếu}\\8 nhãn theo luật; chỉ mục ngược đích $\rightarrow$ nguồn};
+  \foreach \nut in {b1,b2,b3,b4}
+    \draw[mui] (doc.south) |- (8.7,1.75) -| (\nut.north);
+
+  \node[below=3pt of b1] {\textbf{Naive 100 từ}};
+  \node[below=3pt of b2] {\textbf{StrucChunk}};
+  \node[below=3pt of b3] {\textbf{Legal KG, StrucKG}};
+  \node[below=3pt of b4] {\textbf{StrucKG}};
+\end{tikzpicture}

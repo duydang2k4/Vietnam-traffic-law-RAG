@@ -22,7 +22,7 @@ Bản chính để đưa vào luận văn nằm trong [latex/](latex/), vẽ b�
 | `bang_so_sanh_bon_kien_truc.tex` | Bảng so sánh bốn kiến trúc (thay cho sơ đồ 6) |
 | `xem_truoc.tex` | Tài liệu mẫu ghép tất cả, kèm chú thích hình; biên dịch để xem trước |
 
-Cách đưa vào luận văn (đường dẫn tùy nơi bạn đặt thư mục):
+Luận văn trong `thesis/` dùng bản sao của các tệp này ở `thesis/Hinh_ve/kien_truc/`. Sau khi sửa tệp ở đây, chạy `python -m scripts.sync_thesis_assets` để chép sang (xem [thesis/README.md](../../thesis/README.md)). Cách đưa vào một tài liệu LaTeX khác (đường dẫn tùy nơi đặt thư mục):
 
 ```latex
 % preamble
@@ -48,9 +48,9 @@ Chú thích mẫu cho từng hình nằm trong `xem_truoc.tex`. Hình rộng kho
 
 Vì viền dày khác viền mảnh và nét đứt khác nét liền, in đen trắng vẫn đọc được.
 
-## Bản xem nhanh (PNG/SVG)
+## Bản xem nhanh (PNG/SVG/PDF)
 
-Các ảnh PNG/SVG bên dưới được vẽ bằng matplotlib, chỉ để xem nhanh trên GitHub hoặc VS Code. Nội dung giống bản TikZ, nhưng font không khớp luận văn. Cách vẽ lại:
+Các ảnh PNG/SVG/PDF bên dưới được vẽ bằng matplotlib, chỉ để xem nhanh trên GitHub hoặc VS Code. Nội dung giống bản TikZ, nhưng font không khớp luận văn. Cách vẽ lại:
 
 ```
 python -m scripts.evaluation.make_architecture_diagrams

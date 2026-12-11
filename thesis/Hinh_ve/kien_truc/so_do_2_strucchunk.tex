@@ -1,0 +1,31 @@
+% Sơ đồ 2: StrucChunk (strucchunk|article|hybrid|plain). Cần kieu_so_do.tex.
+\begin{tikzpicture}[sodo]
+  % Ngoại tuyến
+  \node[dulieu] (doc) at (1.25,3.7) {\textbf{document.json}\\cây cấu trúc + dẫn chiếu đã phân giải};
+  \node[buoc=4.4cm, rieng=sdStrucChunk, right=0.8cm of doc] (cat)
+    {\textbf{Cắt chunk theo Điều}\\breadcrumb + nội dung Điều + tối đa 3 trích đoạn đích dẫn chiếu (200 ký tự); Điều dài tách theo độ dài};
+  \node[dulieu, right=0.8cm of cat] (cm) {\textbf{Chỉ mục kép}\\BM25 (bm25s)\\+ dense \mbox{BGE-M3}\\+ FAISS};
+  \draw[mui] (doc) -- (cat);
+  \draw[mui] (cat) -- (cm);
+
+  % Trực tuyến
+  \node[vaora, minimum height=2.1cm] (q) at (1.25,0) {\textbf{Câu hỏi}\\tình huống, tiếng Việt};
+  \node[buoc, rieng=sdStrucChunk, minimum height=2.1cm] (th) at (4.1,0)
+    {\textbf{Truy hồi hybrid}\\BM25 và dense, mỗi bên $2\times$ top-$k$; hợp nhất RRF ($k=60$); lấy 30 chunk};
+  \node[buoc, khongco, minimum height=2.1cm] (mr) at (6.95,0)
+    {\textbf{Không mở rộng}\\trích đoạn dẫn chiếu đã nằm sẵn trong chunk};
+  \node[buoc, minimum height=2.1cm] (gh) at (9.8,0) {\textbf{Ghép ngữ cảnh}\\theo thứ hạng tới hết 1000 từ; chunk không vừa thì bỏ qua};
+  \node[vaora, minimum height=2.1cm] (ra) at (12.65,0) {\textbf{Ngữ cảnh}\\đưa vào LLM sinh câu trả lời};
+  \draw[mui] (q) -- (th);
+  \draw[mui] (th) -- (mr);
+  \draw[mui] (mr) -- (gh);
+  \draw[mui] (gh) -- (ra);
+  \draw[mui] (cm.south) |- (4.1,1.85) -- (th.north);
+
+  \begin{scope}[on background layer]
+    \node[pha, fit={(doc) (cat) (cm) (-0.1,3.7) (13.9,3.7)}] (p1) {};
+    \node[pha, fit={(q) (th) (mr) (gh) (ra) (-0.1,0) (13.9,0)}] (p2) {};
+  \end{scope}
+  \node[tenpha] at (p1.west) {Ngoại tuyến};
+  \node[tenpha] at (p2.west) {Trực tuyến};
+\end{tikzpicture}

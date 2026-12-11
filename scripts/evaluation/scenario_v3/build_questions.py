@@ -22,6 +22,7 @@ import re
 import sys
 from pathlib import Path
 
+from ..safe_io import write_human_file
 from .build_candidates import DATA, ROOT, Doc
 
 NUMBERED = re.compile(r"\b(?:Điều|khoản|điểm)\s+(?:\d+|[a-zđ]\b)", re.IGNORECASE)
@@ -54,6 +55,8 @@ def main(argv=None) -> int:
     parser.add_argument("--draft", type=Path, default=DATA / "questions_draft.json")
     parser.add_argument("--output", type=Path, default=ROOT / "data/evaluation/reference_questions_v3.json")
     parser.add_argument("--review", type=Path, default=DATA / "review.md")
+    parser.add_argument("--overwrite-review", action="store_true",
+                        help="Ghi đè phiếu duyệt đã có (mặc định giữ nguyên vì có thể chứa nhãn đã duyệt).")
     parser.add_argument("--max-copy", type=int, default=8)
     args = parser.parse_args(argv)
     draft = json.loads(args.draft.read_text(encoding="utf-8"))
@@ -100,7 +103,7 @@ def main(argv=None) -> int:
     header = ("# Duyệt bộ câu hỏi tình huống v3 (pilot)\n\n"
               "Với mỗi câu: tick các nhãn đúng và cần thiết; ghi nhãn thiếu (node id hoặc mô tả), "
               "câu hỏi mơ hồ, hoặc nhãn bị loại nhưng thực ra cần.\n\n---\n")
-    args.review.write_text(header + "\n".join(review) + "\n", encoding="utf-8")
+    write_human_file(args.review, header + "\n".join(review) + "\n", overwrite=args.overwrite_review)
     from collections import Counter
     print(json.dumps({"questions": len(out), "by_type": dict(Counter(q["type"] for q in out)),
                       "single_chunk": sum(q["source_target_chunk_overlap"] for q in out),

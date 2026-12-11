@@ -17,6 +17,7 @@ import json
 import sys
 from pathlib import Path
 
+from ..safe_io import write_human_file
 from ..scenario_v3.build_questions import NUMBERED, longest_common_run, words
 from .sample_seeds import OUT
 
@@ -42,6 +43,8 @@ def main(argv=None) -> int:
     parser.add_argument("--draft", type=Path, default=OUT / "questions_draft.json")
     parser.add_argument("--seeds", type=Path, default=OUT / "seeds.json")
     parser.add_argument("--max-copy", type=int, default=7)
+    parser.add_argument("--overwrite-blind", action="store_true",
+                        help="Ghi đè blind_labelling.md đã có (mặc định giữ nguyên vì chứa nhãn mù đã điền).")
     args = parser.parse_args(argv)
 
     seeds = {s["seed_id"]: s for s in json.loads(args.seeds.read_text(encoding="utf-8"))["seeds"]}
@@ -61,7 +64,7 @@ def main(argv=None) -> int:
     for qid in BLIND:
         lines += ["---", f"### {qid}", "", f"**Câu hỏi:** {by_id[qid]['question']}", "",
                   "**Quy định cần tìm (bạn ghi):**", "", "- ", "", "**Ghi chú:**", ""]
-    (OUT / "blind_labelling.md").write_text("\n".join(lines), encoding="utf-8")
+    write_human_file(OUT / "blind_labelling.md", "\n".join(lines), overwrite=args.overwrite_blind)
     for e in errors:
         print(e, file=sys.stderr)
     print(json.dumps({"questions": len(questions), "errors": len(errors), "blind": len(BLIND)}, ensure_ascii=False))

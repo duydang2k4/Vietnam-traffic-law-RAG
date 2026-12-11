@@ -75,6 +75,8 @@ def label_of(doc, node_id: str) -> str:
 
 
 def sample(args) -> int:
+    if (args.output / "review.md").is_file() and not args.overwrite:
+        raise ValueError(f"{args.output / 'review.md'} đã có (có thể đã gán nhãn); chọn --output khác hoặc thêm --overwrite.")
     docs = load_edges(args.extracted)
     gold = gold_nodes(args.questions)
     used = {(x["document"], x["source"], x["target"]) for path in args.exclude_sample
@@ -194,6 +196,8 @@ def main(argv=None) -> int:
     parser.add_argument("--per-label", type=int, default=13)
     parser.add_argument("--seed", default="edges-v1")
     parser.add_argument("--score-name", default="score.json")
+    parser.add_argument("--overwrite", action="store_true",
+                        help="sample: ghi đè sample.json/review.md đã có (mặc định từ chối vì có thể đã gán nhãn).")
     parser.add_argument("--exclude-sample", type=Path, action="append", default=[],
                         help="sample.json của mẫu trước: không lấy lại các cạnh đó.")
     args = parser.parse_args(argv)
