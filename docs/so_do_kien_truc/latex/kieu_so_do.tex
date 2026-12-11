@@ -1,0 +1,41 @@
+% Kiểu dùng chung cho các sơ đồ kiến trúc (TikZ).
+% Nạp một lần trong preamble, sau \usepackage{tikz}:
+%   \input{so_do_kien_truc/latex/kieu_so_do}
+% Màu bốn hệ thống trùng với màu trong các biểu đồ kết quả. Cỡ chữ trong hình cố định (9 pt),
+% không phụ thuộc cỡ chữ thân bài, để bố cục khối không đổi khi đổi lớp tài liệu.
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit,backgrounds,calc,babel}
+
+\definecolor{sdNaive}{HTML}{F2A600}
+\definecolor{sdStrucChunk}{HTML}{00B894}
+\definecolor{sdLegalKG}{HTML}{F47230}
+\definecolor{sdStrucKG}{HTML}{257DE0}
+\definecolor{sdVien}{HTML}{555555}
+\definecolor{sdNen}{HTML}{F2F2F2}
+\definecolor{sdKhung}{HTML}{AAAAAA}
+
+\tikzset{
+  % áp cho cả hình
+  sodo/.style={font=\fontsize{9}{11}\selectfont, >={Stealth[length=2mm,width=1.5mm]}},
+  % bước xử lý
+  buoc/.style={rectangle, rounded corners=1.5pt, draw=sdVien, fill=sdNen, line width=0.5pt,
+               align=center, text width=#1, inner xsep=3pt, inner ysep=4pt, minimum height=1.5cm},
+  buoc/.default=2.3cm,
+  % đầu vào / đầu ra
+  vaora/.style={buoc=#1, fill=white, rounded corners=7pt},
+  vaora/.default=2.3cm,
+  % dữ liệu, chỉ mục
+  dulieu/.style={cylinder, shape border rotate=90, aspect=0.15, draw=sdVien, fill=white,
+                 line width=0.5pt, align=center, text width=#1, inner sep=3pt},
+  dulieu/.default=2.3cm,
+  % bước đặc trưng của một hệ thống: viền màu, dày hơn (in đen trắng vẫn phân biệt được)
+  rieng/.style={draw=#1, fill=#1!10, line width=1pt},
+  % bước không có
+  khongco/.style={dashed, fill=white},
+  ghichu/.style={draw=sdKhung, dashed, align=left, text width=#1, inner sep=4pt, font=\fontsize{8}{10}\selectfont},
+  ghichu/.default=3cm,
+  mui/.style={->, draw=sdVien, line width=0.6pt},
+  muirieng/.style={->, draw=#1, line width=1pt},
+  % khung giai đoạn (ngoại tuyến / trực tuyến) và nhãn dọc bên trái
+  pha/.style={draw=sdKhung, dash pattern=on 2pt off 2pt, rounded corners=3pt, inner sep=6pt},
+  tenpha/.style={rotate=90, anchor=south, font=\fontsize{8}{10}\selectfont\itshape, text=sdVien},
+}

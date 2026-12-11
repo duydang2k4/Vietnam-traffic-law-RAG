@@ -1,0 +1,48 @@
+% Sơ đồ 5: mở rộng ngược của StrucKG theo nhãn cạnh (minh hoạ). Cần kieu_so_do.tex.
+% Mũi tên theo chiều mở rộng: từ đơn vị được truy hồi tới quy định dẫn chiếu tới nó.
+\begin{tikzpicture}[sodo,
+    dieukien/.style={muirieng=sdStrucKG, dash pattern=on 3pt off 2pt},
+    bo/.style={draw=sdVien!70, line width=0.8pt, dotted},
+    dauX/.style={fill=white, inner sep=0.5pt, font=\fontsize{10}{12}\selectfont, text=sdVien}]
+  % Đơn vị được truy hồi
+  \node[buoc=3.4cm, rieng=sdStrucKG, minimum height=1.6cm] (hit) at (6.9,0)
+    {\textbf{Đơn vị được truy hồi}\\điểm mô tả hành vi vi phạm (đích của các dẫn chiếu)};
+
+  % Luôn đi theo
+  \node[buoc=3.0cm, rieng=sdStrucKG, minimum height=2.1cm] (c1) at (1.6,3.2)
+    {\textbf{consequence}\\hình thức xử phạt bổ sung hoặc biện pháp khắc phục hậu quả cho hành vi ở đích};
+  \node[buoc=3.0cm, rieng=sdStrucKG, minimum height=2.1cm] (c2) at (5.15,3.2)
+    {\textbf{preventive}\\biện pháp ngăn chặn áp dụng khi có hành vi ở đích, như tạm giữ phương tiện};
+  \node[buoc=3.0cm, rieng=sdStrucKG, minimum height=2.1cm] (c3) at (8.7,3.2)
+    {\textbf{other}\\quy định liên quan tới hành vi ở đích, không thuộc các vai trò khác};
+  \node[buoc=3.0cm, rieng=sdStrucKG, minimum height=2.1cm] (c4) at (12.25,3.2)
+    {\textbf{aggravation}\\hành vi ở đích kèm tình tiết tăng nặng (gây tai nạn, tái phạm)};
+  \foreach \nut in {c1,c2,c3,c4}
+    \draw[muirieng=sdStrucKG] (hit.north) |- (6.9,1.6) -| (\nut.south);
+
+  % Bước 2 từ aggravation
+  \node[buoc=3.0cm, rieng=sdStrucKG, minimum height=1.6cm] (hop) at (12.25,0)
+    {\textbf{Bước 2}\\hệ quả và biện pháp ngăn chặn của trường hợp tăng nặng};
+  \draw[muirieng=sdStrucKG] ([xshift=1cm]c4.south) -- ([xshift=1cm]hop.north);
+
+  % Theo điều kiện câu hỏi
+  \node[buoc=3.0cm, rieng=sdStrucKG, dashed, minimum height=2.5cm] (d1) at (1.6,-3.2)
+    {\textbf{competence}\\chức danh có thẩm quyền xử phạt hành vi ở đích; nạp khi câu hỏi hỏi về thẩm quyền};
+  \node[buoc=3.0cm, rieng=sdStrucKG, dashed, minimum height=2.5cm] (d2) at (5.15,-3.2)
+    {\textbf{owner}\\trách nhiệm của chủ xe giao xe cho người vi phạm; nạp khi câu hỏi nói về chủ xe};
+  \draw[dieukien] ($(hit.south)+(-0.5,0)$) |- (1.6,-1.6) -- (d1.north);
+  \draw[dieukien] ($(hit.south)+(-0.5,0)$) |- (5.15,-1.6) -- (d2.north);
+
+  % Không đi theo
+  \node[buoc=3.0cm, khongco, minimum height=2.5cm] (d3) at (8.7,-3.2)
+    {\textbf{procedure}\\thủ tục, nguyên tắc xử phạt chung, không riêng cho hành vi ở đích};
+  \node[buoc=3.0cm, khongco, minimum height=2.5cm] (d4) at (12.25,-3.2)
+    {\textbf{exception}\\quy định loại trừ trường hợp ở đích khỏi phạm vi áp dụng của nó};
+  \draw[bo] ($(hit.south)+(0.5,0)$) |- (8.7,-1.6) -- node[dauX] {$\times$} (d3.north);
+  \draw[bo] ($(hit.south)+(0.5,0)$) |- (12.25,-1.6) -- node[dauX] {$\times$} (d4.north);
+
+  % Chú giải
+  \draw[muirieng=sdStrucKG, -] (0,0.55) -- (0.8,0.55) node[right] {luôn nạp};
+  \draw[dieukien, -] (0,0) -- (0.8,0) node[right] {nạp khi câu hỏi liên quan};
+  \draw[bo] (0,-0.55) -- (0.8,-0.55) node[right] {không nạp};
+\end{tikzpicture}

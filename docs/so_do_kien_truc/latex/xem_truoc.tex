@@ -1,0 +1,82 @@
+% Tài liệu xem trước: biên dịch để xem toàn bộ sơ đồ với chú thích mẫu.
+% Chạy được bằng pdfLaTeX (mặc định của Overleaf), XeLaTeX hoặc LuaLaTeX.
+% Lề giống luận văn thường gặp (trái 3,5 cm, phải 2 cm) để kiểm tra hình có vừa khổ không.
+\documentclass[12pt,a4paper]{article}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[utf8]{inputenc}
+  \usepackage[T5]{fontenc}
+  \IfFileExists{t5qtm.fd}{\usepackage{tgtermes}}{}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf, UprightFont=*-regular, BoldFont=*-bold, ItalicFont=*-italic, BoldItalicFont=*-bolditalic]
+\fi
+\usepackage[vietnamese]{babel}
+\usepackage[a4paper,left=3.5cm,right=2cm,top=2.5cm,bottom=2.5cm]{geometry}
+\usepackage{booktabs,array,caption}
+\usepackage{tikz}
+\input{kieu_so_do}
+
+\begin{document}
+
+\begin{figure}[p]
+  \centering
+  \input{so_do_0_tien_xu_ly_chung}
+  \caption{Tiền xử lý ngoại tuyến dùng chung. Văn bản luật được trích xuất một lần thành
+    \texttt{document.json}; từ đó mỗi hệ thống tạo đơn vị và chỉ mục riêng, với cùng bộ mã hoá.}
+  \label{fig:kt-tien-xu-ly}
+\end{figure}
+
+\begin{figure}[p]
+  \centering
+  \input{so_do_1_naive_100_tu}
+  \caption{Kiến trúc Naive 100 từ (baseline tham chiếu). Khối viền màu: bước đặc trưng của hệ thống;
+    khối nét đứt: bước không có; hình trụ: dữ liệu và chỉ mục.}
+  \label{fig:kt-naive}
+\end{figure}
+
+\begin{figure}[p]
+  \centering
+  \input{so_do_2_strucchunk}
+  \caption{Kiến trúc StrucChunk. Mỗi chunk là một Điều, mở đầu bằng breadcrumb
+    \emph{văn bản $>$ chương $>$ Điều N: tiêu đề}; thông tin dẫn chiếu chỉ có dưới dạng trích đoạn
+    trong chunk, không mở rộng sau truy hồi.}
+  \label{fig:kt-strucchunk}
+\end{figure}
+
+\begin{figure}[p]
+  \centering
+  \input{so_do_3_legal_kg}
+  \caption{Kiến trúc Legal KG. Truy hồi đơn vị cấp điểm rồi mở rộng một bước theo chiều xuôi:
+    nút cha và đích của các cạnh dẫn chiếu.}
+  \label{fig:kt-legal-kg}
+\end{figure}
+
+\begin{figure}[p]
+  \centering
+  \input{so_do_4_struckg}
+  \caption{Kiến trúc StrucKG (đề xuất). So với Legal KG: vector dense nhúng kèm breadcrumb, truy hồi
+    hybrid và thêm mở rộng ngược có lọc theo nhãn cạnh (Hình~\ref{fig:kt-mo-rong-nguoc}).
+    Mở rộng lên nút cha không dùng.}
+  \label{fig:kt-struckg}
+\end{figure}
+
+\begin{figure}[p]
+  \centering
+  \input{so_do_5_struckg_mo_rong_nguoc}
+  \caption{Mở rộng ngược của StrucKG theo nhãn cạnh (minh hoạ). Mũi tên theo chiều mở rộng, từ đơn
+    vị được truy hồi tới quy định dẫn chiếu tới nó; nhãn của cạnh quyết định quy định đó có được
+    nạp vào ngữ cảnh hay không.}
+  \label{fig:kt-mo-rong-nguoc}
+\end{figure}
+
+\begin{table}[p]
+  \centering
+  \caption{So sánh bốn kiến trúc theo từng bước. Cả bốn ghép ngữ cảnh theo thứ hạng trong cùng
+    ngân sách 1000 từ.}
+  \label{tab:kt-so-sanh}
+  \small
+  \input{bang_so_sanh_bon_kien_truc}
+\end{table}
+
+\end{document}

@@ -1,0 +1,36 @@
+% Sơ đồ 4: StrucKG, phương pháp đề xuất (struckg|point|full). Cần kieu_so_do.tex.
+\begin{tikzpicture}[sodo]
+  % Ngoại tuyến
+  \node[dulieu] (doc) at (1.25,3.9) {\textbf{document.json}\\cây cấu trúc + dẫn chiếu đã phân giải};
+  \node[buoc=2.5cm, right=0.6cm of doc] (kg)
+    {\textbf{Đồ thị Legal KG}\\dùng lại corpus điểm, khoản};
+  \node[dulieu=3.0cm, rieng=sdStrucKG, right=0.6cm of kg] (hy)
+    {\textbf{Chỉ mục hybrid}\\BM25: văn bản đơn vị\\dense BGE-M3: breadcrumb + văn bản đơn vị};
+  \node[dulieu=2.6cm, rieng=sdStrucKG, right=0.8cm of hy] (ng)
+    {\textbf{Chỉ mục ngược}\\đích $\rightarrow$ nguồn dẫn chiếu, mỗi cạnh 1 trong 8 nhãn};
+  \draw[mui] (doc) -- (kg);
+  \draw[mui] (kg) -- (hy);
+  \draw[mui] (kg.north) -- ++(0,1.15) -| (ng.north);
+
+  % Trực tuyến
+  \node[vaora, minimum height=2.9cm] (q) at (1.25,0) {\textbf{Câu hỏi}\\tình huống, tiếng Việt};
+  \node[buoc, rieng=sdStrucKG, minimum height=2.9cm] (th) at (4.1,0)
+    {\textbf{Truy hồi hybrid}\\BM25 và dense, mỗi bên $2\times$ top-$k$; hợp nhất RRF ($k=60$); lấy 30 đơn vị};
+  \node[buoc, rieng=sdStrucKG, minimum height=2.9cm] (mr) at (6.95,0)
+    {\textbf{Mở rộng hai chiều}\\ngược, lọc theo nhãn cạnh; bước 2 từ \textit{aggravation}; xuôi theo \texttt{cites\_*}};
+  \node[buoc, minimum height=2.9cm] (gh) at (9.8,0) {\textbf{Ghép ngữ cảnh}\\theo thứ hạng tới hết 1000 từ; phần mở rộng vào sau đơn vị gốc};
+  \node[vaora, minimum height=2.9cm] (ra) at (12.65,0) {\textbf{Ngữ cảnh}\\đưa vào LLM sinh câu trả lời};
+  \draw[mui] (q) -- (th);
+  \draw[mui] (th) -- (mr);
+  \draw[mui] (mr) -- (gh);
+  \draw[mui] (gh) -- (ra);
+  \draw[mui] (hy.south) |- (4.1,2.2) -- (th.north);
+  \draw[muirieng=sdStrucKG] (ng.south) |- (6.95,1.85) -- (mr.north);
+
+  \begin{scope}[on background layer]
+    \node[pha, fit={(doc) (kg) (hy) (ng) (-0.1,3.9) (13.9,5.95)}] (p1) {};
+    \node[pha, fit={(q) (th) (mr) (gh) (ra) (-0.1,0) (13.9,0)}] (p2) {};
+  \end{scope}
+  \node[tenpha] at (p1.west) {Ngoại tuyến};
+  \node[tenpha] at (p2.west) {Trực tuyến};
+\end{tikzpicture}
