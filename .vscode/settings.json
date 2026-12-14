@@ -1,3 +1,24 @@
 {
-    "python.terminal.useEnvFile": true
+    "python.terminal.useEnvFile": true,
+
+    // LaTeX Workshop: luôn biên dịch cả quyển thesis/DoAn.tex, kể cả khi đang sửa một chương (subfiles)
+    "latex-workshop.latex.rootFile.useSubFile": false,
+    "latex-workshop.latex.rootFile.doNotPrompt": true,
+    "latex-workshop.latex.autoBuild.run": "onSave",
+    "latex-workshop.latex.recipe.default": "first",
+    "latex-workshop.latex.recipes": [
+        { "name": "Đầy đủ (pdflatex → bibtex → pdflatex ×2)", "tools": ["pdflatex", "bibtex", "pdflatex", "pdflatex"] },
+        { "name": "Nhanh (pdflatex 1 lần)", "tools": ["pdflatex"] }
+    ],
+    // Không dùng latexmk: Perl trên Windows lỗi với đường dẫn có dấu (Đồ_án)
+    "latex-workshop.latex.tools": [
+        { "name": "pdflatex", "command": "pdflatex", "args": ["-synctex=1", "-interaction=nonstopmode", "-file-line-error", "%DOCFILE%"] },
+        { "name": "bibtex", "command": "bibtex", "args": ["%DOCFILE%"] },
+        { "name": "glossaries", "command": "makeglossaries-lite", "args": ["%DOCFILE%"] }
+    ],
+    "latex-workshop.latex.outDir": "%DIR%",
+    "latex-workshop.view.pdf.viewer": "tab",
+    "latex-workshop.synctex.afterBuild.enabled": true,
+    "latex-workshop.latex.autoClean.run": "never",
+    "latex-workshop.message.warning.show": false
 }
