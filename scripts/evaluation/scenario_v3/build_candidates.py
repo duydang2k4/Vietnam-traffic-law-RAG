@@ -50,7 +50,7 @@ def order_key(seed: str, *parts: str) -> str:
 
 
 class Doc:
-    def __init__(self, stem: str, extracted: Path = ROOT / "data/extracted"):
+    def __init__(self, stem: str, extracted: Path = ROOT / "data/ban_goc_20261210/extracted"):
         self.stem = stem
         data = json.loads((extracted / stem / "document.json").read_text(encoding="utf-8"))
         self.filename = data["source"]["filename"]

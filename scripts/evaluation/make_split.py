@@ -60,8 +60,8 @@ def make_split(questions: list[dict], dev_share: float, seed: str, stratify: str
 
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("--questions", type=Path, default=ROOT / "data/evaluation/reference_questions_v2.json")
-    parser.add_argument("--output", type=Path, default=ROOT / "data/evaluation/split_v2.json")
+    parser.add_argument("--questions", type=Path, default=ROOT / "data/ban_goc_20261210/evaluation/reference_questions_v2.json")
+    parser.add_argument("--output", type=Path, default=ROOT / "data/ban_goc_20261210/evaluation/split_v2.json")
     parser.add_argument("--dev-share", type=float, default=1 / 3)
     parser.add_argument("--dev-count", type=int, help="Số câu dev mục tiêu (thay cho --dev-share).")
     parser.add_argument("--stratify", choices=("document", "type"), default="document")

@@ -1,61 +1,64 @@
 import contextlib
-import hashlib
 import io
 import json
+import shutil
 import tempfile
 import unittest
+from argparse import Namespace
 from pathlib import Path
 from unittest import mock
 
 from scripts import reproduce
 
 
-def write_doc(extracted: Path, raw: Path, name: str, content: bytes, sha: str | None = None) -> None:
-    (raw / name).write_bytes(content)
-    folder = extracted / Path(name).stem
-    folder.mkdir(parents=True)
-    source = {"filename": name, "sha256": sha or hashlib.sha256(content).hexdigest()}
-    (folder / "document.json").write_text(json.dumps({"source": source}), encoding="utf-8")
+def args(**kw):
+    base = dict(download_model=False, batch_size=4, results_dir=reproduce.RESULTS)
+    return Namespace(**{**base, **kw})
 
 
-class RawGuardTests(unittest.TestCase):
-    def setUp(self):
-        self.temp = tempfile.TemporaryDirectory()
-        base = Path(self.temp.name)
-        self.raw, self.extracted = base / "raw", base / "extracted"
-        self.raw.mkdir()
-        self.extracted.mkdir()
+class ReproduceTests(unittest.TestCase):
+    def test_all_runs_cpu_stages_only(self):
+        self.assertEqual(reproduce.ALL, ("extract", "questions", "report", "check"))
 
-    def tearDown(self):
-        self.temp.cleanup()
+    def test_main_pipeline_reads_and_writes_main_folders(self):
+        extract = reproduce.commands("extract", args())
+        self.assertEqual(extract[0][:5], ["scripts.legal_extractor", "--input", str(reproduce.RAW),
+                                          "--output", str(reproduce.EXTRACTED)])
+        self.assertIn("length", extract[1])
+        compare = next(s for s in reproduce.commands("compare", args()) if isinstance(s, list))
+        self.assertEqual(compare[compare.index("--questions") + 1], str(Path("data/evaluation/reference_questions_test_122.json")))
+        self.assertEqual(compare[compare.index("--output") + 1], str(reproduce.RESULTS / "comparison_122.json"))
+        self.assertTrue((reproduce.ROOT / reproduce.DEV_REPORT).is_file())
+        index = reproduce.commands("index", args(batch_size=2))
+        self.assertEqual(index[0][index[0].index("--batch-size") + 1], "1")
+        self.assertTrue(all(step[step.index("--batch-size") + 1] == "2" for step in index[1:]))
 
-    def test_matching_sources_pass(self):
-        write_doc(self.extracted, self.raw, "a.docx", b"a")
-        write_doc(self.extracted, self.raw, "b.docx", b"b")
-        (self.raw / "~$a.docx").write_bytes(b"lock")
-        self.assertEqual(reproduce.raw_mismatch(self.raw, self.extracted), [])
-
-    def test_missing_extra_and_changed_sources_are_reported(self):
-        write_doc(self.extracted, self.raw, "a.docx", b"a")
-        write_doc(self.extracted, self.raw, "b.docx", b"b", sha="0" * 64)
-        write_doc(self.extracted, self.raw, "c.docx", b"c")
-        (self.raw / "c.docx").unlink()
-        (self.raw / "moi.docx").write_bytes(b"new")
-        self.assertEqual(reproduce.raw_mismatch(self.raw, self.extracted),
-                         ["thiếu c.docx", "thừa moi.docx", "khác nội dung b.docx"])
-
-    def test_extract_stops_before_running_on_mismatch(self):
-        (self.raw / "moi.docx").write_bytes(b"new")
-        err = io.StringIO()
-        with mock.patch.object(reproduce, "run") as run, contextlib.redirect_stderr(err):
-            code = reproduce.main(["extract", "--raw-dir", str(self.raw)])
-        self.assertEqual(code, 1)
+    def test_dry_run_executes_nothing(self):
+        out = io.StringIO()
+        with mock.patch.object(reproduce.subprocess, "run") as run, \
+                mock.patch.object(reproduce.migrate, "questions") as questions, contextlib.redirect_stdout(out):
+            self.assertEqual(reproduce.main(["all", "index", "compare", "--dry-run"]), 0)
         run.assert_not_called()
-        self.assertIn("refresh_122", err.getvalue())
-        self.assertIn(reproduce.ORIGINAL_RAW_COMMIT, err.getvalue())
+        questions.assert_not_called()
+        self.assertIn("migrate_test_122.questions()", out.getvalue())
 
-    def test_all_does_not_extract(self):
-        self.assertNotIn("extract", reproduce.ALL)
+    def test_diff_results(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            ref, new = Path(tmp) / "ref", Path(tmp) / "new"
+            ref.mkdir()
+            new.mkdir()
+            data = {"per_question": {"x|q": [{"id": "A", "coverage@1000w": 0.5}]}}
+            (ref / "comparison_122.json").write_text(json.dumps(data), encoding="utf-8")
+            shutil.copy(ref / "comparison_122.json", new / "comparison_122.json")
+            with contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(reproduce.diff_results(new, ref, "coverage@1000w"), 0)
+                data["per_question"]["x|q"][0]["coverage@1000w"] = 0.4
+                (new / "comparison_122.json").write_text(json.dumps(data), encoding="utf-8")
+                self.assertEqual(reproduce.diff_results(new, ref, "coverage@1000w"), 1)
+
+    def test_diff_refuses_committed_results(self):
+        with self.assertRaises(SystemExit), contextlib.redirect_stderr(io.StringIO()):
+            reproduce.main(["diff"])
 
 
 if __name__ == "__main__":

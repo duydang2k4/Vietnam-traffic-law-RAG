@@ -9,7 +9,7 @@ Các tệp sau được **chép từ `docs/`** bằng `python -m scripts.sync_th
 | Thư mục | Nguồn | Cách dùng |
 |---|---|---|
 | `Hinh_ve/kien_truc/*.tex` | `docs/so_do_kien_truc/latex/` (TikZ) | `\input{Hinh_ve/kien_truc/so_do_4_struckg}` trong `figure`; `kieu_so_do.tex` đã nạp trong preamble |
-| `Hinh_ve/ket_qua/hinh_*.pdf` | `docs/thesis_results/bo_test_gop_122/` | `\includegraphics[width=\linewidth]{Hinh_ve/ket_qua/hinh_1_ket_qua_chinh.pdf}` |
+| `Hinh_ve/ket_qua/hinh_*.pdf` | `docs/thesis_results/bo_test_122/` | `\includegraphics[width=\linewidth]{Hinh_ve/ket_qua/hinh_1_ket_qua_chinh.pdf}` |
 | `Bang/ket_qua/bang_*.tex` | CSV trong `docs/thesis_results/` | chỉ có `tabular` (booktabs); tự viết `table`, `\caption`, `\label` trong chương |
 
 Ví dụ chèn bảng kết quả chính:
@@ -24,6 +24,6 @@ Ví dụ chèn bảng kết quả chính:
 \end{table}
 ```
 
-Bảng rộng như bảng 1 cần `\resizebox` (gói `graphicx`, đã nạp) hoặc bỏ bớt cột trong bản sao riêng. Số liệu và cách diễn giải từng hình/bảng nằm trong `docs/thesis_results/bo_test_gop_122/bao_cao.md`.
+Bảng rộng như bảng 1 cần `\resizebox` (gói `graphicx`, đã nạp) hoặc bỏ bớt cột trong bản sao riêng. Số liệu và cách diễn giải từng hình/bảng nằm trong `docs/thesis_results/bo_test_122/bao_cao.md`.
 
 Tệp sinh khi biên dịch (`*.aux`, `*.log`, `DoAn.pdf`, …) bị bỏ qua trong git.

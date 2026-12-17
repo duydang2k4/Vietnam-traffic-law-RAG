@@ -189,9 +189,9 @@ def main(argv=None) -> int:
     configure_console()
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("command", choices=("sample", "score"))
-    parser.add_argument("--extracted", type=Path, default=Path("data/extracted"))
+    parser.add_argument("--extracted", type=Path, default=Path("data/ban_goc_20261210/extracted"))
     parser.add_argument("--questions", type=Path, action="append",
-                        default=[Path("data/evaluation/reference_questions_v3.json")])
+                        default=[Path("data/ban_goc_20261210/evaluation/reference_questions_v3.json")])
     parser.add_argument("--output", type=Path, default=OUT)
     parser.add_argument("--per-label", type=int, default=13)
     parser.add_argument("--seed", default="edges-v1")

@@ -56,8 +56,8 @@ def main(argv=None) -> int:
 
     configure_console()
     parser = argparse.ArgumentParser(description="Tạo chunk cố định theo số ký tự (baseline).")
-    parser.add_argument("--input", type=Path, default=Path("data/extracted"))
-    parser.add_argument("--output", type=Path, default=Path("data/baselines/fixed500"))
+    parser.add_argument("--input", type=Path, default=Path("data/ban_goc_20261210/extracted"))
+    parser.add_argument("--output", type=Path, default=Path("data/ban_goc_20261210/baselines/fixed500"))
     parser.add_argument("--size", type=int, default=500)
     args = parser.parse_args(argv)
     if args.input.resolve() == args.output.resolve():

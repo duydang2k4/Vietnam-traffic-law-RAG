@@ -1,4 +1,4 @@
-"""Kiểm tra nhãn và dữ liệu đầu vào của bộ hậu kiểm."""
+"""Kiểm tra bộ test 122 câu đã chuyển sang kho văn bản ngày 17/12/2026."""
 import csv
 import hashlib
 import tempfile
@@ -6,13 +6,13 @@ import unittest
 from collections import Counter
 from pathlib import Path
 
-from scripts.evaluation.refresh_122 import CSV, DATA, EVAL, OUT, QUESTIONS, TEST, load
+from scripts.evaluation.migrate_test_122 import CSV, EVAL, ORIGINAL, QUESTIONS, RAW, TEST, load
 from scripts.legal_extractor.__main__ import metadata
 from scripts.legal_extractor.docx_reader import read_docx
 from scripts.legal_extractor.structure import build_structure
 
 
-class RefreshTest(unittest.TestCase):
+class MigrateTest122Test(unittest.TestCase):
     def test_number(self):
         def para(i, text):
             return {"id": str(i), "type": "paragraph", "text": text}
@@ -26,8 +26,8 @@ class RefreshTest(unittest.TestCase):
         self.assertIsNone(metadata({"blocks": [para(0, "Theo Luật số 35/2024/QH15")]})["number"])
 
     def test_membership(self):
-        old = load(EVAL / TEST)["questions"]
-        new = load(OUT / TEST)["questions"]
+        old = load(ORIGINAL / TEST)["questions"]
+        new = load(EVAL / TEST)["questions"]
         self.assertEqual(len(new), 122)
         self.assertEqual(len({q["id"] for q in new}), 122)
         for field in ("id", "category", "type", "stratum"):
@@ -35,7 +35,7 @@ class RefreshTest(unittest.TestCase):
         self.assertEqual(Counter(q["stratum"] for q in new), {"xu_phat": 63, "khac": 59})
         self.assertEqual({q["id"] for q, r in zip(new, old) if q["question"] != r["question"]}, set(QUESTIONS))
         self.assertEqual(len(QUESTIONS), 8)
-        with (OUT / CSV).open(encoding="utf-8-sig", newline="") as f:
+        with (EVAL / CSV).open(encoding="utf-8-sig", newline="") as f:
             rows = list(csv.DictReader(f))
         self.assertEqual([r["ma_cau"] for r in rows], [q["id"] for q in new])
         for q, r in zip(new, rows):
@@ -46,8 +46,8 @@ class RefreshTest(unittest.TestCase):
             self.assertNotIn("đã bị bãi bỏ", r["noi_dung_bang_chung"].lower())
 
     def test_evidence_from_raw(self):
-        test = load(OUT / TEST)
-        raw = DATA / "raw"
+        test = load(EVAL / TEST)
+        raw = RAW
         hashes = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in raw.glob("*.docx")
                   if not p.name.startswith("~$")}
         self.assertEqual(hashes, test["sources_sha256"])

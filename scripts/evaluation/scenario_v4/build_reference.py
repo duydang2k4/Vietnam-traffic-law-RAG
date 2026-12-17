@@ -32,7 +32,7 @@ def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--gold", type=Path, default=DATA / "gold.json")
     parser.add_argument("--questions", type=Path, default=DATA / "questions_draft.json")
-    parser.add_argument("--output", type=Path, default=ROOT / "data/evaluation/reference_questions_v4.json")
+    parser.add_argument("--output", type=Path, default=ROOT / "data/ban_goc_20261210/evaluation/reference_questions_v4.json")
     parser.add_argument("--review", type=Path, default=DATA / "review.md")
     parser.add_argument("--overwrite-review", action="store_true",
                         help="Ghi đè phiếu duyệt đã có (mặc định giữ nguyên vì có thể chứa nhãn đã duyệt).")

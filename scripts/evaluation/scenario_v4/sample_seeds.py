@@ -96,8 +96,8 @@ def describe(doc: Doc, stem: str, unit: str, stratum: str, group: str, slot: str
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--seed", default="v4-2026-12-10")
-    parser.add_argument("--questions", type=Path, default=ROOT / "data/evaluation/reference_questions_v3.json")
-    parser.add_argument("--split", type=Path, default=ROOT / "data/evaluation/split_v3.json")
+    parser.add_argument("--questions", type=Path, default=ROOT / "data/ban_goc_20261210/evaluation/reference_questions_v3.json")
+    parser.add_argument("--split", type=Path, default=ROOT / "data/ban_goc_20261210/evaluation/split_v3.json")
     parser.add_argument("--output", type=Path, default=OUT / "seeds.json")
     args = parser.parse_args(argv)
 

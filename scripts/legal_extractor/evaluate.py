@@ -89,8 +89,8 @@ def main(argv=None) -> int:
 
     configure_console()
     parser = argparse.ArgumentParser(description="Đánh giá tìm kiếm trên bộ câu hỏi dẫn chiếu.")
-    parser.add_argument("--questions", type=Path, default=Path("data/evaluation/reference_questions_v2.json"))
-    parser.add_argument("--index", type=Path, default=Path("data/retrieval_index"))
+    parser.add_argument("--questions", type=Path, default=Path("data/ban_goc_20261210/evaluation/reference_questions_v2.json"))
+    parser.add_argument("--index", type=Path, default=Path("data/ban_goc_20261210/retrieval_index"))
     parser.add_argument("--modes", default="bm25,dense,hybrid")
     parser.add_argument("--expand-references", type=int, default=3)
     parser.add_argument("--device", choices=("cpu", "cuda", "auto"), default="auto")

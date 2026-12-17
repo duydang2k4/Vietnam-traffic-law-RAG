@@ -1,8 +1,10 @@
-"""Bảng và hình cho bộ test cuối cùng của luận văn (122 câu, ``reference_questions_test_122.json``).
+"""Bảng và hình cho bộ test 122 câu (``reference_questions_test_122.json``).
 
-    python -m scripts.evaluation.scenario_v4.make_figures [--output docs/thesis_results/bo_test_gop_122]
+    python -m scripts.evaluation.scenario_v4.make_figures [--questions …] [--results …] [--output …]
 
-Chỉ đọc kết quả từng câu đã ghi (chunking_comparison/comparison_*.json); không chạy lại truy hồi.
+Mặc định vẽ cho kho gốc ngày 10/12/2026 (``data/ban_goc_20261210``). Bộ chính dùng
+``python -m scripts.reproduce report``, truyền bộ câu hỏi và kết quả của kho mới.
+Chỉ đọc kết quả từng câu đã ghi (comparison_*.json); không chạy lại truy hồi.
 Mọi hình/bảng tính trên bộ test 122 câu và hai tầng của nó (trường ``stratum`` trong tệp câu hỏi).
 Tập dev chỉ xuất hiện ở hình ablation (là tập đã dùng để chọn cấu hình).
 """
@@ -19,7 +21,7 @@ from ..make_thesis_figures import (ABLATIONS, BUDGETS, COLORS, GRID, MARKERS, NA
 from .report import SEED, rows
 
 ROOT = Path(__file__).resolve().parents[3]
-EVAL = ROOT / "data/evaluation"
+EVAL = ROOT / "data/ban_goc_20261210/evaluation"
 CMP = EVAL / "chunking_comparison"
 CONFIG = {"naive100w": "legal_kg|naive100w|dense|base", "strucchunk": "strucchunk|article|hybrid|plain",
           "legal_kg": "legal_kg|point|dense|combined", "struckg": "struckg|point|full"}
@@ -30,16 +32,18 @@ RESULTS = ("comparison_v3_test.json", "comparison_v4.json")  # kết quả từn
 RESAMPLES = 2000
 
 
-def load(name: str) -> dict:
-    return json.loads((CMP / name).read_text(encoding="utf-8"))
+def load(path: Path) -> dict:
+    return json.loads(path.read_text(encoding="utf-8"))
 
 
 class Data:
-    def __init__(self):
-        questions = json.loads(TEST.read_text(encoding="utf-8"))["questions"]
+    def __init__(self, test: Path = TEST, results: list[Path] | None = None, dev: Path = CMP / "comparison_v3_dev.json",
+                 dev_label: str = "Tập dev (n = 30)"):
+        questions = load(test)["questions"]
         self.stratum = {q["id"]: q["stratum"] for q in questions}
-        self.dev = load("comparison_v3_dev.json")
-        self.results = [load(name) for name in RESULTS]
+        self.dev = load(dev)
+        self.dev_label = dev_label
+        self.results = [load(path) for path in (results or [CMP / name for name in RESULTS])]
 
     def get(self, part: str, key: str) -> list[dict]:
         """part: test | test_xu_phat | test_khac | dev; rows sorted by id."""
@@ -184,7 +188,7 @@ def fig_ablation(D: Data, out: Path) -> None:
         lo, hi = dg["ci95"]
         ax.plot([lo, hi], [y, y], color=TEXT, linewidth=1.6, zorder=1)
         ax.scatter([dd["diff"]], [y], s=90, facecolor="white", edgecolor=TEXT2, linewidth=1.6, marker="s", zorder=2,
-                   label="Tập dev (n = 30)" if y == ys[0] else None)
+                   label=D.dev_label if y == ys[0] else None)
         ax.scatter([dg["diff"]], [y], s=55, color=COLORS["struckg"], edgecolor="white", linewidth=1.2, zorder=3,
                    label="Bộ test (n = 122), KTC 95%" if y == ys[0] else None)
         ax.text(0.17, y, f"test {dg['diff']:+.3f} [{lo:+.3f}; {hi:+.3f}] · dev {dd['diff']:+.3f}",
@@ -281,12 +285,16 @@ def tables(D: Data, out: Path) -> dict:
     return numbers
 
 
-def main() -> None:
+def main(argv=None) -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--output", type=Path, default=ROOT / "docs/thesis_results/bo_test_gop_122")
-    args = parser.parse_args()
+    parser.add_argument("--questions", type=Path, default=TEST)
+    parser.add_argument("--results", type=Path, nargs="+", help="Các tệp comparison_*.json phủ đủ 122 câu.")
+    parser.add_argument("--dev", type=Path, default=CMP / "comparison_v3_dev.json", help="Kết quả dev cho hình ablation.")
+    parser.add_argument("--dev-label", default="Tập dev (n = 30)")
+    parser.add_argument("--output", type=Path, default=ROOT / "docs/thesis_results/ban_goc_20261210/bo_test_gop_122")
+    args = parser.parse_args(argv)
     args.output.mkdir(parents=True, exist_ok=True)
-    D = Data()
+    D = Data(args.questions, args.results, args.dev, args.dev_label)
     for old in [*args.output.glob("hinh_*"), *args.output.glob("bang_*")]:
         old.unlink()  # tên hình đã đổi; xóa bản cũ do chính script này sinh
     for f in (fig_main, fig_budget, fig_strata, fig_diffs, fig_ablation, fig_questions):

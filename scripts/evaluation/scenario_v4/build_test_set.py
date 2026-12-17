@@ -16,7 +16,7 @@ from pathlib import Path
 
 from ..scenario_v3.build_candidates import ROOT, Doc
 
-EVAL = ROOT / "data/evaluation"
+EVAL = ROOT / "data/ban_goc_20261210/evaluation"
 
 
 def stratum_of(question: dict, docs: dict) -> str:
@@ -42,7 +42,7 @@ def main(argv=None) -> int:
     args.output.write_text(json.dumps({
         "schema_version": "test-1.0",
         "description": "Bộ test cuối cùng của luận văn (122 câu), chốt 10/12/2026. Xem "
-                       "data/evaluation/scenario_v4/preregistration.md và docs/thesis_results/bo_test_gop_122/bao_cao.md.",
+                       "data/evaluation/scenario_v4/preregistration.md và docs/thesis_results/ban_goc_20261210/bo_test_gop_122/bao_cao.md.",
         "strata": {"xu_phat": "quy định gốc nằm trong một điều NĐ 168 có tiêu đề 'Xử phạt…'", "khac": "các câu còn lại"},
         "questions": questions}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({"questions": len(questions), "strata": Counter(q["stratum"] for q in questions)}))

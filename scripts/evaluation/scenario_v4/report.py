@@ -17,6 +17,7 @@ from ..compare_strucchunk_legal_kg import (CI_METRICS, ROOT, bootstrap_indices, 
                                            paired_difference, summarize)
 
 EVAL = ROOT / "data/evaluation"
+GOC = ROOT / "data/ban_goc_20261210/evaluation"
 FIELD = "question_no_quote"
 SYSTEMS = {"naive100w": "legal_kg|naive100w|dense|base", "strucchunk": "strucchunk|article|hybrid|plain",
            "legal_kg": "legal_kg|point|dense|combined", "struckg": "struckg|point|full"}
@@ -48,10 +49,10 @@ def block(sets: dict[str, list[dict]], resamples: int) -> dict:
 
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("--v4", type=Path, default=EVAL / "chunking_comparison/comparison_v4.json")
-    parser.add_argument("--v3-test", type=Path, default=EVAL / "chunking_comparison/comparison_v3_test.json")
+    parser.add_argument("--v4", type=Path, default=GOC / "chunking_comparison/comparison_v4.json")
+    parser.add_argument("--v3-test", type=Path, default=GOC / "chunking_comparison/comparison_v3_test.json")
     parser.add_argument("--seeds", type=Path, default=EVAL / "scenario_v4/seeds.json")
-    parser.add_argument("--output", type=Path, default=EVAL / "chunking_comparison/report_v4.json")
+    parser.add_argument("--output", type=Path, default=GOC / "chunking_comparison/report_v4.json")
     parser.add_argument("--resamples", type=int, default=2000)
     args = parser.parse_args(argv)
     v4 = json.loads(args.v4.read_text(encoding="utf-8"))

@@ -1,0 +1,321 @@
+{
+  "method": "strucchunk-inspired",
+  "split_strategy": "length",
+  "documents": [
+    {
+      "source": "nghi_dinh_151_2024_nd_cp_tu_hop_nhat.docx",
+      "output": "nghi_dinh_151_2024_nd_cp_tu_hop_nhat/chunks.json",
+      "input_document_sha256": "162b742d122ceed259dbcb69c6921716f39b7e8ecae8da7eb1f8114e5cffe016",
+      "articles": 41,
+      "chunks": 66,
+      "source_chunks": 66,
+      "extra_context_views": 0,
+      "chunks_with_repeated_lead_in": 0,
+      "chunks_with_context": 22,
+      "context_excerpts": 44,
+      "chunks_over_1_5_limit": 0,
+      "target_occurrences": {
+        "already_in_source": 19,
+        "excerpt_added": 55,
+        "not_in_context": 39
+      },
+      "reference_occurrences": {
+        "ambiguous": 17,
+        "resolved": 95,
+        "external": 7,
+        "unresolved": 3
+      }
+    },
+    {
+      "source": "nghi_dinh_168_2024_nd_cp_tu_hop_nhat.docx",
+      "output": "nghi_dinh_168_2024_nd_cp_tu_hop_nhat/chunks.json",
+      "input_document_sha256": "e4dff108a61ffd91b95b6d8e33e3cb08ee74f13e6b47157d86445ff3ab7eda81",
+      "articles": 55,
+      "chunks": 252,
+      "source_chunks": 252,
+      "extra_context_views": 0,
+      "chunks_with_repeated_lead_in": 0,
+      "chunks_with_context": 156,
+      "context_excerpts": 360,
+      "chunks_over_1_5_limit": 0,
+      "target_occurrences": {
+        "already_in_source": 81,
+        "excerpt_added": 440,
+        "not_in_context": 1124
+      },
+      "reference_occurrences": {
+        "resolved": 942,
+        "external": 17,
+        "unresolved": 2,
+        "ambiguous": 138
+      }
+    },
+    {
+      "source": "nghi_dinh_94_2026_nd_cp.docx",
+      "output": "nghi_dinh_94_2026_nd_cp/chunks.json",
+      "input_document_sha256": "e48aa4cdd1be8a49bbe022e717c76c906c770561f0be0b3b43710084670574de",
+      "articles": 43,
+      "chunks": 59,
+      "source_chunks": 59,
+      "extra_context_views": 0,
+      "chunks_with_repeated_lead_in": 0,
+      "chunks_with_context": 24,
+      "context_excerpts": 39,
+      "chunks_over_1_5_limit": 0,
+      "target_occurrences": {
+        "excerpt_added": 43,
+        "already_in_source": 36,
+        "not_in_context": 9
+      },
+      "reference_occurrences": {
+        "resolved": 94,
+        "external": 6
+      }
+    },
+    {
+      "source": "thong_tu_108_2026_tt_bca.docx",
+      "output": "thong_tu_108_2026_tt_bca/chunks.json",
+      "input_document_sha256": "c330fb3b54e7292a951479a9aa3fee919fade65c342e55184cc78cbb283f02d8",
+      "articles": 43,
+      "chunks": 72,
+      "source_chunks": 72,
+      "extra_context_views": 0,
+      "chunks_with_repeated_lead_in": 0,
+      "chunks_with_context": 30,
+      "context_excerpts": 57,
+      "chunks_over_1_5_limit": 0,
+      "target_occurrences": {
+        "excerpt_added": 60,
+        "already_in_source": 27,
+        "not_in_context": 6
+      },
+      "reference_occurrences": {
+        "resolved": 67,
+        "unresolved": 47,
+        "external": 5
+      }
+    },
+    {
+      "source": "thong_tu_65_2024_tt_bca.docx",
+      "output": "thong_tu_65_2024_tt_bca/chunks.json",
+      "input_document_sha256": "1eb5ddd645475df5edcf2d3b13c6f165233937b2435c0404427f43711e98fb77",
+      "articles": 11,
+      "chunks": 18,
+      "source_chunks": 18,
+      "extra_context_views": 0,
+      "chunks_with_repeated_lead_in": 0,
+      "chunks_with_context": 6,
+      "context_excerpts": 9,
+      "chunks_over_1_5_limit": 0,
+      "target_occurrences": {
+        "already_in_source": 2,
+        "excerpt_added": 9,
+        "not_in_context": 4
+      },
+      "reference_occurrences": {
+        "resolved": 9,
+        "resolved_companion": 4
+      }
+    },
+    {
+      "source": "thong_tu_65_2024_tt_bca_phu_luc.docx",
+      "output": "thong_tu_65_2024_tt_bca_phu_luc/chunks.json",
+      "input_document_sha256": "d671b5117fc0d1fc3dac90ec699fd79578639669e4b6a55f3e480341654909a5",
+      "articles": 0,
+      "chunks": 0,
+      "source_chunks": 0,
+      "extra_context_views": 0,
+      "chunks_with_repeated_lead_in": 0,
+      "chunks_with_context": 0,
+      "context_excerpts": 0,
+      "chunks_over_1_5_limit": 0,
+      "target_occurrences": {},
+      "reference_occurrences": {}
+    },
+    {
+      "source": "vbhn_26_vbhn_bxd.docx",
+      "output": "vbhn_26_vbhn_bxd/chunks.json",
+      "input_document_sha256": "f876e491ef966bb9ee830b96a2c0c7b1c3afc0c753013220beb732b36ce59fd1",
+      "articles": 33,
+      "chunks": 45,
+      "source_chunks": 45,
+      "extra_context_views": 0,
+      "chunks_with_repeated_lead_in": 0,
+      "chunks_with_context": 15,
+      "context_excerpts": 29,
+      "chunks_over_1_5_limit": 0,
+      "target_occurrences": {
+        "excerpt_added": 31,
+        "already_in_source": 26,
+        "not_in_context": 4
+      },
+      "reference_occurrences": {
+        "external": 21,
+        "resolved": 38,
+        "unresolved": 13,
+        "partially_resolved": 1
+      }
+    },
+    {
+      "source": "vbhn_27_vbhn_bxd.docx",
+      "output": "vbhn_27_vbhn_bxd/chunks.json",
+      "input_document_sha256": "df3a43417beb55bdf59ae17310c13fd2879ac6b46adbe60e46cb8d28947df219",
+      "articles": 34,
+      "chunks": 60,
+      "source_chunks": 60,
+      "extra_context_views": 0,
+      "chunks_with_repeated_lead_in": 0,
+      "chunks_with_context": 26,
+      "context_excerpts": 54,
+      "chunks_over_1_5_limit": 0,
+      "target_occurrences": {
+        "already_in_source": 23,
+        "excerpt_added": 55,
+        "not_in_context": 13
+      },
+      "reference_occurrences": {
+        "resolved": 116,
+        "external": 3,
+        "partially_resolved": 1
+      }
+    },
+    {
+      "source": "vbhn_41_vbhn_bca.docx",
+      "output": "vbhn_41_vbhn_bca/chunks.json",
+      "input_document_sha256": "ca4836a945c85b3c578d96a3c68bb3439e23641c46af13406bfc9851639d2a7f",
+      "articles": 40,
+      "chunks": 67,
+      "source_chunks": 67,
+      "extra_context_views": 0,
+      "chunks_with_repeated_lead_in": 0,
+      "chunks_with_context": 37,
+      "context_excerpts": 72,
+      "chunks_over_1_5_limit": 0,
+      "target_occurrences": {
+        "excerpt_added": 83,
+        "already_in_source": 32,
+        "not_in_context": 20
+      },
+      "reference_occurrences": {
+        "resolved": 97,
+        "unresolved": 10,
+        "external": 12,
+        "partially_resolved": 1
+      }
+    },
+    {
+      "source": "vbhn_49_vbhn_vpqh.docx",
+      "output": "vbhn_49_vbhn_vpqh/chunks.json",
+      "input_document_sha256": "6f2ef2ca123095a06e03c1343cadf10b67c9d8a28b30484debebe518fce5621a",
+      "articles": 86,
+      "chunks": 118,
+      "source_chunks": 118,
+      "extra_context_views": 0,
+      "chunks_with_repeated_lead_in": 0,
+      "chunks_with_context": 40,
+      "context_excerpts": 65,
+      "chunks_over_1_5_limit": 0,
+      "target_occurrences": {
+        "already_in_source": 86,
+        "excerpt_added": 66,
+        "not_in_context": 10
+      },
+      "reference_occurrences": {
+        "resolved": 123,
+        "ambiguous": 9
+      }
+    },
+    {
+      "source": "vbhn_55_vbhn_vpqh.docx",
+      "output": "vbhn_55_vbhn_vpqh/chunks.json",
+      "input_document_sha256": "5b159292a927dfec1b41eab72344ca9476984359c3911a9793cf4bed347272c3",
+      "articles": 89,
+      "chunks": 124,
+      "source_chunks": 124,
+      "extra_context_views": 0,
+      "chunks_with_repeated_lead_in": 0,
+      "chunks_with_context": 46,
+      "context_excerpts": 80,
+      "chunks_over_1_5_limit": 0,
+      "target_occurrences": {
+        "already_in_source": 74,
+        "excerpt_added": 90,
+        "not_in_context": 21
+      },
+      "reference_occurrences": {
+        "resolved": 123
+      }
+    },
+    {
+      "source": "vbhn_58_vbhn_bxd.docx",
+      "output": "vbhn_58_vbhn_bxd/chunks.json",
+      "input_document_sha256": "c1f63793db87f18c2be7ffd8256cbcc8bb8bf4bd7128b56beef6903e421b1593",
+      "articles": 78,
+      "chunks": 179,
+      "source_chunks": 179,
+      "extra_context_views": 0,
+      "chunks_with_repeated_lead_in": 0,
+      "chunks_with_context": 55,
+      "context_excerpts": 112,
+      "chunks_over_1_5_limit": 0,
+      "target_occurrences": {
+        "excerpt_added": 119,
+        "already_in_source": 39,
+        "not_in_context": 20
+      },
+      "reference_occurrences": {
+        "resolved": 210,
+        "external": 28,
+        "unresolved": 5
+      }
+    },
+    {
+      "source": "vbhn_65_2026_vbhn_nd_bxd.docx",
+      "output": "vbhn_65_2026_vbhn_nd_bxd/chunks.json",
+      "input_document_sha256": "89d714e1e2e99621a5741ca1fae3659590b6c5f758d27cec04f61e6ade0e32a1",
+      "articles": 71,
+      "chunks": 146,
+      "source_chunks": 146,
+      "extra_context_views": 0,
+      "chunks_with_repeated_lead_in": 0,
+      "chunks_with_context": 73,
+      "context_excerpts": 149,
+      "chunks_over_1_5_limit": 0,
+      "target_occurrences": {
+        "already_in_source": 80,
+        "excerpt_added": 166,
+        "not_in_context": 27
+      },
+      "reference_occurrences": {
+        "external": 66,
+        "resolved": 235,
+        "unresolved": 1,
+        "partially_resolved": 1,
+        "ambiguous": 9
+      }
+    },
+    {
+      "source": "vbhn_74_2026_vbhn_tt_bxd.docx",
+      "output": "vbhn_74_2026_vbhn_tt_bxd/chunks.json",
+      "input_document_sha256": "34cd8f45f51f10be5f283da53d383eeed9f7ad6db8597c84adad5ce9d0d97f92",
+      "articles": 12,
+      "chunks": 12,
+      "source_chunks": 12,
+      "extra_context_views": 0,
+      "chunks_with_repeated_lead_in": 0,
+      "chunks_with_context": 2,
+      "context_excerpts": 5,
+      "chunks_over_1_5_limit": 0,
+      "target_occurrences": {
+        "excerpt_added": 5,
+        "not_in_context": 1,
+        "already_in_source": 5
+      },
+      "reference_occurrences": {
+        "external": 3,
+        "resolved": 7
+      }
+    }
+  ],
+  "errors": []
+}

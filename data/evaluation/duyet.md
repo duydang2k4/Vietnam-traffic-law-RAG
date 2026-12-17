@@ -6,7 +6,7 @@ Việc rà soát diễn ra **sau** lần chạy `comparison_122.json`. Để kh�
 
 Phạm vi: 24 câu có nguy cơ sai sau khi đổi nguồn. 98 câu còn lại không cần đọc lại: 7 câu chỉ khác chính tả hoặc thuật ngữ trong trích đoạn, 91 câu có trích đoạn bằng chứng khớp nguyên văn với bản mới (3 câu trong số này nằm ở mục trùng lặp bên dưới). Script `refresh_122.py` đã kiểm tra mọi bằng chứng tồn tại, không phải quy định đã bãi bỏ và giữ đúng tầng.
 
-**Kết quả: giữ nguyên nhãn của cả 24 câu.** Không sửa câu hỏi, bằng chứng hay vai trò nào so với bản do `refresh_122.py` tạo ra.
+**Kết quả: giữ nguyên nhãn của cả 24 câu.** Không sửa câu hỏi, bằng chứng hay vai trò nào so với bản do `refresh_122.py` (nay là `migrate_test_122.py`) tạo ra.
 
 ## Câu viết lại (8)
 

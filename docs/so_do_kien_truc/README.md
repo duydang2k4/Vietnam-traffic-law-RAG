@@ -1,6 +1,6 @@
 # Sơ đồ kiến trúc bốn hệ thống truy hồi
 
-Thư mục này có sơ đồ khối của bốn hệ thống được so sánh trong đồ án. Mỗi sơ đồ vẽ đúng cấu hình đã chạy trên bộ test cuối cùng (122 câu, xem [../thesis_results/bo_test_gop_122/bao_cao.md](../thesis_results/bo_test_gop_122/bao_cao.md)).
+Thư mục này có sơ đồ khối của bốn hệ thống được so sánh trong đồ án. Mỗi sơ đồ vẽ đúng cấu hình đã chạy trên bộ test cuối cùng (122 câu, xem [../thesis_results/bo_test_122/bao_cao.md](../thesis_results/bo_test_122/bao_cao.md)).
 
 | Hệ thống | Khóa cấu hình trong kết quả | Vai trò |
 |---|---|---|

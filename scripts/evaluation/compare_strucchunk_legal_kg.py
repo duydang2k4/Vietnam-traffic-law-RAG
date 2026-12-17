@@ -333,9 +333,9 @@ def load_split(path: Path, questions_path: Path, split: str) -> set[str] | None:
 
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("--questions", type=Path, default=ROOT / "data/evaluation/reference_questions_v2.json")
-    parser.add_argument("--split-file", type=Path, default=ROOT / "data/evaluation/split_v2.json")
-    parser.add_argument("--split", choices=("dev", "test", "all"), default="dev")
+    parser.add_argument("--questions", type=Path, default=ROOT / "data/evaluation/reference_questions_test_122.json")
+    parser.add_argument("--split-file", type=Path, default=ROOT / "data/ban_goc_20261210/evaluation/split_v2.json")
+    parser.add_argument("--split", choices=("dev", "test", "all"), default="all")
     parser.add_argument("--extracted", type=Path, default=ROOT / "data/extracted")
     parser.add_argument("--strucchunk-index", type=Path, default=ROOT / "data/retrieval_index")
     parser.add_argument("--kg-dir", type=Path, default=Path("data/legal_kg"))
@@ -351,7 +351,7 @@ def main(argv=None) -> int:
                         help="Báo cáo dev chứa cấu hình đã chọn (khi --split test/all). Mặc định: tên --output "
                              "với _<split> đổi thành _dev.")
     args = parser.parse_args(argv)
-    output = args.output or ROOT / f"data/evaluation/chunking_comparison/comparison_{args.split}.json"
+    output = args.output or ROOT / f"data/evaluation/ket_qua/comparison_{args.split}.json"
 
     from ..legal_extractor.retrieval import load_encoder_for_index, load_index
     from ..legal_kg.graph import expand

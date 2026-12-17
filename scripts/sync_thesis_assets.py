@@ -5,8 +5,8 @@ chứ không ``\\input{../docs/...}``. Nguồn gốc duy nhất vẫn là ``docs
 ``thesis/`` (sửa nguồn rồi chạy lại script này).
 
 * ``docs/so_do_kien_truc/latex/*.tex``      -> ``thesis/Hinh_ve/kien_truc/`` (sơ đồ TikZ)
-* ``docs/thesis_results/bo_test_gop_122/hinh_*.pdf`` -> ``thesis/Hinh_ve/ket_qua/`` (hình vector)
-* ``docs/thesis_results/bo_test_gop_122/bang_*.csv`` và bảng kiểm chứng nhãn cạnh
+* ``docs/thesis_results/bo_test_122/hinh_*.pdf`` -> ``thesis/Hinh_ve/ket_qua/`` (hình vector)
+* ``docs/thesis_results/bo_test_122/bang_*.csv`` và bảng kiểm chứng nhãn cạnh
   -> ``thesis/Bang/ket_qua/*.tex`` (chỉ môi trường ``tabular`` kiểu booktabs; caption/label viết
   trong chương)
 
@@ -31,7 +31,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 THESIS = ROOT / "thesis"
 MANIFEST = THESIS / ".dong_bo.json"
-RESULTS = DOCS / "thesis_results/bo_test_gop_122"
+RESULTS = DOCS / "thesis_results/bo_test_122"
 
 GENERATED = "% Tệp sinh tự động từ {src} bởi `python -m scripts.sync_thesis_assets`. Không sửa tay.\n"
 
@@ -81,7 +81,7 @@ def plan() -> dict[Path, tuple[Path, bytes]]:
     for src in sorted(RESULTS.glob("hinh_*.pdf")):
         out[THESIS / "Hinh_ve/ket_qua" / src.name] = (src, src.read_bytes())
     tables = [*sorted(RESULTS.glob("bang_*.csv")),
-              DOCS / "thesis_results/v3_test_62/bang_6_kiem_chung_nhan_canh.csv"]
+              DOCS / "thesis_results/ban_goc_20261210/v3_test_62/bang_6_kiem_chung_nhan_canh.csv"]
     for src in tables:
         name = src.stem if src.parent == RESULTS else "bang_kiem_chung_nhan_canh"
         out[THESIS / "Bang/ket_qua" / f"{name}.tex"] = (src, csv_to_tabular(src))

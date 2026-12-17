@@ -45,7 +45,7 @@ def longest_common_run(a: list[str], b: list[str]) -> int:
     return best
 
 
-def chunk_blocks(stem: str, chunks_dir: Path = ROOT / "data/strucchunks") -> list[set[str]]:
+def chunk_blocks(stem: str, chunks_dir: Path = ROOT / "data/ban_goc_20261210/strucchunks") -> list[set[str]]:
     data = json.loads((chunks_dir / stem / "chunks.json").read_text(encoding="utf-8"))
     return [{s["block_id"] for s in c["source_segments"]} for c in data["chunks"]]
 
@@ -53,7 +53,7 @@ def chunk_blocks(stem: str, chunks_dir: Path = ROOT / "data/strucchunks") -> lis
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--draft", type=Path, default=DATA / "questions_draft.json")
-    parser.add_argument("--output", type=Path, default=ROOT / "data/evaluation/reference_questions_v3.json")
+    parser.add_argument("--output", type=Path, default=ROOT / "data/ban_goc_20261210/evaluation/reference_questions_v3.json")
     parser.add_argument("--review", type=Path, default=DATA / "review.md")
     parser.add_argument("--overwrite-review", action="store_true",
                         help="Ghi đè phiếu duyệt đã có (mặc định giữ nguyên vì có thể chứa nhãn đã duyệt).")

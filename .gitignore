@@ -7,6 +7,8 @@ __pycache__/
 data/**/.gemini-cache.json
 data/retrieval_index/
 data/legal_kg/
+data/ban_goc_20261210/retrieval_index/
+data/ban_goc_20261210/legal_kg/
 # Bản dựng LaTeX của luận văn (mã nguồn thesis/ được theo dõi)
 thesis/**/*.aux
 thesis/**/*.log
@@ -28,5 +30,3 @@ thesis/**/*.acr
 thesis/**/*.alg
 thesis/DoAn.pdf
 
-# Regenerated corpus and indexes for the post-hoc evaluation
-data/refresh_20261217/

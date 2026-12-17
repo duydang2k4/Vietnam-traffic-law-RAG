@@ -48,7 +48,7 @@ def main(argv=None) -> int:
             p.add_argument("--query", required=True)
             p.add_argument("--expansion", choices=("base", "parent", "cited", "combined"), default="base")
         else:
-            p.add_argument("--questions", type=Path, default=Path("data/evaluation/reference_questions_v2.json"))
+            p.add_argument("--questions", type=Path, default=Path("data/ban_goc_20261210/evaluation/reference_questions_v2.json"))
             p.add_argument("--field", default="question")
             p.add_argument("--matching", choices=("strict", "prefix"), default="strict")
             p.add_argument("--output", type=Path)

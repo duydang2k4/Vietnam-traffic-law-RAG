@@ -66,11 +66,11 @@ def check_label(ref_text, source_node_id, targets, shared_article=''):
     return {'status': 'consistent' if not problems else 'needs_review', 'problems': problems}
 
 def main():
-    pointer = load(ROOT / 'data/retrieval_index/current.json')
+    pointer = load(ROOT / 'data/ban_goc_20261210/retrieval_index/current.json')
     result = []
     for stem, name, count in SPECS:
-        doc = load(ROOT / 'data/extracted' / stem / 'document.json')
-        chunk_data = load(ROOT / 'data/strucchunks' / stem / 'chunks.json')
+        doc = load(ROOT / 'data/ban_goc_20261210/extracted' / stem / 'document.json')
+        chunk_data = load(ROOT / 'data/ban_goc_20261210/strucchunks' / stem / 'chunks.json')
         nodes = {n['id']: n for n in doc['structure']['nodes']}
         blocks = {b['id']: b for b in doc['blocks']}
         chunks = chunk_data['chunks']
@@ -161,7 +161,7 @@ def main():
         'evaluation_note': 'Câu hỏi đã cung cấp nguyên văn đoạn nguồn, đánh giá chính là tìm đủ các đích được dẫn (gold_evidence); có thể báo cáo thêm độ phủ nguồn. Một block dài có thể nằm trong nhiều chunk: danh sách chunk là ứng viên chứa block, không phải tất cả đều bắt buộc. Xem source_target_chunk_overlap để tách các ca cùng chunk.',
         'questions': result,
     }
-    dest = ROOT / 'data/evaluation/reference_questions_v2.json'
+    dest = ROOT / 'data/ban_goc_20261210/evaluation/reference_questions_v2.json'
     dest.write_text(json.dumps(output, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print(json.dumps({'questions': len(result), 'by_document': dict(Counter(x['document']['id'] for x in result)),
                       'same_chunk': sum(x['source_target_chunk_overlap'] for x in result),

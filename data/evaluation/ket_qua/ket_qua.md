@@ -1,8 +1,8 @@
-# Kết quả hậu kiểm trên 122 câu ngày 17/12/2026
+# Kết quả trên bộ test 122 câu (văn bản ngày 17/12/2026)
 
-Nhãn hậu kiểm trên 14 DOCX ngày 17/12/2026. Kế thừa bộ 122 câu, đổi cách hỏi 8 câu và cập nhật bằng chứng. Đã rà soát 24 câu rủi ro sau lần chạy, giữ nguyên nhãn; xem duyet.md.
+Bộ 122 câu chuyển sang 14 DOCX ngày 17/12/2026: giữ mã, loại và tầng của từng câu, viết lại 8 câu và cập nhật bằng chứng. Tác giả đã duyệt 24 câu có nguy cơ sai và giữ nguyên nhãn; xem duyet.md.
 
-Giữ cấu hình đã chọn trên dev v3. Bộ dữ liệu và nhãn đã thay đổi nên chênh lệch với lần chạy trước không đo riêng tác động của thuật toán.
+Giữ cấu hình đã chọn trên dev v3 của kho gốc. Kho văn bản và nhãn khác bộ gốc ngày 10/12/2026 nên chênh lệch giữa hai bộ không đo riêng tác động của thuật toán.
 
 Coverage là tỷ lệ số từ thu hồi trung bình theo từng bằng chứng rồi theo câu. Complete là tỷ lệ câu thu hồi ít nhất 99% số từ của từng bằng chứng. Ngân sách là 1.000 từ.
 

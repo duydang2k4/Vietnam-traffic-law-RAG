@@ -1,6 +1,6 @@
 {
  "split": "all",
- "questions_file": "data\\evaluation\\refresh_20261217\\reference_questions_test_122.json",
+ "questions_file": "data\\evaluation\\reference_questions_test_122.json",
  "question_count": 122,
  "primary_metric": "coverage@1000w",
  "primary_field": "question_no_quote",
@@ -17,7 +17,7 @@
  ],
  "bootstrap_resamples": 2000,
  "strucchunk_expand_references": 3,
- "strucchunk_index_generation": "2026-12-17T11:38:18.472740+00:00",
+ "strucchunk_index_generation": "2026-12-17T16:21:11.275563+00:00",
  "model": "BAAI/bge-m3",
  "revision": "5617a9f61b028005a4858fdac845db406aefb181",
  "bm25": "bm25s defaults (k1=1.5, b=0.75, lucene) + unicode-nfc-casefold tokenizer, cả hai hệ thống",
@@ -42,7 +42,7 @@
   "struckg|point|*": "Phương pháp đề xuất: truy hồi hybrid cấp điểm (nhúng kèm breadcrumb StrucChunk) + mở rộng dẫn chiếu ngược có phân loại cạnh (+ bước 2 qua 'gây tai nạn') + dẫn chiếu xuôi. Cấu hình chính chọn trên dev v3 (5 biến thể thử nghiệm + nhúng breadcrumb); các biến thể khác là ablation.",
   "legal_kg|*": "Legal KG tái hiện với BGE-M3 (bài gốc: KaLM-Embedding-Gemma3-12B; không chạy được trên GPU 4 GB)."
  },
- "label_note": "Nhãn hậu kiểm trên 14 DOCX ngày 17/12/2026. Kế thừa bộ 122 câu, đổi cách hỏi 8 câu và cập nhật bằng chứng. Đã rà soát 24 câu rủi ro sau lần chạy, giữ nguyên nhãn; xem duyet.md.",
+ "label_note": "Bộ 122 câu chuyển sang 14 DOCX ngày 17/12/2026: giữ mã, loại và tầng của từng câu, viết lại 8 câu và cập nhật bằng chứng. Tác giả đã duyệt 24 câu có nguy cơ sai và giữ nguyên nhãn; xem duyet.md.",
  "comparisons": {
   "naive100w - strucchunk": {
    "coverage@5": {

@@ -208,7 +208,7 @@ class IndexIntegrationTests(unittest.TestCase):
                         reuse_index=self.output, encoder=self.encoder)
 
     def test_bm25_on_real_law36_chunks(self):
-        source = Path("data/strucchunks/luat_36_2024_qh15_v1/chunks.json")
+        source = Path("data/strucchunks/vbhn_55_vbhn_vpqh/chunks.json")
         if not source.exists():
             self.skipTest("Không có chunk Luật 36")
         records, _, _ = load_chunk_records(source)

@@ -48,7 +48,7 @@ Ví dụ nhãn tự chuẩn bị:
 ]}]}
 ```
 
-Bộ `reference_questions_v2.json` mặc định gồm câu hỏi theo mẫu và nhãn sinh từ chính resolver dùng để xây cạnh. Vì vậy kết quả, đặc biệt ở chế độ `cited`, **không** là đánh giá độc lập về độ đúng của resolver, không tương đương benchmark án lệ Đức của bài báo và không chứng minh cải thiện so với StrucChunk. Cần bộ câu hỏi và nhãn pháp lý độc lập được chuyên gia rà soát để so sánh thực chất.
+Bộ `reference_questions_v2.json` mặc định (nay ở `data/ban_goc_20261210/evaluation/`) gồm câu hỏi theo mẫu và nhãn sinh từ chính resolver dùng để xây cạnh. Vì vậy kết quả, đặc biệt ở chế độ `cited`, **không** là đánh giá độc lập về độ đúng của resolver, không tương đương benchmark án lệ Đức của bài báo và không chứng minh cải thiện so với StrucChunk. Cần bộ câu hỏi và nhãn pháp lý độc lập được chuyên gia rà soát để so sánh thực chất.
 
 ## Ánh xạ và khác biệt so với nguồn
 

@@ -1,0 +1,4220 @@
+{
+  "schema_version": "1.0",
+  "method": "strucchunk-inspired",
+  "source": {
+    "filename": "vbhn_26_vbhn_bxd.docx",
+    "sha256": "f9cd6bc721867d81b1096ccb0767074f0e392903d858269a58fac31aac33939c",
+    "format": "docx",
+    "role": "document"
+  },
+  "input_schema_version": "0.1",
+  "input_extractor_version": "0.4.0",
+  "config": {
+    "chunk_size": 512,
+    "token_estimate": "ceil(characters/4)",
+    "overlap": 0.15,
+    "max_cross_refs": 3,
+    "excerpt_chars": 200,
+    "context_variants": false,
+    "breadcrumb_title_chars": 80,
+    "split_strategy": "length"
+  },
+  "summary": {
+    "articles": 33,
+    "chunks": 45,
+    "source_chunks": 45,
+    "extra_context_views": 0,
+    "chunks_with_repeated_lead_in": 0,
+    "chunks_with_context": 15,
+    "context_excerpts": 29,
+    "chunks_over_1_5_limit": 0,
+    "target_occurrences": {
+      "excerpt_added": 31,
+      "already_in_source": 26,
+      "not_in_context": 4
+    },
+    "reference_occurrences": {
+      "external": 21,
+      "resolved": 38,
+      "unresolved": 13,
+      "partially_resolved": 1
+    }
+  },
+  "chunks": [
+    {
+      "article_node_id": "article:1",
+      "article_number": "1",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương I: QUY ĐỊNH CHUNG > Điều 1: Phạm vi điều chỉnh",
+      "start_node_id": "article:1",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương I: QUY ĐỊNH CHUNG > Điều 1: Phạm vi điều chỉnh]\nĐiều 1. Phạm vi điều chỉnh\nThông tư này quy định về tải trọng, khổ giới hạn của đường bộ; lưu hành xe quá khổ giới hạn, xe quá tải trọng, xe bánh xích trên đường bộ; hàng siêu trường, siêu trọng, vận chuyển hàng siêu trường, siêu trọng; xếp hàng hóa trên phương tiện giao thông đường bộ; cấp giấy phép lưu hành cho xe quá tải trọng, xe quá khổ giới hạn, xe bánh xích, xe vận chuyển hàng siêu trường, siêu trọng trên đường bộ.",
+      "source_segments": [
+        {
+          "block_id": "b000014",
+          "start": 0,
+          "end": 26,
+          "source_node_id": "article:1"
+        },
+        {
+          "block_id": "b000015",
+          "start": 0,
+          "end": 398,
+          "source_node_id": "article:1"
+        }
+      ],
+      "references": [],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
+      "estimated_tokens": 126,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:1::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:1::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:2",
+      "article_number": "2",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương I: QUY ĐỊNH CHUNG > Điều 2: Đối tượng áp dụng",
+      "start_node_id": "article:2",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương I: QUY ĐỊNH CHUNG > Điều 2: Đối tượng áp dụng]\nĐiều 2. Đối tượng áp dụng\nThông tư này áp dụng đối với tổ chức, cá nhân liên quan đến: quản lý, công bố tải trọng, khổ giới hạn của đường bộ; lưu hành xe quá khổ giới hạn, xe quá tải trọng, xe bánh xích trên đường bộ, vận chuyển hàng siêu trường, siêu trọng; xếp hàng hóa trên phương tiện giao thông đường bộ; cấp giấy phép lưu hành cho xe quá tải trọng, xe quá khổ giới hạn, xe bánh xích, xe vận chuyển hàng siêu trường, siêu trọng trên đường bộ.",
+      "source_segments": [
+        {
+          "block_id": "b000016",
+          "start": 0,
+          "end": 25,
+          "source_node_id": "article:2"
+        },
+        {
+          "block_id": "b000017",
+          "start": 0,
+          "end": 421,
+          "source_node_id": "article:2"
+        }
+      ],
+      "references": [],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
+      "estimated_tokens": 132,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:2::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:2::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:3",
+      "article_number": "3",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương I: QUY ĐỊNH CHUNG > Điều 3: Giải thích từ ngữ",
+      "start_node_id": "article:3",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương I: QUY ĐỊNH CHUNG > Điều 3: Giải thích từ ngữ]\nĐiều 3. Giải thích từ ngữ\nTrong Thông tư này, các từ ngữ dưới đây được hiểu như sau:\n1. Khối lượng toàn bộ của xe gồm khối lượng bản thân xe cộng với khối lượng của thiết bị chuyên dùng để hỗ trợ phục vụ vận chuyển hàng siêu trường, siêu trọng được lắp, đặt vào phương tiện theo hướng dẫn của nhà sản xuất (nếu có) cộng với khối lượng của người, hành lý và hàng hóa (bao gồm cả công te nơ; các thiết bị được sử dụng để kê, chèn, chằng buộc hàng hóa) xếp trên xe (nếu có).\n2. Tải trọng trục xe là khối lượng toàn bộ của xe phân bố trên mỗi trục xe hoặc cụm trục xe.\n3. Kích thước tối đa cho phép của phương tiện giao thông cơ giới đường bộ là kích thước bao ngoài giới hạn về chiều rộng, chiều cao, chiều dài của xe, kể cả hàng hóa xếp trên xe (nếu có) được phép tham gia giao thông trên đường bộ.\n4. Xe bánh xích là loại xe máy chuyên dùng tự hành di chuyển bằng bánh xích, khi tham gia giao thông trên đường bộ, răng xích có thể gây hư hỏng mặt đường, lề đường.\n5. Tổ hợp xe gồm một xe ô tô kéo một rơ moóc hoặc một xe ô tô đầu kéo kéo một sơ mi rơ moóc hoặc nhiều xe được ghép, nối theo quy định tại khoản 4 Điều 53 Luật Trật tự, an toàn giao thông để vận chuyển hàng siêu trường, siêu trọng.\n6. Hàng không thể chia nhỏ, tháo rời (sau đây viết là hàng không thể tháo rời) là hàng dạng kiện còn nguyên kẹp chì, niêm phong của cơ quan hải quan, an ninh, quốc phòng hoặc là tổ hợp cấu kiện, thiết bị, máy móc nếu tháo rời, chia nhỏ sẽ bị hư hỏng hoặc thay đổi công năng.\n7. Đường ngang là đoạn đường bộ giao nhau cùng mức với đường sắt, được cơ quan có thẩm quyền cho phép xây dựng và khai thác.\n8. Doanh nghiệp đầu tư xây dựng và quản lý khai thác công trình đường bộ là doanh nghiệp dự án đối tác công tư (PPP) và doanh nghiệp được Nhà nước giao đầu tư xây dựng, quản lý, khai thác công trình đường bộ.\n9. Đơn nguyên hàng là 01 kiện hàng còn nguyên kẹp chì, niêm phong của cơ quan hải quan, an ninh, quốc phòng hoặc 01 cấu kiện xây dựng hoặc 01 phương tiện, thiết bị, máy móc nguyên chiếc.\n10. Đơn vị vận tải là tổ chức, cá nhân sử dụng phương tiện để vận tải hàng hóa trên đường bộ.\n11. Người xếp hàng là tổ chức, cá nhân thực hiện việc xếp hàng hóa trên phương tiện giao thông đường bộ.\n12. Người áp tải là cá nhân do người thuê vận tải hoặc chủ hàng sử dụng để thực hiện nhiệm vụ áp tải hàng hóa trong quá trình vận chuyển trên đường bộ.\n13. Người thuê vận tải là tổ chức, cá nhân thuê đơn vị kinh doanh vận tải vận chuyển hàng hóa bằng phương tiện giao thông đường bộ.\n14. Hàng rời là hàng hóa thông thường không được đóng thùng, đóng bao hoặc đóng gói, khi vận chuyển được chứa trực tiếp bằng thùng chở hàng của xe ô tô tải, xe chuyên dùng, xe ô tô tải chuyên dùng, rơ moóc tải chuyên dùng, sơ mi rơ moóc tải chuyên dùng, rơ moóc chuyên dùng, sơ mi rơ moóc chuyên dùng.\n15. Hàng bao kiện là hàng hóa được đóng gói trong bao, thùng hoặc kiện để bảo quản và bảo vệ hàng hóa khi vận chuyển.\n16. Hàng hình trụ là hàng hóa có hình dạng trụ tròn hoặc hình ống tròn dễ lăn trên mặt phẳng.",
+      "source_segments": [
+        {
+          "block_id": "b000018",
+          "start": 0,
+          "end": 25,
+          "source_node_id": "article:3"
+        },
+        {
+          "block_id": "b000019",
+          "start": 0,
+          "end": 58,
+          "source_node_id": "article:3"
+        },
+        {
+          "block_id": "b000020",
+          "start": 0,
+          "end": 386,
+          "source_node_id": "article:3/clause:1"
+        },
+        {
+          "block_id": "b000021",
+          "start": 0,
+          "end": 92,
+          "source_node_id": "article:3/clause:2"
+        },
+        {
+          "block_id": "b000022",
+          "start": 0,
+          "end": 231,
+          "source_node_id": "article:3/clause:3"
+        },
+        {
+          "block_id": "b000023",
+          "start": 0,
+          "end": 165,
+          "source_node_id": "article:3/clause:4"
+        },
+        {
+          "block_id": "b000024",
+          "start": 0,
+          "end": 231,
+          "source_node_id": "article:3/clause:5"
+        },
+        {
+          "block_id": "b000025",
+          "start": 0,
+          "end": 274,
+          "source_node_id": "article:3/clause:6"
+        },
+        {
+          "block_id": "b000026",
+          "start": 0,
+          "end": 124,
+          "source_node_id": "article:3/clause:7"
+        },
+        {
+          "block_id": "b000027",
+          "start": 0,
+          "end": 208,
+          "source_node_id": "article:3/clause:8"
+        },
+        {
+          "block_id": "b000028",
+          "start": 0,
+          "end": 186,
+          "source_node_id": "article:3/clause:9"
+        },
+        {
+          "block_id": "b000029",
+          "start": 0,
+          "end": 93,
+          "source_node_id": "article:3/clause:10"
+        },
+        {
+          "block_id": "b000030",
+          "start": 0,
+          "end": 104,
+          "source_node_id": "article:3/clause:11"
+        },
+        {
+          "block_id": "b000031",
+          "start": 0,
+          "end": 151,
+          "source_node_id": "article:3/clause:12"
+        },
+        {
+          "block_id": "b000032",
+          "start": 0,
+          "end": 131,
+          "source_node_id": "article:3/clause:13"
+        },
+        {
+          "block_id": "b000033",
+          "start": 0,
+          "end": 301,
+          "source_node_id": "article:3/clause:14"
+        },
+        {
+          "block_id": "b000034",
+          "start": 0,
+          "end": 117,
+          "source_node_id": "article:3/clause:15"
+        },
+        {
+          "block_id": "b000035",
+          "start": 0,
+          "end": 93,
+          "source_node_id": "article:3/clause:16"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000001",
+          "source_node_id": "article:3/clause:5",
+          "source_block_id": "b000024",
+          "span": {
+            "start": 139,
+            "end": 154
+          },
+          "text": "khoản 4 Điều 53",
+          "scope": "external",
+          "status": "external",
+          "target_ids": [],
+          "reason": "explicit_other_document"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
+      "estimated_tokens": 767,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:3::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:3::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:4",
+      "article_number": "4",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương II: QUY ĐỊNH VỀ TẢI TRỌNG, KHỔ GIỚI HẠN CỦA ĐƯỜNG BỘ > Điều 4: Tải trọng của đường bộ",
+      "start_node_id": "article:4",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương II: QUY ĐỊNH VỀ TẢI TRỌNG, KHỔ GIỚI HẠN CỦA ĐƯỜNG BỘ > Điều 4: Tải trọng của đường bộ]\nĐiều 4. Tải trọng của đường bộ\n1. Tải trọng của đường bộ được quy định tại khoản 1 Điều 27 Luật Đường bộ.\n2. Khả năng chịu tải khai thác của đường bộ bao gồm:\na) Khả năng chịu tải khai thác của cầu đường bộ được xác định theo hồ sơ thiết kế cầu và tình trạng kỹ thuật thực tế của cầu đường bộ, được cơ quan có thẩm quyền công bố theo quy định tại Điều 6, Điều 7 của Thông tư này;\nb) Khả năng chịu tải khai thác của đường được xác định theo hồ sơ thiết kế mặt đường và tình trạng kỹ thuật thực tế của đường, được cơ quan có thẩm quyền công bố theo quy định tại Điều 6, Điều 7 của Thông tư này.\n\n[Trích đoạn điều khoản được dẫn chiếu; nội dung có thể chưa đầy đủ]\n- Điều 6: Điều 6. Công bố tải trọng, khổ giới hạn của đường bộ và trạng thái kỹ thuật đường ngang 1. Cục Đường bộ Việt Nam công bố về tải trọng, khổ giới hạn của quốc lộ được quy định tại khoản 3 Điều 8 Luật Đư…\n- Điều 7: Điều 7. Điều chỉnh thông tin tải trọng, khổ giới hạn của đường bộ và trạng thái kỹ thuật đường ngang đã công bố 1. Cục Đường bộ Việt Nam chịu trách nhiệm cập nhật tải trọng, khổ giới hạn của đường bộ …",
+      "source_segments": [
+        {
+          "block_id": "b000038",
+          "start": 0,
+          "end": 30,
+          "source_node_id": "article:4"
+        },
+        {
+          "block_id": "b000039",
+          "start": 0,
+          "end": 74,
+          "source_node_id": "article:4/clause:1"
+        },
+        {
+          "block_id": "b000040",
+          "start": 0,
+          "end": 52,
+          "source_node_id": "article:4/clause:2"
+        },
+        {
+          "block_id": "b000041",
+          "start": 0,
+          "end": 220,
+          "source_node_id": "article:4/clause:2/point:a"
+        },
+        {
+          "block_id": "b000042",
+          "start": 0,
+          "end": 212,
+          "source_node_id": "article:4/clause:2/point:b"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000002",
+          "source_node_id": "article:4/clause:1",
+          "source_block_id": "b000039",
+          "span": {
+            "start": 44,
+            "end": 59
+          },
+          "text": "khoản 1 Điều 27",
+          "scope": "external",
+          "status": "external",
+          "target_ids": [],
+          "reason": "explicit_other_document"
+        },
+        {
+          "id": "ref:000003",
+          "source_node_id": "article:4/clause:2/point:a",
+          "source_block_id": "b000041",
+          "span": {
+            "start": 188,
+            "end": 202
+          },
+          "text": "Điều 6, Điều 7",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:6",
+            "article:7"
+          ],
+          "reason": "targets_exist_in_same_document"
+        },
+        {
+          "id": "ref:000004",
+          "source_node_id": "article:4/clause:2/point:b",
+          "source_block_id": "b000042",
+          "span": {
+            "start": 180,
+            "end": 194
+          },
+          "text": "Điều 6, Điều 7",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:6",
+            "article:7"
+          ],
+          "reason": "targets_exist_in_same_document"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [
+        {
+          "target_node_id": "article:6",
+          "target_label": "Điều 6",
+          "target_breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương II: QUY ĐỊNH VỀ TẢI TRỌNG, KHỔ GIỚI HẠN CỦA ĐƯỜNG BỘ > Điều 6: Công bố tải trọng, khổ giới hạn của đường bộ và trạng thái kỹ thuật đường ngang",
+          "excerpt": "Điều 6. Công bố tải trọng, khổ giới hạn của đường bộ và trạng thái kỹ thuật đường ngang 1. Cục Đường bộ Việt Nam công bố về tải trọng, khổ giới hạn của quốc lộ được quy định tại khoản 3 Điều 8 Luật Đư",
+          "source_segments": [
+            {
+              "block_id": "b000045",
+              "start": 0,
+              "end": 87
+            },
+            {
+              "block_id": "b000046",
+              "start": 0,
+              "end": 112
+            }
+          ],
+          "truncated": true,
+          "reference_id": "ref:000003"
+        },
+        {
+          "target_node_id": "article:7",
+          "target_label": "Điều 7",
+          "target_breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương II: QUY ĐỊNH VỀ TẢI TRỌNG, KHỔ GIỚI HẠN CỦA ĐƯỜNG BỘ > Điều 7: Điều chỉnh thông tin tải trọng, khổ giới hạn của đường bộ và trạng thái kỹ thuật…",
+          "excerpt": "Điều 7. Điều chỉnh thông tin tải trọng, khổ giới hạn của đường bộ và trạng thái kỹ thuật đường ngang đã công bố 1. Cục Đường bộ Việt Nam chịu trách nhiệm cập nhật tải trọng, khổ giới hạn của đường bộ ",
+          "source_segments": [
+            {
+              "block_id": "b000050",
+              "start": 0,
+              "end": 111
+            },
+            {
+              "block_id": "b000051",
+              "start": 0,
+              "end": 88
+            }
+          ],
+          "truncated": true,
+          "reference_id": "ref:000003"
+        }
+      ],
+      "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
+      "estimated_tokens": 301,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:4::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:4::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:5",
+      "article_number": "5",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương II: QUY ĐỊNH VỀ TẢI TRỌNG, KHỔ GIỚI HẠN CỦA ĐƯỜNG BỘ > Điều 5: Khổ giới hạn của đường bộ",
+      "start_node_id": "article:5",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương II: QUY ĐỊNH VỀ TẢI TRỌNG, KHỔ GIỚI HẠN CỦA ĐƯỜNG BỘ > Điều 5: Khổ giới hạn của đường bộ]\nĐiều 5. Khổ giới hạn của đường bộ\nKhổ giới hạn của đường bộ được quy định tại khoản 2 Điều 27 Luật Đường bộ, được cơ quan có thẩm quyền công bố theo quy định tại Điều 6, Điều 7 của Thông tư này.\n\n[Trích đoạn điều khoản được dẫn chiếu; nội dung có thể chưa đầy đủ]\n- Điều 6: Điều 6. Công bố tải trọng, khổ giới hạn của đường bộ và trạng thái kỹ thuật đường ngang 1. Cục Đường bộ Việt Nam công bố về tải trọng, khổ giới hạn của quốc lộ được quy định tại khoản 3 Điều 8 Luật Đư…\n- Điều 7: Điều 7. Điều chỉnh thông tin tải trọng, khổ giới hạn của đường bộ và trạng thái kỹ thuật đường ngang đã công bố 1. Cục Đường bộ Việt Nam chịu trách nhiệm cập nhật tải trọng, khổ giới hạn của đường bộ …",
+      "source_segments": [
+        {
+          "block_id": "b000043",
+          "start": 0,
+          "end": 33,
+          "source_node_id": "article:5"
+        },
+        {
+          "block_id": "b000044",
+          "start": 0,
+          "end": 160,
+          "source_node_id": "article:5"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000005",
+          "source_node_id": "article:5",
+          "source_block_id": "b000044",
+          "span": {
+            "start": 44,
+            "end": 59
+          },
+          "text": "khoản 2 Điều 27",
+          "scope": "external",
+          "status": "external",
+          "target_ids": [],
+          "reason": "explicit_other_document"
+        },
+        {
+          "id": "ref:000006",
+          "source_node_id": "article:5",
+          "source_block_id": "b000044",
+          "span": {
+            "start": 128,
+            "end": 142
+          },
+          "text": "Điều 6, Điều 7",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:6",
+            "article:7"
+          ],
+          "reason": "targets_exist_in_same_document"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [
+        {
+          "target_node_id": "article:6",
+          "target_label": "Điều 6",
+          "target_breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương II: QUY ĐỊNH VỀ TẢI TRỌNG, KHỔ GIỚI HẠN CỦA ĐƯỜNG BỘ > Điều 6: Công bố tải trọng, khổ giới hạn của đường bộ và trạng thái kỹ thuật đường ngang",
+          "excerpt": "Điều 6. Công bố tải trọng, khổ giới hạn của đường bộ và trạng thái kỹ thuật đường ngang 1. Cục Đường bộ Việt Nam công bố về tải trọng, khổ giới hạn của quốc lộ được quy định tại khoản 3 Điều 8 Luật Đư",
+          "source_segments": [
+            {
+              "block_id": "b000045",
+              "start": 0,
+              "end": 87
+            },
+            {
+              "block_id": "b000046",
+              "start": 0,
+              "end": 112
+            }
+          ],
+          "truncated": true,
+          "reference_id": "ref:000006"
+        },
+        {
+          "target_node_id": "article:7",
+          "target_label": "Điều 7",
+          "target_breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương II: QUY ĐỊNH VỀ TẢI TRỌNG, KHỔ GIỚI HẠN CỦA ĐƯỜNG BỘ > Điều 7: Điều chỉnh thông tin tải trọng, khổ giới hạn của đường bộ và trạng thái kỹ thuật…",
+          "excerpt": "Điều 7. Điều chỉnh thông tin tải trọng, khổ giới hạn của đường bộ và trạng thái kỹ thuật đường ngang đã công bố 1. Cục Đường bộ Việt Nam chịu trách nhiệm cập nhật tải trọng, khổ giới hạn của đường bộ ",
+          "source_segments": [
+            {
+              "block_id": "b000050",
+              "start": 0,
+              "end": 111
+            },
+            {
+              "block_id": "b000051",
+              "start": 0,
+              "end": 88
+            }
+          ],
+          "truncated": true,
+          "reference_id": "ref:000006"
+        }
+      ],
+      "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
+      "estimated_tokens": 202,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:5::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:5::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:6",
+      "article_number": "6",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương II: QUY ĐỊNH VỀ TẢI TRỌNG, KHỔ GIỚI HẠN CỦA ĐƯỜNG BỘ > Điều 6: Công bố tải trọng, khổ giới hạn của đường bộ và trạng thái kỹ thuật đường ngang",
+      "start_node_id": "article:6",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương II: QUY ĐỊNH VỀ TẢI TRỌNG, KHỔ GIỚI HẠN CỦA ĐƯỜNG BỘ > Điều 6: Công bố tải trọng, khổ giới hạn của đường bộ và trạng thái kỹ thuật đường ngang]\nĐiều 6. Công bố tải trọng, khổ giới hạn của đường bộ và trạng thái kỹ thuật đường ngang\n1. Cục Đường bộ Việt Nam công bố về tải trọng, khổ giới hạn của quốc lộ được quy định tại khoản 3 Điều 8 Luật Đường bộ (trừ các trường hợp quy định tại khoản 2, khoản 3 Điều này) trên Trang thông tin điện tử của Cục Đường bộ Việt Nam.\n2. Cục Đường sắt Việt Nam công bố trạng thái kỹ thuật đường ngang của mạng lưới đường sắt Việt Nam trên Trang thông tin điện tử của Cục Đường sắt Việt Nam; đồng thời gửi số liệu về Cục Đường bộ Việt Nam để cập nhật trên Trang thông tin điện tử của Cục Đường bộ Việt Nam.\n3. Ủy ban nhân dân cấp tỉnh công bố về tải trọng, khổ giới hạn của đường bộ thuộc phạm vi quản lý và đường chuyên dùng có hoạt động giao thông công cộng trên Trang thông tin điện tử của Ủy ban nhân dân cấp tỉnh.\n4. Các cơ quan có thẩm quyền quy định tại khoản 1, khoản 2 và khoản 3 Điều này công bố công khai thông tin tải trọng, khổ giới hạn của đường bộ theo mẫu quy định tại Phụ lục IX ban hành kèm theo Thông tư này.",
+      "source_segments": [
+        {
+          "block_id": "b000045",
+          "start": 0,
+          "end": 87,
+          "source_node_id": "article:6"
+        },
+        {
+          "block_id": "b000046",
+          "start": 0,
+          "end": 234,
+          "source_node_id": "article:6/clause:1"
+        },
+        {
+          "block_id": "b000047",
+          "start": 0,
+          "end": 270,
+          "source_node_id": "article:6/clause:2"
+        },
+        {
+          "block_id": "b000048",
+          "start": 0,
+          "end": 211,
+          "source_node_id": "article:6/clause:3"
+        },
+        {
+          "block_id": "b000049",
+          "start": 0,
+          "end": 208,
+          "source_node_id": "article:6/clause:4"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000007",
+          "source_node_id": "article:6/clause:1",
+          "source_block_id": "b000046",
+          "span": {
+            "start": 90,
+            "end": 104
+          },
+          "text": "khoản 3 Điều 8",
+          "scope": "external",
+          "status": "external",
+          "target_ids": [],
+          "reason": "explicit_other_document"
+        },
+        {
+          "id": "ref:000008",
+          "source_node_id": "article:6/clause:1",
+          "source_block_id": "b000046",
+          "span": {
+            "start": 152,
+            "end": 177
+          },
+          "text": "khoản 2, khoản 3 Điều này",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:6/clause:2",
+            "article:6/clause:3"
+          ],
+          "reason": "targets_exist_in_same_document"
+        },
+        {
+          "id": "ref:000009",
+          "source_node_id": "article:6/clause:4",
+          "source_block_id": "b000049",
+          "span": {
+            "start": 42,
+            "end": 78
+          },
+          "text": "khoản 1, khoản 2 và khoản 3 Điều này",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:6/clause:1",
+            "article:6/clause:2",
+            "article:6/clause:3"
+          ],
+          "reason": "targets_exist_in_same_document"
+        },
+        {
+          "id": "ref:000010",
+          "source_node_id": "article:6/clause:4",
+          "source_block_id": "b000049",
+          "span": {
+            "start": 166,
+            "end": 176
+          },
+          "text": "Phụ lục IX",
+          "scope": "internal_inferred",
+          "status": "unresolved",
+          "target_ids": [],
+          "reason": "annex:IX:missing"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
+      "estimated_tokens": 298,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:6::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:6::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:7",
+      "article_number": "7",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương II: QUY ĐỊNH VỀ TẢI TRỌNG, KHỔ GIỚI HẠN CỦA ĐƯỜNG BỘ > Điều 7: Điều chỉnh thông tin tải trọng, khổ giới hạn của đường bộ và trạng thái kỹ thuật…",
+      "start_node_id": "article:7",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương II: QUY ĐỊNH VỀ TẢI TRỌNG, KHỔ GIỚI HẠN CỦA ĐƯỜNG BỘ > Điều 7: Điều chỉnh thông tin tải trọng, khổ giới hạn của đường bộ và trạng thái kỹ thuật…]\nĐiều 7. Điều chỉnh thông tin tải trọng, khổ giới hạn của đường bộ và trạng thái kỹ thuật đường ngang đã công bố\n1. Cục Đường bộ Việt Nam chịu trách nhiệm cập nhật tải trọng, khổ giới hạn của đường bộ và trạng thái kỹ thuật của đường ngang trong phạm vi cả nước trên Trang thông tin điện tử của Cục Đường bộ Việt Nam theo định kỳ hàng năm (trước ngày 20 tháng 3 hàng năm). Trường hợp có thay đổi về tải trọng, khổ giới hạn của đường bộ, Cục Đường bộ Việt Nam chịu trách nhiệm cập nhật thông tin trên Trang thông tin điện tử của mình trong thời gian không quá 05 ngày làm việc, kể từ ngày nhận được số liệu của các Khu Quản lý đường bộ và các cơ quan quy định tại khoản 2, khoản 3, khoản 4 Điều này gửi về.\n2. Cục Đường sắt Việt Nam chịu trách nhiệm cập nhật trạng thái kỹ thuật đường ngang của mạng lưới đường sắt Việt Nam trên Trang thông tin điện tử của Cục Đường sắt Việt Nam, đồng thời gửi số liệu về Cục Đường bộ Việt Nam để cập nhật trên Trang thông tin điện tử của Cục Đường bộ Việt Nam theo định kỳ hàng năm (trước ngày 15 tháng 3 hàng năm) và trong thời gian không quá 05 ngày làm việc, kể từ ngày có thay đổi về trạng thái kỹ thuật đường ngang.\n3. Ủy ban nhân dân cấp tỉnh tổ chức cập nhật tải trọng, khổ giới hạn của đường bộ theo thẩm quyền.\n4. Chủ đầu tư dự án đầu tư xây dựng công trình đường bộ, doanh nghiệp đầu tư xây dựng và quản lý khai thác công trình đường bộ có trách nhiệm gửi số liệu về Ủy ban nhân dân cấp tỉnh (đối với đường bộ do địa phương quản lý), Cục Đường bộ Việt Nam (đối với quốc lộ quy định tại khoản 3 Điều 8 Luật Đường bộ) để công bố, cập nhật trên Trang thông tin điện tử của Ủy ban nhân dân cấp tỉnh, Cục Đường bộ Việt Nam theo định kỳ hàng năm (trước ngày 10 tháng 3 hàng năm) và trong thời gian không quá 05 ngày làm việc, kể từ ngày có thay đổi về tải trọng, khổ giới hạn của đường bộ.\n5. Người quản lý, sử dụng đường bộ đối với đường chuyên dùng có hoạt động giao thông công cộng có trách nhiệm gửi số liệu về Ủy ban nhân dân cấp tỉnh để công bố, cập nhật trên Trang thông tin điện tử của tỉnh theo định kỳ hàng năm (trước ngày 10 tháng 3 hàng năm) và trong thời gian không quá 05 ngày làm việc, kể từ ngày có thay đổi về tải trọng, khổ giới hạn của đường bộ.\n6. Cầu trên các tuyến, đoạn tuyến đường bộ đã được công bố nhưng chưa được cải tạo, nâng cấp đồng bộ với tải trọng, khổ giới hạn của đường bộ đã được công bố, người quản lý, sử dụng công trình đường bộ có trách nhiệm lắp đặt biển báo hiệu hạn chế về tải trọng, khổ giới hạn của xe phù hợp với tải trọng, khổ giới hạn thực tế của cầu.",
+      "source_segments": [
+        {
+          "block_id": "b000050",
+          "start": 0,
+          "end": 111,
+          "source_node_id": "article:7"
+        },
+        {
+          "block_id": "b000051",
+          "start": 0,
+          "end": 592,
+          "source_node_id": "article:7/clause:1"
+        },
+        {
+          "block_id": "b000052",
+          "start": 0,
+          "end": 448,
+          "source_node_id": "article:7/clause:2"
+        },
+        {
+          "block_id": "b000053",
+          "start": 0,
+          "end": 98,
+          "source_node_id": "article:7/clause:3"
+        },
+        {
+          "block_id": "b000054",
+          "start": 0,
+          "end": 573,
+          "source_node_id": "article:7/clause:4"
+        },
+        {
+          "block_id": "b000055",
+          "start": 0,
+          "end": 374,
+          "source_node_id": "article:7/clause:5"
+        },
+        {
+          "block_id": "b000056",
+          "start": 0,
+          "end": 333,
+          "source_node_id": "article:7/clause:6"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000011",
+          "source_node_id": "article:7/clause:1",
+          "source_block_id": "b000051",
+          "span": {
+            "start": 550,
+            "end": 584
+          },
+          "text": "khoản 2, khoản 3, khoản 4 Điều này",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:7/clause:2",
+            "article:7/clause:3",
+            "article:7/clause:4"
+          ],
+          "reason": "targets_exist_in_same_document"
+        },
+        {
+          "id": "ref:000012",
+          "source_node_id": "article:7/clause:4",
+          "source_block_id": "b000054",
+          "span": {
+            "start": 276,
+            "end": 290
+          },
+          "text": "khoản 3 Điều 8",
+          "scope": "external",
+          "status": "external",
+          "target_ids": [],
+          "reason": "explicit_other_document"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
+      "estimated_tokens": 678,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:7::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:7::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:8",
+      "article_number": "8",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương III: LƯU HÀNH XE QUÁ KHỔ GIỚI HẠN, XE QUÁ TẢI TRỌNG, XE BÁNH XÍCH TRÊN ĐƯỜNG BỘ > Điều 8: Lưu hành xe quá khổ giới hạn, xe quá tải trọng trên đường bộ",
+      "start_node_id": "article:8",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương III: LƯU HÀNH XE QUÁ KHỔ GIỚI HẠN, XE QUÁ TẢI TRỌNG, XE BÁNH XÍCH TRÊN ĐƯỜNG BỘ > Điều 8: Lưu hành xe quá khổ giới hạn, xe quá tải trọng trên đường bộ]\nĐiều 8. Lưu hành xe quá khổ giới hạn, xe quá tải trọng trên đường bộ\n1. Việc lưu hành xe quá khổ giới hạn, xe quá tải trọng trên đường bộ phải bảo đảm an toàn giao thông đường bộ và an toàn cho công trình đường bộ.\n2. Tổ chức, cá nhân là chủ phương tiện, đơn vị vận tải, người thuê vận tải hoặc người điều khiển phương tiện khi lưu hành xe quá tải trọng, xe quá khổ giới hạn trên đường bộ ngoài việc thực hiện quy định tại khoản 1 Điều này, còn phải thực hiện các quy định sau:\na) Có giấy phép lưu hành xe theo quy định tại Phụ lục III của Thông tư này do cơ quan có thẩm quyền cấp;\nb) Căn cứ vào loại xe, loại hàng hóa, địa điểm vận chuyển (nơi đi, nơi đến) để lựa chọn tuyến đường và phương án xếp hàng phù hợp nhằm bảo đảm an toàn giao thông, an toàn công trình đường bộ; thực hiện các biện pháp bảo vệ công trình đường bộ quy định tại khoản 4 Điều 52 Luật Trật tự, an toàn giao thông đường bộ;\nc) Tuân thủ các quy định được ghi trong giấy phép lưu hành xe;\nd) Không được phép lưu hành trên đường bộ đối với xe chở hàng hóa vượt quá khối lượng hàng chuyên chở theo thiết kế của xe được ghi trong giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường của xe.\n3. Tổ chức, cá nhân là chủ phương tiện, đơn vị vận tải, người thuê vận tải hoặc người điều khiển phương tiện khi lưu hành xe quá khổ giới hạn vận chuyển từ 02 (hai) đơn nguyên hàng trở lên phải thực hiện các quy định tại khoản 1, khoản 2 Điều này và phải đáp ứng các quy định sau:",
+      "source_segments": [
+        {
+          "block_id": "b000059",
+          "start": 0,
+          "end": 68,
+          "source_node_id": "article:8"
+        },
+        {
+          "block_id": "b000060",
+          "start": 0,
+          "end": 145,
+          "source_node_id": "article:8/clause:1"
+        },
+        {
+          "block_id": "b000061",
+          "start": 0,
+          "end": 262,
+          "source_node_id": "article:8/clause:2"
+        },
+        {
+          "block_id": "b000062",
+          "start": 0,
+          "end": 104,
+          "source_node_id": "article:8/clause:2/point:a"
+        },
+        {
+          "block_id": "b000063",
+          "start": 0,
+          "end": 314,
+          "source_node_id": "article:8/clause:2/point:b"
+        },
+        {
+          "block_id": "b000064",
+          "start": 0,
+          "end": 62,
+          "source_node_id": "article:8/clause:2/point:c"
+        },
+        {
+          "block_id": "b000065",
+          "start": 0,
+          "end": 209,
+          "source_node_id": "article:8/clause:2/point:d"
+        },
+        {
+          "block_id": "b000066",
+          "start": 0,
+          "end": 280,
+          "source_node_id": "article:8/clause:3"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000013",
+          "source_node_id": "article:8/clause:2",
+          "source_block_id": "b000061",
+          "span": {
+            "start": 208,
+            "end": 224
+          },
+          "text": "khoản 1 Điều này",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:8/clause:1"
+          ],
+          "reason": "targets_exist_in_same_document"
+        },
+        {
+          "id": "ref:000014",
+          "source_node_id": "article:8/clause:2/point:a",
+          "source_block_id": "b000062",
+          "span": {
+            "start": 46,
+            "end": 57
+          },
+          "text": "Phụ lục III",
+          "scope": "internal_explicit",
+          "status": "unresolved",
+          "target_ids": [],
+          "reason": "annex:III:missing"
+        },
+        {
+          "id": "ref:000015",
+          "source_node_id": "article:8/clause:2/point:b",
+          "source_block_id": "b000063",
+          "span": {
+            "start": 256,
+            "end": 271
+          },
+          "text": "khoản 4 Điều 52",
+          "scope": "external",
+          "status": "external",
+          "target_ids": [],
+          "reason": "explicit_other_document"
+        },
+        {
+          "id": "ref:000016",
+          "source_node_id": "article:8/clause:3",
+          "source_block_id": "b000066",
+          "span": {
+            "start": 221,
+            "end": 246
+          },
+          "text": "khoản 1, khoản 2 Điều này",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:8/clause:1",
+            "article:8/clause:2"
+          ],
+          "reason": "targets_exist_in_same_document"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
+      "estimated_tokens": 409,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:8::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:8::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:8",
+      "article_number": "8",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương III: LƯU HÀNH XE QUÁ KHỔ GIỚI HẠN, XE QUÁ TẢI TRỌNG, XE BÁNH XÍCH TRÊN ĐƯỜNG BỘ > Điều 8: Lưu hành xe quá khổ giới hạn, xe quá tải trọng trên đường bộ",
+      "start_node_id": "article:8/clause:3",
+      "start_location": "khoản 3",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương III: LƯU HÀNH XE QUÁ KHỔ GIỚI HẠN, XE QUÁ TẢI TRỌNG, XE BÁNH XÍCH TRÊN ĐƯỜNG BỘ > Điều 8: Lưu hành xe quá khổ giới hạn, xe quá tải trọng trên đường bộ]\n[Bắt đầu tại khoản 3]\n3. Tổ chức, cá nhân là chủ phương tiện, đơn vị vận tải, người thuê vận tải hoặc người điều khiển phương tiện khi lưu hành xe quá khổ giới hạn vận chuyển từ 02 (hai) đơn nguyên hàng trở lên phải thực hiện các quy định tại khoản 1, khoản 2 Điều này và phải đáp ứng các quy định sau:\na) Khối lượng toàn bộ và tải trọng trục của xe không vượt quá giới hạn quy định tại Điều 14 và Điều 15 Thông tư này;\nb) Khi xếp từ 02 (hai) đơn nguyên hàng trở lên theo chiều cao thùng xe thì chiều cao xếp hàng phải bảo đảm quy định tại Điều 16 Thông tư này;\nc) Khi xếp từ 02 (hai) đơn nguyên hàng trở lên theo chiều dài thùng xe, phải bảo đảm không vượt quá phạm vi chiều dài thùng xe và không được vượt quá 20,0 mét (kể từ điểm ngoài cùng phía trước của phần đầu xe đến điểm cuối cùng phía sau của hàng hóa xếp trên xe);\nd) Khi xếp từ 02 (hai) đơn nguyên hàng trở lên theo chiều rộng thùng xe, phải bảo đảm không vượt quá phạm vi chiều rộng thùng xe và kích thước bao ngoài theo chiều rộng của toàn bộ hàng không được vượt quá 2,5 mét.\n\n[Trích đoạn điều khoản được dẫn chiếu; nội dung có thể chưa đầy đủ]\n- Điều 8 khoản 1: 1. Việc lưu hành xe quá khổ giới hạn, xe quá tải trọng trên đường bộ phải bảo đảm an toàn giao thông đường bộ và an toàn cho công trình đường bộ.\n- Điều 8 khoản 2: 2. Tổ chức, cá nhân là chủ phương tiện, đơn vị vận tải, người thuê vận tải hoặc người điều khiển phương tiện khi lưu hành xe quá tải trọng, xe quá khổ giới hạn trên đường bộ ngoài việc thực hiện quy đ…\n- Điều 14: Điều 14. Giới hạn tải trọng trục xe, cụm trục xe 1. Trục đơn: tải trọng trục xe ≤ 10 tấn. 2. Cụm trục kép, phụ thuộc vào khoảng cách (d) của hai tâm trục: a) Trường hợp d < 1,0 mét, tải trọng cụm trục…",
+      "source_segments": [
+        {
+          "block_id": "b000066",
+          "start": 0,
+          "end": 280,
+          "source_node_id": "article:8/clause:3"
+        },
+        {
+          "block_id": "b000067",
+          "start": 0,
+          "end": 116,
+          "source_node_id": "article:8/clause:3/point:a"
+        },
+        {
+          "block_id": "b000068",
+          "start": 0,
+          "end": 141,
+          "source_node_id": "article:8/clause:3/point:b"
+        },
+        {
+          "block_id": "b000069",
+          "start": 0,
+          "end": 263,
+          "source_node_id": "article:8/clause:3/point:c"
+        },
+        {
+          "block_id": "b000070",
+          "start": 0,
+          "end": 214,
+          "source_node_id": "article:8/clause:3/point:d"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000016",
+          "source_node_id": "article:8/clause:3",
+          "source_block_id": "b000066",
+          "span": {
+            "start": 221,
+            "end": 246
+          },
+          "text": "khoản 1, khoản 2 Điều này",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:8/clause:1",
+            "article:8/clause:2"
+          ],
+          "reason": "targets_exist_in_same_document"
+        },
+        {
+          "id": "ref:000017",
+          "source_node_id": "article:8/clause:3/point:a",
+          "source_block_id": "b000067",
+          "span": {
+            "start": 84,
+            "end": 102
+          },
+          "text": "Điều 14 và Điều 15",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:14",
+            "article:15"
+          ],
+          "reason": "targets_exist_in_same_document"
+        },
+        {
+          "id": "ref:000018",
+          "source_node_id": "article:8/clause:3/point:b",
+          "source_block_id": "b000068",
+          "span": {
+            "start": 120,
+            "end": 127
+          },
+          "text": "Điều 16",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:16"
+          ],
+          "reason": "targets_exist_in_same_document"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [
+        {
+          "target_node_id": "article:8/clause:1",
+          "target_label": "Điều 8 khoản 1",
+          "target_breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương III: LƯU HÀNH XE QUÁ KHỔ GIỚI HẠN, XE QUÁ TẢI TRỌNG, XE BÁNH XÍCH TRÊN ĐƯỜNG BỘ > Điều 8: Lưu hành xe quá khổ giới hạn, xe quá tải trọng trên đường bộ > khoản 1",
+          "excerpt": "1. Việc lưu hành xe quá khổ giới hạn, xe quá tải trọng trên đường bộ phải bảo đảm an toàn giao thông đường bộ và an toàn cho công trình đường bộ.",
+          "source_segments": [
+            {
+              "block_id": "b000060",
+              "start": 0,
+              "end": 145
+            }
+          ],
+          "truncated": false,
+          "reference_id": "ref:000016"
+        },
+        {
+          "target_node_id": "article:8/clause:2",
+          "target_label": "Điều 8 khoản 2",
+          "target_breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương III: LƯU HÀNH XE QUÁ KHỔ GIỚI HẠN, XE QUÁ TẢI TRỌNG, XE BÁNH XÍCH TRÊN ĐƯỜNG BỘ > Điều 8: Lưu hành xe quá khổ giới hạn, xe quá tải trọng trên đường bộ > khoản 2",
+          "excerpt": "2. Tổ chức, cá nhân là chủ phương tiện, đơn vị vận tải, người thuê vận tải hoặc người điều khiển phương tiện khi lưu hành xe quá tải trọng, xe quá khổ giới hạn trên đường bộ ngoài việc thực hiện quy đ",
+          "source_segments": [
+            {
+              "block_id": "b000061",
+              "start": 0,
+              "end": 200
+            }
+          ],
+          "truncated": true,
+          "reference_id": "ref:000016"
+        },
+        {
+          "target_node_id": "article:14",
+          "target_label": "Điều 14",
+          "target_breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương V: XẾP HÀNG HÓA TRÊN PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG BỘ > Điều 14: Giới hạn tải trọng trục xe, cụm trục xe",
+          "excerpt": "Điều 14. Giới hạn tải trọng trục xe, cụm trục xe 1. Trục đơn: tải trọng trục xe ≤ 10 tấn. 2. Cụm trục kép, phụ thuộc vào khoảng cách (d) của hai tâm trục: a) Trường hợp d < 1,0 mét, tải trọng cụm trục",
+          "source_segments": [
+            {
+              "block_id": "b000106",
+              "start": 0,
+              "end": 48
+            },
+            {
+              "block_id": "b000107",
+              "start": 0,
+              "end": 40
+            },
+            {
+              "block_id": "b000108",
+              "start": 0,
+              "end": 64
+            },
+            {
+              "block_id": "b000109",
+              "start": 0,
+              "end": 45
+            }
+          ],
+          "truncated": true,
+          "reference_id": "ref:000017"
+        }
+      ],
+      "eligible_context_candidates": 5,
+      "repeated_lead_in": false,
+      "estimated_tokens": 473,
+      "chunk_index": 1,
+      "id": "vbhn_26_vbhn_bxd.docx::article:8::0001",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:8::0001",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:8",
+      "article_number": "8",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương III: LƯU HÀNH XE QUÁ KHỔ GIỚI HẠN, XE QUÁ TẢI TRỌNG, XE BÁNH XÍCH TRÊN ĐƯỜNG BỘ > Điều 8: Lưu hành xe quá khổ giới hạn, xe quá tải trọng trên đường bộ",
+      "start_node_id": "article:8/clause:3/point:d",
+      "start_location": "khoản 3 > điểm d",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương III: LƯU HÀNH XE QUÁ KHỔ GIỚI HẠN, XE QUÁ TẢI TRỌNG, XE BÁNH XÍCH TRÊN ĐƯỜNG BỘ > Điều 8: Lưu hành xe quá khổ giới hạn, xe quá tải trọng trên đường bộ]\n[Bắt đầu tại khoản 3 > điểm d]\nd) Khi xếp từ 02 (hai) đơn nguyên hàng trở lên theo chiều rộng thùng xe, phải bảo đảm không vượt quá phạm vi chiều rộng thùng xe và kích thước bao ngoài theo chiều rộng của toàn bộ hàng không được vượt quá 2,5 mét.\n4. Cơ quan, tổ chức được giao trực tiếp quản lý công trình đường bộ thuộc trường hợp phải gia cường thực hiện chấp thuận phương án khảo sát, thiết kế, gia cường công trình đường bộ theo quy định tại Nghị định số 165/2024/NĐ-CP ngày 26 tháng 12 năm 2024 của Chính phủ quy định chi tiết, hướng dẫn thi hành một số điều của Luật Đường bộ và Điều 77 Luật Trật tự, an toàn giao thông đường bộ.",
+      "source_segments": [
+        {
+          "block_id": "b000070",
+          "start": 0,
+          "end": 214,
+          "source_node_id": "article:8/clause:3/point:d"
+        },
+        {
+          "block_id": "b000071",
+          "start": 0,
+          "end": 388,
+          "source_node_id": "article:8/clause:4"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000019",
+          "source_node_id": "article:8/clause:4",
+          "source_block_id": "b000071",
+          "span": {
+            "start": 338,
+            "end": 345
+          },
+          "text": "Điều 77",
+          "scope": "external",
+          "status": "external",
+          "target_ids": [],
+          "reason": "explicit_other_document"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
+      "estimated_tokens": 205,
+      "chunk_index": 2,
+      "id": "vbhn_26_vbhn_bxd.docx::article:8::0002",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:8::0002",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:9",
+      "article_number": "9",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương III: LƯU HÀNH XE QUÁ KHỔ GIỚI HẠN, XE QUÁ TẢI TRỌNG, XE BÁNH XÍCH TRÊN ĐƯỜNG BỘ > Điều 9: Lưu hành xe bánh xích trên đường bộ",
+      "start_node_id": "article:9",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương III: LƯU HÀNH XE QUÁ KHỔ GIỚI HẠN, XE QUÁ TẢI TRỌNG, XE BÁNH XÍCH TRÊN ĐƯỜNG BỘ > Điều 9: Lưu hành xe bánh xích trên đường bộ]\nĐiều 9. Lưu hành xe bánh xích trên đường bộ\n1. Xe bánh xích khi lưu hành trên đường bộ phải bảo đảm an toàn giao thông và thực hiện các biện pháp bắt buộc như lắp guốc xích, rải tấm đan, ghi thép hoặc biện pháp khác để bảo vệ mặt đường bộ. Trường hợp không thực hiện các biện pháp bắt buộc nêu trên, xe bánh xích phải được chở trên các phương tiện vận tải khác.\n2. Tổ chức, cá nhân là chủ phương tiện, đơn vị vận tải, người thuê vận tải hoặc người điều khiển phương tiện khi lưu hành xe bánh xích trên đường bộ ngoài việc thực hiện quy định tại khoản 1 Điều này, còn phải thực hiện các quy định sau:\na) Có giấy phép lưu hành xe theo quy định tại Phụ lục IV của Thông tư này do cơ quan có thẩm quyền cấp;\nb) Tuân thủ các quy định được ghi trong giấy phép lưu hành xe;\nc) Thực hiện các quy định tại khoản 4 Điều 8 của Thông tư này và các biện pháp bảo vệ công trình đường bộ quy định tại khoản 4 Điều 52 Luật Trật tự, an toàn giao thông đường bộ.\n\n[Trích đoạn điều khoản được dẫn chiếu; nội dung có thể chưa đầy đủ]\n- Điều 8 khoản 4: 4. Cơ quan, tổ chức được giao trực tiếp quản lý công trình đường bộ thuộc trường hợp phải gia cường thực hiện chấp thuận phương án khảo sát, thiết kế, gia cường công trình đường bộ theo quy định tại N…",
+      "source_segments": [
+        {
+          "block_id": "b000072",
+          "start": 0,
+          "end": 43,
+          "source_node_id": "article:9"
+        },
+        {
+          "block_id": "b000073",
+          "start": 0,
+          "end": 317,
+          "source_node_id": "article:9/clause:1"
+        },
+        {
+          "block_id": "b000074",
+          "start": 0,
+          "end": 237,
+          "source_node_id": "article:9/clause:2"
+        },
+        {
+          "block_id": "b000075",
+          "start": 0,
+          "end": 103,
+          "source_node_id": "article:9/clause:2/point:a"
+        },
+        {
+          "block_id": "b000076",
+          "start": 0,
+          "end": 62,
+          "source_node_id": "article:9/clause:2/point:b"
+        },
+        {
+          "block_id": "b000077",
+          "start": 0,
+          "end": 177,
+          "source_node_id": "article:9/clause:2/point:c"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000020",
+          "source_node_id": "article:9/clause:2",
+          "source_block_id": "b000074",
+          "span": {
+            "start": 183,
+            "end": 199
+          },
+          "text": "khoản 1 Điều này",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:9/clause:1"
+          ],
+          "reason": "targets_exist_in_same_document"
+        },
+        {
+          "id": "ref:000021",
+          "source_node_id": "article:9/clause:2/point:a",
+          "source_block_id": "b000075",
+          "span": {
+            "start": 46,
+            "end": 56
+          },
+          "text": "Phụ lục IV",
+          "scope": "internal_explicit",
+          "status": "unresolved",
+          "target_ids": [],
+          "reason": "annex:IV:missing"
+        },
+        {
+          "id": "ref:000022",
+          "source_node_id": "article:9/clause:2/point:c",
+          "source_block_id": "b000077",
+          "span": {
+            "start": 30,
+            "end": 44
+          },
+          "text": "khoản 4 Điều 8",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:8/clause:4"
+          ],
+          "reason": "targets_exist_in_same_document"
+        },
+        {
+          "id": "ref:000023",
+          "source_node_id": "article:9/clause:2/point:c",
+          "source_block_id": "b000077",
+          "span": {
+            "start": 119,
+            "end": 134
+          },
+          "text": "khoản 4 Điều 52",
+          "scope": "external",
+          "status": "external",
+          "target_ids": [],
+          "reason": "explicit_other_document"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [
+        {
+          "target_node_id": "article:8/clause:4",
+          "target_label": "Điều 8 khoản 4",
+          "target_breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương III: LƯU HÀNH XE QUÁ KHỔ GIỚI HẠN, XE QUÁ TẢI TRỌNG, XE BÁNH XÍCH TRÊN ĐƯỜNG BỘ > Điều 8: Lưu hành xe quá khổ giới hạn, xe quá tải trọng trên đường bộ > khoản 4",
+          "excerpt": "4. Cơ quan, tổ chức được giao trực tiếp quản lý công trình đường bộ thuộc trường hợp phải gia cường thực hiện chấp thuận phương án khảo sát, thiết kế, gia cường công trình đường bộ theo quy định tại N",
+          "source_segments": [
+            {
+              "block_id": "b000071",
+              "start": 0,
+              "end": 200
+            }
+          ],
+          "truncated": true,
+          "reference_id": "ref:000022"
+        }
+      ],
+      "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
+      "estimated_tokens": 348,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:9::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:9::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:10",
+      "article_number": "10",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương IV: HÀNG SIÊU TRƯỜNG, SIÊU TRỌNG, VẬN CHUYỂN HÀNG SIÊU TRƯỜNG, SIÊU TRỌNG TRÊN ĐƯỜNG… > Điều 10: Quy định về hàng siêu trường, siêu trọng",
+      "start_node_id": "article:10",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương IV: HÀNG SIÊU TRƯỜNG, SIÊU TRỌNG, VẬN CHUYỂN HÀNG SIÊU TRƯỜNG, SIÊU TRỌNG TRÊN ĐƯỜNG… > Điều 10: Quy định về hàng siêu trường, siêu trọng]\nĐiều 10. Quy định về hàng siêu trường, siêu trọng\n1. Hàng siêu trường được quy định tại khoản 1 Điều 53 Luật Trật tự, an toàn giao thông đường bộ, khi xếp lên xe hoặc tổ hợp xe vận chuyển làm cho xe hoặc tổ hợp xe có ít nhất một trong các kích thước bao ngoài (kể cả hàng hóa xếp trên xe, tổ hợp xe) như sau:\na) Chiều dài lớn hơn 20,0 mét;\nb) Chiều rộng lớn hơn 2,5 mét;\nc) Chiều cao tính từ điểm cao nhất của mặt đường xe chạy trở lên lớn hơn 4,2 mét; đối với xe chở công te nơ lớn hơn 4,35 mét.\n2. Hàng siêu trọng được quy định tại khoản 1 Điều 53 Luật Trật tự, an toàn giao thông đường bộ, khi xếp lên xe hoặc tổ hợp xe vận chuyển làm cho xe hoặc tổ hợp xe có khối lượng toàn bộ (kể cả hàng hóa xếp trên xe, tổ hợp xe) lớn hơn 48 tấn.",
+      "source_segments": [
+        {
+          "block_id": "b000080",
+          "start": 0,
+          "end": 49,
+          "source_node_id": "article:10"
+        },
+        {
+          "block_id": "b000081",
+          "start": 0,
+          "end": 258,
+          "source_node_id": "article:10/clause:1"
+        },
+        {
+          "block_id": "b000082",
+          "start": 0,
+          "end": 30,
+          "source_node_id": "article:10/clause:1/point:a"
+        },
+        {
+          "block_id": "b000083",
+          "start": 0,
+          "end": 30,
+          "source_node_id": "article:10/clause:1/point:b"
+        },
+        {
+          "block_id": "b000084",
+          "start": 0,
+          "end": 125,
+          "source_node_id": "article:10/clause:1/point:c"
+        },
+        {
+          "block_id": "b000085",
+          "start": 0,
+          "end": 240,
+          "source_node_id": "article:10/clause:2"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000024",
+          "source_node_id": "article:10/clause:1",
+          "source_block_id": "b000081",
+          "span": {
+            "start": 38,
+            "end": 53
+          },
+          "text": "khoản 1 Điều 53",
+          "scope": "external",
+          "status": "external",
+          "target_ids": [],
+          "reason": "explicit_other_document"
+        },
+        {
+          "id": "ref:000025",
+          "source_node_id": "article:10/clause:2",
+          "source_block_id": "b000085",
+          "span": {
+            "start": 37,
+            "end": 52
+          },
+          "text": "khoản 1 Điều 53",
+          "scope": "external",
+          "status": "external",
+          "target_ids": [],
+          "reason": "explicit_other_document"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
+      "estimated_tokens": 227,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:10::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:10::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:11",
+      "article_number": "11",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương IV: HÀNG SIÊU TRƯỜNG, SIÊU TRỌNG, VẬN CHUYỂN HÀNG SIÊU TRƯỜNG, SIÊU TRỌNG TRÊN ĐƯỜNG… > Điều 11: Xe vận chuyển hàng siêu trường, siêu trọng",
+      "start_node_id": "article:11",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương IV: HÀNG SIÊU TRƯỜNG, SIÊU TRỌNG, VẬN CHUYỂN HÀNG SIÊU TRƯỜNG, SIÊU TRỌNG TRÊN ĐƯỜNG… > Điều 11: Xe vận chuyển hàng siêu trường, siêu trọng]\nĐiều 11. Xe vận chuyển hàng siêu trường, siêu trọng\n1. Xe vận chuyển hàng siêu trường, siêu trọng phải đáp ứng quy định tại khoản 2, khoản 3 Điều 53 Luật Trật tự, an toàn giao thông đường bộ; đồng thời phù hợp với các thông số ghi trong giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường của xe.\n2. Trường hợp sử dụng các rơ moóc kiểu mô đun có tính năng ghép, nối được với nhau để chở hàng siêu trường, siêu trọng trong giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường của xe phải thể hiện nội dung được phép ghép, nối với nhau.",
+      "source_segments": [
+        {
+          "block_id": "b000086",
+          "start": 0,
+          "end": 51,
+          "source_node_id": "article:11"
+        },
+        {
+          "block_id": "b000087",
+          "start": 0,
+          "end": 256,
+          "source_node_id": "article:11/clause:1"
+        },
+        {
+          "block_id": "b000088",
+          "start": 0,
+          "end": 248,
+          "source_node_id": "article:11/clause:2"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000026",
+          "source_node_id": "article:11/clause:1",
+          "source_block_id": "b000087",
+          "span": {
+            "start": 72,
+            "end": 96
+          },
+          "text": "khoản 2, khoản 3 Điều 53",
+          "scope": "external",
+          "status": "external",
+          "target_ids": [],
+          "reason": "explicit_other_document"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
+      "estimated_tokens": 183,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:11::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:11::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:12",
+      "article_number": "12",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương IV: HÀNG SIÊU TRƯỜNG, SIÊU TRỌNG, VẬN CHUYỂN HÀNG SIÊU TRƯỜNG, SIÊU TRỌNG TRÊN ĐƯỜNG… > Điều 12: Lưu hành xe vận chuyển hàng siêu trường, siêu trọng trên đường bộ",
+      "start_node_id": "article:12",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương IV: HÀNG SIÊU TRƯỜNG, SIÊU TRỌNG, VẬN CHUYỂN HÀNG SIÊU TRƯỜNG, SIÊU TRỌNG TRÊN ĐƯỜNG… > Điều 12: Lưu hành xe vận chuyển hàng siêu trường, siêu trọng trên đường bộ]\nĐiều 12. Lưu hành xe vận chuyển hàng siêu trường, siêu trọng trên đường bộ\n1. Việc lưu hành xe vận chuyển hàng siêu trường, siêu trọng trên đường bộ phải thực hiện theo quy định tại Điều 8 của Thông tư này.\n2. Tổ chức, cá nhân là chủ phương tiện, đơn vị vận tải, người thuê vận tải hoặc người điều khiển phương tiện khi vận chuyển hàng siêu trường, siêu trọng trên đường bộ ngoài việc thực hiện quy định tại khoản 1 Điều này, còn phải thực hiện các quy định sau:\na) Căn cứ vào loại hàng hóa, địa điểm vận chuyển (nơi đi, nơi đến) để lựa chọn tuyến đường, phương tiện vận chuyển (bao gồm cả thiết bị chuyên dùng để hỗ trợ phục vụ vận chuyển hàng siêu trường, siêu trọng) và phương án xếp hàng phù hợp nhằm bảo đảm an toàn giao thông, an toàn công trình đường bộ;\nb) Có giấy phép lưu hành xe theo quy định tại Phụ lục III của Thông tư này do cơ quan có thẩm quyền cấp;\nc) Tuân thủ các điều kiện quy định ghi trong giấy phép lưu hành xe;\nd) Chỉ được chở 01 (một) đơn nguyên hàng siêu trọng.\n\n[Trích đoạn điều khoản được dẫn chiếu; nội dung có thể chưa đầy đủ]\n- Điều 8: Điều 8. Lưu hành xe quá khổ giới hạn, xe quá tải trọng trên đường bộ 1. Việc lưu hành xe quá khổ giới hạn, xe quá tải trọng trên đường bộ phải bảo đảm an toàn giao thông đường bộ và an toàn cho công t…",
+      "source_segments": [
+        {
+          "block_id": "b000089",
+          "start": 0,
+          "end": 74,
+          "source_node_id": "article:12"
+        },
+        {
+          "block_id": "b000090",
+          "start": 0,
+          "end": 131,
+          "source_node_id": "article:12/clause:1"
+        },
+        {
+          "block_id": "b000091",
+          "start": 0,
+          "end": 255,
+          "source_node_id": "article:12/clause:2"
+        },
+        {
+          "block_id": "b000092",
+          "start": 0,
+          "end": 298,
+          "source_node_id": "article:12/clause:2/point:a"
+        },
+        {
+          "block_id": "b000093",
+          "start": 0,
+          "end": 104,
+          "source_node_id": "article:12/clause:2/point:b"
+        },
+        {
+          "block_id": "b000094",
+          "start": 0,
+          "end": 67,
+          "source_node_id": "article:12/clause:2/point:c"
+        },
+        {
+          "block_id": "b000095",
+          "start": 0,
+          "end": 52,
+          "source_node_id": "article:12/clause:2/point:d"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000027",
+          "source_node_id": "article:12/clause:1",
+          "source_block_id": "b000090",
+          "span": {
+            "start": 107,
+            "end": 113
+          },
+          "text": "Điều 8",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:8"
+          ],
+          "reason": "targets_exist_in_same_document"
+        },
+        {
+          "id": "ref:000028",
+          "source_node_id": "article:12/clause:2",
+          "source_block_id": "b000091",
+          "span": {
+            "start": 201,
+            "end": 217
+          },
+          "text": "khoản 1 Điều này",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:12/clause:1"
+          ],
+          "reason": "targets_exist_in_same_document"
+        },
+        {
+          "id": "ref:000029",
+          "source_node_id": "article:12/clause:2/point:b",
+          "source_block_id": "b000093",
+          "span": {
+            "start": 46,
+            "end": 57
+          },
+          "text": "Phụ lục III",
+          "scope": "internal_explicit",
+          "status": "unresolved",
+          "target_ids": [],
+          "reason": "annex:III:missing"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [
+        {
+          "target_node_id": "article:8",
+          "target_label": "Điều 8",
+          "target_breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương III: LƯU HÀNH XE QUÁ KHỔ GIỚI HẠN, XE QUÁ TẢI TRỌNG, XE BÁNH XÍCH TRÊN ĐƯỜNG BỘ > Điều 8: Lưu hành xe quá khổ giới hạn, xe quá tải trọng trên đường bộ",
+          "excerpt": "Điều 8. Lưu hành xe quá khổ giới hạn, xe quá tải trọng trên đường bộ 1. Việc lưu hành xe quá khổ giới hạn, xe quá tải trọng trên đường bộ phải bảo đảm an toàn giao thông đường bộ và an toàn cho công t",
+          "source_segments": [
+            {
+              "block_id": "b000059",
+              "start": 0,
+              "end": 68
+            },
+            {
+              "block_id": "b000060",
+              "start": 0,
+              "end": 131
+            }
+          ],
+          "truncated": true,
+          "reference_id": "ref:000027"
+        }
+      ],
+      "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
+      "estimated_tokens": 366,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:12::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:12::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:13",
+      "article_number": "13",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương V: XẾP HÀNG HÓA TRÊN PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG BỘ > Điều 13: Quy định chung về xếp hàng hóa trên phương tiện giao thông đường bộ",
+      "start_node_id": "article:13",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương V: XẾP HÀNG HÓA TRÊN PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG BỘ > Điều 13: Quy định chung về xếp hàng hóa trên phương tiện giao thông đường bộ]\nĐiều 13. Quy định chung về xếp hàng hóa trên phương tiện giao thông đường bộ\n1. Đơn vị vận tải phải lựa chọn phương tiện giao thông đường bộ phù hợp với kích thước, khối lượng hàng hóa vận chuyển. Hàng hóa được vận chuyển phải phù hợp với kết cấu của khoang chứa hàng và công năng của phương tiện vận chuyển.\n2. Việc xếp hàng hóa trên phương tiện giao thông đường bộ khi tham gia giao thông trên đường bộ phải tuân thủ các quy định về khối lượng toàn bộ của xe, tải trọng trục xe, cụm trục xe, chiều cao, chiều rộng, chiều dài xếp hàng hóa cho phép của xe quy định tại Điều 14, Điều 15, Điều 16 và Điều 17 của Thông tư này và không vượt quá khối lượng hàng hóa chuyên chở cho phép tham gia giao thông ghi trong giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường của xe trừ trường hợp được cấp giấy phép lưu hành xe quá tải trọng, xe quá khổ giới hạn, xe vận chuyển hàng siêu trường, siêu trọng trên đường bộ.\n3. Hàng hóa xếp trên phương tiện phải được xếp đặt gọn gàng, xếp dàn đều, chằng buộc chắc chắn, chèn, lót đảm bảo không bị xê dịch theo các phương ngang, phương dọc và phương thẳng đứng; đảm bảo các quy định về vệ sinh môi trường; không để rơi vãi khi phương tiện tham gia giao thông; không cản trở tầm nhìn của lái xe; không làm mất thăng bằng của phương tiện hoặc gây khó khăn cho lái xe khi điều khiển; không che khuất đèn, biển số đăng ký và các cảnh báo an toàn của phương tiện. Một số trang thiết bị thường dùng để gia cố, chằng buộc, chèn, lót hàng hóa được hướng dẫn tại Phụ lục X ban hành kèm theo Thông tư này.\n4. Đối với các loại hàng hóa là máy móc, phương tiện giao thông, trước khi xếp lên phương tiện phải rút hết nhiên liệu ra khỏi bình chứa. Phương pháp xếp hàng hóa là máy móc, phương tiện giao thông được hướng dẫn tại Phụ lục XI ban hành kèm theo Thông tư này.\n5. Việc xếp hàng hóa trên phương tiện đối với các loại hàng hóa đã được đóng gói thành bao, kiện, thùng, cuộn, khối thực hiện theo hướng dẫn của nhà sản xuất (nếu có) và phải được chằng buộc bảo đảm an toàn.\n6. Việc xếp các loại hàng hóa nguy hiểm trên phương tiện thực hiện theo quy định về vận chuyển hàng hóa nguy hiểm bằng phương tiện giao thông cơ giới đường bộ và quy định tại Chương này.\n\n[Trích đoạn điều khoản được dẫn chiếu; nội dung có thể chưa đầy đủ]\n- Điều 14: Điều 14. Giới hạn tải trọng trục xe, cụm trục xe 1. Trục đơn: tải trọng trục xe ≤ 10 tấn. 2. Cụm trục kép, phụ thuộc vào khoảng cách (d) của hai tâm trục: a) Trường hợp d < 1,0 mét, tải trọng cụm trục…\n- Điều 15: Điều 15. Giới hạn khối lượng toàn bộ của xe, tổ hợp xe 1. Đối với xe ô tô có tổng số trục: a) Bằng hai, khối lượng toàn bộ của xe ≤ 16 tấn;  b) Bằng ba, khối lượng toàn bộ của xe ≤ 24 tấn;  c) Bằng bố…\n- Điều 16: Điều 16. Chiều cao xếp hàng hóa trên phương tiện giao thông đường bộ 1. Đối với xe tải thùng hở có mui, chiều cao xếp hàng hóa cho phép là chiều cao giới hạn trong phạm vi thùng xe theo thiết kế được …",
+      "source_segments": [
+        {
+          "block_id": "b000099",
+          "start": 0,
+          "end": 76,
+          "source_node_id": "article:13"
+        },
+        {
+          "block_id": "b000100",
+          "start": 0,
+          "end": 231,
+          "source_node_id": "article:13/clause:1"
+        },
+        {
+          "block_id": "b000101",
+          "start": 0,
+          "end": 612,
+          "source_node_id": "article:13/clause:2"
+        },
+        {
+          "block_id": "b000102",
+          "start": 0,
+          "end": 620,
+          "source_node_id": "article:13/clause:3"
+        },
+        {
+          "block_id": "b000103",
+          "start": 0,
+          "end": 259,
+          "source_node_id": "article:13/clause:4"
+        },
+        {
+          "block_id": "b000104",
+          "start": 0,
+          "end": 207,
+          "source_node_id": "article:13/clause:5"
+        },
+        {
+          "block_id": "b000105",
+          "start": 0,
+          "end": 186,
+          "source_node_id": "article:13/clause:6"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000030",
+          "source_node_id": "article:13/clause:2",
+          "source_block_id": "b000101",
+          "span": {
+            "start": 260,
+            "end": 296
+          },
+          "text": "Điều 14, Điều 15, Điều 16 và Điều 17",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:14",
+            "article:15",
+            "article:16",
+            "article:17"
+          ],
+          "reason": "targets_exist_in_same_document"
+        },
+        {
+          "id": "ref:000031",
+          "source_node_id": "article:13/clause:3",
+          "source_block_id": "b000102",
+          "span": {
+            "start": 579,
+            "end": 588
+          },
+          "text": "Phụ lục X",
+          "scope": "internal_inferred",
+          "status": "unresolved",
+          "target_ids": [],
+          "reason": "annex:X:missing"
+        },
+        {
+          "id": "ref:000032",
+          "source_node_id": "article:13/clause:4",
+          "source_block_id": "b000103",
+          "span": {
+            "start": 217,
+            "end": 227
+          },
+          "text": "Phụ lục XI",
+          "scope": "internal_inferred",
+          "status": "unresolved",
+          "target_ids": [],
+          "reason": "annex:XI:missing"
+        },
+        {
+          "id": "ref:000033",
+          "source_node_id": "article:13/clause:6",
+          "source_block_id": "b000105",
+          "span": {
+            "start": 175,
+            "end": 185
+          },
+          "text": "Chương này",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "document/chapter:V"
+          ],
+          "reason": "targets_exist_in_same_document"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [
+        {
+          "target_node_id": "article:14",
+          "target_label": "Điều 14",
+          "target_breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương V: XẾP HÀNG HÓA TRÊN PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG BỘ > Điều 14: Giới hạn tải trọng trục xe, cụm trục xe",
+          "excerpt": "Điều 14. Giới hạn tải trọng trục xe, cụm trục xe 1. Trục đơn: tải trọng trục xe ≤ 10 tấn. 2. Cụm trục kép, phụ thuộc vào khoảng cách (d) của hai tâm trục: a) Trường hợp d < 1,0 mét, tải trọng cụm trục",
+          "source_segments": [
+            {
+              "block_id": "b000106",
+              "start": 0,
+              "end": 48
+            },
+            {
+              "block_id": "b000107",
+              "start": 0,
+              "end": 40
+            },
+            {
+              "block_id": "b000108",
+              "start": 0,
+              "end": 64
+            },
+            {
+              "block_id": "b000109",
+              "start": 0,
+              "end": 45
+            }
+          ],
+          "truncated": true,
+          "reference_id": "ref:000030"
+        },
+        {
+          "target_node_id": "article:15",
+          "target_label": "Điều 15",
+          "target_breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương V: XẾP HÀNG HÓA TRÊN PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG BỘ > Điều 15: Giới hạn khối lượng toàn bộ của xe, tổ hợp xe",
+          "excerpt": "Điều 15. Giới hạn khối lượng toàn bộ của xe, tổ hợp xe 1. Đối với xe ô tô có tổng số trục: a) Bằng hai, khối lượng toàn bộ của xe ≤ 16 tấn;  b) Bằng ba, khối lượng toàn bộ của xe ≤ 24 tấn;  c) Bằng bố",
+          "source_segments": [
+            {
+              "block_id": "b000115",
+              "start": 0,
+              "end": 54
+            },
+            {
+              "block_id": "b000116",
+              "start": 0,
+              "end": 35
+            },
+            {
+              "block_id": "b000117",
+              "start": 0,
+              "end": 49
+            },
+            {
+              "block_id": "b000118",
+              "start": 0,
+              "end": 48
+            },
+            {
+              "block_id": "b000119",
+              "start": 0,
+              "end": 10
+            }
+          ],
+          "truncated": true,
+          "reference_id": "ref:000030"
+        },
+        {
+          "target_node_id": "article:16",
+          "target_label": "Điều 16",
+          "target_breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương V: XẾP HÀNG HÓA TRÊN PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG BỘ > Điều 16: Chiều cao xếp hàng hóa trên phương tiện giao thông đường bộ",
+          "excerpt": "Điều 16. Chiều cao xếp hàng hóa trên phương tiện giao thông đường bộ 1. Đối với xe tải thùng hở có mui, chiều cao xếp hàng hóa cho phép là chiều cao giới hạn trong phạm vi thùng xe theo thiết kế được ",
+          "source_segments": [
+            {
+              "block_id": "b000134",
+              "start": 0,
+              "end": 68
+            },
+            {
+              "block_id": "b000135",
+              "start": 0,
+              "end": 131
+            }
+          ],
+          "truncated": true,
+          "reference_id": "ref:000030"
+        }
+      ],
+      "eligible_context_candidates": 5,
+      "repeated_lead_in": false,
+      "estimated_tokens": 768,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:13::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:13::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:14",
+      "article_number": "14",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương V: XẾP HÀNG HÓA TRÊN PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG BỘ > Điều 14: Giới hạn tải trọng trục xe, cụm trục xe",
+      "start_node_id": "article:14",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương V: XẾP HÀNG HÓA TRÊN PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG BỘ > Điều 14: Giới hạn tải trọng trục xe, cụm trục xe]\nĐiều 14. Giới hạn tải trọng trục xe, cụm trục xe\n1. Trục đơn: tải trọng trục xe ≤ 10 tấn.\n2. Cụm trục kép, phụ thuộc vào khoảng cách (d) của hai tâm trục:\na) Trường hợp d < 1,0 mét, tải trọng cụm trục xe ≤ 11 tấn;\nb) Trường hợp 1,0 mét ≤ d < 1,3 mét, tải trọng cụm trục xe ≤ 16 tấn;\nc) Trường hợp d ≥ 1,3 mét, tải trọng cụm trục xe ≤ 18 tấn.\n3. Cụm trục ba, phụ thuộc vào khoảng cách (d) của hai tâm trục liền kề:\na) Trường hợp d ≤ 1,3 mét, tải trọng cụm trục xe ≤ 21 tấn; \nb) Trường hợp d > 1,3 mét, tải trọng cụm trục xe ≤ 24 tấn. ",
+      "source_segments": [
+        {
+          "block_id": "b000106",
+          "start": 0,
+          "end": 48,
+          "source_node_id": "article:14"
+        },
+        {
+          "block_id": "b000107",
+          "start": 0,
+          "end": 40,
+          "source_node_id": "article:14/clause:1"
+        },
+        {
+          "block_id": "b000108",
+          "start": 0,
+          "end": 64,
+          "source_node_id": "article:14/clause:2"
+        },
+        {
+          "block_id": "b000109",
+          "start": 0,
+          "end": 58,
+          "source_node_id": "article:14/clause:2/point:a"
+        },
+        {
+          "block_id": "b000110",
+          "start": 0,
+          "end": 68,
+          "source_node_id": "article:14/clause:2/point:b"
+        },
+        {
+          "block_id": "b000111",
+          "start": 0,
+          "end": 58,
+          "source_node_id": "article:14/clause:2/point:c"
+        },
+        {
+          "block_id": "b000112",
+          "start": 0,
+          "end": 71,
+          "source_node_id": "article:14/clause:3"
+        },
+        {
+          "block_id": "b000113",
+          "start": 0,
+          "end": 59,
+          "source_node_id": "article:14/clause:3/point:a"
+        },
+        {
+          "block_id": "b000114",
+          "start": 0,
+          "end": 59,
+          "source_node_id": "article:14/clause:3/point:b"
+        }
+      ],
+      "references": [],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
+      "estimated_tokens": 168,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:14::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:14::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:15",
+      "article_number": "15",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương V: XẾP HÀNG HÓA TRÊN PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG BỘ > Điều 15: Giới hạn khối lượng toàn bộ của xe, tổ hợp xe",
+      "start_node_id": "article:15",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương V: XẾP HÀNG HÓA TRÊN PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG BỘ > Điều 15: Giới hạn khối lượng toàn bộ của xe, tổ hợp xe]\nĐiều 15. Giới hạn khối lượng toàn bộ của xe, tổ hợp xe\n1. Đối với xe ô tô có tổng số trục:\na) Bằng hai, khối lượng toàn bộ của xe ≤ 16 tấn; \nb) Bằng ba, khối lượng toàn bộ của xe ≤ 24 tấn; \nc) Bằng bốn, khối lượng toàn bộ của xe ≤ 30 tấn;\nd) Bằng năm hoặc lớn hơn và khoảng cách tính từ tâm trục đầu tiên đến tâm trục cuối cùng nhỏ hơn hoặc bằng 7 mét, khối lượng toàn bộ của xe ≤ 32 tấn;\nđ) Bằng năm hoặc lớn hơn và khoảng cách tính từ tâm trục đầu tiên đến tâm trục cuối cùng lớn hơn 7 mét, khối lượng toàn bộ của xe ≤ 34 tấn.\n2. Đối với tổ hợp xe ô tô đầu kéo kéo sơ mi rơ moóc có tổng số trục:\na) Bằng ba, khối lượng toàn bộ của tổ hợp xe ≤ 26 tấn;\nb) Bằng bốn, khối lượng toàn bộ của tổ hợp xe ≤ 34 tấn;\nc) Bằng năm và khoảng cách từ tâm chốt kéo đến tâm trục bánh đầu tiên của sơ mi rơ moóc từ 3,2 mét đến 4,5 mét, khối lượng toàn bộ của tổ hợp xe ≤ 38 tấn;\nd) Bằng năm và khoảng cách từ tâm chốt kéo đến tâm trục bánh đầu tiên của sơ mi rơ moóc lớn hơn 4,5 mét, khối lượng toàn bộ của tổ hợp xe ≤ 42 tấn;\nđ) Bằng sáu hoặc lớn hơn và khoảng cách từ tâm chốt kéo đến tâm trục bánh đầu tiên của sơ mi rơ moóc từ 3,2 mét đến 4,5 mét, khối lượng toàn bộ của tổ hợp xe ≤ 40 tấn; trường hợp chở một công te nơ, khối lượng toàn bộ của tổ hợp xe ≤ 42 tấn;\ne) Bằng sáu hoặc lớn hơn và khoảng cách từ tâm chốt kéo đến tâm trục bánh đầu tiên của sơ mi rơ moóc lớn hơn 4,5 mét đến 6,5 mét, khối lượng toàn bộ của tổ hợp xe ≤ 44 tấn;\ng) Bằng sáu hoặc lớn hơn và khoảng cách từ tâm chốt kéo đến tâm trục bánh đầu tiên của sơ mi rơ moóc lớn hơn 6,5 mét, khối lượng toàn bộ của tổ hợp xe ≤ 48 tấn.",
+      "source_segments": [
+        {
+          "block_id": "b000115",
+          "start": 0,
+          "end": 54,
+          "source_node_id": "article:15"
+        },
+        {
+          "block_id": "b000116",
+          "start": 0,
+          "end": 35,
+          "source_node_id": "article:15/clause:1"
+        },
+        {
+          "block_id": "b000117",
+          "start": 0,
+          "end": 49,
+          "source_node_id": "article:15/clause:1/point:a"
+        },
+        {
+          "block_id": "b000118",
+          "start": 0,
+          "end": 48,
+          "source_node_id": "article:15/clause:1/point:b"
+        },
+        {
+          "block_id": "b000119",
+          "start": 0,
+          "end": 48,
+          "source_node_id": "article:15/clause:1/point:c"
+        },
+        {
+          "block_id": "b000120",
+          "start": 0,
+          "end": 149,
+          "source_node_id": "article:15/clause:1/point:d"
+        },
+        {
+          "block_id": "b000121",
+          "start": 0,
+          "end": 139,
+          "source_node_id": "article:15/clause:1/point:đ"
+        },
+        {
+          "block_id": "b000122",
+          "start": 0,
+          "end": 68,
+          "source_node_id": "article:15/clause:2"
+        },
+        {
+          "block_id": "b000123",
+          "start": 0,
+          "end": 54,
+          "source_node_id": "article:15/clause:2/point:a"
+        },
+        {
+          "block_id": "b000124",
+          "start": 0,
+          "end": 55,
+          "source_node_id": "article:15/clause:2/point:b"
+        },
+        {
+          "block_id": "b000125",
+          "start": 0,
+          "end": 154,
+          "source_node_id": "article:15/clause:2/point:c"
+        },
+        {
+          "block_id": "b000126",
+          "start": 0,
+          "end": 147,
+          "source_node_id": "article:15/clause:2/point:d"
+        },
+        {
+          "block_id": "b000127",
+          "start": 0,
+          "end": 241,
+          "source_node_id": "article:15/clause:2/point:đ"
+        },
+        {
+          "block_id": "b000128",
+          "start": 0,
+          "end": 172,
+          "source_node_id": "article:15/clause:2/point:e"
+        },
+        {
+          "block_id": "b000129",
+          "start": 0,
+          "end": 160,
+          "source_node_id": "article:15/clause:2/point:g"
+        }
+      ],
+      "references": [],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
+      "estimated_tokens": 433,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:15::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:15::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:15",
+      "article_number": "15",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương V: XẾP HÀNG HÓA TRÊN PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG BỘ > Điều 15: Giới hạn khối lượng toàn bộ của xe, tổ hợp xe",
+      "start_node_id": "article:15/clause:2/point:g",
+      "start_location": "khoản 2 > điểm g",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương V: XẾP HÀNG HÓA TRÊN PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG BỘ > Điều 15: Giới hạn khối lượng toàn bộ của xe, tổ hợp xe]\n[Bắt đầu tại khoản 2 > điểm g]\ng) Bằng sáu hoặc lớn hơn và khoảng cách từ tâm chốt kéo đến tâm trục bánh đầu tiên của sơ mi rơ moóc lớn hơn 6,5 mét, khối lượng toàn bộ của tổ hợp xe ≤ 48 tấn.\n3. Đối với tổ hợp xe ô tô kéo rơ moóc: khối lượng toàn bộ của tổ hợp xe gồm khối lượng toàn bộ của xe ô tô (tương ứng với khối lượng toàn bộ của xe được quy định tại khoản 1 Điều này) và tổng tải trọng các trục xe, cụm trục xe của rơ moóc được kéo theo (tương ứng với tải trọng trục xe, cụm trục xe được quy định tại Điều 14 của Thông tư này), cụ thể như sau:\na) Trường hợp xe ô tô kéo rơ moóc một cụm trục với khoảng cách tính từ tâm lỗ chốt kéo của thanh kéo đến điểm giữa của cụm trục của rơ moóc đo trên mặt phẳng nằm ngang của thanh kéo lớn hơn hoặc bằng 3,7 mét, khối lượng toàn bộ của tổ hợp xe ≤ 45 tấn;\nb) Trường hợp xe ô tô kéo rơ moóc nhiều cụm trục với khoảng cách tính từ tâm lỗ chốt kéo của thanh kéo đến tâm trục trước hoặc điểm giữa của cụm trục trước của rơ moóc đo theo mặt phẳng nằm ngang của thanh kéo lớn hơn hoặc bằng 3,0 mét, khối lượng toàn bộ của tổ hợp xe ≤ 45 tấn.\n\n[Trích đoạn điều khoản được dẫn chiếu; nội dung có thể chưa đầy đủ]\n- Điều 15 khoản 1: 1. Đối với xe ô tô có tổng số trục: a) Bằng hai, khối lượng toàn bộ của xe ≤ 16 tấn;  b) Bằng ba, khối lượng toàn bộ của xe ≤ 24 tấn;  c) Bằng bốn, khối lượng toàn bộ của xe ≤ 30 tấn; d) Bằng năm hoặc…\n- Điều 14: Điều 14. Giới hạn tải trọng trục xe, cụm trục xe 1. Trục đơn: tải trọng trục xe ≤ 10 tấn. 2. Cụm trục kép, phụ thuộc vào khoảng cách (d) của hai tâm trục: a) Trường hợp d < 1,0 mét, tải trọng cụm trục…",
+      "source_segments": [
+        {
+          "block_id": "b000129",
+          "start": 0,
+          "end": 160,
+          "source_node_id": "article:15/clause:2/point:g"
+        },
+        {
+          "block_id": "b000130",
+          "start": 0,
+          "end": 359,
+          "source_node_id": "article:15/clause:3"
+        },
+        {
+          "block_id": "b000131",
+          "start": 0,
+          "end": 251,
+          "source_node_id": "article:15/clause:3/point:a"
+        },
+        {
+          "block_id": "b000132",
+          "start": 0,
+          "end": 279,
+          "source_node_id": "article:15/clause:3/point:b"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000034",
+          "source_node_id": "article:15/clause:3",
+          "source_block_id": "b000130",
+          "span": {
+            "start": 166,
+            "end": 182
+          },
+          "text": "khoản 1 Điều này",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:15/clause:1"
+          ],
+          "reason": "targets_exist_in_same_document"
+        },
+        {
+          "id": "ref:000035",
+          "source_node_id": "article:15/clause:3",
+          "source_block_id": "b000130",
+          "span": {
+            "start": 317,
+            "end": 324
+          },
+          "text": "Điều 14",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:14"
+          ],
+          "reason": "targets_exist_in_same_document"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [
+        {
+          "target_node_id": "article:15/clause:1",
+          "target_label": "Điều 15 khoản 1",
+          "target_breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương V: XẾP HÀNG HÓA TRÊN PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG BỘ > Điều 15: Giới hạn khối lượng toàn bộ của xe, tổ hợp xe > khoản 1",
+          "excerpt": "1. Đối với xe ô tô có tổng số trục: a) Bằng hai, khối lượng toàn bộ của xe ≤ 16 tấn;  b) Bằng ba, khối lượng toàn bộ của xe ≤ 24 tấn;  c) Bằng bốn, khối lượng toàn bộ của xe ≤ 30 tấn; d) Bằng năm hoặc",
+          "source_segments": [
+            {
+              "block_id": "b000116",
+              "start": 0,
+              "end": 35
+            },
+            {
+              "block_id": "b000117",
+              "start": 0,
+              "end": 49
+            },
+            {
+              "block_id": "b000118",
+              "start": 0,
+              "end": 48
+            },
+            {
+              "block_id": "b000119",
+              "start": 0,
+              "end": 48
+            },
+            {
+              "block_id": "b000120",
+              "start": 0,
+              "end": 16
+            }
+          ],
+          "truncated": true,
+          "reference_id": "ref:000034"
+        },
+        {
+          "target_node_id": "article:14",
+          "target_label": "Điều 14",
+          "target_breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương V: XẾP HÀNG HÓA TRÊN PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG BỘ > Điều 14: Giới hạn tải trọng trục xe, cụm trục xe",
+          "excerpt": "Điều 14. Giới hạn tải trọng trục xe, cụm trục xe 1. Trục đơn: tải trọng trục xe ≤ 10 tấn. 2. Cụm trục kép, phụ thuộc vào khoảng cách (d) của hai tâm trục: a) Trường hợp d < 1,0 mét, tải trọng cụm trục",
+          "source_segments": [
+            {
+              "block_id": "b000106",
+              "start": 0,
+              "end": 48
+            },
+            {
+              "block_id": "b000107",
+              "start": 0,
+              "end": 40
+            },
+            {
+              "block_id": "b000108",
+              "start": 0,
+              "end": 64
+            },
+            {
+              "block_id": "b000109",
+              "start": 0,
+              "end": 45
+            }
+          ],
+          "truncated": true,
+          "reference_id": "ref:000035"
+        }
+      ],
+      "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
+      "estimated_tokens": 432,
+      "chunk_index": 1,
+      "id": "vbhn_26_vbhn_bxd.docx::article:15::0001",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:15::0001",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:15",
+      "article_number": "15",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương V: XẾP HÀNG HÓA TRÊN PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG BỘ > Điều 15: Giới hạn khối lượng toàn bộ của xe, tổ hợp xe",
+      "start_node_id": "article:15/clause:3/point:b",
+      "start_location": "khoản 3 > điểm b",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương V: XẾP HÀNG HÓA TRÊN PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG BỘ > Điều 15: Giới hạn khối lượng toàn bộ của xe, tổ hợp xe]\n[Bắt đầu tại khoản 3 > điểm b]\nb) Trường hợp xe ô tô kéo rơ moóc nhiều cụm trục với khoảng cách tính từ tâm lỗ chốt kéo của thanh kéo đến tâm trục trước hoặc điểm giữa của cụm trục trước của rơ moóc đo theo mặt phẳng nằm ngang của thanh kéo lớn hơn hoặc bằng 3,0 mét, khối lượng toàn bộ của tổ hợp xe ≤ 45 tấn.\n4. Đối với trường hợp tổ hợp xe ô tô đầu kéo kéo sơ mi rơ moóc quy định tại điểm c, điểm đ khoản 2 Điều này nhưng có khoảng cách tính từ tâm chốt kéo đến tâm trục bánh đầu tiên của sơ mi rơ moóc < 3,2 mét hoặc tổ hợp xe ô tô kéo rơ moóc một cụm trục quy định tại điểm a khoản 3 Điều này nhưng có khoảng cách tính từ tâm lỗ chốt kéo của thanh kéo đến điểm giữa cụm trục của rơ moóc nhỏ hơn 3,7 mét hoặc tổ hợp xe ô tô kéo rơ moóc nhiều cụm trục quy định tại điểm b khoản 3 Điều này nhưng có khoảng cách tính từ tâm lỗ chốt kéo của thanh kéo đến tâm trục trước hoặc điểm giữa của cụm trục trước của rơ moóc nhỏ hơn 3,0 mét, khối lượng toàn bộ của tổ hợp xe phải giảm 2 tấn trên 1 mét dài ngắn đi của các khoảng cách nêu tại khoản này tương ứng với từng trường hợp.\n\n[Trích đoạn điều khoản được dẫn chiếu; nội dung có thể chưa đầy đủ]\n- Điều 15 khoản 2 điểm c: c) Bằng năm và khoảng cách từ tâm chốt kéo đến tâm trục bánh đầu tiên của sơ mi rơ moóc từ 3,2 mét đến 4,5 mét, khối lượng toàn bộ của tổ hợp xe ≤ 38 tấn;\n- Điều 15 khoản 2 điểm đ: đ) Bằng sáu hoặc lớn hơn và khoảng cách từ tâm chốt kéo đến tâm trục bánh đầu tiên của sơ mi rơ moóc từ 3,2 mét đến 4,5 mét, khối lượng toàn bộ của tổ hợp xe ≤ 40 tấn; trường hợp chở một công te nơ, k…\n- Điều 15 khoản 3 điểm a: a) Trường hợp xe ô tô kéo rơ moóc một cụm trục với khoảng cách tính từ tâm lỗ chốt kéo của thanh kéo đến điểm giữa của cụm trục của rơ moóc đo trên mặt phẳng nằm ngang của thanh kéo lớn hơn hoặc bằng …",
+      "source_segments": [
+        {
+          "block_id": "b000132",
+          "start": 0,
+          "end": 279,
+          "source_node_id": "article:15/clause:3/point:b"
+        },
+        {
+          "block_id": "b000133",
+          "start": 0,
+          "end": 762,
+          "source_node_id": "article:15/clause:4"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000036",
+          "source_node_id": "article:15/clause:4",
+          "source_block_id": "b000133",
+          "span": {
+            "start": 76,
+            "end": 107
+          },
+          "text": "điểm c, điểm đ khoản 2 Điều này",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:15/clause:2/point:c",
+            "article:15/clause:2/point:đ"
+          ],
+          "reason": "targets_exist_in_same_document"
+        },
+        {
+          "id": "ref:000037",
+          "source_node_id": "article:15/clause:4",
+          "source_block_id": "b000133",
+          "span": {
+            "start": 263,
+            "end": 286
+          },
+          "text": "điểm a khoản 3 Điều này",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:15/clause:3/point:a"
+          ],
+          "reason": "targets_exist_in_same_document"
+        },
+        {
+          "id": "ref:000038",
+          "source_node_id": "article:15/clause:4",
+          "source_block_id": "b000133",
+          "span": {
+            "start": 457,
+            "end": 480
+          },
+          "text": "điểm b khoản 3 Điều này",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:15/clause:3/point:b"
+          ],
+          "reason": "targets_exist_in_same_document"
+        },
+        {
+          "id": "ref:000039",
+          "source_node_id": "article:15/clause:4",
+          "source_block_id": "b000133",
+          "span": {
+            "start": 722,
+            "end": 731
+          },
+          "text": "khoản này",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:15/clause:4"
+          ],
+          "reason": "targets_exist_in_same_document"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [
+        {
+          "target_node_id": "article:15/clause:2/point:c",
+          "target_label": "Điều 15 khoản 2 điểm c",
+          "target_breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương V: XẾP HÀNG HÓA TRÊN PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG BỘ > Điều 15: Giới hạn khối lượng toàn bộ của xe, tổ hợp xe > khoản 2 > điểm c",
+          "excerpt": "c) Bằng năm và khoảng cách từ tâm chốt kéo đến tâm trục bánh đầu tiên của sơ mi rơ moóc từ 3,2 mét đến 4,5 mét, khối lượng toàn bộ của tổ hợp xe ≤ 38 tấn;",
+          "source_segments": [
+            {
+              "block_id": "b000125",
+              "start": 0,
+              "end": 154
+            }
+          ],
+          "truncated": false,
+          "reference_id": "ref:000036"
+        },
+        {
+          "target_node_id": "article:15/clause:2/point:đ",
+          "target_label": "Điều 15 khoản 2 điểm đ",
+          "target_breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương V: XẾP HÀNG HÓA TRÊN PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG BỘ > Điều 15: Giới hạn khối lượng toàn bộ của xe, tổ hợp xe > khoản 2 > điểm đ",
+          "excerpt": "đ) Bằng sáu hoặc lớn hơn và khoảng cách từ tâm chốt kéo đến tâm trục bánh đầu tiên của sơ mi rơ moóc từ 3,2 mét đến 4,5 mét, khối lượng toàn bộ của tổ hợp xe ≤ 40 tấn; trường hợp chở một công te nơ, k",
+          "source_segments": [
+            {
+              "block_id": "b000127",
+              "start": 0,
+              "end": 200
+            }
+          ],
+          "truncated": true,
+          "reference_id": "ref:000036"
+        },
+        {
+          "target_node_id": "article:15/clause:3/point:a",
+          "target_label": "Điều 15 khoản 3 điểm a",
+          "target_breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương V: XẾP HÀNG HÓA TRÊN PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG BỘ > Điều 15: Giới hạn khối lượng toàn bộ của xe, tổ hợp xe > khoản 3 > điểm a",
+          "excerpt": "a) Trường hợp xe ô tô kéo rơ moóc một cụm trục với khoảng cách tính từ tâm lỗ chốt kéo của thanh kéo đến điểm giữa của cụm trục của rơ moóc đo trên mặt phẳng nằm ngang của thanh kéo lớn hơn hoặc bằng ",
+          "source_segments": [
+            {
+              "block_id": "b000131",
+              "start": 0,
+              "end": 200
+            }
+          ],
+          "truncated": true,
+          "reference_id": "ref:000037"
+        }
+      ],
+      "eligible_context_candidates": 3,
+      "repeated_lead_in": false,
+      "estimated_tokens": 481,
+      "chunk_index": 2,
+      "id": "vbhn_26_vbhn_bxd.docx::article:15::0002",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:15::0002",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:16",
+      "article_number": "16",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương V: XẾP HÀNG HÓA TRÊN PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG BỘ > Điều 16: Chiều cao xếp hàng hóa trên phương tiện giao thông đường bộ",
+      "start_node_id": "article:16",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương V: XẾP HÀNG HÓA TRÊN PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG BỘ > Điều 16: Chiều cao xếp hàng hóa trên phương tiện giao thông đường bộ]\nĐiều 16. Chiều cao xếp hàng hóa trên phương tiện giao thông đường bộ\n1. Đối với xe tải thùng hở có mui, chiều cao xếp hàng hóa cho phép là chiều cao giới hạn trong phạm vi thùng xe theo thiết kế được ghi trong giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường của xe.\n2. Đối với xe tải thùng hở không mui, hàng hóa xếp trên xe vượt quá chiều cao của thùng xe theo thiết kế được ghi trong giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường của xe phải được chằng buộc, kê, chèn chắc chắn đảm bảo an toàn khi tham gia giao thông trên đường bộ. Chiều cao xếp hàng hóa cho phép không vượt quá chiều cao quy định dưới đây, tính từ điểm cao nhất của mặt đường xe chạy trở lên:\na) Xe có khối lượng hàng hóa chuyên chở theo thiết kế từ 5 tấn trở lên được ghi trong giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường của xe: chiều cao xếp hàng hóa không quá 4,2 mét;\nb) Xe có khối lượng hàng hóa chuyên chở theo thiết kế từ 2,5 tấn đến dưới 5 tấn được ghi trong giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường của xe: chiều cao xếp hàng hóa không quá 3,5 mét;\nc) Xe có khối lượng hàng hóa chuyên chở theo thiết kế dưới 2,5 tấn được ghi trong trong giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường của xe: chiều cao xếp hàng hóa không quá 2,8 mét.\n3. Xe chở công te nơ: chiều cao xếp hàng hóa tính từ điểm cao nhất của mặt đường xe chạy trở lên không quá 4,35 mét.\n4. Khi vận chuyển hàng rời, vật liệu xây dựng, phế thải: chiều cao xếp hàng hóa thực hiện theo quy định tại điểm đ khoản 1 Điều 49 Luật Trật tự, an toàn giao thông đường bộ.\n5. Xe mô tô, xe gắn máy: chiều cao xếp hàng hóa thực hiện theo quy định tại khoản 5 Điều 33 Luật Trật tự, an toàn giao thông đường bộ.\n6.  Đối với rơ moóc, sơ mi rơ moóc được kéo bởi xe ô tô (không chở công te nơ), tùy thuộc vào kiểu loại có mui hoặc không có mui và khối lượng hàng hóa chuyên chở theo thiết kế được ghi trong giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường của phương tiện: chiều cao xếp hàng hóa (tính từ mặt đường đến điểm cao nhất của hàng hóa) tương ứng theo quy định tại khoản 1, khoản 2 Điều này. Việc xếp hàng hóa phải bảo đảm phù hợp với đặc tính của hàng hóa, được chằng buộc, cố định chắc chắn, bảo đảm không xê dịch, rơi vãi trong quá trình vận chuyển và tuân thủ các quy định của pháp luật về bảo đảm trật tự, an toàn giao thông đường bộ.",
+      "source_segments": [
+        {
+          "block_id": "b000134",
+          "start": 0,
+          "end": 68,
+          "source_node_id": "article:16"
+        },
+        {
+          "block_id": "b000135",
+          "start": 0,
+          "end": 212,
+          "source_node_id": "article:16/clause:1"
+        },
+        {
+          "block_id": "b000136",
+          "start": 0,
+          "end": 415,
+          "source_node_id": "article:16/clause:2"
+        },
+        {
+          "block_id": "b000137",
+          "start": 0,
+          "end": 199,
+          "source_node_id": "article:16/clause:2/point:a"
+        },
+        {
+          "block_id": "b000138",
+          "start": 0,
+          "end": 208,
+          "source_node_id": "article:16/clause:2/point:b"
+        },
+        {
+          "block_id": "b000139",
+          "start": 0,
+          "end": 201,
+          "source_node_id": "article:16/clause:2/point:c"
+        },
+        {
+          "block_id": "b000140",
+          "start": 0,
+          "end": 116,
+          "source_node_id": "article:16/clause:3"
+        },
+        {
+          "block_id": "b000141",
+          "start": 0,
+          "end": 173,
+          "source_node_id": "article:16/clause:4"
+        },
+        {
+          "block_id": "b000142",
+          "start": 0,
+          "end": 134,
+          "source_node_id": "article:16/clause:5"
+        },
+        {
+          "block_id": "b000143",
+          "start": 0,
+          "end": 649,
+          "source_node_id": "article:16/clause:6"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000040",
+          "source_node_id": "article:16/clause:4",
+          "source_block_id": "b000141",
+          "span": {
+            "start": 108,
+            "end": 130
+          },
+          "text": "điểm đ khoản 1 Điều 49",
+          "scope": "external",
+          "status": "external",
+          "target_ids": [],
+          "reason": "explicit_other_document"
+        },
+        {
+          "id": "ref:000041",
+          "source_node_id": "article:16/clause:5",
+          "source_block_id": "b000142",
+          "span": {
+            "start": 76,
+            "end": 91
+          },
+          "text": "khoản 5 Điều 33",
+          "scope": "external",
+          "status": "external",
+          "target_ids": [],
+          "reason": "explicit_other_document"
+        },
+        {
+          "id": "ref:000042",
+          "source_node_id": "article:16/clause:6",
+          "source_block_id": "b000143",
+          "span": {
+            "start": 375,
+            "end": 400
+          },
+          "text": "khoản 1, khoản 2 Điều này",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:16/clause:1",
+            "article:16/clause:2"
+          ],
+          "reason": "targets_exist_in_same_document"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
+      "estimated_tokens": 635,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:16::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:16::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:17",
+      "article_number": "17",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương V: XẾP HÀNG HÓA TRÊN PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG BỘ > Điều 17: Chiều rộng và chiều dài xếp hàng hóa trên phương tiện giao thông đường bộ",
+      "start_node_id": "article:17",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương V: XẾP HÀNG HÓA TRÊN PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG BỘ > Điều 17: Chiều rộng và chiều dài xếp hàng hóa trên phương tiện giao thông đường bộ]\nĐiều 17. Chiều rộng và chiều dài xếp hàng hóa trên phương tiện giao thông đường bộ\n1. Chiều rộng xếp hàng hóa cho phép trên phương tiện giao thông cơ giới đường bộ là chiều rộng của thùng xe theo thiết kế được ghi trong giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường của xe.\n2. Chiều dài xếp hàng hóa cho phép trên phương tiện giao thông cơ giới đường bộ không được lớn hơn 1,1 lần chiều dài toàn bộ của xe (được ghi trong giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường của xe), không được lớn hơn 20,0 mét và không được vượt phía trước, phía sau thùng xe quá 10% chiều dài toàn bộ của xe (được ghi trong giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường của xe). Trường hợp sử dụng thiết bị có hình dạng thùng, hoặc có hình dạng như công te nơ (không phải công te nơ) để chứa hàng, khi xếp thiết bị này lên rơ moóc, sơ mi rơ moóc không được vượt quá chiều dài toàn bộ (được ghi trong giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường) của rơ moóc, sơ mi rơ moóc.\n3. Xe ô tô chở người không được phép xếp hàng hóa, hành lý nhô ra quá kích thước bao ngoài của xe và không được xếp hàng hóa, hành lý trên nóc xe (trừ trường hợp có thiết kế được cơ quan đăng kiểm chứng nhận) để đảm bảo an toàn giao thông.\n4. Xe mô tô, xe gắn máy: chiều rộng và chiều dài xếp hàng hóa thực hiện theo quy định tại khoản 5 Điều 33 Luật Trật tự, an toàn giao thông đường bộ.\n5. Xe thô sơ: chiều rộng và chiều dài xếp hàng hóa thực hiện theo quy định tại khoản 5 Điều 31 Luật Trật tự, an toàn giao thông đường bộ.",
+      "source_segments": [
+        {
+          "block_id": "b000144",
+          "start": 0,
+          "end": 82,
+          "source_node_id": "article:17"
+        },
+        {
+          "block_id": "b000145",
+          "start": 0,
+          "end": 208,
+          "source_node_id": "article:17/clause:1"
+        },
+        {
+          "block_id": "b000146",
+          "start": 0,
+          "end": 733,
+          "source_node_id": "article:17/clause:2"
+        },
+        {
+          "block_id": "b000147",
+          "start": 0,
+          "end": 239,
+          "source_node_id": "article:17/clause:3"
+        },
+        {
+          "block_id": "b000148",
+          "start": 0,
+          "end": 148,
+          "source_node_id": "article:17/clause:4"
+        },
+        {
+          "block_id": "b000149",
+          "start": 0,
+          "end": 137,
+          "source_node_id": "article:17/clause:5"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000043",
+          "source_node_id": "article:17/clause:4",
+          "source_block_id": "b000148",
+          "span": {
+            "start": 90,
+            "end": 105
+          },
+          "text": "khoản 5 Điều 33",
+          "scope": "external",
+          "status": "external",
+          "target_ids": [],
+          "reason": "explicit_other_document"
+        },
+        {
+          "id": "ref:000044",
+          "source_node_id": "article:17/clause:5",
+          "source_block_id": "b000149",
+          "span": {
+            "start": 79,
+            "end": 94
+          },
+          "text": "khoản 5 Điều 31",
+          "scope": "external",
+          "status": "external",
+          "target_ids": [],
+          "reason": "explicit_other_document"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
+      "estimated_tokens": 431,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:17::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:17::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:18",
+      "article_number": "18",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương V: XẾP HÀNG HÓA TRÊN PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG BỘ > Điều 18: Quy định về xếp hàng rời",
+      "start_node_id": "article:18",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương V: XẾP HÀNG HÓA TRÊN PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG BỘ > Điều 18: Quy định về xếp hàng rời]\nĐiều 18. Quy định về xếp hàng rời\n1. Khi vận chuyển hàng rời, vật liệu xây dựng, phế thải phải che đậy kín và phải thực hiện theo quy định tại điểm đ khoản 1 Điều 49 Luật Trật tự, an toàn giao thông đường bộ.\n2. Việc xếp hàng rời và che đậy hàng rời được hướng dẫn tại Phụ lục XII ban hành kèm theo Thông tư này.",
+      "source_segments": [
+        {
+          "block_id": "b000150",
+          "start": 0,
+          "end": 33,
+          "source_node_id": "article:18"
+        },
+        {
+          "block_id": "b000151",
+          "start": 0,
+          "end": 174,
+          "source_node_id": "article:18/clause:1"
+        },
+        {
+          "block_id": "b000152",
+          "start": 0,
+          "end": 103,
+          "source_node_id": "article:18/clause:2"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000045",
+          "source_node_id": "article:18/clause:1",
+          "source_block_id": "b000151",
+          "span": {
+            "start": 109,
+            "end": 131
+          },
+          "text": "điểm đ khoản 1 Điều 49",
+          "scope": "external",
+          "status": "external",
+          "target_ids": [],
+          "reason": "explicit_other_document"
+        },
+        {
+          "id": "ref:000046",
+          "source_node_id": "article:18/clause:2",
+          "source_block_id": "b000152",
+          "span": {
+            "start": 60,
+            "end": 71
+          },
+          "text": "Phụ lục XII",
+          "scope": "internal_inferred",
+          "status": "unresolved",
+          "target_ids": [],
+          "reason": "annex:XII:missing"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
+      "estimated_tokens": 109,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:18::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:18::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:19",
+      "article_number": "19",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương V: XẾP HÀNG HÓA TRÊN PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG BỘ > Điều 19: Quy định về xếp hàng bao kiện",
+      "start_node_id": "article:19",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương V: XẾP HÀNG HÓA TRÊN PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG BỘ > Điều 19: Quy định về xếp hàng bao kiện]\nĐiều 19. Quy định về xếp hàng bao kiện\n1. Các kiện hàng có khối lượng nặng hơn, có bao gói cứng, ổn định được xếp ở phía dưới.\n2. Các kiện hàng có kích thước giống nhau sắp xếp cùng nhau.\n3. Các kiện hàng bị nghiêng, lệch được xếp vào giữa để đảm bảo hạn chế xô lệch trong quá trình vận chuyển.\n4. Trường hợp giữa các kiện hàng có khoảng cách, phải dùng các thiết bị, dụng cụ chèn, lót để chống va chạm, xê dịch trong quá trình vận chuyển. Trường hợp sau khi xếp hàng xong mà vẫn có khoảng trống trong thùng của xe thì phải sử dụng các thiết bị, dụng cụ chèn, lót để cố định hàng hóa.",
+      "source_segments": [
+        {
+          "block_id": "b000153",
+          "start": 0,
+          "end": 38,
+          "source_node_id": "article:19"
+        },
+        {
+          "block_id": "b000154",
+          "start": 0,
+          "end": 87,
+          "source_node_id": "article:19/clause:1"
+        },
+        {
+          "block_id": "b000155",
+          "start": 0,
+          "end": 60,
+          "source_node_id": "article:19/clause:2"
+        },
+        {
+          "block_id": "b000156",
+          "start": 0,
+          "end": 106,
+          "source_node_id": "article:19/clause:3"
+        },
+        {
+          "block_id": "b000157",
+          "start": 0,
+          "end": 289,
+          "source_node_id": "article:19/clause:4"
+        }
+      ],
+      "references": [],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
+      "estimated_tokens": 178,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:19::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:19::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:20",
+      "article_number": "20",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương V: XẾP HÀNG HÓA TRÊN PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG BỘ > Điều 20: Quy định về xếp hàng dạng trụ",
+      "start_node_id": "article:20",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương V: XẾP HÀNG HÓA TRÊN PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG BỘ > Điều 20: Quy định về xếp hàng dạng trụ]\nĐiều 20. Quy định về xếp hàng dạng trụ\n1. Hàng dạng trụ được xếp nằm ngang hoặc nằm dọc theo chiều dài phương tiện tùy thuộc vào chiều dài của hàng so với thùng của phương tiện. Khi đặt nằm ngang phải đặt vuông góc với chiều dài phương tiện.\n2. Hàng dạng trụ có chiều cao nhỏ hơn hoặc bằng đường kính thì phải được đặt thẳng đứng sao cho trục hàng dạng trụ vuông góc với mặt đáy thùng phương tiện hoặc thực hiện theo hướng dẫn của nhà sản xuất.\n3. Hàng dạng trụ phải được chằng buộc chắc chắn vào thành của phương tiện và phải sử dụng thùng hàng chuyên dụng hoặc sử dụng giá kê, giá đỡ có các thiết bị chêm, để chêm hoặc máng, thiết bị chèn, lót, chằng buộc để cố định trên sàn thùng xe, đảm bảo chắc chắn, tránh dịch chuyển hàng hóa theo phương ngang, phương dọc và phương thẳng đứng trong quá trình vận chuyển.\n4. Hàng dạng trụ có bề mặt trơn nhẵn, khi xếp chồng lên nhau phải sử dụng vật liệu đệm lót giữa các lớp hàng để chống trơn trượt.\n5. Việc xếp và cố định hàng dạng trụ được hướng dẫn tại Phụ lục XIII ban hành kèm theo Thông tư này.",
+      "source_segments": [
+        {
+          "block_id": "b000158",
+          "start": 0,
+          "end": 38,
+          "source_node_id": "article:20"
+        },
+        {
+          "block_id": "b000159",
+          "start": 0,
+          "end": 202,
+          "source_node_id": "article:20/clause:1"
+        },
+        {
+          "block_id": "b000160",
+          "start": 0,
+          "end": 202,
+          "source_node_id": "article:20/clause:2"
+        },
+        {
+          "block_id": "b000161",
+          "start": 0,
+          "end": 367,
+          "source_node_id": "article:20/clause:3"
+        },
+        {
+          "block_id": "b000162",
+          "start": 0,
+          "end": 129,
+          "source_node_id": "article:20/clause:4"
+        },
+        {
+          "block_id": "b000163",
+          "start": 0,
+          "end": 100,
+          "source_node_id": "article:20/clause:5"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000047",
+          "source_node_id": "article:20/clause:5",
+          "source_block_id": "b000163",
+          "span": {
+            "start": 56,
+            "end": 68
+          },
+          "text": "Phụ lục XIII",
+          "scope": "internal_inferred",
+          "status": "unresolved",
+          "target_ids": [],
+          "reason": "annex:XIII:missing"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
+      "estimated_tokens": 293,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:20::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:20::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:21",
+      "article_number": "21",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương V: XẾP HÀNG HÓA TRÊN PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG BỘ > Điều 21: Quy định về xếp hàng vào công te nơ và xếp công te nơ trên phương tiện",
+      "start_node_id": "article:21",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương V: XẾP HÀNG HÓA TRÊN PHƯƠNG TIỆN GIAO THÔNG ĐƯỜNG BỘ > Điều 21: Quy định về xếp hàng vào công te nơ và xếp công te nơ trên phương tiện]\nĐiều 21. Quy định về xếp hàng vào công te nơ và xếp công te nơ trên phương tiện\n1. Việc xếp hàng vào công te nơ phải đảm bảo các yêu cầu sau:\na) Công te nơ phù hợp với loại hàng hóa và đặc tính của hàng hóa;\nb) Chèn, lót để hàng hóa trong công te nơ không bị xê dịch trong quá trình vận chuyển;\nc) Khối lượng sử dụng lớn nhất và hàng hóa xếp trong công te nơ thực hiện theo quy định tại Tiêu chuẩn quốc gia TCVN 7553:2005 (ISO 668:1995) về công te nơ vận chuyển loại 1 - Phân loại, kích thước và khối lượng danh định;\nd) Việc xếp hàng vào công te nơ được hướng dẫn tại Phụ lục XIV ban hành kèm theo Thông tư này.\n2. Khi vận chuyển công te nơ phải sử dụng tổ hợp xe ô tô đầu kéo với rơ moóc, sơ mi rơ moóc hoặc xe ô tô tải vận chuyển công te nơ phù hợp với loại công te nơ.\n3. Công te nơ được thiết kế và sản xuất theo quy chuẩn kỹ thuật quốc gia về kiểm tra và chế tạo công te nơ vận chuyển trên các phương tiện vận tải. Công te nơ phải được cố định chắc chắn với phương tiện vận chuyển thông qua các cơ cấu khóa hãm đảm bảo không bị xê dịch trong quá trình vận chuyển.",
+      "source_segments": [
+        {
+          "block_id": "b000164",
+          "start": 0,
+          "end": 79,
+          "source_node_id": "article:21"
+        },
+        {
+          "block_id": "b000165",
+          "start": 0,
+          "end": 61,
+          "source_node_id": "article:21/clause:1"
+        },
+        {
+          "block_id": "b000166",
+          "start": 0,
+          "end": 65,
+          "source_node_id": "article:21/clause:1/point:a"
+        },
+        {
+          "block_id": "b000167",
+          "start": 0,
+          "end": 86,
+          "source_node_id": "article:21/clause:1/point:b"
+        },
+        {
+          "block_id": "b000168",
+          "start": 0,
+          "end": 222,
+          "source_node_id": "article:21/clause:1/point:c"
+        },
+        {
+          "block_id": "b000169",
+          "start": 0,
+          "end": 94,
+          "source_node_id": "article:21/clause:1/point:d"
+        },
+        {
+          "block_id": "b000170",
+          "start": 0,
+          "end": 159,
+          "source_node_id": "article:21/clause:2"
+        },
+        {
+          "block_id": "b000171",
+          "start": 0,
+          "end": 296,
+          "source_node_id": "article:21/clause:3"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000048",
+          "source_node_id": "article:21/clause:1/point:d",
+          "source_block_id": "b000169",
+          "span": {
+            "start": 51,
+            "end": 62
+          },
+          "text": "Phụ lục XIV",
+          "scope": "internal_inferred",
+          "status": "unresolved",
+          "target_ids": [],
+          "reason": "annex:XIV:missing"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
+      "estimated_tokens": 309,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:21::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:21::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:22",
+      "article_number": "22",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 22: Quy định chung về cấp giấy phép lưu hành xe quá tải trọng, xe quá khổ giới hạn,…",
+      "start_node_id": "article:22",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 22: Quy định chung về cấp giấy phép lưu hành xe quá tải trọng, xe quá khổ giới hạn,…]\nĐiều 22. Quy định chung về cấp giấy phép lưu hành xe quá tải trọng, xe quá khổ giới hạn, xe bánh xích, xe vận chuyển hàng siêu trường, siêu trọng trên đường bộ\n1. Xe quá khổ giới hạn, xe quá tải trọng, xe bánh xích, xe vận chuyển hàng siêu trường, siêu trọng được cấp giấy phép lưu hành xe trên đường bộ trong các trường hợp sau đây:\na) Trường hợp quy định tại điểm a, điểm c khoản 3 Điều 52 Luật Trật tự, an toàn giao thông đường bộ;\nb) Phục vụ nhiệm vụ quốc phòng, an ninh theo đề nghị của cơ quan, đơn vị quốc phòng, an ninh;\nc) Phục vụ phòng, chống, khắc phục hậu quả thiên tai theo đề nghị của cơ quan, tổ chức quản lý công trình hoặc cơ quan, tổ chức được giao thực hiện nhiệm vụ phòng, chống, khắc phục hậu quả thiên tai;\nd) Thực hiện nhiệm vụ trong trường hợp khẩn cấp theo đề nghị của cơ quan, tổ chức quản lý công trình hoặc cơ quan, tổ chức được giao thực hiện nhiệm vụ khẩn cấp;\nđ) Vận chuyển hàng siêu trường, siêu trọng trong trường hợp chủ phương tiện, đơn vị vận tải, người thuê vận tải hoặc người điều khiển phương tiện sau khi đã tìm hiểu, khảo sát, có đơn đề nghị nêu rõ lý do các phương thức vận chuyển hàng hóa bằng đường sắt, đường thủy nội địa, hàng không, hàng hải không phù hợp hoặc phải kết hợp phương thức vận tải đường bộ với phương thức vận tải khác.",
+      "source_segments": [
+        {
+          "block_id": "b000176",
+          "start": 0,
+          "end": 159,
+          "source_node_id": "article:22"
+        },
+        {
+          "block_id": "b000177",
+          "start": 0,
+          "end": 173,
+          "source_node_id": "article:22/clause:1"
+        },
+        {
+          "block_id": "b000178",
+          "start": 0,
+          "end": 100,
+          "source_node_id": "article:22/clause:1/point:a"
+        },
+        {
+          "block_id": "b000179",
+          "start": 0,
+          "end": 93,
+          "source_node_id": "article:22/clause:1/point:b"
+        },
+        {
+          "block_id": "b000180",
+          "start": 0,
+          "end": 199,
+          "source_node_id": "article:22/clause:1/point:c"
+        },
+        {
+          "block_id": "b000181",
+          "start": 0,
+          "end": 161,
+          "source_node_id": "article:22/clause:1/point:d"
+        },
+        {
+          "block_id": "b000182",
+          "start": 0,
+          "end": 388,
+          "source_node_id": "article:22/clause:1/point:đ"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000049",
+          "source_node_id": "article:22/clause:1/point:a",
+          "source_block_id": "b000178",
+          "span": {
+            "start": 27,
+            "end": 57
+          },
+          "text": "điểm a, điểm c khoản 3 Điều 52",
+          "scope": "external",
+          "status": "external",
+          "target_ids": [],
+          "reason": "explicit_other_document"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
+      "estimated_tokens": 373,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:22::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:22::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:22",
+      "article_number": "22",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 22: Quy định chung về cấp giấy phép lưu hành xe quá tải trọng, xe quá khổ giới hạn,…",
+      "start_node_id": "article:22/clause:2",
+      "start_location": "khoản 2",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 22: Quy định chung về cấp giấy phép lưu hành xe quá tải trọng, xe quá khổ giới hạn,…]\n[Bắt đầu tại khoản 2]\n2. Giấy phép lưu hành xe được cấp cho xe hoặc tổ hợp xe lưu hành trên từng tuyến, đoạn tuyến đường bộ cụ thể (bao gồm cả việc cho phép đi ngược chiều đường trong trường hợp công trình đường bộ hạn chế về tải trọng, khổ giới hạn và cần phải tổ chức giao thông cho phép đi ngược chiều), một chiều hoặc cả hai chiều (từ nơi đi đến nơi đến và ngược lại) của từng chuyến vận chuyển hoặc từng đợt vận chuyển (đối với trường hợp vận chuyển nhiều chuyến có kích thước bao ngoài, khối lượng toàn bộ và tải trọng trục xe, cụm trục xe tương đương trên cùng tuyến đường vận chuyển).\n3. Không cấp giấy phép lưu hành xe đối với các trường hợp:\na) Chở hàng hóa vượt quá khối lượng hàng chuyên chở theo thiết kế của xe được ghi trong giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường của xe;\nb) Xe kéo theo rơ moóc, sơ mi rơ moóc mà khối lượng toàn bộ (bao gồm khối lượng bản thân rơ moóc, sơ mi rơ moóc và khối lượng hàng hóa xếp trên rơ moóc, sơ mi rơ moóc) của rơ moóc, sơ mi rơ moóc vượt quá khối lượng cho phép kéo theo thiết kế của xe kéo được ghi trong giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường của xe kéo.\n4. Thời hạn có hiệu lực của giấy phép lưu hành xe:\na) Các xe quá tải trọng, xe quá khổ giới hạn, xe vận chuyển hàng siêu trường, siêu trọng khi lưu hành không phải thực hiện các điều kiện bắt buộc như đi theo làn quy định, có người, phương tiện hỗ trợ lái xe, cảnh báo cho người, phương tiện tham gia giao thông đường bộ khác hoặc phải gia cường đường bộ: trường hợp lưu hành trên tuyến, đoạn tuyến đường bộ đã được cải tạo, nâng cấp đồng bộ thì thời hạn của giấy phép lưu hành xe không quá 90 ngày kể từ ngày cấp; trường hợp lưu hành trên tuyến, đoạn tuyến đường bộ chưa được cải tạo, nâng cấp đồng bộ thì thời hạn của giấy phép lưu hành xe không quá 30 ngày kể từ ngày cấp;",
+      "source_segments": [
+        {
+          "block_id": "b000183",
+          "start": 0,
+          "end": 570,
+          "source_node_id": "article:22/clause:2"
+        },
+        {
+          "block_id": "b000184",
+          "start": 0,
+          "end": 58,
+          "source_node_id": "article:22/clause:3"
+        },
+        {
+          "block_id": "b000185",
+          "start": 0,
+          "end": 159,
+          "source_node_id": "article:22/clause:3/point:a"
+        },
+        {
+          "block_id": "b000186",
+          "start": 0,
+          "end": 343,
+          "source_node_id": "article:22/clause:3/point:b"
+        },
+        {
+          "block_id": "b000187",
+          "start": 0,
+          "end": 50,
+          "source_node_id": "article:22/clause:4"
+        },
+        {
+          "block_id": "b000188",
+          "start": 0,
+          "end": 624,
+          "source_node_id": "article:22/clause:4/point:a"
+        }
+      ],
+      "references": [],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
+      "estimated_tokens": 511,
+      "chunk_index": 1,
+      "id": "vbhn_26_vbhn_bxd.docx::article:22::0001",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:22::0001",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:22",
+      "article_number": "22",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 22: Quy định chung về cấp giấy phép lưu hành xe quá tải trọng, xe quá khổ giới hạn,…",
+      "start_node_id": "article:22/clause:4/point:b",
+      "start_location": "khoản 4 > điểm b",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 22: Quy định chung về cấp giấy phép lưu hành xe quá tải trọng, xe quá khổ giới hạn,…]\n[Bắt đầu tại khoản 4 > điểm b]\nb) Các xe quá tải trọng, xe quá khổ giới hạn, xe vận chuyển hàng siêu trường, siêu trọng khi lưu hành phải thực hiện các điều kiện bắt buộc như đi theo làn quy định, có người, phương tiện hỗ trợ lái xe, cảnh báo cho người, phương tiện tham gia giao thông đường bộ khác hoặc phải gia cường công trình đường bộ: thời hạn của giấy phép lưu hành xe không quá 30 ngày kể từ ngày cấp;\nc) Các xe bánh xích tự di chuyển trên đường bộ: thời hạn của giấy phép lưu hành xe là thời gian từng lượt từ nơi đi đến nơi đến nhưng không quá 30 ngày kể từ ngày cấp;\nd) Thời hạn hiệu lực của giấy phép lưu hành xe quy định tại điểm a, điểm b và điểm c khoản này phải nằm trong thời hạn hiệu lực của giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường của xe và không vượt quá thời gian sử dụng của báo cáo kết quả khảo sát.\n5. Các trường hợp phải khảo sát đường bộ theo quy định tại điểm a khoản 4 Điều 52 Luật Trật tự, an toàn giao thông đường bộ được quy định tại Phụ lục XVI ban hành kèm theo Thông tư này.\n6. Mẫu giấy phép lưu hành xe quy định tại Phụ lục III, Phụ lục IV ban hành kèm theo Thông tư này.\n\n[Trích đoạn điều khoản được dẫn chiếu; nội dung có thể chưa đầy đủ]\n- Điều 22 khoản 4 điểm a: a) Các xe quá tải trọng, xe quá khổ giới hạn, xe vận chuyển hàng siêu trường, siêu trọng khi lưu hành không phải thực hiện các điều kiện bắt buộc như đi theo làn quy định, có người, phương tiện hỗ trợ…",
+      "source_segments": [
+        {
+          "block_id": "b000189",
+          "start": 0,
+          "end": 378,
+          "source_node_id": "article:22/clause:4/point:b"
+        },
+        {
+          "block_id": "b000190",
+          "start": 0,
+          "end": 167,
+          "source_node_id": "article:22/clause:4/point:c"
+        },
+        {
+          "block_id": "b000191",
+          "start": 0,
+          "end": 268,
+          "source_node_id": "article:22/clause:4/point:d"
+        },
+        {
+          "block_id": "b000192",
+          "start": 0,
+          "end": 185,
+          "source_node_id": "article:22/clause:5"
+        },
+        {
+          "block_id": "b000193",
+          "start": 0,
+          "end": 97,
+          "source_node_id": "article:22/clause:6"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000050",
+          "source_node_id": "article:22/clause:4/point:d",
+          "source_block_id": "b000191",
+          "span": {
+            "start": 60,
+            "end": 94
+          },
+          "text": "điểm a, điểm b và điểm c khoản này",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:22/clause:4/point:a",
+            "article:22/clause:4/point:b",
+            "article:22/clause:4/point:c"
+          ],
+          "reason": "targets_exist_in_same_document"
+        },
+        {
+          "id": "ref:000051",
+          "source_node_id": "article:22/clause:5",
+          "source_block_id": "b000192",
+          "span": {
+            "start": 59,
+            "end": 81
+          },
+          "text": "điểm a khoản 4 Điều 52",
+          "scope": "external",
+          "status": "external",
+          "target_ids": [],
+          "reason": "explicit_other_document"
+        },
+        {
+          "id": "ref:000052",
+          "source_node_id": "article:22/clause:5",
+          "source_block_id": "b000192",
+          "span": {
+            "start": 142,
+            "end": 153
+          },
+          "text": "Phụ lục XVI",
+          "scope": "internal_inferred",
+          "status": "resolved",
+          "target_ids": [
+            "annex:XVI"
+          ],
+          "reason": "targets_exist_in_same_document"
+        },
+        {
+          "id": "ref:000053",
+          "source_node_id": "article:22/clause:6",
+          "source_block_id": "b000193",
+          "span": {
+            "start": 42,
+            "end": 65
+          },
+          "text": "Phụ lục III, Phụ lục IV",
+          "scope": "internal_inferred",
+          "status": "unresolved",
+          "target_ids": [],
+          "reason": "annex:III:missing;annex:IV:missing"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [
+        {
+          "target_node_id": "article:22/clause:4/point:a",
+          "target_label": "Điều 22 khoản 4 điểm a",
+          "target_breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 22: Quy định chung về cấp giấy phép lưu hành xe quá tải trọng, xe quá khổ giới hạn,… > khoản 4 > điểm a",
+          "excerpt": "a) Các xe quá tải trọng, xe quá khổ giới hạn, xe vận chuyển hàng siêu trường, siêu trọng khi lưu hành không phải thực hiện các điều kiện bắt buộc như đi theo làn quy định, có người, phương tiện hỗ trợ",
+          "source_segments": [
+            {
+              "block_id": "b000188",
+              "start": 0,
+              "end": 200
+            }
+          ],
+          "truncated": true,
+          "reference_id": "ref:000050"
+        }
+      ],
+      "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
+      "estimated_tokens": 410,
+      "chunk_index": 2,
+      "id": "vbhn_26_vbhn_bxd.docx::article:22::0002",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:22::0002",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:23",
+      "article_number": "23",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 23: Hồ sơ, thủ tục cấp giấy phép lưu hành xe",
+      "start_node_id": "article:23",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 23: Hồ sơ, thủ tục cấp giấy phép lưu hành xe]\nĐiều 23. Hồ sơ, thủ tục cấp giấy phép lưu hành xe\n1. Hồ sơ đề nghị cấp giấy phép lưu hành xe đối với xe đăng ký và gắn biển số Việt Nam bao gồm:\na) Đơn đề nghị theo mẫu quy định tại Phụ lục I, Phụ lục II ban hành kèm theo Thông tư này;\nb) Văn bản đề nghị của cơ quan, tổ chức có thẩm quyền (đối với trường hợp quy định tại điểm b, điểm c và điểm d khoản 1 Điều 22 của Thông tư này mà cơ quan, tổ chức có thẩm quyền không trực tiếp ký đơn đề nghị quy định tại điểm a khoản này);\nc) Báo cáo kết quả khảo sát (đối với trường hợp phải khảo sát đường bộ) theo mẫu quy định tại Phụ lục XV ban hành kèm theo Thông tư này;\nd) Báo cáo kết quả hoàn thành gia cường công trình đường bộ (đối với trường hợp phải gia cường công trình đường bộ).\n2. Hồ sơ đề nghị cấp giấy phép lưu hành xe đối với xe đăng ký và gắn biển số nước ngoài, bao gồm:\na) Các thành phần hồ sơ quy định tại điểm a, điểm c và điểm d khoản 1 Điều này;\nb) Văn bản ủy quyền của tổ chức, cá nhân là chủ hàng, chủ phương tiện nước ngoài cho tổ chức, cá nhân tại Việt Nam thực hiện thủ tục đề nghị cấp giấy phép lưu hành xe (đối với trường hợp tổ chức, cá nhân là chủ hàng, chủ phương tiện nước ngoài không trực tiếp thực hiện thủ tục đề nghị cấp giấy phép lưu hành xe);\n\n[Trích đoạn điều khoản được dẫn chiếu; nội dung có thể chưa đầy đủ]\n- Điều 22 khoản 1 điểm b: b) Phục vụ nhiệm vụ quốc phòng, an ninh theo đề nghị của cơ quan, đơn vị quốc phòng, an ninh;\n- Điều 22 khoản 1 điểm c: c) Phục vụ phòng, chống, khắc phục hậu quả thiên tai theo đề nghị của cơ quan, tổ chức quản lý công trình hoặc cơ quan, tổ chức được giao thực hiện nhiệm vụ phòng, chống, khắc phục hậu quả thiên tai;\n- Điều 22 khoản 1 điểm d: d) Thực hiện nhiệm vụ trong trường hợp khẩn cấp theo đề nghị của cơ quan, tổ chức quản lý công trình hoặc cơ quan, tổ chức được giao thực hiện nhiệm vụ khẩn cấp;",
+      "source_segments": [
+        {
+          "block_id": "b000194",
+          "start": 0,
+          "end": 49,
+          "source_node_id": "article:23"
+        },
+        {
+          "block_id": "b000195",
+          "start": 0,
+          "end": 94,
+          "source_node_id": "article:23/clause:1"
+        },
+        {
+          "block_id": "b000196",
+          "start": 0,
+          "end": 90,
+          "source_node_id": "article:23/clause:1/point:a"
+        },
+        {
+          "block_id": "b000197",
+          "start": 0,
+          "end": 241,
+          "source_node_id": "article:23/clause:1/point:b"
+        },
+        {
+          "block_id": "b000198",
+          "start": 0,
+          "end": 136,
+          "source_node_id": "article:23/clause:1/point:c"
+        },
+        {
+          "block_id": "b000199",
+          "start": 0,
+          "end": 116,
+          "source_node_id": "article:23/clause:1/point:d"
+        },
+        {
+          "block_id": "b000200",
+          "start": 0,
+          "end": 97,
+          "source_node_id": "article:23/clause:2"
+        },
+        {
+          "block_id": "b000201",
+          "start": 0,
+          "end": 79,
+          "source_node_id": "article:23/clause:2/point:a"
+        },
+        {
+          "block_id": "b000202",
+          "start": 0,
+          "end": 313,
+          "source_node_id": "article:23/clause:2/point:b"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000054",
+          "source_node_id": "article:23/clause:1/point:a",
+          "source_block_id": "b000196",
+          "span": {
+            "start": 37,
+            "end": 58
+          },
+          "text": "Phụ lục I, Phụ lục II",
+          "scope": "internal_inferred",
+          "status": "partially_resolved",
+          "target_ids": [
+            "annex:II"
+          ],
+          "reason": "annex:I:missing"
+        },
+        {
+          "id": "ref:000055",
+          "source_node_id": "article:23/clause:1/point:b",
+          "source_block_id": "b000197",
+          "span": {
+            "start": 87,
+            "end": 127
+          },
+          "text": "điểm b, điểm c và điểm d khoản 1 Điều 22",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:22/clause:1/point:b",
+            "article:22/clause:1/point:c",
+            "article:22/clause:1/point:d"
+          ],
+          "reason": "targets_exist_in_same_document"
+        },
+        {
+          "id": "ref:000056",
+          "source_node_id": "article:23/clause:1/point:b",
+          "source_block_id": "b000197",
+          "span": {
+            "start": 223,
+            "end": 239
+          },
+          "text": "điểm a khoản này",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:23/clause:1/point:a"
+          ],
+          "reason": "targets_exist_in_same_document"
+        },
+        {
+          "id": "ref:000057",
+          "source_node_id": "article:23/clause:1/point:c",
+          "source_block_id": "b000198",
+          "span": {
+            "start": 94,
+            "end": 104
+          },
+          "text": "Phụ lục XV",
+          "scope": "internal_inferred",
+          "status": "unresolved",
+          "target_ids": [],
+          "reason": "annex:XV:missing"
+        },
+        {
+          "id": "ref:000058",
+          "source_node_id": "article:23/clause:2/point:a",
+          "source_block_id": "b000201",
+          "span": {
+            "start": 37,
+            "end": 78
+          },
+          "text": "điểm a, điểm c và điểm d khoản 1 Điều này",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:23/clause:1/point:a",
+            "article:23/clause:1/point:c",
+            "article:23/clause:1/point:d"
+          ],
+          "reason": "targets_exist_in_same_document"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [
+        {
+          "target_node_id": "article:22/clause:1/point:b",
+          "target_label": "Điều 22 khoản 1 điểm b",
+          "target_breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 22: Quy định chung về cấp giấy phép lưu hành xe quá tải trọng, xe quá khổ giới hạn,… > khoản 1 > điểm b",
+          "excerpt": "b) Phục vụ nhiệm vụ quốc phòng, an ninh theo đề nghị của cơ quan, đơn vị quốc phòng, an ninh;",
+          "source_segments": [
+            {
+              "block_id": "b000179",
+              "start": 0,
+              "end": 93
+            }
+          ],
+          "truncated": false,
+          "reference_id": "ref:000055"
+        },
+        {
+          "target_node_id": "article:22/clause:1/point:c",
+          "target_label": "Điều 22 khoản 1 điểm c",
+          "target_breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 22: Quy định chung về cấp giấy phép lưu hành xe quá tải trọng, xe quá khổ giới hạn,… > khoản 1 > điểm c",
+          "excerpt": "c) Phục vụ phòng, chống, khắc phục hậu quả thiên tai theo đề nghị của cơ quan, tổ chức quản lý công trình hoặc cơ quan, tổ chức được giao thực hiện nhiệm vụ phòng, chống, khắc phục hậu quả thiên tai;",
+          "source_segments": [
+            {
+              "block_id": "b000180",
+              "start": 0,
+              "end": 199
+            }
+          ],
+          "truncated": false,
+          "reference_id": "ref:000055"
+        },
+        {
+          "target_node_id": "article:22/clause:1/point:d",
+          "target_label": "Điều 22 khoản 1 điểm d",
+          "target_breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 22: Quy định chung về cấp giấy phép lưu hành xe quá tải trọng, xe quá khổ giới hạn,… > khoản 1 > điểm d",
+          "excerpt": "d) Thực hiện nhiệm vụ trong trường hợp khẩn cấp theo đề nghị của cơ quan, tổ chức quản lý công trình hoặc cơ quan, tổ chức được giao thực hiện nhiệm vụ khẩn cấp;",
+          "source_segments": [
+            {
+              "block_id": "b000181",
+              "start": 0,
+              "end": 161
+            }
+          ],
+          "truncated": false,
+          "reference_id": "ref:000055"
+        }
+      ],
+      "eligible_context_candidates": 3,
+      "repeated_lead_in": false,
+      "estimated_tokens": 499,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:23::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:23::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:23",
+      "article_number": "23",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 23: Hồ sơ, thủ tục cấp giấy phép lưu hành xe",
+      "start_node_id": "article:23/clause:2/point:c",
+      "start_location": "khoản 2 > điểm c",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 23: Hồ sơ, thủ tục cấp giấy phép lưu hành xe]\n[Bắt đầu tại khoản 2 > điểm c]\nc) Bản sao hoặc bản sao điện tử giấy đăng ký xe, giấy chứng nhận kiểm định an toàn kỹ thuật và bảo vệ môi trường của phương tiện;\nd) Đối với các giấy tờ quy định tại điểm b và điểm c khoản này, trường hợp giấy tờ không được lập bằng tiếng Việt hoặc không có song ngữ tiếng Việt thì phải được dịch ra tiếng Việt và chứng thực theo quy định.\n3. Thủ tục cấp giấy phép lưu hành xe\na) Tổ chức, cá nhân nộp 01 bộ hồ sơ đề nghị cấp giấy phép lưu hành xe đến cơ quan có thẩm quyền cấp giấy phép lưu hành xe quy định tại Điều 24 của Thông tư này theo một trong các hình thức sau: nộp qua cổng dịch vụ công quốc gia, qua dịch vụ bưu chính hoặc nộp trực tiếp tại trung tâm phục vụ hành chính công.\nĐối với trường hợp nộp hồ sơ trực tiếp: cơ quan có thẩm quyền kiểm tra hồ sơ ngay trong ngày làm việc. Trường hợp hồ sơ chưa đầy đủ thì hướng dẫn bằng văn bản để tổ chức, cá nhân bổ sung, hoàn thiện lại hồ sơ; trường hợp hồ sơ đầy đủ theo quy định thì tiếp nhận và viết phiếu hẹn trả kết quả. \n\n[Trích đoạn điều khoản được dẫn chiếu; nội dung có thể chưa đầy đủ]\n- Điều 23 khoản 2 điểm b: b) Văn bản ủy quyền của tổ chức, cá nhân là chủ hàng, chủ phương tiện nước ngoài cho tổ chức, cá nhân tại Việt Nam thực hiện thủ tục đề nghị cấp giấy phép lưu hành xe (đối với trường hợp tổ chức, cá n…\n- Điều 24: Điều 24. Thẩm quyền cấp giấy phép lưu hành xe Sở Xây dựng cấp giấy phép lưu hành xe quá tải trọng, xe quá khổ giới hạn, xe bánh xích, xe vận chuyển hàng siêu trường, siêu trọng trên đường bộ trong phạ…",
+      "source_segments": [
+        {
+          "block_id": "b000203",
+          "start": 0,
+          "end": 129,
+          "source_node_id": "article:23/clause:2/point:c"
+        },
+        {
+          "block_id": "b000204",
+          "start": 0,
+          "end": 209,
+          "source_node_id": "article:23/clause:2/point:d"
+        },
+        {
+          "block_id": "b000205",
+          "start": 0,
+          "end": 36,
+          "source_node_id": "article:23/clause:3"
+        },
+        {
+          "block_id": "b000206",
+          "start": 0,
+          "end": 309,
+          "source_node_id": "article:23/clause:3/point:a"
+        },
+        {
+          "block_id": "b000207",
+          "start": 0,
+          "end": 293,
+          "source_node_id": "article:23/clause:3/point:a"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000059",
+          "source_node_id": "article:23/clause:2/point:d",
+          "source_block_id": "b000204",
+          "span": {
+            "start": 36,
+            "end": 62
+          },
+          "text": "điểm b và điểm c khoản này",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:23/clause:2/point:b",
+            "article:23/clause:2/point:c"
+          ],
+          "reason": "targets_exist_in_same_document"
+        },
+        {
+          "id": "ref:000060",
+          "source_node_id": "article:23/clause:3/point:a",
+          "source_block_id": "b000206",
+          "span": {
+            "start": 135,
+            "end": 142
+          },
+          "text": "Điều 24",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:24"
+          ],
+          "reason": "targets_exist_in_same_document"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [
+        {
+          "target_node_id": "article:23/clause:2/point:b",
+          "target_label": "Điều 23 khoản 2 điểm b",
+          "target_breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 23: Hồ sơ, thủ tục cấp giấy phép lưu hành xe > khoản 2 > điểm b",
+          "excerpt": "b) Văn bản ủy quyền của tổ chức, cá nhân là chủ hàng, chủ phương tiện nước ngoài cho tổ chức, cá nhân tại Việt Nam thực hiện thủ tục đề nghị cấp giấy phép lưu hành xe (đối với trường hợp tổ chức, cá n",
+          "source_segments": [
+            {
+              "block_id": "b000202",
+              "start": 0,
+              "end": 200
+            }
+          ],
+          "truncated": true,
+          "reference_id": "ref:000059"
+        },
+        {
+          "target_node_id": "article:24",
+          "target_label": "Điều 24",
+          "target_breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 24: Thẩm quyền cấp giấy phép lưu hành xe",
+          "excerpt": "Điều 24. Thẩm quyền cấp giấy phép lưu hành xe Sở Xây dựng cấp giấy phép lưu hành xe quá tải trọng, xe quá khổ giới hạn, xe bánh xích, xe vận chuyển hàng siêu trường, siêu trọng trên đường bộ trong phạ",
+          "source_segments": [
+            {
+              "block_id": "b000215",
+              "start": 0,
+              "end": 45
+            },
+            {
+              "block_id": "b000216",
+              "start": 0,
+              "end": 154
+            }
+          ],
+          "truncated": true,
+          "reference_id": "ref:000060"
+        }
+      ],
+      "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
+      "estimated_tokens": 423,
+      "chunk_index": 1,
+      "id": "vbhn_26_vbhn_bxd.docx::article:23::0001",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:23::0001",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:23",
+      "article_number": "23",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 23: Hồ sơ, thủ tục cấp giấy phép lưu hành xe",
+      "start_node_id": "article:23/clause:3/point:a",
+      "start_location": "khoản 3 > điểm a",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 23: Hồ sơ, thủ tục cấp giấy phép lưu hành xe]\n[Bắt đầu tại khoản 3 > điểm a]\nĐối với trường hợp nộp hồ sơ trực tiếp: cơ quan có thẩm quyền kiểm tra hồ sơ ngay trong ngày làm việc. Trường hợp hồ sơ chưa đầy đủ thì hướng dẫn bằng văn bản để tổ chức, cá nhân bổ sung, hoàn thiện lại hồ sơ; trường hợp hồ sơ đầy đủ theo quy định thì tiếp nhận và viết phiếu hẹn trả kết quả. \nĐối với trường hợp nộp hồ sơ qua cổng dịch vụ công quốc gia hoặc qua dịch vụ bưu chính, trong thời hạn 01 (một) ngày làm việc, kể từ khi nhận được hồ sơ, cơ quan có thẩm quyền kiểm tra hồ sơ. Trường hợp hồ sơ chưa đầy đủ thì hướng dẫn bằng văn bản hoặc qua cổng dịch vụ công quốc gia để tổ chức, cá nhân bổ sung, hoàn thiện lại hồ sơ; trường hợp hồ sơ đầy đủ theo quy định thì tiếp nhận và giải quyết hồ sơ theo quy định tại điểm b khoản này. \nb) Trong thời hạn 02 (hai) ngày làm việc kể từ khi nhận đủ hồ sơ theo quy định, cơ quan có thẩm quyền cấp giấy phép lưu hành xe tổ chức thẩm định hồ sơ và cấp giấy phép lưu hành xe theo mẫu quy định; trường hợp không cấp, phải trả lời bằng văn bản hoặc qua cổng dịch vụ công quốc gia và nêu rõ lý do.\n4. Kết quả cấp giấy phép lưu hành xe được trả dưới dạng bản điện tử; trường hợp tổ chức, cá nhân có nhu cầu nhận bản giấy thì cơ quan giải quyết thủ tục hành chính có trách nhiệm trả đồng thời bản điện tử và bản giấy.",
+      "source_segments": [
+        {
+          "block_id": "b000207",
+          "start": 0,
+          "end": 293,
+          "source_node_id": "article:23/clause:3/point:a"
+        },
+        {
+          "block_id": "b000208",
+          "start": 0,
+          "end": 443,
+          "source_node_id": "article:23/clause:3/point:a"
+        },
+        {
+          "block_id": "b000209",
+          "start": 0,
+          "end": 300,
+          "source_node_id": "article:23/clause:3/point:b"
+        },
+        {
+          "block_id": "b000210",
+          "start": 0,
+          "end": 217,
+          "source_node_id": "article:23/clause:4"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000061",
+          "source_node_id": "article:23/clause:3/point:a",
+          "source_block_id": "b000208",
+          "span": {
+            "start": 425,
+            "end": 441
+          },
+          "text": "điểm b khoản này",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:23/clause:3/point:b"
+          ],
+          "reason": "targets_exist_in_same_document"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
+      "estimated_tokens": 365,
+      "chunk_index": 2,
+      "id": "vbhn_26_vbhn_bxd.docx::article:23::0002",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:23::0002",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:23",
+      "article_number": "23",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 23: Hồ sơ, thủ tục cấp giấy phép lưu hành xe",
+      "start_node_id": "article:23/clause:4",
+      "start_location": "khoản 4",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 23: Hồ sơ, thủ tục cấp giấy phép lưu hành xe]\n[Bắt đầu tại khoản 4]\n4. Kết quả cấp giấy phép lưu hành xe được trả dưới dạng bản điện tử; trường hợp tổ chức, cá nhân có nhu cầu nhận bản giấy thì cơ quan giải quyết thủ tục hành chính có trách nhiệm trả đồng thời bản điện tử và bản giấy.\n5. Trên tuyến, đoạn tuyến đường bộ đã được khảo sát, thiết kế, gia cường công trình đường bộ (nếu có), cơ quan có thẩm quyền cấp giấy phép lưu hành xe quy định tại Điều 24 của Thông tư này được sử dụng báo cáo kết quả khảo sát, báo cáo kết quả hoàn thành gia cường công trình đường bộ trong thời gian 06 (sáu) tháng tính từ ngày lập báo cáo để phục vụ việc cấp giấy phép lưu hành xe cho các xe quá tải trọng, xe quá khổ giới hạn, xe vận chuyển hàng siêu trường, siêu trọng có các thông số (gồm: kích thước bao ngoài, khối lượng toàn bộ của xe, tải trọng trục xe, cụm trục xe) tương đương hoặc nhỏ hơn phương tiện đã được cấp giấy phép lưu hành xe trước đó khi lưu hành trên tuyến, đoạn tuyến đường bộ này; trừ các trường hợp quy định tại khoản 6 Điều này.\n\n[Trích đoạn điều khoản được dẫn chiếu; nội dung có thể chưa đầy đủ]\n- Điều 24: Điều 24. Thẩm quyền cấp giấy phép lưu hành xe Sở Xây dựng cấp giấy phép lưu hành xe quá tải trọng, xe quá khổ giới hạn, xe bánh xích, xe vận chuyển hàng siêu trường, siêu trọng trên đường bộ trong phạ…\n- Điều 23 khoản 6: 6. Trên tuyến, đoạn tuyến đường bộ đã được khảo sát, thiết kế, gia cường công trình đường bộ (nếu có), cơ quan có thẩm quyền cấp giấy phép lưu hành xe quy định tại Điều 24 của Thông tư này được sử dụn…",
+      "source_segments": [
+        {
+          "block_id": "b000210",
+          "start": 0,
+          "end": 217,
+          "source_node_id": "article:23/clause:4"
+        },
+        {
+          "block_id": "b000211",
+          "start": 0,
+          "end": 755,
+          "source_node_id": "article:23/clause:5"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000062",
+          "source_node_id": "article:23/clause:5",
+          "source_block_id": "b000211",
+          "span": {
+            "start": 164,
+            "end": 171
+          },
+          "text": "Điều 24",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:24"
+          ],
+          "reason": "targets_exist_in_same_document"
+        },
+        {
+          "id": "ref:000063",
+          "source_node_id": "article:23/clause:5",
+          "source_block_id": "b000211",
+          "span": {
+            "start": 738,
+            "end": 754
+          },
+          "text": "khoản 6 Điều này",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:23/clause:6"
+          ],
+          "reason": "targets_exist_in_same_document"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [
+        {
+          "target_node_id": "article:24",
+          "target_label": "Điều 24",
+          "target_breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 24: Thẩm quyền cấp giấy phép lưu hành xe",
+          "excerpt": "Điều 24. Thẩm quyền cấp giấy phép lưu hành xe Sở Xây dựng cấp giấy phép lưu hành xe quá tải trọng, xe quá khổ giới hạn, xe bánh xích, xe vận chuyển hàng siêu trường, siêu trọng trên đường bộ trong phạ",
+          "source_segments": [
+            {
+              "block_id": "b000215",
+              "start": 0,
+              "end": 45
+            },
+            {
+              "block_id": "b000216",
+              "start": 0,
+              "end": 154
+            }
+          ],
+          "truncated": true,
+          "reference_id": "ref:000062"
+        },
+        {
+          "target_node_id": "article:23/clause:6",
+          "target_label": "Điều 23 khoản 6",
+          "target_breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 23: Hồ sơ, thủ tục cấp giấy phép lưu hành xe > khoản 6",
+          "excerpt": "6. Trên tuyến, đoạn tuyến đường bộ đã được khảo sát, thiết kế, gia cường công trình đường bộ (nếu có), cơ quan có thẩm quyền cấp giấy phép lưu hành xe quy định tại Điều 24 của Thông tư này được sử dụn",
+          "source_segments": [
+            {
+              "block_id": "b000212",
+              "start": 0,
+              "end": 200
+            }
+          ],
+          "truncated": true,
+          "reference_id": "ref:000063"
+        }
+      ],
+      "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
+      "estimated_tokens": 417,
+      "chunk_index": 3,
+      "id": "vbhn_26_vbhn_bxd.docx::article:23::0003",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:23::0003",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:23",
+      "article_number": "23",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 23: Hồ sơ, thủ tục cấp giấy phép lưu hành xe",
+      "start_node_id": "article:23/clause:6",
+      "start_location": "khoản 6",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 23: Hồ sơ, thủ tục cấp giấy phép lưu hành xe]\n[Bắt đầu tại khoản 6]\n6. Trên tuyến, đoạn tuyến đường bộ đã được khảo sát, thiết kế, gia cường công trình đường bộ (nếu có), cơ quan có thẩm quyền cấp giấy phép lưu hành xe quy định tại Điều 24 của Thông tư này được sử dụng báo cáo kết quả khảo sát, báo cáo kết quả hoàn thành gia cường công trình đường bộ trong thời gian 09 (chín) tháng kể từ ngày lập báo cáo để phục vụ việc cấp giấy phép lưu hành xe cho xe quá khổ giới hạn, xe vận chuyển hàng siêu trường khi đáp ứng các điều kiện sau:\na) Tuyến, đoạn tuyến đường bộ đã được khảo sát là đường cao tốc, đường cấp I, đường cấp II, đường cấp III đồng bằng;\nb) Phương tiện đề nghị cấp giấy phép lưu hành xe có thông số kỹ thuật (kích thước bao ngoài, khối lượng toàn bộ, tải trọng trục, cụm trục) không lớn hơn phương tiện đã được cấp giấy phép lưu hành trước đó và có kích thước bao ngoài về chiều rộng ≤ 3,3 m.\n\n[Trích đoạn điều khoản được dẫn chiếu; nội dung có thể chưa đầy đủ]\n- Điều 24: Điều 24. Thẩm quyền cấp giấy phép lưu hành xe Sở Xây dựng cấp giấy phép lưu hành xe quá tải trọng, xe quá khổ giới hạn, xe bánh xích, xe vận chuyển hàng siêu trường, siêu trọng trên đường bộ trong phạ…",
+      "source_segments": [
+        {
+          "block_id": "b000212",
+          "start": 0,
+          "end": 468,
+          "source_node_id": "article:23/clause:6"
+        },
+        {
+          "block_id": "b000213",
+          "start": 0,
+          "end": 116,
+          "source_node_id": "article:23/clause:6/point:a"
+        },
+        {
+          "block_id": "b000214",
+          "start": 0,
+          "end": 254,
+          "source_node_id": "article:23/clause:6/point:b"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000064",
+          "source_node_id": "article:23/clause:6",
+          "source_block_id": "b000212",
+          "span": {
+            "start": 164,
+            "end": 171
+          },
+          "text": "Điều 24",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:24"
+          ],
+          "reason": "targets_exist_in_same_document"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [
+        {
+          "target_node_id": "article:24",
+          "target_label": "Điều 24",
+          "target_breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 24: Thẩm quyền cấp giấy phép lưu hành xe",
+          "excerpt": "Điều 24. Thẩm quyền cấp giấy phép lưu hành xe Sở Xây dựng cấp giấy phép lưu hành xe quá tải trọng, xe quá khổ giới hạn, xe bánh xích, xe vận chuyển hàng siêu trường, siêu trọng trên đường bộ trong phạ",
+          "source_segments": [
+            {
+              "block_id": "b000215",
+              "start": 0,
+              "end": 45
+            },
+            {
+              "block_id": "b000216",
+              "start": 0,
+              "end": 154
+            }
+          ],
+          "truncated": true,
+          "reference_id": "ref:000064"
+        }
+      ],
+      "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
+      "estimated_tokens": 329,
+      "chunk_index": 4,
+      "id": "vbhn_26_vbhn_bxd.docx::article:23::0004",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:23::0004",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:24",
+      "article_number": "24",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 24: Thẩm quyền cấp giấy phép lưu hành xe",
+      "start_node_id": "article:24",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 24: Thẩm quyền cấp giấy phép lưu hành xe]\nĐiều 24. Thẩm quyền cấp giấy phép lưu hành xe\nSở Xây dựng cấp giấy phép lưu hành xe quá tải trọng, xe quá khổ giới hạn, xe bánh xích, xe vận chuyển hàng siêu trường, siêu trọng trên đường bộ trong phạm vi cả nước đối với các trường hợp sau:\n1. Tổ chức, cá nhân đề nghị cấp giấy phép lưu hành xe có địa chỉ đăng ký kinh doanh hoặc đăng ký hoạt động nằm trên địa bàn tỉnh.\n2. Phương tiện hoặc hàng hóa chở trên phương tiện được đề nghị cấp giấy phép lưu hành xe có nơi đi hoặc nơi đến hoặc cả nơi đi và nơi đến nằm trên địa bàn tỉnh.",
+      "source_segments": [
+        {
+          "block_id": "b000215",
+          "start": 0,
+          "end": 45,
+          "source_node_id": "article:24"
+        },
+        {
+          "block_id": "b000216",
+          "start": 0,
+          "end": 194,
+          "source_node_id": "article:24"
+        },
+        {
+          "block_id": "b000217",
+          "start": 0,
+          "end": 129,
+          "source_node_id": "article:24/clause:1"
+        },
+        {
+          "block_id": "b000218",
+          "start": 0,
+          "end": 160,
+          "source_node_id": "article:24/clause:2"
+        }
+      ],
+      "references": [],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
+      "estimated_tokens": 175,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:24::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:24::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:25",
+      "article_number": "25",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 25: Trách nhiệm của cơ quan cấp giấy phép lưu hành xe",
+      "start_node_id": "article:25",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 25: Trách nhiệm của cơ quan cấp giấy phép lưu hành xe]\nĐiều 25. Trách nhiệm của cơ quan cấp giấy phép lưu hành xe\n1. Cơ quan cấp giấy phép lưu hành xe chịu trách nhiệm về việc cấp giấy phép bảo đảm đúng đối tượng, phù hợp với tình trạng của đường bộ, phương tiện vận tải và bảo đảm an toàn giao thông; đồng thời thực hiện cấp và gắn mã QR trên giấy phép để phục vụ tra cứu, kiểm tra thông tin liên quan đến giấy phép lưu hành xe.\n2. Lựa chọn các tuyến, đoạn tuyến đường bộ trên cơ sở bảo đảm an toàn giao thông và an toàn cho công trình đường bộ.\n3. Khi cho phép lưu hành trên đường cao tốc, căn cứ vào kích thước bao của phương tiện, tổ hợp phương tiện (bao gồm cả hàng hóa) để ghi cụ thể các quy định bảo đảm an toàn khi tham gia giao thông trong giấy phép lưu hành xe phù hợp với điều kiện khai thác của tuyến đường.\n4. Cung cấp hiện trạng của các đoạn đường bộ trên tuyến đường vận chuyển thuộc phạm vi quản lý theo đề nghị của tổ chức, cá nhân có nhu cầu hoặc của cơ quan cấp giấy phép lưu hành xe có liên quan.\n5. Cơ quan cấp giấy phép lưu hành xe quy định tại Điều 24 Thông tư này, có trách nhiệm thông báo cho các Sở Xây dựng quản lý địa bàn có địa chỉ đăng ký kinh doanh hoặc đăng ký hoạt động của tổ chức, cá nhân được cấp giấy phép lưu hành xe; quản lý địa bàn có nơi đi, nơi đến của phương tiện hoặc hàng hóa chở trên phương tiện được cấp giấy phép lưu hành xe.\n\n[Trích đoạn điều khoản được dẫn chiếu; nội dung có thể chưa đầy đủ]\n- Điều 24: Điều 24. Thẩm quyền cấp giấy phép lưu hành xe Sở Xây dựng cấp giấy phép lưu hành xe quá tải trọng, xe quá khổ giới hạn, xe bánh xích, xe vận chuyển hàng siêu trường, siêu trọng trên đường bộ trong phạ…",
+      "source_segments": [
+        {
+          "block_id": "b000219",
+          "start": 0,
+          "end": 58,
+          "source_node_id": "article:25"
+        },
+        {
+          "block_id": "b000220",
+          "start": 0,
+          "end": 315,
+          "source_node_id": "article:25/clause:1"
+        },
+        {
+          "block_id": "b000221",
+          "start": 0,
+          "end": 116,
+          "source_node_id": "article:25/clause:2"
+        },
+        {
+          "block_id": "b000222",
+          "start": 0,
+          "end": 272,
+          "source_node_id": "article:25/clause:3"
+        },
+        {
+          "block_id": "b000223",
+          "start": 0,
+          "end": 196,
+          "source_node_id": "article:25/clause:4"
+        },
+        {
+          "block_id": "b000224",
+          "start": 0,
+          "end": 356,
+          "source_node_id": "article:25/clause:5"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000065",
+          "source_node_id": "article:25/clause:5",
+          "source_block_id": "b000224",
+          "span": {
+            "start": 50,
+            "end": 57
+          },
+          "text": "Điều 24",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:24"
+          ],
+          "reason": "targets_exist_in_same_document"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [
+        {
+          "target_node_id": "article:24",
+          "target_label": "Điều 24",
+          "target_breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 24: Thẩm quyền cấp giấy phép lưu hành xe",
+          "excerpt": "Điều 24. Thẩm quyền cấp giấy phép lưu hành xe Sở Xây dựng cấp giấy phép lưu hành xe quá tải trọng, xe quá khổ giới hạn, xe bánh xích, xe vận chuyển hàng siêu trường, siêu trọng trên đường bộ trong phạ",
+          "source_segments": [
+            {
+              "block_id": "b000215",
+              "start": 0,
+              "end": 45
+            },
+            {
+              "block_id": "b000216",
+              "start": 0,
+              "end": 154
+            }
+          ],
+          "truncated": true,
+          "reference_id": "ref:000065"
+        }
+      ],
+      "eligible_context_candidates": 1,
+      "repeated_lead_in": false,
+      "estimated_tokens": 445,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:25::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:25::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:25",
+      "article_number": "25",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 25: Trách nhiệm của cơ quan cấp giấy phép lưu hành xe",
+      "start_node_id": "article:25/clause:6",
+      "start_location": "khoản 6",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 25: Trách nhiệm của cơ quan cấp giấy phép lưu hành xe]\n[Bắt đầu tại khoản 6]\n6. Thông báo ngay giấy phép lưu hành xe đã cấp cho cơ quan Cảnh sát giao thông theo quy định tại khoản 7 Điều 52, khoản 5 Điều 53 Luật Trật tự, an toàn giao thông đường bộ qua hệ thống bưu chính hoặc kết nối, chia sẻ dữ liệu đến Cục Cảnh sát giao thông và Phòng Cảnh sát giao thông thuộc Công an cấp tỉnh có tuyến đường, đoạn đường mà phương tiện đi qua.\n7. Thu hồi giấy phép lưu hành xe đối với một trong các trường hợp sau: giấy phép được cấp không đúng quy định hoặc không đúng đối tượng; vi phạm điều kiện ghi trong giấy phép lưu hành xe; gây hư hỏng công trình đường bộ mà chưa hoàn thành việc bồi thường, sửa chữa, khắc phục; có thay đổi về kết cấu hạ tầng giao thông đường bộ làm cho tải trọng, khổ giới hạn không còn phù hợp với nội dung giấy phép đã cấp.\nTrong thời hạn 03 (ba) ngày làm việc kể từ ngày phát hiện vi phạm hoặc phát sinh trường hợp quy định tại khoản này, cơ quan cấp giấy phép lưu hành xe có trách nhiệm ban hành quyết định thu hồi giấy phép; thông báo đến các cơ quan, tổ chức có liên quan để phối hợp thực hiện và công bố trên Trang thông tin điện tử của cơ quan đã thu hồi giấy phép lưu hành xe. \n8. Lưu trữ hồ sơ cấp giấy phép lưu hành xe:\na) Cơ quan cấp giấy phép lưu hành xe lưu trữ hồ sơ và các tài liệu có liên quan đến công tác cấp giấy phép lưu hành xe;",
+      "source_segments": [
+        {
+          "block_id": "b000225",
+          "start": 0,
+          "end": 354,
+          "source_node_id": "article:25/clause:6"
+        },
+        {
+          "block_id": "b000226",
+          "start": 0,
+          "end": 408,
+          "source_node_id": "article:25/clause:7"
+        },
+        {
+          "block_id": "b000227",
+          "start": 0,
+          "end": 360,
+          "source_node_id": "article:25/clause:7"
+        },
+        {
+          "block_id": "b000228",
+          "start": 0,
+          "end": 43,
+          "source_node_id": "article:25/clause:8"
+        },
+        {
+          "block_id": "b000229",
+          "start": 0,
+          "end": 119,
+          "source_node_id": "article:25/clause:8/point:a"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000066",
+          "source_node_id": "article:25/clause:6",
+          "source_block_id": "b000225",
+          "span": {
+            "start": 97,
+            "end": 112
+          },
+          "text": "khoản 7 Điều 52",
+          "scope": "internal_inferred",
+          "status": "unresolved",
+          "target_ids": [],
+          "reason": "article:52:missing"
+        },
+        {
+          "id": "ref:000067",
+          "source_node_id": "article:25/clause:6",
+          "source_block_id": "b000225",
+          "span": {
+            "start": 114,
+            "end": 129
+          },
+          "text": "khoản 5 Điều 53",
+          "scope": "external",
+          "status": "external",
+          "target_ids": [],
+          "reason": "explicit_other_document"
+        },
+        {
+          "id": "ref:000068",
+          "source_node_id": "article:25/clause:7",
+          "source_block_id": "b000227",
+          "span": {
+            "start": 105,
+            "end": 114
+          },
+          "text": "khoản này",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:25/clause:7"
+          ],
+          "reason": "targets_exist_in_same_document"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
+      "estimated_tokens": 373,
+      "chunk_index": 1,
+      "id": "vbhn_26_vbhn_bxd.docx::article:25::0001",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:25::0001",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:25",
+      "article_number": "25",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 25: Trách nhiệm của cơ quan cấp giấy phép lưu hành xe",
+      "start_node_id": "article:25/clause:8",
+      "start_location": "khoản 8",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 25: Trách nhiệm của cơ quan cấp giấy phép lưu hành xe]\n[Bắt đầu tại khoản 8]\n8. Lưu trữ hồ sơ cấp giấy phép lưu hành xe:\na) Cơ quan cấp giấy phép lưu hành xe lưu trữ hồ sơ và các tài liệu có liên quan đến công tác cấp giấy phép lưu hành xe;\nb) Thời gian lưu trữ 05 năm đối với giấy phép lưu hành xe, 03 năm đối với tài liệu quy định tại khoản 1, khoản 2 Điều 23 của Thông tư này.\n\n[Trích đoạn điều khoản được dẫn chiếu; nội dung có thể chưa đầy đủ]\n- Điều 23 khoản 1: 1. Hồ sơ đề nghị cấp giấy phép lưu hành xe đối với xe đăng ký và gắn biển số Việt Nam bao gồm: a) Đơn đề nghị theo mẫu quy định tại Phụ lục I, Phụ lục II ban hành kèm theo Thông tư này; b) Văn bản đề …\n- Điều 23 khoản 2: 2. Hồ sơ đề nghị cấp giấy phép lưu hành xe đối với xe đăng ký và gắn biển số nước ngoài, bao gồm: a) Các thành phần hồ sơ quy định tại điểm a, điểm c và điểm d khoản 1 Điều này; b) Văn bản ủy quyền củ…",
+      "source_segments": [
+        {
+          "block_id": "b000228",
+          "start": 0,
+          "end": 43,
+          "source_node_id": "article:25/clause:8"
+        },
+        {
+          "block_id": "b000229",
+          "start": 0,
+          "end": 119,
+          "source_node_id": "article:25/clause:8/point:a"
+        },
+        {
+          "block_id": "b000230",
+          "start": 0,
+          "end": 138,
+          "source_node_id": "article:25/clause:8/point:b"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000069",
+          "source_node_id": "article:25/clause:8/point:b",
+          "source_block_id": "b000230",
+          "span": {
+            "start": 96,
+            "end": 120
+          },
+          "text": "khoản 1, khoản 2 Điều 23",
+          "scope": "internal_explicit",
+          "status": "resolved",
+          "target_ids": [
+            "article:23/clause:1",
+            "article:23/clause:2"
+          ],
+          "reason": "targets_exist_in_same_document"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [
+        {
+          "target_node_id": "article:23/clause:1",
+          "target_label": "Điều 23 khoản 1",
+          "target_breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 23: Hồ sơ, thủ tục cấp giấy phép lưu hành xe > khoản 1",
+          "excerpt": "1. Hồ sơ đề nghị cấp giấy phép lưu hành xe đối với xe đăng ký và gắn biển số Việt Nam bao gồm: a) Đơn đề nghị theo mẫu quy định tại Phụ lục I, Phụ lục II ban hành kèm theo Thông tư này; b) Văn bản đề ",
+          "source_segments": [
+            {
+              "block_id": "b000195",
+              "start": 0,
+              "end": 94
+            },
+            {
+              "block_id": "b000196",
+              "start": 0,
+              "end": 90
+            },
+            {
+              "block_id": "b000197",
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "truncated": true,
+          "reference_id": "ref:000069"
+        },
+        {
+          "target_node_id": "article:23/clause:2",
+          "target_label": "Điều 23 khoản 2",
+          "target_breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương VI: CẤP GIẤY PHÉP LƯU HÀNH XE QUÁ TẢI TRỌNG, XE QUÁ KHỔ GIỚI HẠN, XE BÁNH XÍCH, XE V… > Điều 23: Hồ sơ, thủ tục cấp giấy phép lưu hành xe > khoản 2",
+          "excerpt": "2. Hồ sơ đề nghị cấp giấy phép lưu hành xe đối với xe đăng ký và gắn biển số nước ngoài, bao gồm: a) Các thành phần hồ sơ quy định tại điểm a, điểm c và điểm d khoản 1 Điều này; b) Văn bản ủy quyền củ",
+          "source_segments": [
+            {
+              "block_id": "b000200",
+              "start": 0,
+              "end": 97
+            },
+            {
+              "block_id": "b000201",
+              "start": 0,
+              "end": 79
+            },
+            {
+              "block_id": "b000202",
+              "start": 0,
+              "end": 22
+            }
+          ],
+          "truncated": true,
+          "reference_id": "ref:000069"
+        }
+      ],
+      "eligible_context_candidates": 2,
+      "repeated_lead_in": false,
+      "estimated_tokens": 254,
+      "chunk_index": 2,
+      "id": "vbhn_26_vbhn_bxd.docx::article:25::0002",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:25::0002",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:26",
+      "article_number": "26",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương VII: TRÁCH NHIỆM CỦA CÁC TỔ CHỨC, CÁ NHÂN > Điều 26: Trách nhiệm Cục Đường bộ Việt Nam",
+      "start_node_id": "article:26",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương VII: TRÁCH NHIỆM CỦA CÁC TỔ CHỨC, CÁ NHÂN > Điều 26: Trách nhiệm Cục Đường bộ Việt Nam]\nĐiều 26. Trách nhiệm Cục Đường bộ Việt Nam\n1. Tổ chức triển khai thực hiện các quy định về tải trọng, khổ giới hạn của đường bộ và xếp hàng hóa trên phương tiện giao thông đường bộ theo quy định của Thông tư này.\n2. Tổ chức tập huấn, hướng dẫn nghiệp vụ về hoạt động cấp giấy phép lưu hành xe.\n3. Kiểm tra, xử lý hoặc kiến nghị xử lý sai phạm của tổ chức, cá nhân cấp giấy phép lưu hành xe theo quy định của pháp luật.",
+      "source_segments": [
+        {
+          "block_id": "b000234",
+          "start": 0,
+          "end": 42,
+          "source_node_id": "article:26"
+        },
+        {
+          "block_id": "b000235",
+          "start": 0,
+          "end": 169,
+          "source_node_id": "article:26/clause:1"
+        },
+        {
+          "block_id": "b000236",
+          "start": 0,
+          "end": 80,
+          "source_node_id": "article:26/clause:2"
+        },
+        {
+          "block_id": "b000237",
+          "start": 0,
+          "end": 124,
+          "source_node_id": "article:26/clause:3"
+        }
+      ],
+      "references": [],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
+      "estimated_tokens": 135,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:26::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:26::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:27",
+      "article_number": "27",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương VII: TRÁCH NHIỆM CỦA CÁC TỔ CHỨC, CÁ NHÂN > Điều 27: Trách nhiệm của Sở Xây dựng",
+      "start_node_id": "article:27",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương VII: TRÁCH NHIỆM CỦA CÁC TỔ CHỨC, CÁ NHÂN > Điều 27: Trách nhiệm của Sở Xây dựng]\nĐiều 27. Trách nhiệm của Sở Xây dựng\n1. Tổ chức triển khai thực hiện các quy định về tải trọng, khổ giới hạn của đường bộ và xếp hàng hóa trên phương tiện giao thông đường bộ theo quy định của Thông tư này.\n2. Kiểm tra, xử lý đối với vi phạm các quy định về xếp hàng hóa trên phương tiện giao thông đường bộ.\n3. Chấp hành việc kiểm tra, giám sát hoạt động cấp giấy phép lưu hành xe của cơ quan chức năng.\n4. Thực hiện công tác báo cáo theo quy định như sau:\na) Định kỳ hàng quý, năm báo cáo tình hình cấp giấy phép lưu hành xe về Cục Đường bộ Việt Nam theo mẫu quy định tại Phụ lục V, Phụ lục VI, Phụ lục VII, Phụ lục VIII ban hành kèm theo Thông tư này;\nb) Phương thức gửi, nhận báo cáo: Báo cáo được thể hiện dưới hình thức văn bản giấy hoặc văn bản điện tử; được gửi bằng một trong các phương thức sau: gửi trực tiếp, trực tuyến, qua dịch vụ bưu chính;\nc) Thời hạn gửi báo cáo: Báo cáo quý trước ngày 20 tháng cuối quý; báo cáo năm trước ngày 20 tháng 12 hàng năm;\nd) Thời gian chốt số liệu báo cáo: Tính từ ngày 15 của tháng trước kỳ báo cáo đến ngày 14 của tháng cuối quý thuộc kỳ báo cáo đối với báo cáo quý và từ ngày 15 tháng 12 năm trước kỳ báo cáo đến ngày 14 tháng 12 của kỳ báo cáo đối với báo cáo năm.",
+      "source_segments": [
+        {
+          "block_id": "b000238",
+          "start": 0,
+          "end": 36,
+          "source_node_id": "article:27"
+        },
+        {
+          "block_id": "b000239",
+          "start": 0,
+          "end": 169,
+          "source_node_id": "article:27/clause:1"
+        },
+        {
+          "block_id": "b000240",
+          "start": 0,
+          "end": 101,
+          "source_node_id": "article:27/clause:2"
+        },
+        {
+          "block_id": "b000241",
+          "start": 0,
+          "end": 95,
+          "source_node_id": "article:27/clause:3"
+        },
+        {
+          "block_id": "b000242",
+          "start": 0,
+          "end": 52,
+          "source_node_id": "article:27/clause:4"
+        },
+        {
+          "block_id": "b000243",
+          "start": 0,
+          "end": 196,
+          "source_node_id": "article:27/clause:4/point:a"
+        },
+        {
+          "block_id": "b000244",
+          "start": 0,
+          "end": 200,
+          "source_node_id": "article:27/clause:4/point:b"
+        },
+        {
+          "block_id": "b000245",
+          "start": 0,
+          "end": 111,
+          "source_node_id": "article:27/clause:4/point:c"
+        },
+        {
+          "block_id": "b000246",
+          "start": 0,
+          "end": 246,
+          "source_node_id": "article:27/clause:4/point:d"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000070",
+          "source_node_id": "article:27/clause:4/point:a",
+          "source_block_id": "b000243",
+          "span": {
+            "start": 116,
+            "end": 164
+          },
+          "text": "Phụ lục V, Phụ lục VI, Phụ lục VII, Phụ lục VIII",
+          "scope": "internal_inferred",
+          "status": "unresolved",
+          "target_ids": [],
+          "reason": "annex:V:missing;annex:VI:missing;annex:VII:missing;annex:VIII:missing"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
+      "estimated_tokens": 332,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:27::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:27::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:28",
+      "article_number": "28",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương VII: TRÁCH NHIỆM CỦA CÁC TỔ CHỨC, CÁ NHÂN > Điều 28: Trách nhiệm Cục Đăng kiểm Việt Nam",
+      "start_node_id": "article:28",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương VII: TRÁCH NHIỆM CỦA CÁC TỔ CHỨC, CÁ NHÂN > Điều 28: Trách nhiệm Cục Đăng kiểm Việt Nam]\nĐiều 28. Trách nhiệm Cục Đăng kiểm Việt Nam\nCung cấp tài khoản để truy cập, chia sẻ dữ liệu về kết quả kiểm định, chứng nhận chất lượng trong sản xuất, lắp ráp, trong nhập khẩu và trong cải tạo phương tiện giao thông đường bộ cho Cục Đường bộ Việt Nam và Sở Xây dựng các tỉnh, thành phố trực thuộc Trung ương.",
+      "source_segments": [
+        {
+          "block_id": "b000247",
+          "start": 0,
+          "end": 43,
+          "source_node_id": "article:28"
+        },
+        {
+          "block_id": "b000248",
+          "start": 0,
+          "end": 265,
+          "source_node_id": "article:28"
+        }
+      ],
+      "references": [],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
+      "estimated_tokens": 108,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:28::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:28::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:29",
+      "article_number": "29",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương VII: TRÁCH NHIỆM CỦA CÁC TỔ CHỨC, CÁ NHÂN > Điều 29: Trách nhiệm của đơn vị vận tải, lái xe và người áp tải",
+      "start_node_id": "article:29",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương VII: TRÁCH NHIỆM CỦA CÁC TỔ CHỨC, CÁ NHÂN > Điều 29: Trách nhiệm của đơn vị vận tải, lái xe và người áp tải]\nĐiều 29. Trách nhiệm của đơn vị vận tải, lái xe và người áp tải\n1. Trách nhiệm của đơn vị vận tải:\na) Tuân thủ quy định về lưu hành xe quá khổ giới hạn, xe quá tải trọng, xe bánh xích, xe vận chuyển hàng siêu trường, siêu trọng trên đường bộ và việc xếp hàng hóa trên phương tiện giao thông đường bộ;\nb) Trước khi thực hiện vận chuyển, cung cấp đầy đủ thông tin cho lái xe, người áp tải và người xếp hàng về đặc điểm của hàng hóa, kích thước và khối lượng của hàng hóa, bao, kiện, khối lượng hàng hóa chuyên chở cho phép tham gia giao thông của phương tiện vận chuyển, tải trọng và khổ giới hạn của đường bộ trên toàn tuyến đường vận chuyển; chịu trách nhiệm về tính chính xác của các thông tin, tài liệu cung cấp;\nc) Bố trí đầy đủ thiết bị che phủ, gia cố, chằng buộc, chèn, lót phục vụ cho việc xếp hàng hóa và tạo điều kiện cho người xếp hàng thực hiện đúng quy định về xếp hàng hóa;\nd) Phổ biến, hướng dẫn cho lái xe, người áp tải và người xếp hàng về phương án xếp hàng hóa đảm bảo đúng quy định.\n2. Trách nhiệm của lái xe, người áp tải:\na) Thực hiện quy định tại Điều 63 Luật Đường bộ;\nb) Tuân thủ quy định về lưu hành xe quá khổ giới hạn, xe quá tải trọng, xe bánh xích, xe vận chuyển hàng siêu trường, siêu trọng trên đường bộ và việc xếp hàng hóa trên phương tiện giao thông đường bộ;\nc) Trước khi thực hiện nhiệm vụ vận chuyển phải thực hiện kiểm tra hàng hóa trên phương tiện đảm bảo đã được xếp, che chắn, gia cố, chằng buộc và chèn lót chắc chắn, đối chiếu với các thông tin được đơn vị vận tải cung cấp và hướng dẫn của nhà sản xuất để bảo đảm không vượt quá khối lượng hàng hóa chuyên chở cho phép tham gia giao thông của phương tiện.",
+      "source_segments": [
+        {
+          "block_id": "b000249",
+          "start": 0,
+          "end": 63,
+          "source_node_id": "article:29"
+        },
+        {
+          "block_id": "b000250",
+          "start": 0,
+          "end": 34,
+          "source_node_id": "article:29/clause:1"
+        },
+        {
+          "block_id": "b000251",
+          "start": 0,
+          "end": 201,
+          "source_node_id": "article:29/clause:1/point:a"
+        },
+        {
+          "block_id": "b000252",
+          "start": 0,
+          "end": 413,
+          "source_node_id": "article:29/clause:1/point:b"
+        },
+        {
+          "block_id": "b000253",
+          "start": 0,
+          "end": 171,
+          "source_node_id": "article:29/clause:1/point:c"
+        },
+        {
+          "block_id": "b000254",
+          "start": 0,
+          "end": 114,
+          "source_node_id": "article:29/clause:1/point:d"
+        },
+        {
+          "block_id": "b000255",
+          "start": 0,
+          "end": 40,
+          "source_node_id": "article:29/clause:2"
+        },
+        {
+          "block_id": "b000256",
+          "start": 0,
+          "end": 48,
+          "source_node_id": "article:29/clause:2/point:a"
+        },
+        {
+          "block_id": "b000257",
+          "start": 0,
+          "end": 201,
+          "source_node_id": "article:29/clause:2/point:b"
+        },
+        {
+          "block_id": "b000258",
+          "start": 0,
+          "end": 355,
+          "source_node_id": "article:29/clause:2/point:c"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000071",
+          "source_node_id": "article:29/clause:2/point:a",
+          "source_block_id": "b000256",
+          "span": {
+            "start": 26,
+            "end": 33
+          },
+          "text": "Điều 63",
+          "scope": "external",
+          "status": "external",
+          "target_ids": [],
+          "reason": "explicit_other_document"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
+      "estimated_tokens": 448,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:29::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:29::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:30",
+      "article_number": "30",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương VII: TRÁCH NHIỆM CỦA CÁC TỔ CHỨC, CÁ NHÂN > Điều 30: Trách nhiệm của người thuê vận tải",
+      "start_node_id": "article:30",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương VII: TRÁCH NHIỆM CỦA CÁC TỔ CHỨC, CÁ NHÂN > Điều 30: Trách nhiệm của người thuê vận tải]\nĐiều 30. Trách nhiệm của người thuê vận tải\n1. Thực hiện theo quy định tại Điều 64 Luật Đường bộ.\n2. Tuân thủ quy định về lưu hành xe quá khổ giới hạn, xe quá tải trọng, xe bánh xích, xe vận chuyển hàng siêu trường, siêu trọng trên đường bộ và việc xếp hàng hóa trên phương tiện giao thông đường bộ.\n3. Cung cấp cho đơn vị vận tải các thông tin về đặc tính của hàng hóa, kích thước, khối lượng của hàng hóa, bao, kiện và các yêu cầu về xếp hàng hóa trên phương tiện, các nội dung hướng dẫn của nhà sản xuất (nếu có); chịu trách nhiệm về tính đầy đủ và chính xác của các thông tin đã cung cấp.",
+      "source_segments": [
+        {
+          "block_id": "b000259",
+          "start": 0,
+          "end": 43,
+          "source_node_id": "article:30"
+        },
+        {
+          "block_id": "b000260",
+          "start": 0,
+          "end": 53,
+          "source_node_id": "article:30/clause:1"
+        },
+        {
+          "block_id": "b000261",
+          "start": 0,
+          "end": 201,
+          "source_node_id": "article:30/clause:2"
+        },
+        {
+          "block_id": "b000262",
+          "start": 0,
+          "end": 292,
+          "source_node_id": "article:30/clause:3"
+        }
+      ],
+      "references": [
+        {
+          "id": "ref:000072",
+          "source_node_id": "article:30/clause:1",
+          "source_block_id": "b000260",
+          "span": {
+            "start": 31,
+            "end": 38
+          },
+          "text": "Điều 64",
+          "scope": "external",
+          "status": "external",
+          "target_ids": [],
+          "reason": "explicit_other_document"
+        }
+      ],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
+      "estimated_tokens": 178,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:30::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:30::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:31",
+      "article_number": "31",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương VII: TRÁCH NHIỆM CỦA CÁC TỔ CHỨC, CÁ NHÂN > Điều 31: Trách nhiệm của người xếp hàng lên phương tiện",
+      "start_node_id": "article:31",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương VII: TRÁCH NHIỆM CỦA CÁC TỔ CHỨC, CÁ NHÂN > Điều 31: Trách nhiệm của người xếp hàng lên phương tiện]\nĐiều 31. Trách nhiệm của người xếp hàng lên phương tiện\n1. Tuân thủ quy định về xếp hàng hóa trên phương tiện.\n2. Tiếp nhận đầy đủ các thông tin do đơn vị vận tải cung cấp và hướng dẫn của nhà sản xuất để thực hiện việc xếp hàng hóa trên phương tiện, tuân thủ hướng dẫn của lái xe, người áp tải hàng hóa.\n3. Xếp hàng hóa lên phương tiện để vận chuyển đảm bảo không vượt quá khối lượng hàng hóa chuyên chở cho phép tham gia giao thông của phương tiện. Không xếp hàng lên phương tiện khi đơn vị vận tải bố trí phương tiện không phù hợp với kích thước, khối lượng hàng hóa cần vận chuyển.",
+      "source_segments": [
+        {
+          "block_id": "b000263",
+          "start": 0,
+          "end": 55,
+          "source_node_id": "article:31"
+        },
+        {
+          "block_id": "b000264",
+          "start": 0,
+          "end": 54,
+          "source_node_id": "article:31/clause:1"
+        },
+        {
+          "block_id": "b000265",
+          "start": 0,
+          "end": 193,
+          "source_node_id": "article:31/clause:2"
+        },
+        {
+          "block_id": "b000266",
+          "start": 0,
+          "end": 280,
+          "source_node_id": "article:31/clause:3"
+        }
+      ],
+      "references": [],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
+      "estimated_tokens": 180,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:31::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:31::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:32",
+      "article_number": "32",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương VIII: TỔ CHỨC THỰC HIỆN > Điều 32: Hiệu lực thi hành",
+      "start_node_id": "article:32",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương VIII: TỔ CHỨC THỰC HIỆN > Điều 32: Hiệu lực thi hành]\nĐiều 32. Hiệu lực thi hành\n1. Thông tư này có hiệu lực kể ngày 01 tháng 07 năm 2025.\n2. Thông tư này thay thế Thông tư số 39/2024/TT-BGTVT ngày 15 tháng 11 năm 2024 của Bộ trưởng Bộ Giao thông vận tải quy định về tải trọng, khổ giới hạn của đường bộ; lưu hành xe quá khổ giới hạn, xe quá tải trọng, xe bánh xích trên đường bộ; hàng siêu trường, siêu trọng, vận chuyển hàng siêu trường, siêu trọng; xếp hàng hóa trên phương tiện giao thông đường bộ; cấp giấy phép lưu hành cho xe quá tải trọng, xe quá khổ giới hạn, xe bánh xích, xe vận chuyển hàng siêu trường, siêu trọng trên đường bộ.\n3. Trường hợp các văn bản quy phạm pháp luật dẫn chiếu tại Thông tư này được sửa đổi, bổ sung hoặc thay thế thì áp dụng quy định tại văn bản sửa đổi, bổ sung hoặc thay thế đó.",
+      "source_segments": [
+        {
+          "block_id": "b000269",
+          "start": 0,
+          "end": 26,
+          "source_node_id": "article:32"
+        },
+        {
+          "block_id": "b000270",
+          "start": 0,
+          "end": 57,
+          "source_node_id": "article:32/clause:1"
+        },
+        {
+          "block_id": "b000271",
+          "start": 0,
+          "end": 501,
+          "source_node_id": "article:32/clause:2"
+        },
+        {
+          "block_id": "b000272",
+          "start": 0,
+          "end": 175,
+          "source_node_id": "article:32/clause:3"
+        }
+      ],
+      "references": [],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
+      "estimated_tokens": 212,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:32::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:32::0000",
+      "context_variant_index": 0
+    },
+    {
+      "article_node_id": "article:33",
+      "article_number": "33",
+      "breadcrumb": "THÔNG TƯ 26/VBHN-BXD > Chương VIII: TỔ CHỨC THỰC HIỆN > Điều 33: Quy định chuyển tiếp",
+      "start_node_id": "article:33",
+      "start_location": "",
+      "text": "[THÔNG TƯ 26/VBHN-BXD > Chương VIII: TỔ CHỨC THỰC HIỆN > Điều 33: Quy định chuyển tiếp]\nĐiều 33. Quy định chuyển tiếp\n1. Đối với giấy phép lưu hành xe đã cấp trước ngày Thông tư này có hiệu lực thi hành thì tiếp tục được sử dụng theo thời hạn ghi trong giấy phép lưu hành xe đã cấp.\n2. Đối với hồ sơ đề nghị cấp giấy phép lưu hành xe đã được cơ quan có thẩm quyền cấp giấy phép lưu hành xe tiếp nhận trước ngày Thông tư này có hiệu lực thi hành thì tiếp tục thực hiện theo quy định của Thông tư số 39/2024/TT-BGTVT ngày 15 tháng 11 năm 2024 của Bộ trưởng Bộ Giao thông vận tải./.",
+      "source_segments": [
+        {
+          "block_id": "b000273",
+          "start": 0,
+          "end": 29,
+          "source_node_id": "article:33"
+        },
+        {
+          "block_id": "b000274",
+          "start": 0,
+          "end": 164,
+          "source_node_id": "article:33/clause:1"
+        },
+        {
+          "block_id": "b000275",
+          "start": 0,
+          "end": 296,
+          "source_node_id": "article:33/clause:2"
+        }
+      ],
+      "references": [],
+      "article_context": [],
+      "cross_reference_context": [],
+      "eligible_context_candidates": 0,
+      "repeated_lead_in": false,
+      "estimated_tokens": 145,
+      "chunk_index": 0,
+      "id": "vbhn_26_vbhn_bxd.docx::article:33::0000",
+      "source_chunk_id": "vbhn_26_vbhn_bxd.docx::article:33::0000",
+      "context_variant_index": 0
+    }
+  ],
+  "input_document_sha256": "f876e491ef966bb9ee830b96a2c0c7b1c3afc0c753013220beb732b36ce59fd1"
+}

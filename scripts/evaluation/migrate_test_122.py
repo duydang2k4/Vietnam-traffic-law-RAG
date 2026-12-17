@@ -1,11 +1,13 @@
-﻿"""Bộ test hậu kiểm trên data/raw ngày 17/12/2026. Không sửa bộ nhãn đã duyệt."""
+﻿"""Chuyển bộ test 122 câu sang kho văn bản ngày 17/12/2026 và lập bảng tổng hợp kết quả.
+
+Đầu vào là bộ 122 câu đã duyệt trên kho gốc (``data/ban_goc_20261210/evaluation``) và kho mới đã trích
+xuất (``data/extracted``, ``data/strucchunks``). Các câu viết lại và bằng chứng thay thế khai báo trong
+``QUESTIONS``, ``REPLACEMENTS``, ``ROLES``. Gọi qua ``python -m scripts.reproduce questions`` và ``report``.
+"""
 from __future__ import annotations
 
-import argparse
 import hashlib
 import json
-import subprocess
-import sys
 from collections import Counter
 from pathlib import Path
 
@@ -14,11 +16,17 @@ from .scenario_v3.build_questions import NUMBERED, chunk_blocks, longest_common_
 from .scenario_v4.export_test_csv import main as export_csv
 
 DATA = ROOT / "data"
-BUILD = DATA / "refresh_20261217"
+RAW = DATA / "raw"
+EXTRACTED = DATA / "extracted"
+STRUCCHUNKS = DATA / "strucchunks"
 EVAL = DATA / "evaluation"
-OUT = EVAL / "refresh_20261217"
+RESULTS = EVAL / "ket_qua"
+ORIGINAL = DATA / "ban_goc_20261210" / "evaluation"
 TEST = "reference_questions_test_122.json"
 CSV = "cau_hoi_test_122_noi_dung.csv"
+COMPARISON = "comparison_122.json"
+LABEL_NOTE = ("Bộ 122 câu chuyển sang 14 DOCX ngày 17/12/2026: giữ mã, loại và tầng của từng câu, viết lại 8 câu "
+              "và cập nhật bằng chứng. Tác giả đã duyệt 24 câu có nguy cơ sai và giữ nguyên nhãn; xem duyet.md.")
 STEMS = {
     "nghi_dinh_168_2024_nd_cp": "nghi_dinh_168_2024_nd_cp_tu_hop_nhat",
     "nghi_dinh_151_2024_nd_cp": "nghi_dinh_151_2024_nd_cp_tu_hop_nhat",
@@ -80,13 +88,13 @@ def load(path):
 
 
 def sources():
-    files = sorted(p for p in (DATA / "raw").glob("*.docx") if not p.name.startswith("~$"))
+    files = sorted(p for p in RAW.glob("*.docx") if not p.name.startswith("~$"))
     hashes = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in files}
-    extracted = {p.parent.name for p in (BUILD / "extracted").glob("*/document.json")}
+    extracted = {p.parent.name for p in EXTRACTED.glob("*/document.json")}
     if len(files) != 14 or extracted != {p.stem for p in files}:
-        raise ValueError("Bản dựng phải khớp 14 DOCX của đợt 17/12/2026")
+        raise ValueError("data/extracted phải khớp 14 DOCX của data/raw; chạy python -m scripts.reproduce extract")
     for p in files:
-        doc = load(BUILD / "extracted" / p.stem / "document.json")
+        doc = load(EXTRACTED / p.stem / "document.json")
         if doc["source"]["filename"] != p.name or doc["source"]["sha256"] != hashes[p.name]:
             raise ValueError(f"Cần trích xuất lại {p.name}")
     return hashes
@@ -124,72 +132,45 @@ def update(q, doc, chunks):
 
 def questions():
     hashes = sources()
-    original = load(EVAL / TEST)
+    original = load(ORIGINAL / TEST)
     docs, chunks, rows = {}, {}, []
     for q in original["questions"]:
         old = q["document"]["id"]
         stem = STEMS.get(old, old)
         if stem not in docs:
-            docs[stem] = Doc(stem, BUILD / "extracted")
-            chunks[stem] = chunk_blocks(stem, BUILD / "strucchunks")
+            docs[stem] = Doc(stem, EXTRACTED)
+            chunks[stem] = chunk_blocks(stem, STRUCCHUNKS)
         rows.append(update(q, docs[stem], chunks[stem]))
     ids = {q["id"] for q in rows}
     strata = Counter(q["stratum"] for q in rows)
     if (len(ids) != 122 or len(rows) != 122 or sum(k.startswith("V4-") for k in ids) != 60
             or strata != {"xu_phat": 63, "khac": 59} or not QUESTIONS.keys() <= ids):
         raise ValueError("Sai thành phần bộ test")
-    OUT.mkdir(parents=True, exist_ok=True)
     result = dict(schema_version="test-1.1", description="Bản hậu kiểm ngày 17/12/2026, đã rà soát 24 câu rủi ro (duyet.md).",
                   strata=original["strata"], sources_sha256=hashes, questions=rows)
-    (OUT / TEST).write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    export_csv(["--input", str(OUT / TEST), "--extracted", str(BUILD / "extracted"), "--output", str(OUT / CSV)])
+    (EVAL / TEST).write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    export_csv(["--input", str(EVAL / TEST), "--extracted", str(EXTRACTED), "--output", str(EVAL / CSV)])
     print(strata, sum(len(q["gold_evidence"]) for q in rows), "bằng chứng")
 
-def run(module, *args):
-    subprocess.run([sys.executable, "-m", "scripts." + module, *map(str, args)], cwd=ROOT, check=True)
+def check_sources(questions_file: Path = EVAL / TEST) -> None:
+    """Dừng nếu DOCX đã đổi kể từ lúc tạo bộ câu hỏi."""
+    if sources() != load(questions_file)["sources_sha256"]:
+        raise ValueError("Nguồn đã thay đổi từ lúc tạo câu hỏi; chạy lại bước extract và questions")
 
 
-def extract():
-    run("legal_extractor", "--input", DATA / "raw", "--output", BUILD / "extracted")
-    run("strucchunk", "--input", BUILD / "extracted", "--output", BUILD / "strucchunks",
-        "--split-strategy", "length")
-    run("legal_kg", "build", "--input", BUILD / "extracted", "--output", BUILD / "legal_kg", "--level", "all")
-
-
-def index():
-    kg = BUILD / "legal_kg"
-    run("legal_extractor.retrieval", "build", "--input", BUILD / "strucchunks",
-        "--index", BUILD / "retrieval_index", "--batch-size", 1)
-    for level in ("point", "naive100w"):
-        run("legal_kg", "index", "--dir", kg, "--level", level, "--backend", "sentence-transformers",
-            "--batch-size", 4)
-        if level == "point":
-            run("struckg", "index-contextual", "--kg-dir", kg, "--batch-size", 4)
-
-
-def compare():
-    if sources() != load(OUT / TEST)["sources_sha256"]:
-        raise ValueError("Nguồn đã thay đổi từ lúc tạo câu hỏi")
-    target = OUT / "comparison_122.json"
-    run("evaluation.compare_strucchunk_legal_kg", "--questions", (OUT / TEST).relative_to(ROOT),
-        "--split", "all", "--fields", "question_no_quote", "--kg-levels", "point,naive100w",
-        "--dev-report", EVAL / "chunking_comparison/comparison_v3_dev.json",
-        "--extracted", BUILD / "extracted", "--strucchunk-index", BUILD / "retrieval_index",
-        "--kg-dir", BUILD / "legal_kg", "--output", target)
+def finalize(target: Path, questions_file: Path = EVAL / TEST) -> None:
+    """Ghi chú nhãn và SHA-256 bộ câu hỏi vào kết quả của compare_strucchunk_legal_kg."""
     result = load(target)
-    result["label_note"] = ("Nhãn hậu kiểm trên 14 DOCX ngày 17/12/2026. Kế thừa bộ 122 câu, "
-                            "đổi cách hỏi 8 câu và cập nhật bằng chứng. Đã rà soát 24 câu rủi ro sau lần chạy, "
-                            "giữ nguyên nhãn; xem duyet.md.")
-    result["questions_sha256"] = hashlib.sha256((OUT / TEST).read_bytes()).hexdigest()
+    result["label_note"] = LABEL_NOTE
+    result["questions_sha256"] = hashlib.sha256(questions_file.read_bytes()).hexdigest()
     target.write_text(json.dumps(result, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    report()
 
 
-def report():
-    result = load(OUT / "comparison_122.json")
-    if result["questions_sha256"] != hashlib.sha256((OUT / TEST).read_bytes()).hexdigest():
+def report(results: Path = RESULTS) -> None:
+    result = load(results / COMPARISON)
+    if result["questions_sha256"] != hashlib.sha256((EVAL / TEST).read_bytes()).hexdigest():
         raise ValueError("Kết quả thuộc bộ câu hỏi khác")
-    rows = load(OUT / TEST)["questions"]
+    rows = load(EVAL / TEST)["questions"]
     groups = {"Tất cả": [q["id"] for q in rows],
               "v3": [q["id"] for q in rows if q["id"].startswith("SC-")],
               "v4": [q["id"] for q in rows if q["id"].startswith("V4-")],
@@ -197,9 +178,9 @@ def report():
               "Khác": [q["id"] for q in rows if q["stratum"] == "khac"]}
     labels = {"naive100w": "Naive 100 từ", "strucchunk": "StrucChunk",
               "legal_kg": "Legal KG", "struckg": "StrucKG"}
-    lines = ["# Kết quả hậu kiểm trên 122 câu ngày 17/12/2026", "", result["label_note"], "",
-             "Giữ cấu hình đã chọn trên dev v3. Bộ dữ liệu và nhãn đã thay đổi nên chênh lệch "
-             "với lần chạy trước không đo riêng tác động của thuật toán.", "",
+    lines = ["# Kết quả trên bộ test 122 câu (văn bản ngày 17/12/2026)", "", result["label_note"], "",
+             "Giữ cấu hình đã chọn trên dev v3 của kho gốc. Kho văn bản và nhãn khác bộ gốc ngày 10/12/2026 "
+             "nên chênh lệch giữa hai bộ không đo riêng tác động của thuật toán.", "",
              "Coverage là tỷ lệ số từ thu hồi trung bình theo từng bằng chứng rồi theo câu. Complete là tỷ lệ câu "
              "thu hồi ít nhất 99% số từ của từng bằng chứng. Ngân sách là 1.000 từ.", "",
              "| Nhóm | Số câu | Hệ thống | Coverage | Complete | Tìm đủ |",
@@ -214,14 +195,5 @@ def report():
             cov = sum(r["coverage@1000w"] for r in subset) / len(ids)
             count = sum(int(r["complete@1000w"]) for r in subset)
             lines.append(f"| {group} | {len(ids)} | {label} | {cov:.3f} | {count/len(ids):.3f} | {count} |")
-    (OUT / "ket_qua.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (results / "ket_qua.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines[:13]))
-
-
-if __name__ == "__main__":
-    stages = {"extract": extract, "questions": questions, "index": index, "compare": compare, "report": report}
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("stages", nargs="+", choices=stages)
-    for stage in parser.parse_args().stages:
-        stages[stage]()
-

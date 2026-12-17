@@ -4,7 +4,7 @@ Kết quả chính của luận văn là bộ test gộp 122 câu (``scenario_v4
 bảng/hình của test v3 riêng (thành phần của bộ gộp) và hai bảng không có ở bộ gộp: hồi quy v2 (bảng 5)
 và kiểm chứng bộ phân loại cạnh (bảng 6).
 
-    python -m scripts.evaluation.make_thesis_figures [--output docs/thesis_results/v3_test_62]
+    python -m scripts.evaluation.make_thesis_figures [--output docs/thesis_results/ban_goc_20261210/v3_test_62]
 
 Chỉ đọc ``chunking_comparison/comparison_*.json`` và điểm kiểm chứng bộ phân loại cạnh; không
 chạy lại truy hồi. Ghi ``tables.md`` (Markdown), mỗi bảng một ``.csv`` và mỗi hình ``.png``
@@ -23,8 +23,9 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
-EVAL = ROOT / "data/evaluation"
-CMP = EVAL / "chunking_comparison"
+EVAL = ROOT / "data/evaluation"  # nhãn cạnh
+GOC = ROOT / "data/ban_goc_20261210/evaluation"
+CMP = GOC / "chunking_comparison"
 FIELD = "question_no_quote"
 
 SYSTEMS = ["naive100w", "strucchunk", "legal_kg", "struckg"]
@@ -305,11 +306,11 @@ def tables(tb: Tables, dev3: dict, test3: dict, test2: dict, counts: dict[str, i
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--output", type=Path, default=ROOT / "docs/thesis_results/v3_test_62")
+    parser.add_argument("--output", type=Path, default=ROOT / "docs/thesis_results/ban_goc_20261210/v3_test_62")
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
     dev3, test3, test2 = load("comparison_v3_dev.json"), load("comparison_v3_test.json"), load("comparison_test.json")
-    counts = type_counts(EVAL / "reference_questions_v3.json", EVAL / "split_v3.json", "test")
+    counts = type_counts(GOC / "reference_questions_v3.json", GOC / "split_v3.json", "test")
 
     fig_main(test3, args.output, test3["question_count"])
     fig_budget(test3, args.output)
