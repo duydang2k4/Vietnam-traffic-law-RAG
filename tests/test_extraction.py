@@ -573,6 +573,8 @@ class CorpusTests(unittest.TestCase):
     def test_real_word_numbering_tables_and_references(self):
         source = Path("data/raw/thong_tu_38_2024_tt_bgtvt.docx")
         if not source.exists():
+            source = Path("data/raw/vbhn_74_2026_vbhn_tt_bxd.docx")
+        if not source.exists():
             self.skipTest("Không có tệp dữ liệu mẫu")
         with tempfile.TemporaryDirectory() as temp:
             document = read_docx(source, Path(temp))
@@ -605,11 +607,16 @@ class CorpusTests(unittest.TestCase):
     def test_external_law_context(self):
         source = Path("data/raw/nghi_dinh_151_2024_nd_cp.docx")
         if not source.exists():
+            source = Path("data/raw/nghi_dinh_151_2024_nd_cp_tu_hop_nhat.docx")
+        if not source.exists():
             self.skipTest("Không có tệp dữ liệu mẫu")
         with tempfile.TemporaryDirectory() as temp:
             document = read_docx(source, Path(temp))
         structure = build_structure(document)
-        self.assertEqual(structure["block_owners"]["b000430"], "closing")
+        if source.stem.endswith("_tu_hop_nhat"):
+            self.assertEqual(structure["block_owners"]["b000014"], "article:1/clause:2")
+        else:
+            self.assertEqual(structure["block_owners"]["b000430"], "closing")
         refs = extract_references(document, structure)
         ref = next(r for r in refs if r["text"] == "Khoản 3 Điều 7")
         self.assertEqual(ref["status"], "ambiguous")

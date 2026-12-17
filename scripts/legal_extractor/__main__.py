@@ -75,6 +75,17 @@ def metadata(doc: dict) -> dict:
             match = re.match(r"\s*(LUẬT|NGHỊ\s+ĐỊNH|THÔNG\s+TƯ|NGHỊ\s+QUYẾT)\b", text, re.I)
             if match:
                 result["type"] = match.group(1)
+    # Some consolidated texts carry the number only in the closing certification.
+    if not result["number"]:
+        for block in doc["blocks"]:
+            for para in iter_paragraphs(block):
+                match = re.match(
+                    r"\s*(?:Số\s*:\s*(\d+\s*/\s*VBHN-[\wĐ-]+)|"
+                    r"NGHỊ\s+ĐỊNH\s+SỐ\s+(\d+/\d{4}/NĐ-CP))\s*$", para["text"], re.I)
+                if match:
+                    result["number"] = re.sub(r"\s+", "", match.group(1) or match.group(2))
+                    result["number_evidence"] = para["id"]
+                    return result
     return result
 
 

@@ -45,8 +45,8 @@ def longest_common_run(a: list[str], b: list[str]) -> int:
     return best
 
 
-def chunk_blocks(stem: str) -> list[set[str]]:
-    data = json.loads((ROOT / "data/strucchunks" / stem / "chunks.json").read_text(encoding="utf-8"))
+def chunk_blocks(stem: str, chunks_dir: Path = ROOT / "data/strucchunks") -> list[set[str]]:
+    data = json.loads((chunks_dir / stem / "chunks.json").read_text(encoding="utf-8"))
     return [{s["block_id"] for s in c["source_segments"]} for c in data["chunks"]]
 
 

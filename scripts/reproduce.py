@@ -5,7 +5,9 @@
 Các bước, theo thứ tự (chi tiết và thời gian chạy: ``docs/tai_lap.md``):
 
   extract    DOCX -> data/extracted, data/strucchunks (chiến lược ``length`` của baseline), data/legal_kg
-             (đồ thị + corpus). Chỉ CPU, vài giây.
+             (đồ thị + corpus). Chỉ CPU, vài giây. Chỉ chạy khi các DOCX ở --raw-dir khớp SHA-256 với
+             tệp nguồn ghi trong data/extracted; data/raw hiện là kho ngày 17/12/2026 nên bị chặn
+             (kho đó dùng ``python -m scripts.evaluation.refresh_122``).
   index      Chỉ mục BM25/BGE-M3 của StrucChunk, chỉ mục dense Legal KG cho 5 cấp, chỉ mục nhúng breadcrumb
              của StrucKG. Cần model BGE-M3 (thêm --download-model nếu chưa có); bước lâu nhất.
   questions  Bộ câu hỏi v3/v4, chia dev/test, bộ test 122 câu và tệp CSV nội dung. Phiếu duyệt
@@ -14,7 +16,7 @@ Các bước, theo thứ tự (chi tiết và thời gian chạy: ``docs/tai_lap
              --results-dir để ghi ra thư mục khác thay vì ghi đè kết quả đã commit.
   report     report_v4.json, hình/bảng (docs/thesis_results, docs/so_do_kien_truc) và đồng bộ sang thesis/.
   check      Kiểm thử đơn vị, kiểm tra thesis/ đã đồng bộ, liệt kê tệp kết quả khác bản đã commit.
-  all        extract questions report check (không gồm index và compare vì cần GPU và lâu).
+  all        questions report check (không gồm extract vì cần kho gốc, index và compare vì cần GPU).
 
 So kết quả chạy lại với kết quả đã commit (chỉ số chính của mọi cấu hình, từng câu):
 
@@ -24,24 +26,29 @@ So kết quả chạy lại với kết quả đã commit (chỉ số chính c�
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import subprocess
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+RAW = Path("data/raw")
+EXTRACTED = Path("data/extracted")
+# Commit cuối cùng mà data/raw chỉ chứa 8 tệp của kho gốc ngày 10/12/2026.
+ORIGINAL_RAW_COMMIT = "41485fe"
 EVAL = Path("data/evaluation")
 RESULTS = EVAL / "chunking_comparison"
 KG_LEVELS = ("sentence", "point", "clause", "article", "naive100w")
 STAGES = ("extract", "index", "questions", "compare", "report", "check")
-ALL = ("extract", "questions", "report", "check")
+ALL = ("questions", "report", "check")
 
 
 def commands(stage: str, args) -> list[list[str]]:
     dl = ["--download-model"] if args.download_model else []
     bs = ["--batch-size", str(args.batch_size)]
     if stage == "extract":
-        return [["scripts.legal_extractor", "--input", "data/raw", "--output", "data/extracted"],
+        return [["scripts.legal_extractor", "--input", str(args.raw_dir), "--output", str(EXTRACTED)],
                 # Baseline StrucChunk dùng cách tách theo độ dài của bài gốc; mặc định CLI (structural) KHÔNG phải baseline.
                 ["scripts.strucchunk", "--input", "data/extracted", "--output", "data/strucchunks",
                  "--split-strategy", "length"],
@@ -83,6 +90,29 @@ def commands(stage: str, args) -> list[list[str]]:
         return [["unittest", "discover", "-s", "tests"],
                 ["scripts.sync_thesis_assets", "--check"]]
     raise ValueError(stage)
+
+
+def raw_mismatch(raw_dir: Path, extracted_dir: Path) -> list[str]:
+    """Liệt kê khác biệt giữa các DOCX ở ``raw_dir`` và tệp nguồn đã trích xuất trong ``extracted_dir``."""
+    raw = {p.name: hashlib.sha256(p.read_bytes()).hexdigest()
+           for p in sorted(Path(raw_dir).glob("*.docx")) if not p.name.startswith("~$")}
+    done = {}
+    for path in sorted(Path(extracted_dir).glob("*/document.json")):
+        source = json.loads(path.read_text(encoding="utf-8"))["source"]
+        done[source["filename"]] = source["sha256"]
+    problems = [f"thiếu {name}" for name in sorted(done.keys() - raw.keys())]
+    problems += [f"thừa {name}" for name in sorted(raw.keys() - done.keys())]
+    problems += [f"khác nội dung {name}" for name in sorted(raw.keys() & done.keys()) if raw[name] != done[name]]
+    return problems
+
+
+def raw_error(raw_dir: Path, problems: list[str]) -> str:
+    shown = "; ".join(problems[:6]) + (f"; và {len(problems) - 6} khác biệt khác" if len(problems) > 6 else "")
+    return (f"LỖI: {raw_dir} không khớp kho gốc đã trích xuất trong {EXTRACTED} ({shown}).\n"
+            f"Bước extract sẽ ghi đè {EXTRACTED} và {Path('data/strucchunks')} nên đã dừng.\n"
+            "- Kho ngày 17/12/2026 trong data/raw: dùng python -m scripts.evaluation.refresh_122.\n"
+            f"- Dựng lại kho gốc: lấy data/raw ở commit {ORIGINAL_RAW_COMMIT} ra thư mục riêng rồi thêm "
+            "--raw-dir <thư mục> (xem docs/tai_lap.md).")
 
 
 def run(module_args: list[str], dry_run: bool) -> None:
@@ -143,6 +173,8 @@ def main(argv=None) -> int:
     parser.add_argument("--results-dir", type=Path, default=RESULTS,
                         help="compare/diff: thư mục kết quả (mặc định ghi đè kết quả đã commit).")
     parser.add_argument("--metric", default="coverage@1000w", help="diff: chỉ số so sánh từng câu.")
+    parser.add_argument("--raw-dir", type=Path, default=RAW,
+                        help="extract: thư mục DOCX của kho gốc (phải khớp SHA-256 với data/extracted).")
     args = parser.parse_args(argv)
     stages = [s for stage in args.stages for s in (ALL if stage == "all" else (stage,))]
     for stage in stages:
@@ -151,6 +183,12 @@ def main(argv=None) -> int:
                 parser.error("diff cần --results-dir là thư mục kết quả chạy lại (khác kết quả đã commit).")
             return diff_results(Path(args.results_dir), ROOT / RESULTS, args.metric)
         print(f"\n== {stage} ==", flush=True)
+        if stage == "extract":
+            problems = raw_mismatch(ROOT / args.raw_dir, ROOT / EXTRACTED)
+            if problems:
+                print(raw_error(args.raw_dir, problems), file=sys.stderr)
+                if not args.dry_run:
+                    return 1
         if stage == "compare" and not args.dry_run:
             Path(args.results_dir).mkdir(parents=True, exist_ok=True)
         try:

@@ -50,9 +50,9 @@ def order_key(seed: str, *parts: str) -> str:
 
 
 class Doc:
-    def __init__(self, stem: str):
+    def __init__(self, stem: str, extracted: Path = ROOT / "data/extracted"):
         self.stem = stem
-        data = json.loads((ROOT / "data/extracted" / stem / "document.json").read_text(encoding="utf-8"))
+        data = json.loads((extracted / stem / "document.json").read_text(encoding="utf-8"))
         self.filename = data["source"]["filename"]
         self.nodes = {n["id"]: n for n in data["structure"]["nodes"]}
         self.text = {p["id"]: p["text"] for b in data["blocks"] for p in iter_paragraphs(b)}

@@ -27,3 +27,6 @@ thesis/**/*.acn
 thesis/**/*.acr
 thesis/**/*.alg
 thesis/DoAn.pdf
+
+# Regenerated corpus and indexes for the post-hoc evaluation
+data/refresh_20261217/

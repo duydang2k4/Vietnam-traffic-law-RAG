@@ -1,9 +1,73 @@
 # Tái lập kết quả
 
-Toàn bộ kết quả trong luận văn đi theo một chuỗi xác định, từ 8 tệp DOCX trong `data/raw/` tới hình và bảng trong `thesis/`. Mỗi bước là một lệnh `python -m scripts.reproduce <bước>`; thêm `--dry-run` để chỉ in các lệnh thành phần. Chạy tại thư mục gốc dự án, trong môi trường đã cài `requirements-lock.txt`.
+Dự án có hai bộ kết quả, mỗi bộ có lệnh tái lập riêng. Chạy tại thư mục gốc dự án, trong môi trường đã cài `requirements-lock.txt`.
+
+| | Bộ chính: nguồn ngày 17/12/2026 | Bộ gốc ngày 10/12/2026 |
+|---|---|---|
+| Văn bản | 13 văn bản và 1 phụ lục trong `data/raw/` (văn bản hợp nhất; NĐ 151 và NĐ 168 là bản tự hợp nhất) | 7 văn bản và 1 phụ lục (bản gốc), lưu ở commit `41485fe` |
+| Lệnh | `python -m scripts.evaluation.refresh_122 <bước>` | `python -m scripts.reproduce <bước>` |
+| Dữ liệu dựng | `data/refresh_20261217/` (không theo dõi trong git) | `data/extracted`, `data/strucchunks` (theo dõi), `data/legal_kg`, `data/retrieval_index` |
+| Kết quả | `data/evaluation/refresh_20261217/` | `data/evaluation/chunking_comparison/`, `docs/thesis_results/` |
+
+Cả hai bộ dùng cùng mã truy hồi và cùng cấu hình (chọn trên dev v3 của bộ gốc).
+
+## Bộ chính: nguồn ngày 17/12/2026
 
 ```text
-data/raw/*.docx
+data/raw/*.docx (14 tệp)
+  │ extract    scripts.legal_extractor → scripts.strucchunk (--split-strategy length) → scripts.legal_kg build
+  ▼
+data/refresh_20261217/extracted, strucchunks, legal_kg (đồ thị + corpus)
+  │ questions  chuyển 122 câu của bộ gốc sang nguồn mới; 8 câu viết lại và bằng chứng thay thế
+  │            khai báo trong QUESTIONS, REPLACEMENTS, ROLES của refresh_122.py
+  ▼
+data/evaluation/refresh_20261217/reference_questions_test_122.json, cau_hoi_test_122_noi_dung.csv
+  │ index      BM25 + BGE-M3 cho StrucChunk; dense Legal KG cấp point và naive100w; nhúng breadcrumb StrucKG   [GPU]
+  ▼
+data/refresh_20261217/retrieval_index, legal_kg/dense-*
+  │ compare    4 hệ thống, các biến thể Legal KG/StrucChunk và 8 biến thể ablation StrucKG                     [GPU]
+  ▼
+data/evaluation/refresh_20261217/comparison_122.json   (kết quả từng câu)
+  │ report     bảng tổng hợp theo toàn tập, v3, v4 và hai tầng
+  ▼
+data/evaluation/refresh_20261217/ket_qua.md
+```
+
+```powershell
+python -m scripts.evaluation.refresh_122 extract questions   # CPU
+python -m scripts.evaluation.refresh_122 index compare       # GPU; compare tự gọi report
+python -m unittest discover -s tests
+```
+
+| Bước | Thời gian (GTX 1650 4 GB) | Ghi chú |
+|---|---|---|
+| `extract` | chưa đo | dừng nếu `data/raw` không đủ 14 DOCX |
+| `questions` | vài giây | ghi SHA-256 của từng DOCX vào bộ câu hỏi; dừng nếu bằng chứng trỏ tới nội dung đã bãi bỏ, đổi tầng hoặc câu hỏi chép nguyên văn quá 8 từ |
+| `index` | chưa đo | batch 1 cho StrucChunk, 4 cho các chỉ mục còn lại |
+| `compare` | khoảng 3 phút | dừng nếu DOCX đã đổi kể từ bước `questions` |
+| `report` | vài giây | dừng nếu kết quả thuộc bộ câu hỏi khác (so SHA-256) |
+
+Đã kiểm tra (17/12/2026): chạy lại `questions compare` với chỉ mục hiện có cho kết quả từng câu, khoảng tin cậy và `ket_qua.md` giống hệt lần chạy trước.
+
+Nhãn của bộ này được duyệt ngày 17/12/2026 ([phiếu duyệt](../data/evaluation/refresh_20261217/duyet.md)). Khi DOCX thay đổi, tạo một đợt mới (thư mục và script mới) thay vì ghi đè đợt này.
+
+## Bộ gốc ngày 10/12/2026
+
+`data/raw/` không còn chứa kho gốc. Bước `extract` của `scripts.reproduce` so SHA-256 của các DOCX đầu vào với tệp nguồn ghi trong `data/extracted/*/document.json`. Nếu khác, lệnh dừng trước khi ghi đè `data/extracted` và `data/strucchunks`. Để dựng lại kho gốc, lấy 8 DOCX ở commit `41485fe` ra thư mục riêng:
+
+```powershell
+New-Item -ItemType Directory -Force D:\tmp\goc
+git archive -o D:\tmp\goc\goc.tar 41485fe data/raw
+tar -xf D:\tmp\goc\goc.tar -C D:\tmp\goc
+python -m scripts.reproduce extract --raw-dir D:\tmp\goc\data\raw
+```
+
+Đã kiểm tra (17/12/2026): trích xuất và chunk 8 tệp này cho `data/extracted` và `data/strucchunks` giống hệt từng byte.
+
+Các bước khác của `scripts.reproduce` không đọc DOCX nên chạy được ngay: `questions` đọc `data/extracted` (vẫn là kho gốc), `index` và `compare` đọc chỉ mục dựng từ kho gốc.
+
+```text
+DOCX của commit 41485fe (--raw-dir)
   │ extract    scripts.legal_extractor → scripts.strucchunk (--split-strategy length) → scripts.legal_kg build
   ▼
 data/extracted, data/strucchunks, data/legal_kg (đồ thị + corpus)
@@ -23,25 +87,25 @@ docs/thesis_results/bo_test_gop_122/, thesis/Hinh_ve/, thesis/Bang/
 
 | Bước | Thời gian (GTX 1650 4 GB) | Ghi vào | Ghi chú |
 |---|---|---|---|
-| `extract` | vài giây | `data/extracted`, `data/strucchunks`, `data/legal_kg` | chỉ thư viện chuẩn |
+| `extract` | vài giây | `data/extracted`, `data/strucchunks`, `data/legal_kg` | cần `--raw-dir` trỏ tới kho gốc |
 | `index` | chưa đo lại (lâu nhất trong chuỗi) | `data/retrieval_index`, `data/legal_kg/dense-*` | cần BGE-M3; `--download-model` lần đầu |
 | `questions` | vài giây | `data/evaluation/*.json`, `*.csv` | phiếu duyệt không bị ghi đè |
 | `compare` | dev v3 3,2 phút; test v3 5,3 phút; v4 2,9 phút; v2 chưa đo lại | `data/evaluation/chunking_comparison/` | `--results-dir` để ghi chỗ khác |
 | `report` | dưới 1 phút | `docs/`, `thesis/` | chỉ đọc kết quả từng câu đã lưu |
 | `check` | vài giây | — | kiểm thử, `thesis/` đã đồng bộ chưa, tệp nào khác bản commit |
 
-## Kiểm tra nhanh (không cần GPU)
+### Kiểm tra nhanh (không cần GPU)
 
 ```powershell
 python -m scripts.reproduce all
 git status
 ```
 
-`all` = `extract questions report check`. Lệnh này dựng lại mọi thứ từ DOCX tới hình/bảng, dùng kết quả truy hồi từng câu đã lưu. Nếu `git status` không báo tệp nào trong `data/extracted`, `data/strucchunks`, `data/evaluation`, `docs`, `thesis` bị đổi, thì kết quả đã tái lập đúng từng byte.
+`all` = `questions report check`. Lệnh này dựng lại bộ câu hỏi và hình/bảng từ `data/extracted` và kết quả truy hồi từng câu đã lưu. Muốn bắt đầu từ DOCX, chạy `extract --raw-dir` như trên trước. Nếu `git status` không báo tệp nào trong `data/extracted`, `data/strucchunks`, `data/evaluation`, `docs`, `thesis` bị đổi, thì kết quả đã tái lập đúng từng byte.
 
 Đã kiểm tra (11/12/2026): trích xuất, chunk và corpus Legal KG dựng lại giống hệt từng byte (`graph.json` chỉ khác trường đường dẫn tuyệt đối `extracted_path`). Mọi bộ câu hỏi, các tệp chia dev/test, bộ test 122 câu, tệp CSV, `report_v4.json`, các bảng CSV và hình PNG cũng giống hệt từng byte.
 
-## Chạy lại truy hồi
+### Chạy lại truy hồi
 
 Chạy lại vào thư mục riêng, rồi so từng câu với kết quả đã commit, thay vì ghi đè:
 

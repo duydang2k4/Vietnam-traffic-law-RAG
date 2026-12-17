@@ -1,5 +1,7 @@
 # Dữ liệu đánh giá
 
+> **Nguồn ngày 17/12/2026** gồm 13 văn bản và 1 phụ lục. Xem [bộ 122 câu cập nhật và lệnh tái lập](refresh_20261217/README.md). Đây là bộ kết quả chính, chạy bằng `python -m scripts.evaluation.refresh_122 extract questions index compare`. Các kết quả và lệnh `scripts.reproduce` dưới đây thuộc bộ gốc ngày 10/12/2026, dựng từ 8 DOCX lưu ở commit `41485fe`. Hai bộ và cách tái lập: [docs/tai_lap.md](../../docs/tai_lap.md).
+
 Bản đồ mọi tệp trong thư mục này: tệp là gì, sinh bởi lệnh nào, và có dùng trong luận văn không. Các lệnh chạy tại thư mục gốc. Đường dẫn được giữ nguyên vì `preregistration.md`, các phiếu duyệt và lịch sử commit đều tham chiếu tới chúng.
 
 **Trạng thái:** **chính** là dùng cho kết quả luận văn. **phụ** là kiểm tra hồi quy, kiểm chứng, hoặc thành phần của bộ chính. **nhãn người** là phiếu do người dùng điền, không sinh lại được. **lưu trữ** là giai đoạn đầu, không dùng.

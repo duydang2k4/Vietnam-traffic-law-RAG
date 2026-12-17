@@ -1,5 +1,7 @@
 # StrucKG: truy hồi văn bản pháp luật giao thông theo cấu trúc và dẫn chiếu hai chiều
 
+> **Nguồn ngày 17/12/2026** gồm 13 văn bản và 1 phụ lục. Xem [bộ 122 câu cập nhật và lệnh tái lập](data/evaluation/refresh_20261217/README.md). Đây là bộ kết quả chính, chạy bằng `python -m scripts.evaluation.refresh_122 extract questions index compare`. Các kết quả và lệnh `scripts.reproduce` dưới đây thuộc bộ gốc ngày 10/12/2026, dựng từ 8 DOCX lưu ở commit `41485fe`. Hai bộ và cách tái lập: [docs/tai_lap.md](docs/tai_lap.md).
+
 Mã nguồn, dữ liệu và kết quả của đồ án tốt nghiệp. Bài toán: với một câu hỏi tình huống về pháp luật giao thông đường bộ, đưa **đủ** các quy định cần thiết vào một ngữ cảnh giới hạn (1000 từ). Đủ ở đây gồm mức phạt cùng các hình thức bổ sung, trừ điểm, biện pháp khắc phục và tạm giữ phương tiện, kể cả khi chúng nằm ở điều khoản khác. Dự án chỉ làm bước truy hồi: **không** sinh câu trả lời bằng LLM, không xác định hiệu lực và không hợp nhất văn bản.
 
 Bốn hệ thống được so sánh với cùng mô hình nhúng (BGE-M3), cùng BM25 và cùng cách ghép ngữ cảnh:
@@ -40,7 +42,7 @@ scripts/                  mã nguồn, chạy bằng `python -m scripts.<gói>`
   sync_thesis_assets.py   chép sơ đồ/hình/bảng từ docs/ sang thesis/
 tests/                    kiểm thử đơn vị (python -m unittest discover -s tests)
 data/                     xem data/README.md
-  raw/                    7 văn bản DOCX + 1 phụ lục (đầu vào duy nhất)
+  raw/                    13 văn bản DOCX + 1 phụ lục (bản 17/12/2026)
   extracted/, strucchunks/  kết quả trích xuất và chunk (được theo dõi trong git)
   legal_kg/, retrieval_index/  đồ thị, corpus, chỉ mục (sinh lại được, không theo dõi)
   evaluation/             bộ câu hỏi, nhãn, kết quả so sánh; xem data/evaluation/README.md
@@ -65,11 +67,16 @@ Trích xuất và chunk chỉ cần thư viện chuẩn. Truy hồi cần model 
 ## Tái lập kết quả
 
 ```powershell
-python -m scripts.reproduce all                 # trích xuất -> bộ câu hỏi -> hình/bảng -> kiểm tra (CPU, khoảng 1 phút)
+# Bộ chính (nguồn 17/12/2026, data/raw)
+python -m scripts.evaluation.refresh_122 extract questions   # trích xuất và bộ 122 câu (CPU)
+python -m scripts.evaluation.refresh_122 index compare       # chỉ mục và truy hồi (GPU), kèm bảng tổng hợp
+
+# Bộ gốc (10/12/2026)
+python -m scripts.reproduce all                 # bộ câu hỏi -> hình/bảng -> kiểm tra (CPU, khoảng 1 phút)
 python -m scripts.reproduce index compare       # dựng chỉ mục và chạy lại mọi hệ thống (GPU, lâu)
 ```
 
-`all` không chạy lại truy hồi: nó dựng lại mọi thứ từ DOCX tới hình/bảng, dùng kết quả từng câu đã lưu. Chạy xong mà `git status` không báo thay đổi nghĩa là kết quả đã tái lập đúng từng byte. Các bước, thời gian chạy và cách chạy lại truy hồi vào thư mục riêng để so với kết quả đã commit được mô tả trong [docs/tai_lap.md](docs/tai_lap.md).
+`reproduce all` không chạy lại truy hồi: nó dựng lại bộ câu hỏi và hình/bảng từ `data/extracted` và kết quả từng câu đã lưu. Chạy xong mà `git status` không báo thay đổi nghĩa là kết quả đã tái lập đúng từng byte. `reproduce extract` dừng nếu DOCX đầu vào không khớp kho gốc, để không ghi đè `data/extracted` bằng kho mới. Các bước, thời gian chạy và cách chạy lại truy hồi vào thư mục riêng để so với kết quả đã commit được mô tả trong [docs/tai_lap.md](docs/tai_lap.md).
 
 ## Viết báo cáo
 
