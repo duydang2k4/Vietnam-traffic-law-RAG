@@ -119,6 +119,13 @@ class EdgeTests(unittest.TestCase):
         self.assertTrue(allowed("owner", "chủ xe giao xe cho người khác thì sao?"))
         self.assertFalse(allowed("owner", "tài xế (không phải chủ xe) bị phạt thế nào?"))
         self.assertTrue(allowed("exception", "bất kỳ", policy="all"))
+        self.assertTrue(allowed("other", "bất kỳ"))
+        self.assertFalse(allowed("other", "bất kỳ", policy="filtered_no_other"))
+        self.assertTrue(allowed("consequence", "bất kỳ", policy="filtered_no_other"))
+        question = "Đội trưởng Đội Cảnh sát giao thông có được áp dụng biện pháp buộc tái xuất không?"
+        self.assertFalse(allowed("competence", question))
+        self.assertTrue(allowed("competence", question, competence="wide"))
+        self.assertFalse(allowed("competence", "bị phạt bao nhiêu", competence="wide"))
 
 
 def mini_document(title: str, texts: list[str], refs: list[tuple[int, str, int]]) -> dict:

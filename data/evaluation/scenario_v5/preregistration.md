@@ -123,3 +123,36 @@ Không ai xem kết quả hệ thống trên câu V5- hay D5- trước bước 3
   - Đích dẫn chiếu là cả một điều thì bị bỏ qua.
   - Điều 47 khoản 3 NĐ 168 (quy tắc chủ xe đồng thời là người lái) mang nhãn `procedure`, nên không bao giờ được đi theo.
   - Luật nhãn cạnh được xây theo văn phong NĐ 168.
+
+## Sửa đổi
+
+### Sửa đổi 1 (18/12/2026, trước mọi lần chạy trên dev 40): cách cài đặt ứng viên và quy tắc chọn
+
+Ghi sau khi chạy lại 122 câu (bước 1 mục 5) và trước khi chạy bất kỳ cấu hình nào trên dev 40. Không thêm ứng viên; chỉ chốt chi tiết mà mục 5 chưa ghi.
+
+**Cài đặt.** Mỗi ứng viên là một biến thể của `struckg|point|full`, chỉ đổi đúng một yếu tố, và được thêm vào danh sách biến thể ablation (`scripts/struckg/method.py`):
+
+- `no_other_reverse`: chính sách cạnh ngược `filtered` nhưng bỏ nhãn `other` khỏi tập luôn đi theo; các nhãn khác và bước 2 giữ nguyên.
+- `wide_competence`: cạnh `competence` được đi theo khi câu hỏi khớp mẫu hiện tại **hoặc** nêu một chức danh có thẩm quyền xử phạt/áp dụng biện pháp: `Đội trưởng`, `Trưởng phòng`, `Trưởng trạm`, `Trạm trưởng`, `Chánh thanh tra`, `Thanh tra viên`, `Cục trưởng`, `Giám đốc Công an`, `Trưởng đoàn`, **hoặc** chứa `có (được )?quyền`. Mẫu này rút từ câu dev SC-016 ("Đội trưởng … có được áp dụng …") và danh sách chức danh trong các điều thẩm quyền của NĐ 168; không xem kết quả hệ thống khi lập.
+- `no_forward`: biến thể có sẵn, không đi dẫn chiếu xuôi.
+
+Không thử tổ hợp các ứng viên.
+
+**Quy tắc chọn ("tốt hơn rõ rệt").** Trên dev 40, với mỗi ứng viên tính hiệu số ghép cặp coverage@1000w so với `full` (bootstrap 2000 lần, seed 20261207). Một ứng viên được coi là tốt hơn rõ rệt khi **cả hai** điều kiện sau đúng:
+
+1. hiệu số ≥ +0.010;
+2. cận dưới KTC 95% > 0.
+
+Nếu không ứng viên nào đạt, giữ `full`. Nếu nhiều ứng viên đạt, chọn ứng viên có hiệu số lớn nhất; nếu bằng nhau, chọn ứng viên có complete@1000w cao hơn, rồi tới ứng viên đơn giản hơn theo thứ tự `no_forward`, `no_other_reverse`, `wide_competence`. Mọi ứng viên vẫn được chạy và báo cáo trên test 200 như các biến thể ablation khác.
+
+### Kết quả bước 2 (18/12/2026): giữ `struckg|point|full`
+
+Chạy mọi hệ thống và biến thể trên dev 40 (`data/evaluation/ket_qua/comparison_dev_40.json`). Hiệu số coverage@1000w so với `full` (0.943; complete@1000w 0.925), bootstrap ghép cặp 2000 lần, seed 20261207:
+
+| Ứng viên | coverage@1000w | Δ so với `full` | KTC 95% | Câu tốt hơn / kém hơn | Đạt quy tắc chọn |
+|---|---:|---:|---|---|---|
+| `no_forward` | 0.927 | −0.016 | [−0.043; 0.000] | 0 / 2 | không |
+| `no_other_reverse` | 0.943 | 0.000 | [0.000; 0.000] | 0 / 0 | không |
+| `wide_competence` | 0.943 | 0.000 | [0.000; 0.000] | 0 / 0 | không |
+
+Không ứng viên nào đạt, nên cấu hình đóng băng là `struckg|point|full`, không đổi so với cấu hình chọn trên dev v3 của kho gốc. Ba ứng viên vẫn chạy và báo cáo trên test 200 như biến thể ablation.

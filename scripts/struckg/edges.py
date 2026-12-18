@@ -64,6 +64,10 @@ OWNER = re.compile(r"Giao phương tiện hoặc để cho|giao xe hoặc để 
 
 # Điều kiện theo câu hỏi cho hai nhãn chỉ cần khi câu hỏi nhắc tới.
 COMPETENCE_QUERY = re.compile(r"thẩm quyền|ai (có quyền )?xử phạt|cấp nào|Trưởng Công an|Chủ tịch", re.I)
+# Ứng viên ``wide_competence`` (scenario_v5/preregistration.md, Sửa đổi 1): thêm chức danh và "có (được) quyền".
+COMPETENCE_QUERY_WIDE = re.compile(
+    COMPETENCE_QUERY.pattern + r"|Đội trưởng|Trưởng phòng|Trưởng trạm|Trạm trưởng|Chánh thanh tra|Thanh tra viên"
+    r"|Cục trưởng|Giám đốc Công an|Trưởng đoàn|có (được )?quyền", re.I)
 OWNER_QUERY = re.compile(r"chủ xe|chủ phương tiện|giao xe|cho mượn|để cho người|giao phương tiện", re.I)
 NOT_OWNER_QUERY = re.compile(r"không phải (là )?chủ", re.I)
 TARGET_KINDS = frozenset({"clause", "point"})
@@ -75,16 +79,23 @@ def within(node_id: str, ancestor: str) -> bool:
     return node_id == ancestor or node_id.startswith(ancestor + "/")
 
 
-def allowed(label: str, query: str, policy: str = "filtered") -> bool:
-    """Whether a reverse edge with ``label`` is followed for ``query``."""
+def allowed(label: str, query: str, policy: str = "filtered", competence: str = "base") -> bool:
+    """Whether a reverse edge with ``label`` is followed for ``query``.
+
+    ``policy``: ``filtered`` (mặc định), ``filtered_no_other`` (như ``filtered`` nhưng không đi nhãn ``other``)
+    hoặc ``all``. ``competence``: ``base`` hoặc ``wide`` (mẫu nhận diện câu hỏi thẩm quyền).
+    """
     if policy == "all":
         return True
-    if policy != "filtered":
+    if policy not in ("filtered", "filtered_no_other"):
         raise ValueError(f"Chính sách cạnh không hợp lệ: {policy}")
+    if label == "other" and policy == "filtered_no_other":
+        return False
     if label in ALWAYS:
         return True
     if label == "competence":
-        return bool(COMPETENCE_QUERY.search(query))
+        pattern = {"base": COMPETENCE_QUERY, "wide": COMPETENCE_QUERY_WIDE}[competence]
+        return bool(pattern.search(query))
     if label == "owner":
         return bool(OWNER_QUERY.search(query)) and not NOT_OWNER_QUERY.search(query)
     return False

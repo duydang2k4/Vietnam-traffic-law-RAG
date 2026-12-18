@@ -27,7 +27,8 @@ from .edges import SECOND_HOP, DocumentEdges, allowed, load_edges
 class Config:
     retrieval: str = "hybrid"      # hybrid | dense | bm25
     embedding: str = "breadcrumb"  # breadcrumb (contextual.py, kiểu StrucChunk) | plain (văn bản Legal KG)
-    reverse: str = "filtered"      # filtered | all | none
+    reverse: str = "filtered"      # filtered | filtered_no_other | all | none
+    competence: str = "base"       # base | wide (mẫu nhận diện câu hỏi thẩm quyền, edges.allowed)
     second_hop: bool = True
     forward: bool = True
     parent: bool = False
@@ -49,6 +50,9 @@ ABLATIONS = {
     "with_parent": MAIN.with_(parent=True),
     "dense_only": MAIN.with_(retrieval="dense"),
     "no_breadcrumb_embedding": MAIN.with_(embedding="plain"),
+    # Ứng viên tinh chỉnh trên dev 40 (scenario_v5/preregistration.md, Sửa đổi 1).
+    "no_other_reverse": MAIN.with_(reverse="filtered_no_other"),
+    "wide_competence": MAIN.with_(competence="wide"),
 }
 
 
@@ -147,7 +151,7 @@ class StrucKG:
             return []
         out: dict[str, str] = {}
         for source, label in doc.reverse(node["local_id"]):
-            if not allowed(label, query, config.reverse):
+            if not allowed(label, query, config.reverse, config.competence):
                 continue
             out.setdefault(source, label)
             if config.second_hop and label == "aggravation":
