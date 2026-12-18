@@ -5,8 +5,8 @@ chứ không ``\\input{../docs/...}``. Nguồn gốc duy nhất vẫn là ``docs
 ``thesis/`` (sửa nguồn rồi chạy lại script này).
 
 * ``docs/so_do_kien_truc/latex/*.tex``      -> ``thesis/Hinh_ve/kien_truc/`` (sơ đồ TikZ)
-* ``docs/thesis_results/bo_test_122/hinh_*.pdf`` -> ``thesis/Hinh_ve/ket_qua/`` (hình vector)
-* ``docs/thesis_results/bo_test_122/bang_*.csv`` và bảng kiểm chứng nhãn cạnh
+* ``docs/thesis_results/bo_test_200/hinh_*.pdf`` -> ``thesis/Hinh_ve/ket_qua/`` (hình vector)
+* ``docs/thesis_results/bo_test_200/bang_*.csv`` và bảng kiểm chứng nhãn cạnh
   -> ``thesis/Bang/ket_qua/*.tex`` (chỉ môi trường ``tabular`` kiểu booktabs; caption/label viết
   trong chương)
 
@@ -31,7 +31,9 @@ ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 THESIS = ROOT / "thesis"
 MANIFEST = THESIS / ".dong_bo.json"
-RESULTS = DOCS / "thesis_results/bo_test_122"
+# Kết quả chính của luận văn: bộ test 200 câu (78 câu mới là kết quả kiểm chứng, 122 câu là hậu kiểm;
+# scenario_v5/preregistration.md). Bộ 122 câu vẫn có báo cáo riêng ở docs/thesis_results/bo_test_122.
+RESULTS = DOCS / "thesis_results/bo_test_200"
 
 GENERATED = "% Tệp sinh tự động từ {src} bởi `python -m scripts.sync_thesis_assets`. Không sửa tay.\n"
 

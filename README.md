@@ -13,16 +13,16 @@ Bốn hệ thống được so sánh với cùng mô hình nhúng (BGE-M3), cùn
 
 Kho văn bản gồm 13 văn bản và 1 phụ lục đang có hiệu lực ngày 17/12/2026 (văn bản hợp nhất; NĐ 151 và NĐ 168 là bản tự hợp nhất), xem [data/README.md](data/README.md).
 
-**Kết quả chính** trên bộ test 122 câu, với ngữ cảnh 1000 từ:
+**Kết quả chính** trên bộ test 200 câu, với ngữ cảnh 1000 từ. Bộ này gồm 78 câu mới (kết quả kiểm chứng: chưa ai xem kết quả hệ thống trước khi chốt nhãn, chạy test một lần theo kế hoạch đăng ký trước) và 122 câu cũ (hậu kiểm):
 
-| Hệ thống | coverage@1000w | complete@1000w |
+| Hệ thống | 78 câu mới: coverage / complete | 200 câu: coverage / complete |
 |---|---:|---:|
-| Naive 100 từ | 0.687 | 0.467 |
-| StrucChunk | 0.691 | 0.516 |
-| Legal KG | 0.752 | 0.598 |
-| **StrucKG** | **0.899** | **0.828** |
+| Naive 100 từ | 0.679 / 0.551 | 0.684 / 0.500 |
+| StrucChunk | 0.684 / 0.603 | 0.688 / 0.550 |
+| Legal KG | 0.836 / 0.769 | 0.784 / 0.665 |
+| **StrucKG** | **0.911 / 0.897** | **0.904 / 0.855** |
 
-Chi tiết, khoảng tin cậy, hai tầng câu hỏi, ablation và các lưu ý phương pháp nằm trong [docs/thesis_results/bo_test_122/bao_cao.md](docs/thesis_results/bo_test_122/bao_cao.md). Kết quả trên kho văn bản gốc ngày 10/12/2026 (7 văn bản bản gốc) được lưu trong [data/ban_goc_20261210/](data/ban_goc_20261210/README.md).
+Chi tiết, khoảng tin cậy, các nhóm câu hỏi, ablation và các lưu ý phương pháp nằm trong [docs/thesis_results/bo_test_200/bao_cao.md](docs/thesis_results/bo_test_200/bao_cao.md); kế hoạch đăng ký trước ở [data/evaluation/scenario_v5/preregistration.md](data/evaluation/scenario_v5/preregistration.md). Báo cáo riêng cho 122 câu: [docs/thesis_results/bo_test_122/bao_cao.md](docs/thesis_results/bo_test_122/bao_cao.md). Kết quả trên kho văn bản gốc ngày 10/12/2026 (7 văn bản bản gốc) được lưu trong [data/ban_goc_20261210/](data/ban_goc_20261210/README.md).
 
 ## Cấu trúc thư mục
 
@@ -50,7 +50,7 @@ data/                     xem data/README.md
   ban_goc_20261210/       kho gốc 10/12/2026 và kết quả của nó (đóng băng)
 docs/
   tai_lap.md              hướng dẫn tái lập từng bước
-  thesis_results/         bảng, hình và báo cáo kết quả (bản chính: bo_test_122/; kho gốc: ban_goc_20261210/)
+  thesis_results/         bảng, hình và báo cáo kết quả (bản chính: bo_test_200/; 122 câu: bo_test_122/; kho gốc: ban_goc_20261210/)
   so_do_kien_truc/        sơ đồ kiến trúc bốn hệ thống (TikZ cho LaTeX, PNG/SVG/PDF để xem)
   trich_xuat_va_strucchunk.md, legal_kg_retrieval.md  hướng dẫn kỹ thuật từng pipeline
 thesis/                   mã nguồn LaTeX của báo cáo đồ án (mẫu SOICT), xem thesis/README.md
@@ -77,9 +77,9 @@ python -m scripts.reproduce index compare       # dựng chỉ mục và chạy 
 
 ## Viết báo cáo
 
-- Số liệu và nhận định: [bao_cao.md](docs/thesis_results/bo_test_122/bao_cao.md). Bảng CSV và hình PNG/SVG/PDF nằm cùng thư mục.
+- Số liệu và nhận định: [bao_cao.md](docs/thesis_results/bo_test_200/bao_cao.md) (bộ 200 câu, bản chính). Bảng CSV và hình PNG/SVG/PDF nằm cùng thư mục.
 - Mô tả kiến trúc: [docs/so_do_kien_truc/README.md](docs/so_do_kien_truc/README.md).
-- Cách xây bộ câu hỏi và quy tắc gán nhãn: `data/evaluation/scenario_v4/preregistration.md`, `data/evaluation/README.md`.
+- Cách xây bộ câu hỏi và quy tắc gán nhãn: `data/evaluation/scenario_v4/preregistration.md` (122 câu), `data/evaluation/scenario_v5/preregistration.md` (78 câu mới, dev 40), `data/evaluation/README.md`.
 - Chèn vào LaTeX: `python -m scripts.sync_thesis_assets` chép sơ đồ TikZ, hình PDF và bảng booktabs vào `thesis/Hinh_ve/` và `thesis/Bang/`. Cách dùng: [thesis/README.md](thesis/README.md).
 
 ## Nguyên tắc đánh giá (không phá vỡ khi sửa tiếp)
