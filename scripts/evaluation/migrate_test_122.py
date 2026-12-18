@@ -1,8 +1,8 @@
-﻿"""Chuyển bộ test 122 câu sang kho văn bản ngày 17/12/2026 và lập bảng tổng hợp kết quả.
+﻿"""Chuyển bộ test 122 câu và tập dev 30 câu sang kho văn bản ngày 17/12/2026, lập bảng tổng hợp kết quả.
 
 Đầu vào là bộ 122 câu đã duyệt trên kho gốc (``data/ban_goc_20261210/evaluation``) và kho mới đã trích
 xuất (``data/extracted``, ``data/strucchunks``). Các câu viết lại và bằng chứng thay thế khai báo trong
-``QUESTIONS``, ``REPLACEMENTS``, ``ROLES``. Gọi qua ``python -m scripts.reproduce questions`` và ``report``.
+``QUESTIONS``, ``REPLACEMENTS``, ``ROLES``; của tập dev trong ``DEV_QUESTIONS``, ``DEV_REPLACEMENTS``. Gọi qua ``python -m scripts.reproduce questions`` và ``report``.
 """
 from __future__ import annotations
 
@@ -25,6 +25,9 @@ ORIGINAL = DATA / "ban_goc_20261210" / "evaluation"
 TEST = "reference_questions_test_122.json"
 CSV = "cau_hoi_test_122_noi_dung.csv"
 COMPARISON = "comparison_122.json"
+DEV = "reference_questions_dev_30.json"
+DEV_CSV = "cau_hoi_dev_30_noi_dung.csv"
+DEV_STATUS = "post_hoc_2026-12-18_reviewed_2026-12-18"
 LABEL_NOTE = ("Bộ 122 câu chuyển sang 14 DOCX ngày 17/12/2026: giữ mã, loại và tầng của từng câu, viết lại 8 câu "
               "và cập nhật bằng chứng. Tác giả đã duyệt 24 câu có nguy cơ sai và giữ nguyên nhãn; xem duyet.md.")
 STEMS = {
@@ -83,6 +86,27 @@ ROLES = {
 }
 
 
+# Tập dev 30 câu (split_v3.json), tác giả duyệt ngày 18/12/2026 (duyet_dev.md). SC-016: Trưởng phòng CSGT cấp tỉnh
+# nay ở khoản 5 Điều 43 và được áp dụng mọi biện pháp khắc phục, nên đổi chức danh sang Đội trưởng (khoản 3, còn
+# ngoại lệ buộc tái xuất) để giữ kiểu câu hỏi về ngoại lệ. SC-085: chức danh cấp huyện không còn.
+DEV_QUESTIONS = {
+    "SC-016": "Đội trưởng thuộc Phòng Cảnh sát giao thông Công an cấp tỉnh có được áp dụng biện pháp buộc tái xuất "
+              "phương tiện khỏi Việt Nam không?",
+    "SC-085": "Đối với một hành vi vi phạm giao thông đường bộ của cá nhân, Trưởng Công an cấp xã "
+              "được phạt tiền tối đa bao nhiêu?",
+}
+DEV_REPLACEMENTS = {
+    "SC-016": [
+        ("article:43/clause:3/point:đ", "nguồn: Đội trưởng áp dụng biện pháp khắc phục, trừ buộc tái xuất"),
+        ("article:3/clause:3/point:c", "đích: buộc tái xuất"),
+    ],
+    "SC-085": [
+        ("article:43/clause:4/point:b", "quy định"),
+        ("article:45/clause:2", "thẩm quyền tính cho một hành vi của cá nhân; tổ chức gấp 02 lần"),
+    ],
+}
+
+
 def load(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
@@ -100,10 +124,11 @@ def sources():
     return hashes
 
 
-def update(q, doc, chunks):
+def update(q, doc, chunks, questions=QUESTIONS, replacements=REPLACEMENTS,
+           status="post_hoc_2026-12-17_reviewed_2026-12-17"):
     key = q["id"]
-    text = QUESTIONS.get(key, q["question"])
-    pairs = REPLACEMENTS.get(key, [(g["node_id"], g["role"]) for g in q["gold_evidence"]])
+    text = questions.get(key, q["question"])
+    pairs = replacements.get(key, [(g["node_id"], g["role"]) for g in q["gold_evidence"]])
     ids = [node for node, _ in pairs]
     evidence = []
     copied = 0
@@ -112,35 +137,43 @@ def update(q, doc, chunks):
         if not e["text"].strip() or "đã bị bãi bỏ" in e["text"].casefold() or not doc.blocks(node):
             raise ValueError(f"{key} thiếu căn cứ còn nội dung tại {node}")
         copied = max(copied, longest_common_run(words(text), words(e["text"])))
-        evidence.append(dict(node_id=node, role=ROLES.get((key, node), role), block_ids=e["block_ids"]))
-    if NUMBERED.search(text) or (copied > 8 and (key in QUESTIONS or q["type"] != "v4")):
+        # Bỏ khối rỗng (ví dụ bảng chữ ký sau khoản cuối của văn bản hợp nhất): không có từ nào để chấm.
+        kept = [b for b in e["block_ids"] if doc.text.get(b, "").strip()]
+        evidence.append(dict(node_id=node, role=ROLES.get((key, node), role), block_ids=kept))
+    if NUMBERED.search(text) or (copied > 8 and (key in questions or q["type"] != "v4")):
         raise ValueError(f"{key} cần kiểm tra trích dẫn, trùng {copied} từ")
     blocks = {b for e in evidence for b in e["block_ids"]}
     if not blocks <= set(doc.text) or not blocks <= set().union(*chunks):
         raise ValueError(f"{key} thiếu đoạn trong văn bản hoặc StrucChunk")
     title = doc.nodes[ids[0].split("/")[0]]["title"]
     penalty = doc.stem == STEMS["nghi_dinh_168_2024_nd_cp"] and title.startswith("Xử phạt")
-    if penalty != (q["stratum"] == "xu_phat"):
+    stratum = "xu_phat" if penalty else "khac"
+    if q.get("stratum", stratum) != stratum:
         raise ValueError(f"{key} đổi tầng")
-    return dict(q, question=text, question_no_quote=text,
+    return dict(q, question=text, question_no_quote=text, stratum=stratum,
                 document=dict(id=doc.stem, source_filename=doc.filename),
                 reference=dict(source_node_id=ids[0], target_node_ids=ids),
                 gold_evidence=evidence, gold_source_block_ids=evidence[0]["block_ids"],
                 source_target_chunk_overlap=any(blocks <= chunk for chunk in chunks),
-                max_copied_words=copied, label_status="post_hoc_2026-12-17_reviewed_2026-12-17")
+                max_copied_words=copied, label_status=status)
 
 
-def questions():
-    hashes = sources()
-    original = load(ORIGINAL / TEST)
+def migrate(items, **kwargs):
     docs, chunks, rows = {}, {}, []
-    for q in original["questions"]:
+    for q in items:
         old = q["document"]["id"]
         stem = STEMS.get(old, old)
         if stem not in docs:
             docs[stem] = Doc(stem, EXTRACTED)
             chunks[stem] = chunk_blocks(stem, STRUCCHUNKS)
-        rows.append(update(q, docs[stem], chunks[stem]))
+        rows.append(update(q, docs[stem], chunks[stem], **kwargs))
+    return rows
+
+
+def questions():
+    hashes = sources()
+    original = load(ORIGINAL / TEST)
+    rows = migrate(original["questions"])
     ids = {q["id"] for q in rows}
     strata = Counter(q["stratum"] for q in rows)
     if (len(ids) != 122 or len(rows) != 122 or sum(k.startswith("V4-") for k in ids) != 60
@@ -151,6 +184,23 @@ def questions():
     (EVAL / TEST).write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     export_csv(["--input", str(EVAL / TEST), "--extracted", str(EXTRACTED), "--output", str(EVAL / CSV)])
     print(strata, sum(len(q["gold_evidence"]) for q in rows), "bằng chứng")
+    dev_questions(hashes, original["strata"], {q["id"] for q in rows})
+
+
+def dev_questions(hashes, strata, test_ids):
+    """Chuyển 30 câu dev của split_v3 sang kho mới; cùng quy tắc với bộ test."""
+    ids = load(ORIGINAL / "split_v3.json")["dev"]
+    v3 = {q["id"]: q for q in load(ORIGINAL / "reference_questions_v3.json")["questions"]}
+    rows = migrate([v3[i] for i in ids], questions=DEV_QUESTIONS, replacements=DEV_REPLACEMENTS, status=DEV_STATUS)
+    if len(rows) != 30 or set(ids) & test_ids or not (DEV_QUESTIONS.keys() | DEV_REPLACEMENTS.keys()) <= set(ids):
+        raise ValueError("Sai thành phần tập dev")
+    result = dict(schema_version="dev-1.0",
+                  description="Tập dev 30 câu (split_v3.json) chuyển sang 14 DOCX ngày 17/12/2026, tác giả duyệt ngày "
+                              "18/12/2026 (duyet_dev.md). Không dùng chung điều gốc với bộ test.",
+                  strata=strata, sources_sha256=hashes, questions=rows)
+    (EVAL / DEV).write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    export_csv(["--input", str(EVAL / DEV), "--extracted", str(EXTRACTED), "--output", str(EVAL / DEV_CSV)])
+    print("dev:", Counter(q["stratum"] for q in rows), sum(len(q["gold_evidence"]) for q in rows), "bằng chứng")
 
 def check_sources(questions_file: Path = EVAL / TEST) -> None:
     """Dừng nếu DOCX đã đổi kể từ lúc tạo bộ câu hỏi."""

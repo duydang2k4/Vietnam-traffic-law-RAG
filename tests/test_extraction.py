@@ -205,6 +205,15 @@ class ReferenceTests(unittest.TestCase):
             "Luật này được Quốc hội thông qua ngày 1 tháng 1 năm 2024."])
         self.assertEqual(structure["block_owners"]["b000002"], "closing")
 
+    def test_consolidation_attestation_table_is_closing_not_last_clause(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "vbhn.docx"
+            write_docx(path, ["Điều 1. Quy định", "1. Nội dung.", "",
+                              ["VĂN PHÒNG QUỐC HỘI", "XÁC THỰC VĂN BẢN HỢP NHẤT\nCHỦ NHIỆM"]])
+            structure = build_structure(read_docx(path, Path(tmp) / "assets"))
+        self.assertEqual(structure["block_owners"]["b000002"], "article:1/clause:1")
+        self.assertEqual(structure["block_owners"]["b000003"], "closing")
+
     def test_missing_and_duplicate_points_use_source_labels(self):
         doc, structure, refs = synthetic(["Điều 1. Quy định", "1. Các trường hợp:", "a) A", "b) B", "c) C",
             "đ) Điểm thứ nhất", "đ) Điểm thứ hai",

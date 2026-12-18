@@ -11,11 +11,11 @@ competence     tiêu đề "thẩm quyền xử phạt/lập biên bản" hoặc
                "… thẩm quyền xử phạt"
 consequence    khoản/điểm nguồn có "… thì buộc …"/"Buộc …" (khắc phục hậu quả)  có
 procedure      tiêu đề "Thủ tục xử phạt"/"nguyên tắc xử phạt"                  không
+exception      mọi văn bản: "trừ…"/"ngoại trừ"/"không thuộc"/"không áp dụng     không
+               đối với" cùng mệnh đề, ngay trước dẫn chiếu
 preventive     tiêu đề "Tạm giữ…" hoặc câu dẫn "Để ngăn chặn ngay…"            có
 consequence    câu dẫn "Ngoài việc bị…"/"Tịch thu…"/"Tước quyền…"              có
-exception      khoản phạt tiền, có "trừ" đứng trước dẫn chiếu trong block;     không
-               mọi văn bản: "trừ…"/"ngoại trừ"/"không thuộc"/"không áp dụng
-               đối với" cùng mệnh đề, ngay trước dẫn chiếu
+exception      khoản phạt tiền, có "trừ" đứng trước dẫn chiếu trong block      không
 aggravation    khoản phạt tiền, block có "gây tai nạn"/"tái phạm"              có (+ bước 2)
 owner          khoản phạt tiền, "Giao phương tiện hoặc để cho…"                khi câu hỏi nói về chủ xe
 other          còn lại                                                         có
@@ -28,6 +28,8 @@ bản xử phạt. Phiên bản 2 (2026-12-08) thu hẹp competence/procedure v�
 Phiên bản 3 (2026-12-09), sửa sau khi đọc mẫu kiểm chứng 2 (độ đúng độc lập của v2: 0.925):
 exception theo nghĩa chung "quy định nguồn loại trừ việc áp dụng chính nó cho trường hợp ở
 đích" cho mọi văn bản; khoản/điểm "… thì buộc …" là hệ quả kể cả trong điều thủ tục.
+Phiên bản 4 (2026-12-18), sửa lỗi thứ tự luật tìm thấy khi đọc lại mã: loại trừ ngay trước dẫn chiếu được
+xét trước câu dẫn hình thức bổ sung và điều tạm giữ (đổi nhãn 3 cạnh NĐ 168 thành exception).
 """
 from __future__ import annotations
 
@@ -140,6 +142,10 @@ class DocumentEdges:
             return "consequence"
         if PROCEDURE_TITLE.search(title):
             return "procedure"
+        # Loại trừ ngay trước dẫn chiếu thắng vai trò của khoản: "Ngoài việc bị… tịch thu…, trừ hành vi
+        # quy định tại…" hay "(trừ trường hợp quy định tại…)" trong điều tạm giữ không áp dụng cho đích.
+        if SCOPE_EXCEPT.search(before):
+            return "exception"
         if PREVENTIVE_TITLE.search(title) or PREVENTIVE_LEAD.search(lead):
             return "preventive"
         if CONSEQUENCE_LEAD.search(lead):
@@ -147,9 +153,6 @@ class DocumentEdges:
         if FINE_LEAD.search(lead):
             if EXCEPT.search(before):
                 return "exception"
-        if SCOPE_EXCEPT.search(before):
-            return "exception"
-        if FINE_LEAD.search(lead):
             if AGGRAVATION.search(block):
                 return "aggravation"
             if OWNER.search(block):

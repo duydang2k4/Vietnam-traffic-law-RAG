@@ -158,6 +158,24 @@ class EdgeRuleV3Tests(unittest.TestCase):
         self.assertEqual(self.label("Xử phạt", texts, (0, "khoản 2 Điều này", 1)), "consequence")
         self.assertEqual(self.label("Quy định chung", texts, (2, "khoản 2 Điều này", 1)), "other")
 
+    def test_scope_exception_wins_over_clause_role(self):
+        # Một khoản hình thức bổ sung hay tạm giữ có thể loại trừ chính hành vi ở đích
+        # (NĐ 168: điểm a khoản 9 Điều 13, điểm c khoản 17 Điều 32, điểm c khoản 3 Điều 48).
+        texts = ["1. Phạt tiền đối với hành vi điều khiển xe quá niên hạn chở khách.",
+                 "2. Ngoài việc bị phạt tiền, còn bị tịch thu phương tiện khi điều khiển xe quá niên hạn, "
+                 "trừ hành vi quy định tại khoản 1 Điều này."]
+        self.assertEqual(self.label("Xử phạt người điều khiển xe ô tô", texts, (1, "khoản 1 Điều này", 0)), "exception")
+        held = ["1. Tạm giữ phương tiện đối với hành vi không có giấy phép lái xe.",
+                "2. Trả lại phương tiện nếu người vi phạm (trừ trường hợp quy định tại khoản 1 Điều này) "
+                "xuất trình được giấy tờ."]
+        self.assertEqual(self.label("Tạm giữ phương tiện, giấy tờ", held, (1, "khoản 1 Điều này", 0)), "exception")
+        # Không có dấu hiệu loại trừ thì vẫn là hệ quả/ngăn chặn như trước.
+        plain = [texts[0], "2. Ngoài việc bị phạt tiền, còn bị tịch thu phương tiện khi vi phạm khoản 1 Điều này."]
+        self.assertEqual(self.label("Xử phạt người điều khiển xe ô tô", plain, (1, "khoản 1 Điều này", 0)),
+                         "consequence")
+        held[1] = "2. Tạm giữ phương tiện đến 07 ngày đối với hành vi quy định tại khoản 1 Điều này."
+        self.assertEqual(self.label("Tạm giữ phương tiện, giấy tờ", held, (1, "khoản 1 Điều này", 0)), "preventive")
+
     def test_remedy_inside_procedure_article_is_consequence(self):
         texts = ["1. Thực hiện hành vi vi phạm quy định tại khoản 2 Điều này thì buộc hạ phần hàng quá tải.",
                  "2. Phạt tiền đối với hành vi chở quá tải.",

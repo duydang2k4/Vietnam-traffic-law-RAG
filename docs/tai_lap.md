@@ -10,9 +10,9 @@ data/extracted, data/strucchunks, data/legal_kg (đồ thị + corpus)
   │ index      BM25 + BGE-M3 cho StrucChunk; dense Legal KG cấp point và naive100w; nhúng breadcrumb StrucKG   [GPU]
   ▼
 data/retrieval_index, data/legal_kg/dense-*
-  │ questions  chuyển bộ 122 câu đã duyệt của kho gốc sang kho mới (scripts.evaluation.migrate_test_122)
+  │ questions  chuyển bộ test 122 câu và tập dev 30 câu của kho gốc sang kho mới (scripts.evaluation.migrate_test_122)
   ▼
-data/evaluation/reference_questions_test_122.json, cau_hoi_test_122_noi_dung.csv
+data/evaluation/reference_questions_test_122.json, reference_questions_dev_30.json và hai tệp CSV
   │ compare    4 hệ thống, các biến thể Legal KG/StrucChunk, 8 biến thể ablation StrucKG                   [GPU]
   ▼
 data/evaluation/ket_qua/comparison_122.json   (kết quả từng câu)

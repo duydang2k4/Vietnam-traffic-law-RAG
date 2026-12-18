@@ -16,7 +16,7 @@
 
 | Tệp | Văn bản |
 |---|---|
-| `vbhn_49_vbhn_vpqh.docx` | Luật Đường bộ 35/2024/QH15, văn bản hợp nhất |
+| `vbhn_49_vbhn_vpqh.docx` | Luật Đường bộ 35/2024/QH15, văn bản hợp nhất 49/VBHN-VPQH (xác thực 17/3/2026, gồm sửa đổi của Luật 118/2025/QH15) |
 | `vbhn_55_vbhn_vpqh.docx` | Luật Trật tự, an toàn giao thông đường bộ 36/2024/QH15, văn bản hợp nhất |
 | `nghi_dinh_151_2024_nd_cp_tu_hop_nhat.docx` | NĐ 151/2024/NĐ-CP hướng dẫn Luật TTATGTĐB, **tự hợp nhất** |
 | `nghi_dinh_168_2024_nd_cp_tu_hop_nhat.docx` | NĐ 168/2024/NĐ-CP xử phạt vi phạm hành chính, trừ và phục hồi điểm GPLX, **tự hợp nhất** |
@@ -29,5 +29,7 @@
 | `vbhn_74_2026_vbhn_tt_bxd.docx` | TT 38/2024/TT-BGTVT về tốc độ và khoảng cách an toàn, văn bản hợp nhất |
 | `thong_tu_108_2026_tt_bca.docx` | TT 108/2026/TT-BCA về sát hạch, cấp giấy phép lái xe |
 | `thong_tu_65_2024_tt_bca.docx`, `…_phu_luc.docx` | TT 65/2024/TT-BCA về kiểm tra kiến thức pháp luật, và phụ lục biểu mẫu |
+
+Về Luật Đường bộ: đã có VBHN 144/2026/VBHN-LQ-VPQH (xác thực 23/9/2026), hợp nhất thêm Luật 24/2026/QH16. Luật 24/2026 có hiệu lực từ 01/03/2027, sau mốc 17/12/2026, nên kho vẫn dùng VBHN 49.
 
 Mô hình nhúng là `BAAI/bge-m3`, revision `5617a9f61b028005a4858fdac845db406aefb181`. Mọi chỉ mục ghi model/revision trong metadata, và bộ so sánh dừng lại nếu các chỉ mục không cùng model. Đồ thị và chỉ mục ghi đường dẫn tuyệt đối tới `extracted/` và `strucchunks/` để phát hiện dữ liệu cũ; khi chuyển thư mục cần dựng lại (`reproduce extract index`).

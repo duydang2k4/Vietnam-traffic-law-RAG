@@ -8,8 +8,8 @@ Các bước, theo thứ tự (chi tiết và thời gian chạy: ``docs/tai_lap
              (chiến lược ``length`` của baseline), data/legal_kg (đồ thị + corpus). Chỉ CPU.
   index      Chỉ mục BM25/BGE-M3 của StrucChunk, chỉ mục dense Legal KG cấp point và naive100w, chỉ mục
              nhúng breadcrumb của StrucKG. Cần model BGE-M3 (thêm --download-model nếu chưa có).
-  questions  Chuyển bộ test 122 câu đã duyệt của kho gốc sang kho mới: reference_questions_test_122.json
-             và cau_hoi_test_122_noi_dung.csv trong data/evaluation.
+  questions  Chuyển bộ test 122 câu và tập dev 30 câu đã duyệt của kho gốc sang kho mới:
+             reference_questions_test_122.json, reference_questions_dev_30.json và hai CSV trong data/evaluation.
   compare    Chạy 4 hệ thống, các biến thể và ablation trên 122 câu, cấu hình chọn trên dev v3 của kho gốc.
              Cần chỉ mục; GPU 4 GB: khoảng 3 phút. --results-dir để ghi ra thư mục khác.
   report     Bảng tổng hợp data/evaluation/ket_qua/ket_qua.md, bảng và hình docs/thesis_results/bo_test_122,

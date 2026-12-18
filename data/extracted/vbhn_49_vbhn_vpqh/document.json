@@ -19446,7 +19446,17 @@
         "heading_block_id": "b000919",
         "block_ids": [
           "b000919",
-          "b000920",
+          "b000920"
+        ]
+      },
+      {
+        "id": "closing",
+        "kind": "closing",
+        "number": null,
+        "title": "",
+        "parent_id": "document",
+        "heading_block_id": "b000921",
+        "block_ids": [
           "b000921"
         ]
       }
@@ -20387,16 +20397,16 @@
       "b000918": "article:86/clause:1",
       "b000919": "article:86/clause:2",
       "b000920": "article:86/clause:2",
-      "b000921": "article:86/clause:2",
-      "b000921/r0/c0/p0": "article:86/clause:2",
-      "b000921/r0/c0/p1": "article:86/clause:2",
-      "b000921/r0/c0/p2": "article:86/clause:2",
-      "b000921/r0/c0/p3": "article:86/clause:2",
-      "b000921/r0/c1/p0": "article:86/clause:2",
-      "b000921/r0/c1/p1": "article:86/clause:2",
-      "b000921/r0/c1/p2": "article:86/clause:2",
-      "b000921/r0/c1/p3": "article:86/clause:2",
-      "b000921/r0/c1/p4": "article:86/clause:2"
+      "b000921": "closing",
+      "b000921/r0/c0/p0": "closing",
+      "b000921/r0/c0/p1": "closing",
+      "b000921/r0/c0/p2": "closing",
+      "b000921/r0/c0/p3": "closing",
+      "b000921/r0/c1/p0": "closing",
+      "b000921/r0/c1/p1": "closing",
+      "b000921/r0/c1/p2": "closing",
+      "b000921/r0/c1/p3": "closing",
+      "b000921/r0/c1/p4": "closing"
     },
     "warnings": []
   },

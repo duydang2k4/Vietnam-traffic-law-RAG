@@ -1,0 +1,133 @@
+{
+  "description": "Phiếu mù 15 câu test (tác giả, làm trước khi xem nhãn nháp) so với nhãn bộ v5; đơn vị so là quy định lá (điểm, hoặc khoản/điều không có con)",
+  "questions": 15,
+  "exact_match": 12,
+  "units": {
+    "gold": 29,
+    "blind": 26,
+    "agree": 26,
+    "precision": 1.0,
+    "recall": 0.8966
+  },
+  "units_with_unsure": {
+    "agree": 28,
+    "recall": 0.9655
+  },
+  "rows": [
+    {
+      "id": "V5-002",
+      "exact": false,
+      "missing": [
+        "NĐ168 article:48/clause:1/point:i"
+      ],
+      "extra": [],
+      "missing_but_unsure": [
+        "NĐ168 article:48/clause:1/point:i"
+      ]
+    },
+    {
+      "id": "V5-004",
+      "exact": true,
+      "missing": [],
+      "extra": [],
+      "missing_but_unsure": []
+    },
+    {
+      "id": "V5-007",
+      "exact": false,
+      "missing": [
+        "NĐ168 article:48/clause:1/point:c"
+      ],
+      "extra": [],
+      "missing_but_unsure": [
+        "NĐ168 article:48/clause:1/point:c"
+      ]
+    },
+    {
+      "id": "V5-020",
+      "exact": false,
+      "missing": [
+        "NĐ168 article:47/clause:5/point:c"
+      ],
+      "extra": [],
+      "missing_but_unsure": []
+    },
+    {
+      "id": "V5-024",
+      "exact": true,
+      "missing": [],
+      "extra": [],
+      "missing_but_unsure": []
+    },
+    {
+      "id": "V5-028",
+      "exact": true,
+      "missing": [],
+      "extra": [],
+      "missing_but_unsure": []
+    },
+    {
+      "id": "V5-031",
+      "exact": true,
+      "missing": [],
+      "extra": [],
+      "missing_but_unsure": []
+    },
+    {
+      "id": "V5-039",
+      "exact": true,
+      "missing": [],
+      "extra": [],
+      "missing_but_unsure": []
+    },
+    {
+      "id": "V5-046",
+      "exact": true,
+      "missing": [],
+      "extra": [],
+      "missing_but_unsure": []
+    },
+    {
+      "id": "V5-054",
+      "exact": true,
+      "missing": [],
+      "extra": [],
+      "missing_but_unsure": []
+    },
+    {
+      "id": "V5-058",
+      "exact": true,
+      "missing": [],
+      "extra": [],
+      "missing_but_unsure": []
+    },
+    {
+      "id": "V5-065",
+      "exact": true,
+      "missing": [],
+      "extra": [],
+      "missing_but_unsure": []
+    },
+    {
+      "id": "V5-068",
+      "exact": true,
+      "missing": [],
+      "extra": [],
+      "missing_but_unsure": []
+    },
+    {
+      "id": "V5-072",
+      "exact": true,
+      "missing": [],
+      "extra": [],
+      "missing_but_unsure": []
+    },
+    {
+      "id": "V5-075",
+      "exact": true,
+      "missing": [],
+      "extra": [],
+      "missing_but_unsure": []
+    }
+  ]
+}

@@ -1,0 +1,1408 @@
+{
+ "doc_codes": {
+  "NĐ168": "nghi_dinh_168_2024_nd_cp_tu_hop_nhat",
+  "NĐ151": "nghi_dinh_151_2024_nd_cp_tu_hop_nhat",
+  "NĐ94": "nghi_dinh_94_2026_nd_cp",
+  "TT108": "thong_tu_108_2026_tt_bca",
+  "TT65": "thong_tu_65_2024_tt_bca",
+  "VBHN26": "vbhn_26_vbhn_bxd",
+  "VBHN27": "vbhn_27_vbhn_bxd",
+  "VBHN41": "vbhn_41_vbhn_bca",
+  "VBHN49": "vbhn_49_vbhn_vpqh",
+  "VBHN55": "vbhn_55_vbhn_vpqh",
+  "VBHN58": "vbhn_58_vbhn_bxd",
+  "VBHN65": "vbhn_65_2026_vbhn_nd_bxd",
+  "VBHN74": "vbhn_74_2026_vbhn_tt_bxd"
+ },
+ "label_status": "author_reviewed_2026-12-18",
+ "questions": {
+  "D5-001": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:9/clause:2/point:b",
+     "role": "hành vi + mức phạt"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:41/clause:3/point:d",
+     "reason": "thẩm quyền xử phạt, câu hỏi không hỏi"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:41/clause:4/point:d",
+     "reason": "thẩm quyền xử phạt, câu hỏi không hỏi"
+    }
+   ],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "D5-002": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:7/clause:6/point:d",
+     "role": "hành vi + mức phạt"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:7/clause:13/point:a",
+     "role": "trừ điểm 02"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:7/clause:10/point:b",
+     "reason": "tình tiết gây tai nạn không có trong câu hỏi"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:7/clause:6/point:c",
+     "reason": "loại trừ: nhường đường từ đường nhánh ra đường chính"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:7/clause:5/point:c",
+     "reason": "chuyển hướng không nhường xe đi ngược chiều: tình huống không có"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:7/clause:1/point:đ",
+     "reason": "quy định chung về nhường đường tại nơi giao nhau, loại trừ điểm c, d khoản 6; tình huống thuộc điểm d khoản 6"
+    }
+   ],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)",
+   "decision": {
+    "date": "2026-12-18",
+    "text": "Tác giả: Điều 22 Luật TTATGTĐB chỉ có ba quy tắc nhường đường tại nơi giao nhau, đều thuộc điểm c, d khoản 6 Điều 7; giữ tình huống ngã tư không báo hiệu, nhãn đổi sang điểm d khoản 6 và điểm a khoản 13. Câu hỏi sửa lời cho rõ xe đến từ bên phải."
+   },
+   "needs_decision_draft": "Tác giả xác nhận tình huống thuộc điểm đ khoản 1 (nhường đường chung tại nơi giao nhau), không thuộc các điểm loại trừ c, d khoản 6 hay điểm c khoản 5."
+  },
+  "D5-003": {
+   "gold": [
+    {
+     "doc": "VBHN58",
+     "node_id": "article:48/clause:1/point:d",
+     "role": "trường hợp thu hồi"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "D5-004": {
+   "gold": [
+    {
+     "doc": "VBHN58",
+     "node_id": "article:3/clause:2",
+     "role": "định nghĩa"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "D5-005": {
+   "gold": [
+    {
+     "doc": "VBHN65",
+     "node_id": "article:9/clause:3/point:c",
+     "role": "trách nhiệm"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "VBHN65",
+     "node_id": "article:20",
+     "reason": "chỉ dẫn chung về công tác bảo vệ; câu hỏi hỏi việc phải làm với hành vi xâm phạm, điểm gốc đã trả lời"
+    }
+   ],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "D5-006": {
+   "gold": [
+    {
+     "doc": "VBHN65",
+     "node_id": "article:33/clause:2",
+     "role": "thành phần hồ sơ (cả khoản)"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "D5-007": {
+   "gold": [
+    {
+     "doc": "TT108",
+     "node_id": "article:36/clause:3/point:c",
+     "role": "trách nhiệm"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "D5-008": {
+   "gold": [
+    {
+     "doc": "VBHN41",
+     "node_id": "article:34/clause:2/point:đ",
+     "role": "mẫu biểu"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "D5-009": {
+   "gold": [
+    {
+     "doc": "VBHN27",
+     "node_id": "article:25/clause:5/point:đ",
+     "role": "yêu cầu hệ thống"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "D5-010": {
+   "gold": [
+    {
+     "doc": "VBHN26",
+     "node_id": "article:25/clause:6",
+     "role": "trách nhiệm thông báo"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-001": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:6/clause:3/point:h",
+     "role": "hành vi + mức phạt"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:6/clause:16/point:a",
+     "role": "trừ điểm 02"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:6/clause:10/point:b",
+     "reason": "tình tiết gây tai nạn không có trong câu hỏi"
+    }
+   ],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-002": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:18/clause:9/point:b",
+     "role": "hành vi + mức phạt"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:48/clause:1/point:i",
+     "role": "tạm giữ phương tiện (khoản 9 Điều 18)"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:18/clause:10",
+     "reason": "buộc nộp lại GPLX bị tẩy xóa: tình huống không có"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:18/clause:11",
+     "reason": "thu hồi GPLX không hợp lệ: tình huống không có"
+    }
+   ],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-003": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:16/clause:1/point:b",
+     "role": "hành vi + mức phạt"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:16/clause:5/point:a",
+     "role": "biện pháp khắc phục"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:48/clause:1/point:h",
+     "reason": "danh sách tạm giữ không nêu điểm/khoản áp dụng"
+    }
+   ],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-004": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:27/clause:1/point:c",
+     "role": "hành vi + mức phạt"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:47/clause:3/point:g",
+     "reason": "quy tắc khi người vi phạm đồng thời là chủ xe/cá nhân kinh doanh vận tải: tình huống không nêu"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:27/clause:4",
+     "reason": "trừ điểm chỉ áp dụng khoản 2, 3"
+    }
+   ],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-005": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:8/clause:6/point:g",
+     "role": "hành vi + mức phạt"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:8/clause:8/point:d",
+     "reason": "tình tiết gây tai nạn không có trong câu hỏi"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:48/clause:1/point:c",
+     "reason": "danh sách tạm giữ không nêu điểm/khoản áp dụng"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:41/clause:3/point:c",
+     "reason": "thẩm quyền xử phạt, câu hỏi không hỏi"
+    }
+   ],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-006": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:32/clause:9/point:e",
+     "role": "hành vi + mức phạt"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:32/clause:19/point:c",
+     "role": "biện pháp khắc phục"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:47/clause:3",
+     "reason": "quy tắc khi người vi phạm đồng thời là chủ xe/cá nhân kinh doanh vận tải: tình huống không nêu"
+    }
+   ],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-007": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:8/clause:9/point:a",
+     "role": "hành vi + mức phạt"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:48/clause:1/point:c",
+     "role": "tạm giữ phương tiện (điểm a khoản 9 Điều 8)"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-008": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:6/clause:3/point:m",
+     "role": "hành vi + mức phạt"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:6/clause:16/point:a",
+     "reason": "trừ điểm không liệt kê điểm m khoản 3"
+    }
+   ],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-009": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:37/clause:5",
+     "role": "hành vi + mức phạt"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:37/clause:3/point:c",
+     "reason": "câu loại trừ của hành vi khác"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:37/clause:7",
+     "reason": "buộc tái xuất không áp dụng khoản 5"
+    }
+   ],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-010": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:26/clause:4/point:đ",
+     "role": "hành vi + mức phạt"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:26/clause:12",
+     "role": "tước phù hiệu"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:26/clause:13/point:c",
+     "role": "biện pháp khắc phục"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:13/clause:2/point:a",
+     "reason": "câu loại trừ của hành vi khác"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:47/clause:3/point:i",
+     "reason": "quy tắc khi người vi phạm đồng thời là chủ xe/cá nhân kinh doanh vận tải: tình huống không nêu"
+    }
+   ],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-011": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:32/clause:4",
+     "role": "hành vi + mức phạt"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:32/clause:19/point:c",
+     "role": "biện pháp khắc phục"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:47/clause:3/point:a",
+     "reason": "quy tắc khi người vi phạm đồng thời là chủ xe/cá nhân kinh doanh vận tải: tình huống không nêu"
+    }
+   ],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-012": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:34/clause:3/point:b",
+     "role": "hành vi + mức phạt"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:34/clause:7/point:a",
+     "role": "trừ điểm 02"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:34/clause:1",
+     "reason": "câu loại trừ của hành vi khác"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:21/clause:6/point:đ",
+     "reason": "câu loại trừ của hành vi khác"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:34/clause:6",
+     "reason": "chỉ khi gây hư hại cầu, đường"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:32/clause:13/point:c",
+     "reason": "hành vi của chủ xe giao xe, chủ thể khác"
+    }
+   ],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-013": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:34/clause:4/point:a",
+     "role": "hành vi + mức phạt"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:34/clause:7/point:a",
+     "role": "trừ điểm 02"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:47/clause:5/point:e",
+     "role": "buộc hạ phần hàng quá tải"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:34/clause:6",
+     "reason": "chỉ khi gây hư hại cầu, đường"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:47/clause:4",
+     "reason": "chỉ khi vừa vượt tổng trọng lượng vừa vượt tải trọng trục"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:32/clause:14/point:đ",
+     "reason": "hành vi của chủ xe giao xe, chủ thể khác"
+    }
+   ],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-014": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:26/clause:2/point:d",
+     "role": "hành vi + mức phạt"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:26/clause:12",
+     "reason": "tước phù hiệu không liệt kê điểm d khoản 2"
+    }
+   ],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-015": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:18/clause:7/point:c",
+     "role": "hành vi + mức phạt"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:48/clause:1/point:i",
+     "role": "tạm giữ phương tiện (khoản 7 Điều 18)"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:18/clause:2/point:d",
+     "reason": "câu loại trừ của hành vi khác"
+    }
+   ],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-016": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:40/clause:3/point:e",
+     "role": "hành vi + mức phạt"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:40/clause:6",
+     "reason": "hình thức bổ sung không áp dụng khoản 3"
+    }
+   ],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-017": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:33/clause:3",
+     "role": "hành vi + mức phạt"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-018": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:21/clause:9",
+     "role": "hành vi + mức phạt"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:21/clause:13/point:c",
+     "role": "trừ điểm 06"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:6/clause:7/point:c",
+     "role": "dừng xe trên cao tốc không đúng nơi quy định (hành vi thứ hai)"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:6/clause:16/point:c",
+     "role": "trừ điểm 06 (điểm c khoản 7 Điều 6)"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:47/clause:3/point:k",
+     "reason": "quy tắc khi người vi phạm đồng thời là chủ xe/cá nhân kinh doanh vận tải: tình huống không nêu"
+    }
+   ],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)",
+   "decision": {
+    "date": "2026-12-18",
+    "text": "Tác giả: dừng xe sai nơi trên cao tốc và nhận, trả hàng trên cao tốc là hai hành vi, xử phạt từng hành vi; điểm c khoản 7 Điều 6 không loại trừ khoản 9 Điều 21. Thêm điểm c khoản 7 và điểm c khoản 16 Điều 6."
+   },
+   "needs_decision_draft": "Tình huống có thể bị coi là vi phạm thêm điểm c khoản 7 Điều 6 (dừng xe trên cao tốc không đúng nơi quy định, kèm trừ điểm ở điểm c khoản 16 Điều 6). Đề xuất chỉ tính quy định riêng ở Điều 21; tác giả quyết."
+  },
+  "V5-019": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:10/clause:2/point:b",
+     "role": "hành vi + mức phạt"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-020": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:21/clause:2/point:b",
+     "role": "hành vi + mức phạt"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:21/clause:13/point:a",
+     "role": "trừ điểm 02"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:47/clause:5/point:c",
+     "role": "buộc dỡ phần hàng vượt kích thước"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:32/clause:7/point:g",
+     "reason": "hành vi của chủ xe giao xe, chủ thể khác"
+    }
+   ],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-021": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:14/clause:2/point:a",
+     "role": "hành vi + mức phạt"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:14/clause:8/point:a",
+     "role": "trừ điểm 02"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:48/clause:1/point:g",
+     "role": "tạm giữ phương tiện (điểm a khoản 2 Điều 14)"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:14/clause:5/point:b",
+     "reason": "tịch thu chỉ khi không có giấy đăng ký hợp lệ và không chứng minh được nguồn gốc"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:47/clause:3/point:a",
+     "reason": "quy tắc khi người vi phạm đồng thời là chủ xe/cá nhân kinh doanh vận tải: tình huống không nêu"
+    }
+   ],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-022": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:20/clause:5/point:n",
+     "role": "hành vi + mức phạt"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:53/clause:4",
+     "role": "quy định xử phạt này có hiệu lực từ 01/01/2029"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:20/clause:10/point:a",
+     "reason": "trừ điểm không liệt kê điểm n khoản 5"
+    }
+   ],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)",
+   "decision": {
+    "date": "2026-12-18",
+    "text": "Tác giả: giữ cả hai nhãn (khoản 4 Điều 53: xử phạt từ 01/01/2029); thêm mốc thời gian vào câu hỏi."
+   },
+   "needs_decision_draft": "Điều 53 khoản 4: xử phạt về thiết bị ghi hình khoang chở khách chỉ có hiệu lực từ 01/01/2029, nên ở thời điểm của kho (17/12/2026) chưa xử phạt được. Đề xuất tính nhãn vì nó quyết định câu trả lời; tác giả quyết."
+  },
+  "V5-023": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:37/clause:4/point:b",
+     "role": "hành vi + mức phạt"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:37/clause:3/point:c",
+     "reason": "câu loại trừ của hành vi khác"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:37/clause:7",
+     "reason": "buộc tái xuất chỉ áp dụng điểm a khoản 4"
+    }
+   ],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-024": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:14/clause:1/point:d",
+     "role": "hành vi + mức phạt"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:14/clause:6/point:a",
+     "role": "biện pháp khắc phục"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:48/clause:1/point:g",
+     "reason": "danh sách tạm giữ không nêu điểm/khoản áp dụng"
+    }
+   ],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-025": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:20/clause:3/point:b",
+     "role": "hành vi + mức phạt"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:20/clause:10/point:a",
+     "reason": "trừ điểm không liệt kê điểm b khoản 3"
+    }
+   ],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-026": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:12/clause:10",
+     "role": "hành vi + mức phạt"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:48/clause:1/point:đ",
+     "reason": "tạm giữ chỉ khi người vi phạm là người điều khiển phương tiện"
+    }
+   ],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-027": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:12/clause:6/point:c",
+     "role": "hành vi + mức phạt"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-028": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:40/clause:3/point:a",
+     "role": "hành vi + mức phạt"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:40/clause:6",
+     "reason": "hình thức bổ sung không áp dụng khoản 3"
+    }
+   ],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-029": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:23/clause:4",
+     "role": "hành vi + mức phạt"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:23/clause:7/point:a",
+     "role": "trừ điểm 02"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:23/clause:6",
+     "reason": "chỉ khi gây ô nhiễm môi trường"
+    }
+   ],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-030": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:33/clause:2/point:a",
+     "role": "hành vi + mức phạt"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:33/clause:4",
+     "role": "tịch thu hàng nguy hiểm"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-031": {
+   "gold": [
+    {
+     "doc": "VBHN58",
+     "node_id": "article:24/clause:1/point:b",
+     "role": "quy định niêm yết"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-032": {
+   "gold": [
+    {
+     "doc": "VBHN58",
+     "node_id": "article:39/clause:3",
+     "role": "thành phần hồ sơ (cả khoản)"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-033": {
+   "gold": [
+    {
+     "doc": "VBHN58",
+     "node_id": "article:47/clause:4/point:d",
+     "role": "hình thức trả kết quả"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-034": {
+   "gold": [
+    {
+     "doc": "VBHN58",
+     "node_id": "article:11/clause:2",
+     "role": "yêu cầu với người điều hành vận tải (điểm b dẫn chiếu điểm a; điểm c áp dụng chung)"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-035": {
+   "gold": [
+    {
+     "doc": "VBHN58",
+     "node_id": "article:12/clause:1",
+     "role": "đối tượng tập huấn"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-036": {
+   "gold": [
+    {
+     "doc": "VBHN65",
+     "node_id": "article:11/clause:2/point:a",
+     "role": "chiều rộng hành lang cầu ngoài đô thị"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-037": {
+   "gold": [
+    {
+     "doc": "VBHN65",
+     "node_id": "article:13/clause:2",
+     "role": "yêu cầu kích thước, độ cao"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-038": {
+   "gold": [
+    {
+     "doc": "VBHN65",
+     "node_id": "article:63/clause:2",
+     "role": "nghĩa vụ"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-039": {
+   "gold": [
+    {
+     "doc": "VBHN65",
+     "node_id": "article:34/clause:2",
+     "role": "nội dung báo cáo (cả khoản)"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-040": {
+   "gold": [
+    {
+     "doc": "VBHN65",
+     "node_id": "article:37/clause:3/point:a",
+     "role": "cơ quan chấp thuận"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-041": {
+   "gold": [
+    {
+     "doc": "TT108",
+     "node_id": "article:37/clause:3",
+     "role": "nhiệm vụ"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-042": {
+   "gold": [
+    {
+     "doc": "TT108",
+     "node_id": "article:21/clause:1/point:a",
+     "role": "trường hợp đổi"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-043": {
+   "gold": [
+    {
+     "doc": "TT108",
+     "node_id": "article:23/clause:2",
+     "role": "hồ sơ nộp khi đổi GPLX trong CAND"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "TT108",
+     "node_id": "article:26/clause:2",
+     "reason": "hồ sơ lưu trữ của cơ quan cấp, không phải giấy tờ người đổi phải nộp (thiếu giấy khám sức khỏe)"
+    }
+   ],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)",
+   "decision": {
+    "date": "2026-12-18",
+    "text": "Tác giả: chỉ tính khoản 2 Điều 23 (hồ sơ người đổi nộp); khoản 2 Điều 26 là hồ sơ lưu trữ, chuyển sang loại trừ."
+   },
+   "needs_decision_draft": "Điều 23 khoản 2 là hồ sơ người đổi phải nộp (có thêm giấy khám sức khỏe); Điều 26 khoản 2 là hồ sơ được lưu trữ. Đề xuất tính cả hai; tác giả quyết."
+  },
+  "V5-044": {
+   "gold": [
+    {
+     "doc": "TT108",
+     "node_id": "article:19/clause:1",
+     "role": "thời hạn, nơi trả"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-045": {
+   "gold": [
+    {
+     "doc": "TT108",
+     "node_id": "article:38/clause:1",
+     "role": "nhiệm vụ"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-046": {
+   "gold": [
+    {
+     "doc": "VBHN41",
+     "node_id": "article:7/clause:5",
+     "role": "mốc tính thời hạn"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-047": {
+   "gold": [
+    {
+     "doc": "VBHN41",
+     "node_id": "article:37/clause:5/point:e",
+     "role": "seri riêng"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-048": {
+   "gold": [
+    {
+     "doc": "VBHN41",
+     "node_id": "article:25/clause:3",
+     "role": "cách xử lý"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-049": {
+   "gold": [
+    {
+     "doc": "VBHN41",
+     "node_id": "article:29/clause:1/point:d",
+     "role": "nơi nhận kết quả"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-050": {
+   "gold": [
+    {
+     "doc": "VBHN41",
+     "node_id": "article:6/clause:3",
+     "role": "trách nhiệm chủ xe khi đăng ký trực tuyến"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-051": {
+   "gold": [
+    {
+     "doc": "VBHN27",
+     "node_id": "article:34/clause:2",
+     "role": "chuyển tiếp"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-052": {
+   "gold": [
+    {
+     "doc": "VBHN27",
+     "node_id": "article:15/clause:1/point:b",
+     "role": "thời hạn lưu trữ"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-053": {
+   "gold": [
+    {
+     "doc": "VBHN27",
+     "node_id": "article:13/clause:2/point:a",
+     "role": "thời gian lái xe an toàn"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-054": {
+   "gold": [
+    {
+     "doc": "VBHN27",
+     "node_id": "article:6/clause:4/point:a",
+     "role": "tổ chức, nội dung kiểm tra"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-055": {
+   "gold": [
+    {
+     "doc": "VBHN27",
+     "node_id": "article:20/clause:1",
+     "role": "mẫu đơn"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-056": {
+   "gold": [
+    {
+     "doc": "VBHN26",
+     "node_id": "article:31/clause:3",
+     "role": "trách nhiệm"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-057": {
+   "gold": [
+    {
+     "doc": "VBHN26",
+     "node_id": "article:10/clause:1/point:c",
+     "role": "tiêu chí chiều cao"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-058": {
+   "gold": [
+    {
+     "doc": "VBHN26",
+     "node_id": "article:17/clause:3",
+     "role": "quy định"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-059": {
+   "gold": [
+    {
+     "doc": "VBHN26",
+     "node_id": "article:27/clause:4/point:b",
+     "role": "phương thức báo cáo"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-060": {
+   "gold": [
+    {
+     "doc": "VBHN26",
+     "node_id": "article:33/clause:2",
+     "role": "chuyển tiếp"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-061": {
+   "gold": [
+    {
+     "doc": "VBHN49",
+     "node_id": "article:35/clause:4",
+     "role": "nội dung sửa chữa định kỳ (cả khoản)"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-062": {
+   "gold": [
+    {
+     "doc": "VBHN49",
+     "node_id": "article:34/clause:1",
+     "role": "chỉ dẫn quy định áp dụng"
+    }
+   ],
+   "excluded": [
+    {
+     "doc": "VBHN49",
+     "node_id": "article:19",
+     "reason": "câu hỏi chỉ hỏi theo quy định nào (như V4-054)"
+    },
+    {
+     "doc": "VBHN49",
+     "node_id": "article:32",
+     "reason": "câu hỏi chỉ hỏi theo quy định nào (như V4-054)"
+    }
+   ],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-063": {
+   "gold": [
+    {
+     "doc": "VBHN49",
+     "node_id": "article:52/clause:2/point:a",
+     "role": "hình thức đầu tư"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-064": {
+   "gold": [
+    {
+     "doc": "VBHN49",
+     "node_id": "article:60/clause:2/point:d",
+     "role": "nghĩa vụ"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-065": {
+   "gold": [
+    {
+     "doc": "VBHN55",
+     "node_id": "article:52/clause:1",
+     "role": "định nghĩa (cả khoản)"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-066": {
+   "gold": [
+    {
+     "doc": "VBHN55",
+     "node_id": "article:83/clause:2/point:a",
+     "role": "nội dung điều tra"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-067": {
+   "gold": [
+    {
+     "doc": "VBHN55",
+     "node_id": "article:33/clause:4/point:d",
+     "role": "hành vi bị cấm"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-068": {
+   "gold": [
+    {
+     "doc": "VBHN55",
+     "node_id": "article:40/clause:3/point:b",
+     "role": "trường hợp không áp dụng niên hạn"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-069": {
+   "gold": [
+    {
+     "doc": "NĐ151",
+     "node_id": "article:11/clause:6/point:a",
+     "role": "thông tin lưu"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-070": {
+   "gold": [
+    {
+     "doc": "NĐ151",
+     "node_id": "article:1/clause:4",
+     "role": "phạm vi quy định chi tiết"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-071": {
+   "gold": [
+    {
+     "doc": "NĐ151",
+     "node_id": "article:6/clause:2",
+     "role": "trách nhiệm"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-072": {
+   "gold": [
+    {
+     "doc": "NĐ94",
+     "node_id": "article:30/clause:1/point:b",
+     "role": "trường hợp thu hồi"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-073": {
+   "gold": [
+    {
+     "doc": "NĐ94",
+     "node_id": "article:39/clause:3",
+     "role": "nội dung điều lệ"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-074": {
+   "gold": [
+    {
+     "doc": "NĐ94",
+     "node_id": "article:14/clause:2/point:a",
+     "role": "thời hạn, nơi công bố"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-075": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:47/clause:6/point:e",
+     "role": "đối tượng xử phạt như chủ phương tiện"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-076": {
+   "gold": [
+    {
+     "doc": "NĐ168",
+     "node_id": "article:2/clause:2/point:h",
+     "role": "tổ chức thuộc đối tượng"
+    },
+    {
+     "doc": "NĐ168",
+     "node_id": "article:2/clause:1",
+     "role": "khoản được dẫn chiếu: tổ chức vi phạm bị xử phạt"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-077": {
+   "gold": [
+    {
+     "doc": "VBHN74",
+     "node_id": "article:10/clause:2/point:c",
+     "role": "trường hợp đặt biển"
+    },
+    {
+     "doc": "VBHN74",
+     "node_id": "article:10/clause:3",
+     "role": "cơ quan có thẩm quyền quyết định (được dẫn chiếu)"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  },
+  "V5-078": {
+   "gold": [
+    {
+     "doc": "TT65",
+     "node_id": "article:7/clause:1",
+     "role": "thành phần hồ sơ (cả khoản)"
+    }
+   ],
+   "excluded": [],
+   "source": "nhãn chuẩn bị với sự hỗ trợ của công cụ AI; tác giả duyệt ngày 18/12/2026 (review.md)"
+  }
+ }
+}

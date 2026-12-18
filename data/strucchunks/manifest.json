@@ -206,7 +206,7 @@
     {
       "source": "vbhn_49_vbhn_vpqh.docx",
       "output": "vbhn_49_vbhn_vpqh/chunks.json",
-      "input_document_sha256": "6f2ef2ca123095a06e03c1343cadf10b67c9d8a28b30484debebe518fce5621a",
+      "input_document_sha256": "352b926894ba251ec64221bf60ca2350801d5d2cb964c3582e22ce6c50356b23",
       "articles": 86,
       "chunks": 118,
       "source_chunks": 118,
@@ -228,7 +228,7 @@
     {
       "source": "vbhn_55_vbhn_vpqh.docx",
       "output": "vbhn_55_vbhn_vpqh/chunks.json",
-      "input_document_sha256": "5b159292a927dfec1b41eab72344ca9476984359c3911a9793cf4bed347272c3",
+      "input_document_sha256": "40bbd31aa8005d82d435a245deb48e36ef74a8a8bf6ac47537a2ed0c2d2d0ae9",
       "articles": 89,
       "chunks": 124,
       "source_chunks": 124,

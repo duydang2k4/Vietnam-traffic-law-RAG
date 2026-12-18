@@ -11268,7 +11268,7 @@
       "breadcrumb": "LUẬT 49/VBHN-VPQH > Chương VI: ĐIỀU KHOẢN THI HÀNH > Điều 86: Quy định chuyển tiếp",
       "start_node_id": "article:86",
       "start_location": "",
-      "text": "[LUẬT 49/VBHN-VPQH > Chương VI: ĐIỀU KHOẢN THI HÀNH > Điều 86: Quy định chuyển tiếp]\nĐiều 86. Quy định chuyển tiếp\n1. Đối với dự án đường cao tốc đã được quyết định chủ trương đầu tư trước ngày Luật này có hiệu lực thi hành mà chưa đáp ứng đầy đủ các yêu cầu tại Luật này thì được tiếp tục đầu tư theo quyết định chủ trương đầu tư được cấp có thẩm quyền phê duyệt.  \n2. Đối với đường cao tốc đưa vào khai thác trước ngày Luật này có hiệu lực thi hành mà chưa đáp ứng quy định tại khoản 1 Điều 45, khoản 2 Điều 47 của Luật này và các tuyến đường cao tốc quy định tại khoản 1 Điều này thì lộ trình đầu tư xây dựng đáp ứng quy định của Luật này thực hiện theo quy định của Chính phủ. \nVĂN PHÒNG QUỐC HỘI\nSố: 49/VBHN-VPQH\nXÁC THỰC VĂN BẢN HỢP NHẤT\nHà Nội, ngày 17 tháng 3 năm 2026\nCHỦ NHIỆM\nLê Quang Mạnh\n\n[Trích đoạn điều khoản được dẫn chiếu; nội dung có thể chưa đầy đủ]\n- Điều 45 khoản 1: 1. Đường cao tốc được thiết kế theo quy chuẩn, tiêu chuẩn kỹ thuật về đường cao tốc và các quy chuẩn, tiêu chuẩn kỹ thuật khác có liên quan. \n- Điều 47 khoản 2: 2. Đường cao tốc được đầu tư, xây dựng phù hợp với quy hoạch quy định tại khoản 2 Điều 44 của Luật này và đầu tư, xây dựng đồng bộ các công trình sau đây: a) Đường gom hoặc đường bên; b) Trung tâm quả…",
+      "text": "[LUẬT 49/VBHN-VPQH > Chương VI: ĐIỀU KHOẢN THI HÀNH > Điều 86: Quy định chuyển tiếp]\nĐiều 86. Quy định chuyển tiếp\n1. Đối với dự án đường cao tốc đã được quyết định chủ trương đầu tư trước ngày Luật này có hiệu lực thi hành mà chưa đáp ứng đầy đủ các yêu cầu tại Luật này thì được tiếp tục đầu tư theo quyết định chủ trương đầu tư được cấp có thẩm quyền phê duyệt.  \n2. Đối với đường cao tốc đưa vào khai thác trước ngày Luật này có hiệu lực thi hành mà chưa đáp ứng quy định tại khoản 1 Điều 45, khoản 2 Điều 47 của Luật này và các tuyến đường cao tốc quy định tại khoản 1 Điều này thì lộ trình đầu tư xây dựng đáp ứng quy định của Luật này thực hiện theo quy định của Chính phủ. \n\n[Trích đoạn điều khoản được dẫn chiếu; nội dung có thể chưa đầy đủ]\n- Điều 45 khoản 1: 1. Đường cao tốc được thiết kế theo quy chuẩn, tiêu chuẩn kỹ thuật về đường cao tốc và các quy chuẩn, tiêu chuẩn kỹ thuật khác có liên quan. \n- Điều 47 khoản 2: 2. Đường cao tốc được đầu tư, xây dựng phù hợp với quy hoạch quy định tại khoản 2 Điều 44 của Luật này và đầu tư, xây dựng đồng bộ các công trình sau đây: a) Đường gom hoặc đường bên; b) Trung tâm quả…",
       "source_segments": [
         {
           "block_id": "b000917",
@@ -11286,42 +11286,6 @@
           "block_id": "b000919",
           "start": 0,
           "end": 314,
-          "source_node_id": "article:86/clause:2"
-        },
-        {
-          "block_id": "b000921/r0/c0/p0",
-          "start": 0,
-          "end": 18,
-          "source_node_id": "article:86/clause:2"
-        },
-        {
-          "block_id": "b000921/r0/c0/p1",
-          "start": 0,
-          "end": 16,
-          "source_node_id": "article:86/clause:2"
-        },
-        {
-          "block_id": "b000921/r0/c1/p0",
-          "start": 0,
-          "end": 25,
-          "source_node_id": "article:86/clause:2"
-        },
-        {
-          "block_id": "b000921/r0/c1/p1",
-          "start": 0,
-          "end": 32,
-          "source_node_id": "article:86/clause:2"
-        },
-        {
-          "block_id": "b000921/r0/c1/p2",
-          "start": 0,
-          "end": 9,
-          "source_node_id": "article:86/clause:2"
-        },
-        {
-          "block_id": "b000921/r0/c1/p4",
-          "start": 0,
-          "end": 13,
           "source_node_id": "article:86/clause:2"
         }
       ],
@@ -11420,12 +11384,12 @@
       ],
       "eligible_context_candidates": 2,
       "repeated_lead_in": false,
-      "estimated_tokens": 313,
+      "estimated_tokens": 283,
       "chunk_index": 0,
       "id": "vbhn_49_vbhn_vpqh.docx::article:86::0000",
       "source_chunk_id": "vbhn_49_vbhn_vpqh.docx::article:86::0000",
       "context_variant_index": 0
     }
   ],
-  "input_document_sha256": "6f2ef2ca123095a06e03c1343cadf10b67c9d8a28b30484debebe518fce5621a"
+  "input_document_sha256": "352b926894ba251ec64221bf60ca2350801d5d2cb964c3582e22ce6c50356b23"
 }

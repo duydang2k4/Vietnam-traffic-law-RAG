@@ -1,4 +1,4 @@
-"""Kiểm tra bộ test 122 câu đã chuyển sang kho văn bản ngày 17/12/2026."""
+"""Kiểm tra bộ test 122 câu và tập dev 30 câu đã chuyển sang kho văn bản ngày 17/12/2026."""
 import csv
 import hashlib
 import tempfile
@@ -6,7 +6,9 @@ import unittest
 from collections import Counter
 from pathlib import Path
 
-from scripts.evaluation.migrate_test_122 import CSV, EVAL, ORIGINAL, QUESTIONS, RAW, TEST, load
+from scripts.evaluation.migrate_test_122 import (CSV, DEV, DEV_CSV, DEV_QUESTIONS, DEV_REPLACEMENTS, EVAL, EXTRACTED,
+                                                  ORIGINAL, QUESTIONS, RAW, TEST, load)
+from scripts.evaluation.scenario_v3.build_candidates import Doc
 from scripts.legal_extractor.__main__ import metadata
 from scripts.legal_extractor.docx_reader import read_docx
 from scripts.legal_extractor.structure import build_structure
@@ -45,14 +47,36 @@ class MigrateTest122Test(unittest.TestCase):
             self.assertNotIn("None", r["van_ban"])
             self.assertNotIn("đã bị bãi bỏ", r["noi_dung_bang_chung"].lower())
 
+    def test_dev_membership(self):
+        ids = load(ORIGINAL / "split_v3.json")["dev"]
+        old = {q["id"]: q for q in load(ORIGINAL / "reference_questions_v3.json")["questions"]}
+        new = load(EVAL / DEV)["questions"]
+        self.assertEqual([q["id"] for q in new], ids)
+        self.assertEqual(len(ids), 30)
+        self.assertFalse(set(ids) & {q["id"] for q in load(EVAL / TEST)["questions"]})
+        for q in new:
+            for field in ("category", "type"):
+                self.assertEqual(q[field], old[q["id"]][field])
+        self.assertEqual({q["id"] for q in new if q["question"] != old[q["id"]]["question"]}, set(DEV_QUESTIONS))
+        changed = {q["id"] for q in new if [g["node_id"] for g in q["gold_evidence"]]
+                   != [g["node_id"] for g in old[q["id"]]["gold_evidence"]]}
+        self.assertEqual(changed, set(DEV_REPLACEMENTS))
+        self.assertEqual(Counter(q["stratum"] for q in new), {"xu_phat": 14, "khac": 16})
+        with (EVAL / DEV_CSV).open(encoding="utf-8-sig", newline="") as f:
+            self.assertEqual([r["ma_cau"] for r in csv.DictReader(f)], ids)
+
     def test_evidence_from_raw(self):
-        test = load(EVAL / TEST)
+        for name in (TEST, DEV):
+            with self.subTest(name):
+                self.check_evidence(load(EVAL / name))
+
+    def check_evidence(self, test):
         raw = RAW
         hashes = {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in raw.glob("*.docx")
                   if not p.name.startswith("~$")}
         self.assertEqual(hashes, test["sources_sha256"])
         self.assertEqual(len(hashes), 14)
-        cache = {}
+        cache, texts = {}, {}
         for q in test["questions"]:
             filename = q["document"]["source_filename"]
             self.assertEqual(Path(filename).stem, q["document"]["id"])
@@ -60,6 +84,7 @@ class MigrateTest122Test(unittest.TestCase):
                 with tempfile.TemporaryDirectory() as tmp:
                     structure = build_structure(read_docx(raw / filename, Path(tmp)))
                 cache[filename] = {n["id"]: n for n in structure["nodes"]}
+                texts[filename] = Doc(Path(filename).stem, EXTRACTED).text
             nodes = cache[filename]
             gold = q["gold_evidence"]
             self.assertEqual(q["reference"]["source_node_id"], gold[0]["node_id"])
@@ -68,12 +93,15 @@ class MigrateTest122Test(unittest.TestCase):
             for g in gold:
                 n = nodes[g["node_id"]]
                 self.assertTrue(n["block_ids"])
-                self.assertTrue(set(n["block_ids"]) <= set(g["block_ids"]))
+                self.assertTrue({b for b in n["block_ids"] if texts[filename].get(b, "").strip()}
+                                <= set(g["block_ids"]))
                 prefix = n["id"] + "/"
                 allowed = {b for k, v in nodes.items() if k == n["id"] or k.startswith(prefix)
                            for b in v["block_ids"]}
                 if n["kind"] == "point":
                     allowed.update(nodes[n["parent_id"]]["block_ids"])
+                # Khối rỗng (bảng chữ ký sau khoản cuối) bị bỏ khỏi bằng chứng.
+                allowed = {b for b in allowed if texts[filename].get(b, "").strip()}
                 self.assertEqual(allowed, set(g["block_ids"]), q["id"])
         nd = cache["nghi_dinh_168_2024_nd_cp_tu_hop_nhat.docx"]
         self.assertFalse(any("~" in key for key in nd))

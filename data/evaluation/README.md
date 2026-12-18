@@ -18,6 +18,16 @@ Kết quả chính dùng kho văn bản ngày 17/12/2026 (`data/raw`). Bộ câu
 
 Bảng, hình và báo cáo cho luận văn nằm ở [`docs/thesis_results/bo_test_122/`](../../docs/thesis_results/bo_test_122/).
 
+## Tập dev 30 câu
+
+Tập dev v3 (30 câu, `split_v3.json` trong kho gốc) dùng để chọn cấu hình. Ngày 18/12/2026, tập này được chuyển sang kho 17/12/2026 theo cùng quy tắc với bộ test. Tập dev không dùng chung điều gốc với bộ test. Kết quả trên bộ test hiện tại vẫn dùng cấu hình đã chọn trên tập dev của kho gốc.
+
+| Tệp | Nội dung | Sinh bởi | Trạng thái |
+|---|---|---|---|
+| `reference_questions_dev_30.json` | **Tập dev** trên kho 17/12/2026, có trường `stratum` (`xu_phat` 14, `khac` 16). Viết lại SC-016 (đổi chức danh sang Đội trưởng, khoản 3 Điều 43 NĐ 168, để giữ câu hỏi về ngoại lệ buộc tái xuất) và SC-085 (cấp huyện thành cấp xã, thêm khoản 2 Điều 45) | `reproduce questions` (`migrate_test_122.dev_questions`) | chính |
+| `cau_hoi_dev_30_noi_dung.csv` | Tập dev dạng bảng | như trên | chính |
+| `duyet_dev.md` | Phiếu duyệt 6 câu có thay đổi sau khi đổi kho văn bản, tác giả duyệt ngày 18/12/2026 | — | nhãn người |
+
 ### Chuyển bộ 122 câu từ kho gốc sang kho 17/12/2026
 
 Đầu vào là bộ 122 câu đã duyệt trên kho gốc (`ban_goc_20261210/evaluation/reference_questions_test_122.json`). Mỗi bằng chứng được ánh xạ sang văn bản mới theo mã văn bản và mã nút. Script dừng nếu một bằng chứng trỏ tới nội dung đã bãi bỏ, nằm ngoài văn bản hoặc chunk StrucChunk, làm câu đổi tầng, hoặc câu hỏi chép nguyên văn quá 8 từ của bằng chứng.
@@ -38,6 +48,10 @@ Giữ mã câu, thứ tự, loại và tầng của toàn bộ 122 câu. Giữ c
 | V4-046 | Bổ sung dữ liệu thanh toán điện tử, cập nhật cơ quan và phạm vi dữ liệu đào tạo. | NĐ 151, Điều 12 |
 
 Lưu ý khi trình bày: NĐ 151 và NĐ 168 là bản tự hợp nhất, chưa xác minh hiệu lực từng quy định hay tính đầy đủ. Ở SC-063 (và một phần SC-060), văn bản khác trong kho có đoạn trả lời được câu hỏi nhưng bộ chấm chỉ tính bằng chứng trong văn bản của câu hỏi. Cấu hình hệ thống được chọn trên dev v3 của kho gốc và giữ nguyên.
+
+## Bộ câu hỏi v5 (đang làm)
+
+Thêm 10 câu dev (D5-) và 78 câu test (V5-) trên kho 17/12/2026, để có dev 40 câu và test 200 câu. Bộ này phủ cả 6 văn bản chưa có câu hỏi. Quy trình và trạng thái xem [`scenario_v5/README.md`](scenario_v5/README.md). Nhãn đang chờ tác giả gán nhãn mù 15 câu và duyệt; chưa gộp vào bộ chính.
 
 ## Quá trình xây bộ câu hỏi (trên kho gốc)
 

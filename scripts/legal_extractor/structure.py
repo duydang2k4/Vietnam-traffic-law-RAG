@@ -17,7 +17,9 @@ CONDITION = re.compile(r"\b(?:trường hợp|điều kiện|áp dụng|phải|c
 NOTE = re.compile(r"^\s*(?:ghi\s+chú|chú\s+thích|hướng\s+dẫn|lưu\s+ý)\s*[:.]", re.I)
 QUOTED_PROVISION = re.compile(r"^\s*“\s*(?:Điều\s+\d+|\d+[a-z]?[.)]|[a-zđ]\d*\))", re.I)
 PROMULGATION = re.compile(r"^\s*(?:Luật|Nghị\s+quyết)\s+này\s+được\s+Quốc\s+hội\b.*\bthông\s+qua\b", re.I | re.S)
-SIGNATURE = re.compile(r"\b(?:TM\.\s*CHÍNH\s+PHỦ|CHỦ\s+TỊCH\s+QUỐC\s+HỘI|BỘ\s+TRƯỞNG)\b", re.I)
+# Văn bản hợp nhất của Văn phòng Quốc hội ký "CHỦ NHIỆM" dưới dòng "XÁC THỰC VĂN BẢN HỢP NHẤT".
+SIGNATURE = re.compile(r"\b(?:TM\.\s*CHÍNH\s+PHỦ|CHỦ\s+TỊCH\s+QUỐC\s+HỘI|BỘ\s+TRƯỞNG|XÁC\s+THỰC\s+VĂN\s+BẢN\s+HỢP\s+NHẤT)\b",
+                       re.I)
 MEASUREMENT = re.compile(
     r"(?<!\w)(?:[<>≤≥]\s*)?\d+(?:[.,]\d+)?(?:\s*(?:÷|–|-|đến)\s*\d+(?:[.,]\d+)?)?"
     r"\s*(?:km/h|vòng/phút|lần/phút|mm|cm|km|mét|m|kW|W|cd|dB|Hz|kg|phút|giây)(?!\w)", re.I)
