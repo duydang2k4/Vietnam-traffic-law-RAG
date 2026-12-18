@@ -1,6 +1,8 @@
 # Kết quả thực nghiệm trên bộ test (122 câu, văn bản ngày 17/12/2026)
 
-*Cập nhật 17/12/2026. Đây là bộ kết quả chính của đồ án.*
+*Cập nhật 18/12/2026. Đây là bộ kết quả chính của đồ án.*
+
+*Ngày 18/12/2026 kết quả được chạy lại sau khi sửa hai lỗi tìm thấy khi đọc lại mã, không phải từ kết quả test: thứ tự luật gán nhãn cạnh (3 cạnh NĐ 168 đổi sang nhãn ngoại lệ) và lỗi trích xuất khối xác thực văn bản hợp nhất (VBHN 49, 55). Cấu hình không đổi. Đối chiếu từng câu với lần chạy trước: complete@1000w không đổi ở mọi cấu hình; coverage@1000w chỉ đổi ở một câu (V4-044, StrucKG đầy đủ và biến thể bỏ bước 2: 0 → 0.115). Đây là lần chạy lại hậu kiểm.*
 
 - Bộ câu hỏi: `data/evaluation/reference_questions_test_122.json`.
 - Kết quả từng câu: `data/evaluation/ket_qua/comparison_122.json`. Tạo bằng `python -m scripts.reproduce compare`; lệnh này cần chỉ mục đã dựng (`reproduce index`).
@@ -59,7 +61,7 @@ Bộ test được chia thành **hai tầng**:
 | Naive 100 từ | 0.527 | 0.687 | [0.623; 0.747] | 0.744 | 0.467 | [0.385; 0.557] | 57 |
 | StrucChunk | 0.469 | 0.691 | [0.618; 0.759] | 0.803 | 0.516 | [0.426; 0.607] | 63 |
 | Legal KG | 0.694 | 0.752 | [0.689; 0.814] | 0.824 | 0.598 | [0.508; 0.689] | 73 |
-| **StrucKG** | **0.797** | **0.899** | [0.850; 0.942] | **0.927** | **0.828** | [0.762; 0.893] | **101** |
+| **StrucKG** | **0.797** | **0.899** | [0.851; 0.942] | **0.927** | **0.828** | [0.762; 0.893] | **101** |
 
 **Ý nghĩa:**
 - **Độ phủ:** với 1000 từ ngữ cảnh, StrucKG đưa được khoảng 90% bằng chứng cần thiết vào ngữ cảnh. Baseline mạnh nhất, Legal KG, đạt 75%.
@@ -97,7 +99,7 @@ Ngữ cảnh được xếp đầy theo kiểu tham lam: đơn vị nào không 
 | Naive 100 từ | 0.514 / 0.222 | 0.871 / 0.729 |
 | StrucChunk | 0.597 / 0.349 | 0.791 / 0.695 |
 | Legal KG | 0.625 / 0.397 | 0.887 / 0.814 |
-| StrucKG | **0.869 / 0.825** | **0.930 / 0.831** |
+| StrucKG | **0.871 / 0.825** | **0.930 / 0.831** |
 
 **Ý nghĩa:**
 - **Câu xử phạt là nơi các baseline thất bại.**
@@ -121,9 +123,9 @@ Ngữ cảnh được xếp đầy theo kiểu tham lam: đơn vị nào không 
 
 | So sánh | Cả bộ test (122) | Điều xử phạt (63) | Quy định khác (59) |
 |---|---|---|---|
-| StrucKG − Naive | **+0.212** [0.144; 0.279] | +0.355 [0.261; 0.450] | +0.059 [−0.017; 0.136] |
-| StrucKG − StrucChunk | **+0.207** [0.148; 0.272] | +0.272 [0.190; 0.355] | +0.139 [0.051; 0.237] |
-| StrucKG − Legal KG | **+0.147** [0.090; 0.205] | +0.244 [0.169; 0.321] | +0.043 [−0.034; 0.121] |
+| StrucKG − Naive | **+0.213** [0.146; 0.280] | +0.357 [0.263; 0.451] | +0.059 [−0.017; 0.136] |
+| StrucKG − StrucChunk | **+0.208** [0.149; 0.273] | +0.274 [0.191; 0.357] | +0.139 [0.051; 0.237] |
+| StrucKG − Legal KG | **+0.148** [0.092; 0.205] | +0.246 [0.172; 0.322] | +0.043 [−0.034; 0.121] |
 
 Về complete@1000w (Bảng 3):
 - Trên cả bộ test, StrucKG − Legal KG là +0.230 [0.139; 0.320].
@@ -132,7 +134,7 @@ Về complete@1000w (Bảng 3):
 
 **Ý nghĩa:**
 - **Trên cả bộ test,** StrucKG tốt hơn cả ba baseline có ý nghĩa thống kê, ở cả hai thước đo.
-- **Ở tầng xử phạt,** mức hơn lớn (+0.24 đến +0.36) và KTC cách xa 0.
+- **Ở tầng xử phạt,** mức hơn lớn (+0.25 đến +0.36) và KTC cách xa 0.
 - **Ở tầng quy định khác,** StrucKG không khác Naive và Legal KG một cách có ý nghĩa, vì KTC chứa 0. StrucKG vẫn tốt hơn StrucChunk (+0.139): khi ngân sách có hạn, truy hồi cấp điểm phù hợp hơn dùng cả điều làm đơn vị.
 
 ## 6. Ablation StrucKG (Hình 5, Bảng 4)
@@ -148,20 +150,20 @@ Về complete@1000w (Bảng 3):
 | Biến thể | dev cov@1000w | test cov@1000w | test complete@1000w | Δ test | KTC 95% |
 |---|---:|---:|---:|---:|---|
 | Cấu hình đầy đủ | 0.941 | 0.899 | 0.828 | | |
-| Bỏ mở rộng ngược | 0.714 | 0.770 | 0.582 | −0.128 | [−0.170; −0.087] |
-| Không lọc nhãn cạnh | 0.929 | 0.901 | 0.853 | +0.002 | [−0.023; 0.026] |
+| Bỏ mở rộng ngược | 0.714 | 0.770 | 0.582 | −0.129 | [−0.171; −0.088] |
+| Không lọc nhãn cạnh | 0.929 | 0.901 | 0.853 | +0.002 | [−0.024; 0.024] |
 | Bỏ bước 2 | 0.941 | 0.901 | 0.828 | +0.002 | [0.000; 0.006] |
-| Bỏ mở rộng xuôi | 0.955 | 0.894 | 0.820 | −0.004 | [−0.021; 0.010] |
-| Thêm mở rộng cha | 0.933 | 0.862 | 0.779 | −0.037 | [−0.071; −0.008] |
-| Chỉ dense (bỏ BM25) | 0.924 | 0.904 | 0.820 | +0.005 | [−0.018; 0.032] |
-| Nhúng không breadcrumb | 0.917 | 0.897 | 0.828 | −0.002 | [−0.013; 0.008] |
+| Bỏ mở rộng xuôi | 0.955 | 0.894 | 0.820 | −0.005 | [−0.021; 0.009] |
+| Thêm mở rộng cha | 0.933 | 0.862 | 0.779 | −0.038 | [−0.072; −0.009] |
+| Chỉ dense (bỏ BM25) | 0.924 | 0.904 | 0.820 | +0.004 | [−0.019; 0.031] |
+| Nhúng không breadcrumb | 0.917 | 0.897 | 0.828 | −0.003 | [−0.014; 0.005] |
 
 **Ý nghĩa:**
 - **Mở rộng dẫn chiếu ngược là thành phần cốt lõi.**
-  - Bỏ nó làm giảm 0.128 coverage và 0.246 complete, và KTC cách xa 0.
+  - Bỏ nó làm giảm 0.129 coverage và 0.246 complete, và KTC cách xa 0.
   - Trong số các thành phần của cấu hình chính, đây là thành phần duy nhất có đóng góp dương rõ ràng.
   - Nó giải thích phần lớn mức thắng ở tầng xử phạt (Hình 3).
-- **Mở rộng tới quy định cha gây hại** (−0.037, KTC không chứa 0). Kết quả này xác nhận lựa chọn không đưa nó vào cấu hình chính. Biến thể này kém cấu hình đầy đủ ở 9 câu và tốt hơn ở 3 câu.
+- **Mở rộng tới quy định cha gây hại** (−0.038, KTC không chứa 0). Kết quả này xác nhận lựa chọn không đưa nó vào cấu hình chính. Biến thể này kém cấu hình đầy đủ ở 10 câu và tốt hơn ở 3 câu.
 - **Các thành phần còn lại không có tác dụng đo được trên bộ test:**
   - mở rộng xuôi,
   - lọc nhãn cạnh,
@@ -185,9 +187,9 @@ Về complete@1000w (Bảng 3):
   - Mức thắng không đến từ vài câu ngoại lệ mà trải đều trên khoảng một nửa số câu.
   - Nhiều cột ở mức 0.5–0.67. Mức này tương ứng với việc lấy thêm được một hoặc hai quy định hậu quả (trừ điểm, khắc phục) mà Legal KG bỏ sót.
 - **Tầng quy định khác: 45/59 câu hòa, StrucKG thắng 8 và thua 6.** Ngoài câu xử phạt, hai hệ thống gần như tương đương.
-- **Câu StrucKG thua nặng nhất là hai câu StrucKG không lấy được nhãn nào ở bước truy hồi ban đầu.** Lỗi nằm ở bước này, không ở bước mở rộng.
-  - SC-075 (xe tương tự ô tô, mô tô có phải xe cơ giới không): Legal KG đạt 1.0. Biến thể chỉ dense của StrucKG cũng đạt 1.0, nên ở câu này phần BM25 của truy hồi lai đã kéo sai quy định lên đầu.
-  - V4-044 (cá nhân kinh doanh vận tải tự lái xe quá niên hạn): Legal KG đạt 0.54. Biến thể chỉ dense đạt 0.67, biến thể nhúng không breadcrumb đạt 0.33.
+- **Các câu StrucKG thua nặng nhất bắt nguồn từ bước truy hồi ban đầu, không từ bước mở rộng.**
+  - SC-075 (xe tương tự ô tô, mô tô có phải xe cơ giới không): StrucKG đạt 0, Legal KG đạt 1.0. Biến thể chỉ dense của StrucKG cũng đạt 1.0, nên ở câu này phần BM25 của truy hồi lai đã kéo sai quy định lên đầu.
+  - V4-044 (cá nhân kinh doanh vận tải tự lái xe quá niên hạn): StrucKG đạt 0.115, Legal KG đạt 0.54. Biến thể chỉ dense đạt 0.67, biến thể nhúng không breadcrumb đạt 0.33. Trước khi sửa thứ tự luật nhãn cạnh, StrucKG đạt 0 ở câu này.
 - **Có năm câu xử phạt cả StrucKG lẫn Legal KG đều gần như trượt hoàn toàn** (độ phủ ≤ 0.05). Các câu này gần như không hiện trên hình vì hiệu số bằng hoặc gần 0.
   - V4-005 (tài xế taxi quên bằng lái): cả bốn hệ thống đạt 0.
   - V4-011 (bán xe làm phế liệu không thu hồi đăng ký), V4-014 (người ngồi sau kéo xe đạp), V4-017 và V4-041 (giấy đăng ký xe bị tẩy xóa hoặc làm giả).
@@ -205,7 +207,7 @@ Bộ kết quả trên kho văn bản gốc ngày 10/12/2026 được giữ ở 
 | StrucChunk | 0.722 → 0.691 | 0.541 → 0.516 |
 | Legal KG | 0.783 → 0.752 | 0.623 → 0.598 |
 | StrucKG | 0.901 → 0.899 | 0.820 → 0.828 |
-| StrucKG − Legal KG | +0.119 → +0.147 | +0.197 → +0.230 |
+| StrucKG − Legal KG | +0.119 → +0.148 | +0.197 → +0.230 |
 
 **Ý nghĩa:**
 - **Kết luận chính giữ nguyên:**
@@ -223,7 +225,7 @@ Bộ kết quả trên kho văn bản gốc ngày 10/12/2026 được giữ ở 
 
 ## 9. Kết luận
 
-1. **Kết quả chính:** trên bộ test 122 câu và kho văn bản còn hiệu lực ngày 17/12/2026, StrucKG đạt coverage@1000w 0.899 và complete@1000w 0.828. So với baseline tốt nhất (Legal KG), mức hơn lần lượt là 0.147 và 0.230, đều có ý nghĩa thống kê.
+1. **Kết quả chính:** trên bộ test 122 câu và kho văn bản còn hiệu lực ngày 17/12/2026, StrucKG đạt coverage@1000w 0.899 và complete@1000w 0.828. So với baseline tốt nhất (Legal KG), mức hơn lần lượt là 0.148 và 0.230, đều có ý nghĩa thống kê.
 2. **Mức cải thiện đến từ một cơ chế cụ thể:** mở rộng dẫn chiếu ngược có phân loại cạnh.
    - Cơ chế này có tác dụng ở câu hỏi xử lý vi phạm, nơi hậu quả pháp lý nằm ở quy định khác và dẫn chiếu ngược về hành vi.
    - Với các loại câu khác, StrucKG ngang các baseline.
@@ -243,7 +245,7 @@ Bộ kết quả trên kho văn bản gốc ngày 10/12/2026 được giữ ở 
 - **NĐ 151/2024 và NĐ 168/2024 là bản tác giả tự hợp nhất, không phải VBHN chính thức.** Hai văn bản này chứa quy định gốc của 81/122 câu. Sai sót khi hợp nhất, nếu có, ảnh hưởng đến nhãn của các câu này.
 - **Một số câu có quy định tương đương ở văn bản khác ngoài văn bản chứa nhãn.**
   - Hai trường hợp thực chất là SC-060 (có quy định tương đương ở NĐ 165/2024) và SC-063 (có quy định tương đương ở TT 79/2024).
-  - Bỏ hai câu này, StrucKG − Legal KG trên 120 câu còn lại vẫn là +0.142 [0.084; 0.201] về coverage và +0.233 [0.142; 0.325] về complete.
+  - Bỏ hai câu này, StrucKG − Legal KG trên 120 câu còn lại vẫn là +0.143 [0.084; 0.200] về coverage và +0.233 [0.142; 0.325] về complete.
 - **Những bước sau được làm trên kho gốc và không làm lại trên kho mới:**
   - chọn cấu hình trên tập dev;
   - kiểm chứng nhãn cạnh dẫn chiếu.

@@ -11,7 +11,7 @@ Coverage là tỷ lệ số từ thu hồi trung bình theo từng bằng chứn
 | Tất cả | 122 | Naive 100 từ | 0.687 | 0.467 | 57 |
 | Tất cả | 122 | StrucChunk | 0.691 | 0.516 | 63 |
 | Tất cả | 122 | Legal KG | 0.752 | 0.598 | 73 |
-| Tất cả | 122 | StrucKG | 0.899 | 0.828 | 101 |
+| Tất cả | 122 | StrucKG | 0.900 | 0.828 | 101 |
 | v3 | 62 | Naive 100 từ | 0.668 | 0.435 | 27 |
 | v3 | 62 | StrucChunk | 0.629 | 0.403 | 25 |
 | v3 | 62 | Legal KG | 0.754 | 0.565 | 35 |
@@ -19,11 +19,11 @@ Coverage là tỷ lệ số từ thu hồi trung bình theo từng bằng chứn
 | v4 | 60 | Naive 100 từ | 0.706 | 0.500 | 30 |
 | v4 | 60 | StrucChunk | 0.756 | 0.633 | 38 |
 | v4 | 60 | Legal KG | 0.749 | 0.633 | 38 |
-| v4 | 60 | StrucKG | 0.850 | 0.800 | 48 |
+| v4 | 60 | StrucKG | 0.852 | 0.800 | 48 |
 | Xử phạt | 63 | Naive 100 từ | 0.514 | 0.222 | 14 |
 | Xử phạt | 63 | StrucChunk | 0.597 | 0.349 | 22 |
 | Xử phạt | 63 | Legal KG | 0.625 | 0.397 | 25 |
-| Xử phạt | 63 | StrucKG | 0.869 | 0.825 | 52 |
+| Xử phạt | 63 | StrucKG | 0.871 | 0.825 | 52 |
 | Khác | 59 | Naive 100 từ | 0.871 | 0.729 | 43 |
 | Khác | 59 | StrucChunk | 0.791 | 0.695 | 41 |
 | Khác | 59 | Legal KG | 0.887 | 0.814 | 48 |

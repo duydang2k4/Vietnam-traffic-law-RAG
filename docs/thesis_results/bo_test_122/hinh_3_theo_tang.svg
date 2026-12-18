@@ -240,8 +240,8 @@ z
    <g id="patch_12">
     <path d="M 184.110398 232.339187 
 L 224.692216 232.339187 
-L 224.692216 68.880288 
-L 184.110398 68.880288 
+L 224.692216 68.541708 
+L 184.110398 68.541708 
 z
 " clip-path="url(#p379617447c)" style="fill: #257de0; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
@@ -327,8 +327,8 @@ L 366.72858 53.531328
     </g>
    </g>
    <g id="LineCollection_4">
-    <path d="M 204.401307 84.473778 
-L 204.401307 55.261848 
+    <path d="M 204.401307 83.777808 
+L 204.401307 55.205418 
 " clip-path="url(#p379617447c)" style="fill: none; stroke: #666666"/>
     <path d="M 407.310398 66.942858 
 L 407.310398 49.712898 
@@ -336,13 +336,13 @@ L 407.310398 49.712898
    </g>
    <g id="line2d_21">
     <g clip-path="url(#p379617447c)">
-     <use xlink:href="#m84606bb316" x="204.401307" y="84.473778" style="fill: #1f77b4; stroke: #666666"/>
+     <use xlink:href="#m84606bb316" x="204.401307" y="83.777808" style="fill: #1f77b4; stroke: #666666"/>
      <use xlink:href="#m84606bb316" x="407.310398" y="66.942858" style="fill: #1f77b4; stroke: #666666"/>
     </g>
    </g>
    <g id="line2d_22">
     <g clip-path="url(#p379617447c)">
-     <use xlink:href="#m84606bb316" x="204.401307" y="55.261848" style="fill: #1f77b4; stroke: #666666"/>
+     <use xlink:href="#m84606bb316" x="204.401307" y="55.205418" style="fill: #1f77b4; stroke: #666666"/>
      <use xlink:href="#m84606bb316" x="407.310398" y="49.712898" style="fill: #1f77b4; stroke: #666666"/>
     </g>
    </g>
@@ -375,7 +375,7 @@ L 445.863125 232.339187
     <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="366.72858" y="49.47237" transform="rotate(-0 366.72858 49.47237)">0.887</text>
    </g>
    <g id="text_16">
-    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="204.401307" y="51.20289" transform="rotate(-0 204.401307 51.20289)">0.869</text>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="204.401307" y="51.14646" transform="rotate(-0 204.401307 51.14646)">0.871</text>
    </g>
    <g id="text_17">
     <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="407.310398" y="45.65394" transform="rotate(-0 407.310398 45.65394)">0.930</text>

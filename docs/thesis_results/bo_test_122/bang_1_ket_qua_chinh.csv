@@ -2,4 +2,4 @@
 Naive 100 từ,legal_kg|naive100w|dense|base,0.527,0.687,[0.623; 0.747],0.744,0.467,[0.385; 0.557]
 StrucChunk,strucchunk|article|hybrid|plain,0.469,0.691,[0.618; 0.759],0.803,0.516,[0.426; 0.607]
 Legal KG,legal_kg|point|dense|combined,0.694,0.752,[0.689; 0.814],0.824,0.598,[0.508; 0.689]
-StrucKG (đề xuất),struckg|point|full,0.797,0.899,[0.850; 0.942],0.927,0.828,[0.762; 0.893]
+StrucKG (đề xuất),struckg|point|full,0.797,0.899,[0.851; 0.942],0.927,0.828,[0.762; 0.893]

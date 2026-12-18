@@ -264,7 +264,7 @@ z
    </g>
    <g id="line2d_24">
     <path d="M 78.710331 97.006003 
-L 216.292329 62.550937 
+L 216.292329 62.245123 
 L 353.874326 52.832841 
 " clip-path="url(#pb875f982ad)" style="fill: none; stroke: #257de0; stroke-width: 2; stroke-linecap: square"/>
     <defs>
@@ -282,7 +282,7 @@ z
     </defs>
     <g clip-path="url(#pb875f982ad)">
      <use xlink:href="#m8610971d5d" x="78.710331" y="97.006003" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
-     <use xlink:href="#m8610971d5d" x="216.292329" y="62.550937" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+     <use xlink:href="#m8610971d5d" x="216.292329" y="62.245123" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
      <use xlink:href="#m8610971d5d" x="353.874326" y="52.832841" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
     </g>
    </g>

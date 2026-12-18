@@ -621,8 +621,8 @@ z
    <g id="patch_65">
     <path d="M 631.692375 122.179758 
 L 638.953875 122.179758 
-L 638.953875 151.28587 
-L 631.692375 151.28587 
+L 638.953875 145.096251 
+L 631.692375 145.096251 
 z
 " clip-path="url(#p945e97a178)" style="fill: #f47230"/>
    </g>
@@ -708,9 +708,6 @@ L 644.4 197.653172
     <text style="font-size: 5.5px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(264.599961 93.068584) rotate(-90)">SC-007</text>
    </g>
    <g id="text_29">
-    <text style="font-size: 5.5px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(636.751836 173.186394) rotate(-90)">V4-044</text>
-   </g>
-   <g id="text_30">
     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="63.48" y="40.706344" transform="rotate(-0 63.48 40.706344)">Câu từ điều xử phạt (n = 63): StrucKG hơn 31 câu, Legal KG hơn 3 câu, bằng nhau 29 câu</text>
    </g>
   </g>
@@ -736,7 +733,7 @@ L 644.4 352.476167
        <use xlink:href="#mf12bafba3a" x="63.48" y="352.476167" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
       </g>
      </g>
-     <g id="text_31">
+     <g id="text_30">
       <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #666666" x="56.48" y="356.274996" transform="rotate(-0 56.48 356.274996)">−1.0</text>
      </g>
     </g>
@@ -751,7 +748,7 @@ L 644.4 325.521377
        <use xlink:href="#mf12bafba3a" x="63.48" y="325.521377" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
       </g>
      </g>
-     <g id="text_32">
+     <g id="text_31">
       <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #666666" x="56.48" y="329.320205" transform="rotate(-0 56.48 329.320205)">−0.5</text>
      </g>
     </g>
@@ -766,7 +763,7 @@ L 644.4 298.566586
        <use xlink:href="#mf12bafba3a" x="63.48" y="298.566586" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
       </g>
      </g>
-     <g id="text_33">
+     <g id="text_32">
       <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #666666" x="56.48" y="302.365414" transform="rotate(-0 56.48 302.365414)">0.0</text>
      </g>
     </g>
@@ -781,7 +778,7 @@ L 644.4 271.611795
        <use xlink:href="#mf12bafba3a" x="63.48" y="271.611795" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
       </g>
      </g>
-     <g id="text_34">
+     <g id="text_33">
       <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #666666" x="56.48" y="275.410623" transform="rotate(-0 56.48 275.410623)">0.5</text>
      </g>
     </g>
@@ -796,11 +793,11 @@ L 644.4 244.657004
        <use xlink:href="#mf12bafba3a" x="63.48" y="244.657004" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
       </g>
      </g>
-     <g id="text_35">
+     <g id="text_34">
       <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #666666" x="56.48" y="248.455833" transform="rotate(-0 56.48 248.455833)">1.0</text>
      </g>
     </g>
-    <g id="text_36">
+    <g id="text_35">
      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="25.794844" y="298.566586" transform="rotate(-90 25.794844 298.566586)">Δ coverage@1000w</text>
     </g>
    </g>
@@ -1291,35 +1288,35 @@ L 63.48 223.093172
 L 644.4 374.04 
 " style="fill: none; stroke: #666666; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
-   <g id="text_37">
+   <g id="text_36">
     <text style="font-size: 5.5px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(74.590711 242.500621) rotate(-90)">V4-039</text>
    </g>
-   <g id="text_38">
+   <g id="text_37">
     <text style="font-size: 5.5px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(84.272711 242.500621) rotate(-90)">V4-036</text>
    </g>
-   <g id="text_39">
+   <g id="text_38">
     <text style="font-size: 5.5px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(93.954711 242.500621) rotate(-90)">SC-063</text>
    </g>
-   <g id="text_40">
+   <g id="text_39">
     <text style="font-size: 5.5px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(103.636711 269.455412) rotate(-90)">SC-070</text>
    </g>
-   <g id="text_41">
+   <g id="text_40">
     <text style="font-size: 5.5px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(113.318711 269.455412) rotate(-90)">SC-020</text>
    </g>
-   <g id="text_42">
+   <g id="text_41">
     <text style="font-size: 5.5px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(626.464711 347.492369) rotate(-90)">SC-072</text>
    </g>
-   <g id="text_43">
+   <g id="text_42">
     <text style="font-size: 5.5px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(636.146711 374.44716) rotate(-90)">SC-075</text>
    </g>
-   <g id="text_44">
+   <g id="text_43">
     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="63.48" y="217.093172" transform="rotate(-0 63.48 217.093172)">Câu từ quy định khác (n = 59): StrucKG hơn 8 câu, Legal KG hơn 6 câu, bằng nhau 45 câu</text>
    </g>
   </g>
-  <g id="text_45">
+  <g id="text_44">
    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="7.2" y="396" transform="rotate(-0 7.2 396)">Mỗi cột là một câu, xếp giảm dần. Cột xanh: StrucKG phủ nhiều hơn; cột cam: Legal KG phủ nhiều hơn. Nhãn: mã câu với |Δ| ≥ 0.5.</text>
   </g>
-  <g id="text_46">
+  <g id="text_45">
    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="7.2" y="15.6625" transform="rotate(-0 7.2 15.6625)">Hiệu số từng câu StrucKG − Legal KG, bộ test (n = 122)</text>
   </g>
  </g>
