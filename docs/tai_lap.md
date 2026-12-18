@@ -18,9 +18,9 @@ reference_questions_test_200.json và bốn tệp CSV
   │ compare    4 hệ thống, các biến thể Legal KG/StrucChunk, 8 biến thể ablation StrucKG                   [GPU]
   ▼
 data/evaluation/ket_qua/comparison_122.json   (kết quả từng câu)
-  │ report     ket_qua.md, bảng/hình (docs/thesis_results/bo_test_122), sơ đồ (docs/so_do_kien_truc), đồng bộ thesis/
+  │ report     ket_qua.md, bảng/hình (docs/thesis_results/bo_test_122, bo_test_200), sơ đồ (docs/so_do_kien_truc), đồng bộ thesis/
   ▼
-data/evaluation/ket_qua/ket_qua.md, docs/thesis_results/bo_test_122/, thesis/Hinh_ve/, thesis/Bang/
+data/evaluation/ket_qua/ket_qua.md, docs/thesis_results/bo_test_122/, docs/thesis_results/bo_test_200/, thesis/Hinh_ve/, thesis/Bang/
 ```
 
 | Bước | Thời gian (GTX 1650 4 GB) | Ghi vào | Ghi chú |

@@ -14,8 +14,9 @@ Các bước, theo thứ tự (chi tiết và thời gian chạy: ``docs/tai_lap
              reference_questions_test_200.json và hai CSV.
   compare    Chạy 4 hệ thống, các biến thể và ablation trên 122 câu, cấu hình chọn trên dev v3 của kho gốc.
              Cần chỉ mục; GPU 4 GB: khoảng 3 phút. --results-dir để ghi ra thư mục khác.
-  report     Bảng tổng hợp data/evaluation/ket_qua/ket_qua.md, bảng và hình docs/thesis_results/bo_test_122,
-             sơ đồ kiến trúc, đồng bộ sang thesis/.
+  report     Bảng tổng hợp data/evaluation/ket_qua/ket_qua.md, bảng và hình docs/thesis_results/bo_test_122
+             và docs/thesis_results/bo_test_200 (từ comparison_200.json, chạy một lần theo
+             scenario_v5/preregistration.md), sơ đồ kiến trúc, đồng bộ sang thesis/.
   check      Kiểm thử đơn vị, kiểm tra thesis/ đã đồng bộ, liệt kê tệp kết quả khác bản đã commit.
   all        extract questions report check (không gồm index và compare vì cần GPU).
 
@@ -86,6 +87,7 @@ def commands(stage: str, args) -> list:
                 ["scripts.evaluation.scenario_v4.make_figures", "--questions", str(QUESTIONS),
                  "--results", str(RESULTS / migrate.COMPARISON), "--dev", str(DEV_REPORT),
                  "--dev-label", "Tập dev v3 (n = 30, kho gốc)", "--output", str(FIGURES)],
+                ["scripts.evaluation.scenario_v5.report_200"],
                 ["scripts.evaluation.make_architecture_diagrams"],
                 ["scripts.sync_thesis_assets"]]
     if stage == "check":

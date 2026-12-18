@@ -58,6 +58,10 @@ Thêm 10 câu dev (D5-) và 78 câu test (V5-) trên kho 17/12/2026, phủ cả 
 | `reference_questions_dev_40.json` | **Tập dev 40 câu**: 30 câu của `reference_questions_dev_30.json` và 10 câu D5- (`xu_phat` 16, `khac` 24) | `reproduce questions` (`scripts.evaluation.scenario_v5.merge_sets`) | chính |
 | `reference_questions_test_200.json` | **Bộ test 200 câu**: 122 câu của `reference_questions_test_122.json` (hậu kiểm) và 78 câu V5- (`xu_phat` 93, `khac` 107). Khi báo cáo tách riêng 122 câu, 78 câu mới và 200 câu | như trên | chính |
 | `cau_hoi_dev_40_noi_dung.csv`, `cau_hoi_test_200_noi_dung.csv` | Hai bộ trên dạng bảng | như trên | chính |
+| `ket_qua/comparison_dev_40.json` | Kết quả từng câu trên dev 40 của mọi cấu hình, dùng để chọn cấu hình (Sửa đổi 1 của `scenario_v5/preregistration.md`); giữ `struckg\|point\|full` | `compare_strucchunk_legal_kg --questions reference_questions_dev_40.json` | chính |
+| `ket_qua/comparison_200.json` | Kết quả từng câu trên test 200, **chạy một lần** từ commit đóng băng `8e08608`; không chạy lại để tinh chỉnh | `compare_strucchunk_legal_kg --questions reference_questions_test_200.json` | chính |
+
+Bảng, hình và báo cáo cho bộ 200 câu nằm ở [`docs/thesis_results/bo_test_200/`](../../docs/thesis_results/bo_test_200/) (`reproduce report`, `scripts.evaluation.scenario_v5.report_200`).
 
 ## Quá trình xây bộ câu hỏi (trên kho gốc)
 

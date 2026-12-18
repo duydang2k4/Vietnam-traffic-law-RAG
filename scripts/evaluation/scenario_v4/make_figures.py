@@ -1,11 +1,11 @@
-"""Bảng và hình cho bộ test 122 câu (``reference_questions_test_122.json``).
+"""Bảng và hình cho một bộ test (mặc định bộ 122 câu ``reference_questions_test_122.json``; cũng dùng cho bộ 200 câu).
 
     python -m scripts.evaluation.scenario_v4.make_figures [--questions …] [--results …] [--output …]
 
 Mặc định vẽ cho kho gốc ngày 10/12/2026 (``data/ban_goc_20261210``). Bộ chính dùng
 ``python -m scripts.reproduce report``, truyền bộ câu hỏi và kết quả của kho mới.
 Chỉ đọc kết quả từng câu đã ghi (comparison_*.json); không chạy lại truy hồi.
-Mọi hình/bảng tính trên bộ test 122 câu và hai tầng của nó (trường ``stratum`` trong tệp câu hỏi).
+Mọi hình/bảng tính trên bộ test và hai tầng của nó (trường ``stratum`` trong tệp câu hỏi).
 Tập dev chỉ xuất hiện ở hình ablation (là tập đã dùng để chọn cấu hình).
 """
 from __future__ import annotations
@@ -18,7 +18,7 @@ from pathlib import Path
 from ..compare_strucchunk_legal_kg import bootstrap_indices, confidence_intervals, paired_difference, summarize
 from ..make_thesis_figures import (ABLATIONS, BUDGETS, COLORS, GRID, MARKERS, NAMES, SYSTEMS, TEXT, TEXT2, plt,
                                    save)
-from .report import SEED, rows
+from .report import FIELD, SEED, rows
 
 ROOT = Path(__file__).resolve().parents[3]
 EVAL = ROOT / "data/ban_goc_20261210/evaluation"
@@ -30,6 +30,8 @@ STRATA = {"xu_phat": "Câu từ điều xử phạt", "khac": "Câu từ quy đ�
 TEST = EVAL / "reference_questions_test_122.json"
 RESULTS = ("comparison_v3_test.json", "comparison_v4.json")  # kết quả từng câu của bộ test
 RESAMPLES = 2000
+# Ứng viên tinh chỉnh v5 (scenario_v5/preregistration.md, Sửa đổi 1); chỉ vẽ khi có trong cả kết quả test và dev.
+EXTRA_ABLATIONS = {"no_other_reverse": "Không đi cạnh ngược nhãn other", "wide_competence": "Mở rộng mẫu câu hỏi thẩm quyền"}
 
 
 def load(path: Path) -> dict:
@@ -44,6 +46,13 @@ class Data:
         self.dev = load(dev)
         self.dev_label = dev_label
         self.results = [load(path) for path in (results or [CMP / name for name in RESULTS])]
+        self.n = len(self.stratum)
+
+    def ablations(self) -> dict[str, str]:
+        """Biến thể ablation có trong mọi tệp kết quả và kết quả dev."""
+        has = lambda res, k: f"struckg|point|{k}|{FIELD}" in res["per_question"]
+        return {k: v for k, v in {**ABLATIONS, **EXTRA_ABLATIONS}.items()
+                if all(has(res, k) for res in [*self.results, self.dev])}
 
     def get(self, part: str, key: str) -> list[dict]:
         """part: test | test_xu_phat | test_khac | dev; rows sorted by id."""
@@ -92,7 +101,7 @@ def fig_main(D: Data, out: Path) -> None:
         ax.set_ylim(0, 1.12)
         ax.grid(axis="x", visible=False)
     axes[0].set_ylabel("Trung bình trên câu hỏi")
-    fig.text(0.0, -0.04, "Bộ test n = 122 câu; ngân sách 1000 từ; "
+    fig.text(0.0, -0.04, f"Bộ test n = {D.n} câu; ngân sách 1000 từ; "
              "thanh lỗi: khoảng tin cậy 95% (bootstrap 2000 lần).", fontsize=8, color=TEXT2)
     save(fig, out, "hinh_1_ket_qua_chinh")
 
@@ -118,7 +127,7 @@ def fig_budget(D: Data, out: Path) -> None:
     ax.set_ylim(0.4, 1.02)
     ax.set_xlabel("Ngân sách ngữ cảnh (từ)")
     ax.set_ylabel("coverage")
-    ax.set_title("Độ phủ theo ngân sách ngữ cảnh, bộ test (n = 122)", fontsize=10, color=TEXT, loc="left")
+    ax.set_title(f"Độ phủ theo ngân sách ngữ cảnh, bộ test (n = {D.n})", fontsize=10, color=TEXT, loc="left")
     save(fig, out, "hinh_2_theo_ngan_sach")
 
 
@@ -137,13 +146,13 @@ def fig_strata(D: Data, out: Path) -> None:
     ax.set_ylabel("coverage@1000w")
     ax.grid(axis="x", visible=False)
     ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.2), ncol=4, fontsize=8.5, frameon=False)
-    ax.set_title("coverage@1000w theo tầng câu hỏi, bộ test (n = 122)", fontsize=10, color=TEXT, loc="left")
+    ax.set_title(f"coverage@1000w theo tầng câu hỏi, bộ test (n = {D.n})", fontsize=10, color=TEXT, loc="left")
     save(fig, out, "hinh_3_theo_tang")
 
 
 def fig_diffs(D: Data, out: Path) -> None:
     n = {k: len(D.get(f"test_{k}", CONFIG["struckg"])) for k in STRATA}
-    parts = [("test", "Cả bộ test (122)"), ("test_xu_phat", f"Điều xử phạt ({n['xu_phat']})"),
+    parts = [("test", f"Cả bộ test ({D.n})"), ("test_xu_phat", f"Điều xử phạt ({n['xu_phat']})"),
              ("test_khac", f"Quy định khác ({n['khac']})")]
     fig, ax = plt.subplots(figsize=(8, 4.2))
     y, ticks, labels = 0, [], []
@@ -177,9 +186,10 @@ def fig_diffs(D: Data, out: Path) -> None:
 
 
 def fig_ablation(D: Data, out: Path) -> None:
-    keys = list(ABLATIONS)
+    names = D.ablations()
+    keys = list(names)
     full = CONFIG["struckg"]
-    fig, ax = plt.subplots(figsize=(8.2, 4.3))
+    fig, ax = plt.subplots(figsize=(8.2, 4.3 + 0.35 * max(0, len(keys) - len(ABLATIONS))))
     ys = list(range(len(keys)))[::-1]
     for y, k in zip(ys, keys):
         var = f"struckg|point|{k}"
@@ -190,11 +200,11 @@ def fig_ablation(D: Data, out: Path) -> None:
         ax.scatter([dd["diff"]], [y], s=90, facecolor="white", edgecolor=TEXT2, linewidth=1.6, marker="s", zorder=2,
                    label=D.dev_label if y == ys[0] else None)
         ax.scatter([dg["diff"]], [y], s=55, color=COLORS["struckg"], edgecolor="white", linewidth=1.2, zorder=3,
-                   label="Bộ test (n = 122), KTC 95%" if y == ys[0] else None)
+                   label=f"Bộ test (n = {D.n}), KTC 95%" if y == ys[0] else None)
         ax.text(0.17, y, f"test {dg['diff']:+.3f} [{lo:+.3f}; {hi:+.3f}] · dev {dd['diff']:+.3f}",
                 va="center", fontsize=7.8, color=TEXT)
     ax.axvline(0, color=TEXT2, linewidth=1)
-    ax.set_yticks(ys, [ABLATIONS[k] for k in keys])
+    ax.set_yticks(ys, [names[k] for k in keys])
     ax.set_xlim(-0.26, 0.16)
     ax.set_xlabel("Chênh lệch coverage@1000w so với cấu hình đầy đủ")
     ax.grid(axis="y", visible=False)
@@ -230,7 +240,7 @@ def fig_questions(D: Data, out: Path) -> None:
     axes[1].set_ylabel("Δ coverage@1000w")
     fig.text(0.0, -0.02, "Mỗi cột là một câu, xếp giảm dần. Cột xanh: StrucKG phủ nhiều hơn; cột cam: Legal KG phủ "
              "nhiều hơn. Nhãn: mã câu với |Δ| ≥ 0.5.", fontsize=7.5, color=TEXT2)
-    fig.suptitle("Hiệu số từng câu StrucKG − Legal KG, bộ test (n = 122)", x=0.0, ha="left", fontsize=10, color=TEXT)
+    fig.suptitle(f"Hiệu số từng câu StrucKG − Legal KG, bộ test (n = {D.n})", x=0.0, ha="left", fontsize=10, color=TEXT)
     fig.tight_layout()
     save(fig, out, "hinh_6_tung_cau")
 
@@ -270,9 +280,10 @@ def tables(D: Data, out: Path) -> dict:
     write_csv(out, "bang_3_hieu_so_cap", ["So sánh", "Phạm vi", "Δ cov@1000w", "KTC 95%", "P(Δ ≤ 0)",
                                           "Δ complete@1000w", "KTC 95%"], body)
     body = []
-    for k in ["full", *ABLATIONS]:
+    names = D.ablations()
+    for k in ["full", *names]:
         key = f"struckg|point|{k}"
-        row = [ABLATIONS.get(k, "Cấu hình đầy đủ"), k]
+        row = [names.get(k, "Cấu hình đầy đủ"), k]
         row += [f"{D.summary(p, key)[m]:.3f}" for p in ("dev", "test") for m in ("coverage@1000w", "complete@1000w")]
         if k != "full":
             d = D.diff("test", key, CONFIG["struckg"])
@@ -288,7 +299,7 @@ def tables(D: Data, out: Path) -> dict:
 def main(argv=None) -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--questions", type=Path, default=TEST)
-    parser.add_argument("--results", type=Path, nargs="+", help="Các tệp comparison_*.json phủ đủ 122 câu.")
+    parser.add_argument("--results", type=Path, nargs="+", help="Các tệp comparison_*.json phủ đủ bộ câu hỏi.")
     parser.add_argument("--dev", type=Path, default=CMP / "comparison_v3_dev.json", help="Kết quả dev cho hình ablation.")
     parser.add_argument("--dev-label", default="Tập dev (n = 30)")
     parser.add_argument("--output", type=Path, default=ROOT / "docs/thesis_results/ban_goc_20261210/bo_test_gop_122")

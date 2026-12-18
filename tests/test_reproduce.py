@@ -33,6 +33,9 @@ class ReproduceTests(unittest.TestCase):
         self.assertEqual(index[0][index[0].index("--batch-size") + 1], "1")
         self.assertTrue(all(step[step.index("--batch-size") + 1] == "2" for step in index[1:]))
 
+    def test_report_includes_test_200(self):
+        self.assertIn(["scripts.evaluation.scenario_v5.report_200"], reproduce.commands("report", args()))
+
     def test_dry_run_executes_nothing(self):
         out = io.StringIO()
         with mock.patch.object(reproduce.subprocess, "run") as run, \

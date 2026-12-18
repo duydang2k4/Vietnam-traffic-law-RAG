@@ -28,5 +28,8 @@ thesis/**/*.ist
 thesis/**/*.acn
 thesis/**/*.acr
 thesis/**/*.alg
+thesis/**/*.run.xml
+thesis/**/*-blx.bib
+thesis/**/*.bcf
 thesis/DoAn.pdf
 
