@@ -156,3 +156,8 @@ Chạy mọi hệ thống và biến thể trên dev 40 (`data/evaluation/ket_qu
 | `wide_competence` | 0.943 | 0.000 | [0.000; 0.000] | 0 / 0 | không |
 
 Không ứng viên nào đạt, nên cấu hình đóng băng là `struckg|point|full`, không đổi so với cấu hình chọn trên dev v3 của kho gốc. Ba ứng viên vẫn chạy và báo cáo trên test 200 như biến thể ablation.
+
+### Đóng băng và chạy test (18/12/2026)
+
+- Bước 3: mã và cấu hình đóng băng ở commit `8e08608` (cấu hình `struckg|point|full`).
+- Bước 4: chạy test 200 câu một lần từ commit đó → `data/evaluation/ket_qua/comparison_200.json`. Phần 122 câu trong lần chạy này trùng từng câu với `comparison_122.json` (0 chênh lệch ở coverage@1000w và complete@1000w).
