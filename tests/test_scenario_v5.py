@@ -5,10 +5,10 @@ import unittest
 from collections import Counter
 from pathlib import Path
 
-from scripts.evaluation.migrate_test_122 import DEV, EVAL, TEST, load
+from scripts.evaluation.migrate_test_122 import DEV, EVAL, TEST, load, sources
 from scripts.evaluation.scenario_v3.build_candidates import article_of
 from scripts.evaluation.scenario_v3.build_questions import NUMBERED, longest_common_run, words
-from scripts.evaluation.scenario_v5 import blind_agreement, build_reference, sample_seeds
+from scripts.evaluation.scenario_v5 import blind_agreement, build_reference, merge_sets, sample_seeds
 from scripts.evaluation.scenario_v5.check_questions import blind_ids
 
 OUT = EVAL / "scenario_v5"
@@ -83,6 +83,13 @@ class ScenarioV5Test(unittest.TestCase):
         result = blind_agreement.compare(blind, self.gold)
         saved = load(OUT / "blind_agreement.json")
         self.assertEqual({k: saved[k] for k in result}, result)
+
+    def test_merged_sets(self):
+        dev40, test200 = merge_sets.merge(load(EVAL / TEST), load(EVAL / DEV), load(OUT / "reference_questions_v5.json"),
+                                          sources())
+        self.assertEqual(load(EVAL / merge_sets.DEV_40), dev40)
+        self.assertEqual(load(EVAL / merge_sets.TEST_200), test200)
+        self.assertEqual([q["id"] for q in test200["questions"][:122]], [q["id"] for q in load(EVAL / TEST)["questions"]])
 
 
 if __name__ == "__main__":

@@ -41,6 +41,7 @@ class ReproduceTests(unittest.TestCase):
         run.assert_not_called()
         questions.assert_not_called()
         self.assertIn("migrate_test_122.questions()", out.getvalue())
+        self.assertIn("scenario_v5.merge_sets.main()", out.getvalue())
 
     def test_diff_results(self):
         with tempfile.TemporaryDirectory() as tmp:

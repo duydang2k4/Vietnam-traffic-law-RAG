@@ -49,9 +49,15 @@ Giữ mã câu, thứ tự, loại và tầng của toàn bộ 122 câu. Giữ c
 
 Lưu ý khi trình bày: NĐ 151 và NĐ 168 là bản tự hợp nhất, chưa xác minh hiệu lực từng quy định hay tính đầy đủ. Ở SC-063 (và một phần SC-060), văn bản khác trong kho có đoạn trả lời được câu hỏi nhưng bộ chấm chỉ tính bằng chứng trong văn bản của câu hỏi. Cấu hình hệ thống được chọn trên dev v3 của kho gốc và giữ nguyên.
 
-## Bộ câu hỏi v5 (đang làm)
+## Tập dev 40 câu và bộ test 200 câu (bộ v5)
 
-Thêm 10 câu dev (D5-) và 78 câu test (V5-) trên kho 17/12/2026, để có dev 40 câu và test 200 câu. Bộ này phủ cả 6 văn bản chưa có câu hỏi. Quy trình và trạng thái xem [`scenario_v5/README.md`](scenario_v5/README.md). Nhãn đang chờ tác giả gán nhãn mù 15 câu và duyệt; chưa gộp vào bộ chính.
+Thêm 10 câu dev (D5-) và 78 câu test (V5-) trên kho 17/12/2026, phủ cả 6 văn bản chưa có câu hỏi. Tác giả gán nhãn mù 15 câu rồi duyệt cả 88 câu ngày 18/12/2026. Quy trình, quyết định duyệt và độ đồng thuận mù xem [`scenario_v5/README.md`](scenario_v5/README.md); kế hoạch tinh chỉnh và chạy xem [`scenario_v5/preregistration.md`](scenario_v5/preregistration.md). Mã câu, tầng và nhãn giữ nguyên khi gộp; dev và test không dùng chung điều gốc.
+
+| Tệp | Nội dung | Sinh bởi | Trạng thái |
+|---|---|---|---|
+| `reference_questions_dev_40.json` | **Tập dev 40 câu**: 30 câu của `reference_questions_dev_30.json` và 10 câu D5- (`xu_phat` 16, `khac` 24) | `reproduce questions` (`scripts.evaluation.scenario_v5.merge_sets`) | chính |
+| `reference_questions_test_200.json` | **Bộ test 200 câu**: 122 câu của `reference_questions_test_122.json` (hậu kiểm) và 78 câu V5- (`xu_phat` 93, `khac` 107). Khi báo cáo tách riêng 122 câu, 78 câu mới và 200 câu | như trên | chính |
+| `cau_hoi_dev_40_noi_dung.csv`, `cau_hoi_test_200_noi_dung.csv` | Hai bộ trên dạng bảng | như trên | chính |
 
 ## Quá trình xây bộ câu hỏi (trên kho gốc)
 

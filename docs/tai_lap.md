@@ -10,9 +10,11 @@ data/extracted, data/strucchunks, data/legal_kg (đồ thị + corpus)
   │ index      BM25 + BGE-M3 cho StrucChunk; dense Legal KG cấp point và naive100w; nhúng breadcrumb StrucKG   [GPU]
   ▼
 data/retrieval_index, data/legal_kg/dense-*
-  │ questions  chuyển bộ test 122 câu và tập dev 30 câu của kho gốc sang kho mới (scripts.evaluation.migrate_test_122)
+  │ questions  chuyển bộ test 122 câu và tập dev 30 câu của kho gốc sang kho mới (scripts.evaluation.migrate_test_122),
+  │            rồi gộp với bộ v5 đã duyệt thành dev 40 / test 200 (scripts.evaluation.scenario_v5.merge_sets)
   ▼
-data/evaluation/reference_questions_test_122.json, reference_questions_dev_30.json và hai tệp CSV
+data/evaluation/reference_questions_test_122.json, reference_questions_dev_30.json, reference_questions_dev_40.json,
+reference_questions_test_200.json và bốn tệp CSV
   │ compare    4 hệ thống, các biến thể Legal KG/StrucChunk, 8 biến thể ablation StrucKG                   [GPU]
   ▼
 data/evaluation/ket_qua/comparison_122.json   (kết quả từng câu)
@@ -86,6 +88,7 @@ Các bước sau cần người hoặc là quyết định một lần; kết qu
 | Viết câu hỏi v4, gán nhãn mù, duyệt | `check_questions` → `blind_labelling.md`; `gold.json`, `review.md` (người dùng duyệt 10/12/2026) |
 | Mẫu kiểm chứng nhãn cạnh | `python -m scripts.struckg.edge_sample sample` (mẫu 1), `… sample --output data/evaluation/edge_labels_v2 --exclude-sample data/evaluation/edge_labels/sample.json --per-label 5 --seed edges-v2` (mẫu 2); chấm: `… score [--output …] --score-name score_classifier_v3.json` |
 | Chuyển bộ 122 câu sang kho mới | câu viết lại và bằng chứng thay thế khai báo trong `QUESTIONS`, `REPLACEMENTS`, `ROLES` của `migrate_test_122.py`; tác giả duyệt 24 câu rủi ro (`duyet.md`, 17/12/2026) |
+| Bộ v5 (10 dev, 78 test) | `scenario_v5.sample_seeds` (seed `v5-2026-12-18`) → `seeds.json`; `check_questions` → `blind_labelling.md`; `build_reference` → `review.md`, `reference_questions_v5.json` (tác giả duyệt 18/12/2026); `blind_agreement` → `blind_agreement.json`; gộp: bước `questions` |
 | Xuất CSV test v3, độ khớp nhãn mù | thủ công (`cau_hoi_test_v3*.csv`, `blind_agreement.json`) |
 
 ## Môi trường

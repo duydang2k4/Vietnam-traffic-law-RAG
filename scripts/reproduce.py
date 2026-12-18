@@ -9,7 +9,9 @@ Các bước, theo thứ tự (chi tiết và thời gian chạy: ``docs/tai_lap
   index      Chỉ mục BM25/BGE-M3 của StrucChunk, chỉ mục dense Legal KG cấp point và naive100w, chỉ mục
              nhúng breadcrumb của StrucKG. Cần model BGE-M3 (thêm --download-model nếu chưa có).
   questions  Chuyển bộ test 122 câu và tập dev 30 câu đã duyệt của kho gốc sang kho mới:
-             reference_questions_test_122.json, reference_questions_dev_30.json và hai CSV trong data/evaluation.
+             reference_questions_test_122.json, reference_questions_dev_30.json và hai CSV trong data/evaluation;
+             rồi gộp với bộ v5 đã duyệt (data/evaluation/scenario_v5) thành reference_questions_dev_40.json,
+             reference_questions_test_200.json và hai CSV.
   compare    Chạy 4 hệ thống, các biến thể và ablation trên 122 câu, cấu hình chọn trên dev v3 của kho gốc.
              Cần chỉ mục; GPU 4 GB: khoảng 3 phút. --results-dir để ghi ra thư mục khác.
   report     Bảng tổng hợp data/evaluation/ket_qua/ket_qua.md, bảng và hình docs/thesis_results/bo_test_122,
@@ -33,6 +35,7 @@ import sys
 from pathlib import Path
 
 from .evaluation import migrate_test_122 as migrate
+from .evaluation.scenario_v5 import merge_sets
 
 ROOT = Path(__file__).resolve().parents[1]
 RAW = Path("data/raw")
@@ -68,7 +71,8 @@ def commands(stage: str, args) -> list:
                    "--backend", "sentence-transformers", *bs, *dl] for level in KG_LEVELS),
                 ["scripts.struckg", "index-contextual", "--kg-dir", str(LEGAL_KG), *bs]]
     if stage == "questions":
-        return [("migrate_test_122.questions()", migrate.questions)]
+        return [("migrate_test_122.questions()", migrate.questions),
+                ("scenario_v5.merge_sets.main()", merge_sets.main)]
     if stage == "compare":
         target = Path(args.results_dir) / migrate.COMPARISON
         return [("migrate_test_122.check_sources()", migrate.check_sources),

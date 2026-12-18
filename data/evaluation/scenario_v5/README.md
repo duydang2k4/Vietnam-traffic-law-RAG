@@ -20,7 +20,7 @@ Bộ 122 và tập 30 giữ nguyên. 78 câu test mới là phần duy nhất ch
 | 5. Kiểm tra nhãn, phiếu duyệt | `python -m scripts.evaluation.scenario_v5.build_reference` → `review.md`, `reference_questions_v5.json` | |
 | 6. Tác giả gán nhãn mù 15 câu, rồi duyệt 88 câu | `blind_labelling.md`, `review.md` | xong 18/12/2026 |
 | 7. Áp quyết định duyệt, độ đồng thuận mù | `gold.json`, `questions_draft.json`; `python -m scripts.evaluation.scenario_v5.blind_agreement` → `blind_agreement.json` | `label_status` = `author_reviewed_2026-12-18` |
-| 8. Gộp vào dev 40 / test 200 | — | sau bước 7 |
+| 8. Gộp vào dev 40 / test 200 | `python -m scripts.evaluation.scenario_v5.merge_sets` (cũng chạy trong `reproduce questions`) → `../reference_questions_dev_40.json`, `../reference_questions_test_200.json` | xong 18/12/2026 |
 
 ### Lấy mẫu
 
