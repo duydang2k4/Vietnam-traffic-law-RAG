@@ -1,17 +1,211 @@
 \documentclass[../DoAn.tex]{subfiles}
 \begin{document}
 
-\textcolor{red}{Chú ý: Chương này là không bắt buộc. Nếu nghiên cứu chỉ có đánh giá thực nghiệm mà không có phần thích lý thuyết thì sinh viên không cần trình bày chương này.} 
+Chương~\ref{chap:de-xuat} đã mô tả StrucKG. Chương này phân tích phương pháp trên chính kho văn bản, tách khỏi phần đánh giá bằng bộ câu hỏi ở Chương~\ref{chap:thuc-nghiem}. Các phân tích dùng kho 13 văn bản, đồ thị dẫn chiếu và mã mở rộng của StrucKG, không dùng câu hỏi kiểm thử hay kết quả truy hồi nào; riêng phép đo thời gian ở Mục~\ref{sec:pt-phuc-tap} dùng các câu hỏi của tập phát triển. Phân tích được hoàn thiện sau khi đã có kết quả thực nghiệm, nên mục đích của chương là giải thích vì sao phương pháp có tác dụng ở đâu, không phải dự đoán trước kết quả. Mục~\ref{sec:pt-ngan-sach} so sánh chi phí ngân sách của các loại đơn vị truy hồi. Mục~\ref{sec:pt-pham-vi} xác định phần quy định mà mở rộng xuôi và mở rộng ngược với tới được. Mục~\ref{sec:pt-bo-loc} phân tích bộ lọc nhãn cạnh, Mục~\ref{sec:pt-tin-cay} đánh giá độ tin cậy của luật gán nhãn, và Mục~\ref{sec:pt-phuc-tap} phân tích độ phức tạp tính toán.
 
-\section{Tên của kết quả phân tích số 1}
+\section{Đơn vị truy hồi và ngân sách ngữ cảnh}
+\label{sec:pt-ngan-sach}
 
-Nếu đồ án có phần phân tích lý thuyết thì sinh viên trình bày ở chương này. 
+Chi phí của một đơn vị là số từ nó chiếm trong ngữ cảnh. Chương này tính chi phí giống bộ đánh giá ở Chương~\ref{chap:thuc-nghiem}: chỉ đếm từ của văn bản nguồn, không đếm breadcrumb. Với đơn vị cấp điểm, câu dẫn của khoản được tính, vì nó được đưa vào ngữ cảnh cùng với điểm. Với StrucChunk, các trích đoạn dẫn chiếu ở cuối chunk cũng được tính. Bảng~\ref{tab:pt-kich-thuoc} cho kích thước của bốn loại đơn vị trên toàn kho và riêng trong 35 Điều xử phạt của Nghị định 168/2024/NĐ-CP.
 
-Kết quả lý thuyết có thể là phần tính toán về độ phức tạp tính toán của thuật toán hoặc chứng minh về tỉ số hiệu năng, \ldots
+\begin{table}[htbp]
+  \centering
+  \caption{Kích thước đơn vị truy hồi, tính bằng số từ}
+  \label{tab:pt-kich-thuoc}
+  \small
+  \begin{tabular}{@{}llrrrrr@{}}
+    \toprule
+    Đơn vị & Phạm vi & Số đơn vị & Trung bình & Trung vị & P90 & Lớn nhất \\
+    \midrule
+    Điều & Toàn kho & 636 & 484 & 340 & 983 & 6838 \\
+         & Điều xử phạt & 35 & 1160 & 472 & 2774 & 6838 \\
+    \addlinespace
+    StrucChunk & Toàn kho & 1218 & 315 & 335 & 433 & 679 \\
+         & Điều xử phạt & 185 & 307 & 326 & 372 & 505 \\
+    \addlinespace
+    Đoạn 100 từ & Toàn kho & 2442 & 126 & 119 & 164 & 308 \\
+    \addlinespace
+    Đơn vị cấp điểm & Toàn kho & 6643 & 61 & 51 & 113 & 435 \\
+         & Điều xử phạt & 939 & 67 & 59 & 113 & 249 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
 
-Nếu đồ án không có phần phân tích lý thuyết thì sinh viên không cần viết chương này. 
+\textbf{Điều nguyên vẹn không dùng được làm đơn vị.} Một Điều xử phạt dài trung bình 1160 từ, vượt cả ngân sách 1000 từ. Bốn Điều xử phạt dài từ 2774 từ trở lên, và Điều dài nhất, Điều 32 về xử phạt chủ phương tiện, có 6838 từ. Vì vậy, StrucChunk phải tách các Điều dài theo độ dài. Chunk trung vị trong Điều xử phạt dài 326 từ, nên ngân sách 1000 từ chỉ chứa khoảng ba chunk. Với câu hỏi cần các quy định ở những khoản cách xa nhau trong một Điều, như điểm b khoản 9 và điểm b khoản 16 Điều 6, hai quy định có thể rơi vào hai chunk khác nhau. Chunk chứa quy định hệ quả lại ít trùng từ với câu hỏi, nên ba chỗ trong ngân sách dễ bị các chunk khác chiếm.
 
-\section{Tên của kết quả phân tích số 2}
+\textbf{Đơn vị cấp điểm để lại ngân sách cho mở rộng.} Trong Điều xử phạt, đơn vị cấp điểm có trung vị 59 từ, kể cả câu dẫn ghi mức phạt. Ngân sách 1000 từ chứa được khoảng 17 đơn vị như vậy. Đoạn 100 từ có kích thước cùng bậc, nhưng ranh giới đoạn không theo cấu trúc văn bản: một đoạn có thể chứa điểm mô tả hành vi mà không chứa câu dẫn của khoản, tức là có hành vi mà không có mức phạt. Đơn vị cấp điểm giải quyết vấn đề kích thước, nhưng chính nó không chứa hậu quả bổ sung của hành vi. Phần ngân sách tiết kiệm được phải được dùng để nạp các quy định đó, và đó là việc của bước mở rộng.
 
+\section{Phạm vi của mở rộng xuôi và mở rộng ngược}
+\label{sec:pt-pham-vi}
+
+\textbf{Thiết lập.} Gọi \emph{khoản phạt} là khoản có câu dẫn ``Phạt tiền\ldots'' hoặc ``Phạt cảnh cáo\ldots'' trong một Điều xử phạt của Nghị định 168/2024/NĐ-CP. \emph{Đơn vị hành vi} là một điểm của khoản phạt, hoặc cả khoản phạt nếu khoản không có điểm. Kho có 642 đơn vị hành vi, gồm 573 điểm và 69 khoản. Ngoài ra còn 119 đơn vị chỉ gồm câu dẫn của các khoản phạt có điểm. Các đơn vị này ghi mức phạt nhưng không mô tả hành vi nào, nên được thống kê riêng. Với mỗi đơn vị hành vi $u$, xét hai tập quy định:
+\begin{itemize}
+  \item tập nguồn ngược $R(u)$: các quy định StrucKG nạp bằng mở rộng ngược theo Bảng~\ref{tab:nhan-canh}, kể cả bước thứ hai, với câu hỏi không nhắc tới thẩm quyền hay chủ xe;
+  \item phần mở rộng của Legal KG với cấu hình được chọn ở Chương~\ref{chap:thuc-nghiem} (đơn vị cấp điểm, chế độ \textit{combined}): nút cha của $u$ và các đích mà $u$ dẫn chiếu tới.
+\end{itemize}
+Một nguồn $s \in R(u)$ được coi là Legal KG với tới được nếu mọi câu của $s$, kể cả câu dẫn, đều nằm trong phần mở rộng của Legal KG. Phân tích giả sử đơn vị hành vi đã được truy hồi đúng. Nó đo phạm vi của bước mở rộng, không đo chất lượng của bước truy hồi.
+
+\textbf{Phần lớn hành vi có quy định hệ quả ở nơi khác.} Bảng~\ref{tab:pt-nguon-nguoc} thống kê nguồn ngược theo nhóm đơn vị. Có 426 trên 642 đơn vị hành vi (66.4\%) có ít nhất một nguồn ngược được đi theo. Cụ thể:
+\begin{itemize}
+  \item 350 đơn vị (54.5\%) có nguồn \textit{consequence}: trừ điểm, hình thức xử phạt bổ sung hoặc biện pháp khắc phục hậu quả;
+  \item 82 đơn vị (12.8\%) có nguồn \textit{preventive}, tức quy định tạm giữ phương tiện;
+  \item 75 đơn vị (11.7\%) có nguồn \textit{aggravation}, trong đó 60 đơn vị (9.3\%) có thêm nguồn ở bước thứ hai.
+\end{itemize}
+Trong số đơn vị có nguồn ngược, trung vị là 1 nguồn mỗi đơn vị, khoảng 10\% có từ 3 nguồn trở lên, và nhiều nhất là 6 nguồn. Không phải nguồn nào cũng là hậu quả trực tiếp của hành vi: nguồn \textit{aggravation} chỉ cần khi vi phạm gây tai nạn hoặc tái phạm. Nếu chỉ tính nguồn \textit{consequence} ở bước thứ nhất và nguồn \textit{preventive}, có 381 đơn vị hành vi (59.3\%). Như vậy, với khoảng ba phần năm số hành vi, câu trả lời đầy đủ về hậu quả pháp lý cần ít nhất một quy định nằm ngoài đơn vị hành vi.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Nguồn dẫn chiếu ngược được đi theo, theo nhóm đơn vị truy hồi}
+  \label{tab:pt-nguon-nguoc}
+  \small
+  \begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.9cm}rr
+                  >{\raggedright\arraybackslash}p{5.2cm}@{}}
+    \toprule
+    Nhóm đơn vị & Số đơn vị & Có nguồn ngược & Số nguồn theo nhãn \\
+    \midrule
+    Đơn vị hành vi (Nghị định 168) & 642 & 426 (66.4\%) & \textit{consequence} 534, \textit{preventive} 82, \textit{aggravation} 75, bước thứ hai 60, \textit{other} 12 \\
+    \addlinespace
+    Câu dẫn của khoản phạt có điểm & 119 & 100 (84.0\%) & \textit{consequence} 220, \textit{preventive} 38, \textit{aggravation} 26, bước thứ hai 18, \textit{other} 7 \\
+    \addlinespace
+    Đơn vị khác trong Điều xử phạt & 178 & 28 (15.7\%) & \textit{preventive} 21, \textit{consequence} 19, \textit{other} 2 \\
+    \addlinespace
+    Các Điều khác của Nghị định 168 & 319 & 35 (11.0\%) & \textit{preventive} 21, \textit{other} 15 \\
+    \addlinespace
+    12 văn bản còn lại & 5385 & 1445 (26.8\%) & \textit{other} 2204 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\textbf{Mở rộng xuôi gần như không với tới quy định hệ quả.} Trong 763 nguồn ngược của các đơn vị hành vi, chỉ 2 nguồn (0.3\%) nằm trong đích dẫn chiếu của chính đơn vị. Tính cả nút cha, tức toàn bộ phần mở rộng của Legal KG, con số này là 59 nguồn (7.7\%), thuộc 39 đơn vị. Đây là hệ quả trực tiếp của bố cục Điều xử phạt đã mô tả ở Mục~\ref{sec:ngu-canh}: điểm mô tả hành vi hầu như không dẫn chiếu tới đâu, còn quy định hệ quả dẫn chiếu ngược về điểm đó. Bước lên nút cha cũng không giúp được 573 đơn vị là điểm. Nút cha của chúng là khoản phạt tiền chứa điểm, trong khi quy định hệ quả nằm ở các khoản khác.
+
+Nút cha chỉ có ích khi nó là cả Điều, vì khi đó nó chứa mọi quy định hệ quả trong Điều. Có hai trường hợp như vậy. Trường hợp thứ nhất là 69 đơn vị hành vi là khoản không có điểm: 37 đơn vị đạt thêm nguồn ngược theo cách này, nhưng chỉ 19 đơn vị vừa ngân sách 1000 từ cùng với Điều cha, kể cả khi ngữ cảnh chưa có gì khác. Trường hợp thứ hai là 119 đơn vị câu dẫn: 91 đơn vị đạt nguồn ngược nhờ Điều cha, nhưng Điều cha ở đây dài trung vị 2095 từ, nên chỉ 14 đơn vị vừa ngân sách. Như vậy, dưới ngân sách 1000 từ, Legal KG gần như chỉ đưa được quy định hệ quả vào ngữ cảnh khi chính quy định đó được truy hồi trực tiếp. Như đã phân tích ở Mục~\ref{sec:dvd}, điều này khó xảy ra, vì quy định hệ quả gần như không có từ chung với câu hỏi.
+
+\textbf{Mở rộng ngược tốn ít ngân sách.} Bảng~\ref{tab:pt-chi-phi} so sánh chi phí của mở rộng ngược với phần mở rộng một bước của Legal KG. Một đơn vị hành vi cùng toàn bộ nguồn ngược của nó có trung vị 201 từ, và 90\% không quá 390 từ. Ngân sách 1000 từ vì vậy chứa trọn khoảng năm cụm ``hành vi và hậu quả'' có kích thước trung vị. Phần mở rộng của Legal KG có trung vị 229 từ, gấp đôi phần mở rộng ngược, nhưng hiếm khi chứa quy định hệ quả. Phần lớn chi phí đó đến từ nút cha: khoản chứa điểm, hoặc cả Điều khi đơn vị là khoản. Đây cũng là lý do StrucKG không dùng mở rộng lên nút cha (Mục~\ref{sec:mo-rong-nguoc}).
+
+\begin{table}[htbp]
+  \centering
+  \caption{Chi phí ngân sách của đơn vị hành vi và các phần mở rộng, tính bằng số từ}
+  \label{tab:pt-chi-phi}
+  \small
+  \begin{tabular}{@{}lrrrr@{}}
+    \toprule
+    Phần ngữ cảnh & Số đơn vị & Trung vị & P90 & Lớn nhất \\
+    \midrule
+    Đơn vị hành vi, kể cả câu dẫn & 642 & 64 & 119 & 249 \\
+    Mở rộng ngược $R(u)$ & 426 & 110 & 314 & 783 \\
+    Đơn vị hành vi và $R(u)$ & 426 & 201 & 390 & 1029 \\
+    \addlinespace
+    Mở rộng một bước của Legal KG & 642 & 229 & 687 & 6879 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\textbf{Đối chiếu trên ví dụ.} Với điểm b khoản 9 Điều 6 trong ví dụ ở Mục~\ref{sec:vi-du}, phần mở rộng của Legal KG chỉ là nút cha khoản 9, dài 145 từ, vì điểm này không dẫn chiếu tới đâu. Khoản 9 gồm câu dẫn ghi mức phạt và các hành vi khác cùng mức phạt, không có quy định trừ điểm. StrucKG nạp ba nguồn ngược, trong đó có mức trừ 04 điểm và mức trừ 10 điểm khi gây tai nạn; cả đơn vị và ba nguồn này chiếm 249 từ.
+
+\textbf{Ngoài văn bản xử phạt.} Trong 12 văn bản còn lại, 26.8\% số đơn vị có nguồn ngược, nhưng toàn bộ 2204 nguồn đều mang nhãn \textit{other}. Luật gán nhãn được viết theo văn phong xử phạt, nên ở các văn bản này không nhận diện được vai trò hệ quả. Nguồn ngược ở đây thường là định nghĩa, điều kiện hoặc thủ tục hành chính viện dẫn đơn vị, và chỉ đôi khi cần cho câu trả lời. Chúng cũng tốn ít ngân sách, với trung vị 93 từ mỗi đơn vị. Điều này giúp giải thích vì sao trong Chương~\ref{chap:thuc-nghiem}, lợi ích của StrucKG tập trung ở câu hỏi về xử phạt, còn ở các quy định khác, StrucKG và Legal KG gần như ngang nhau.
+
+\section{Tác dụng của bộ lọc nhãn cạnh}
+\label{sec:pt-bo-loc}
+
+Bảng~\ref{tab:pt-canh-nhan} thống kê 2372 cạnh dẫn chiếu có nhãn của kho. Trong 1313 cạnh của Nghị định 168/2024/NĐ-CP, 596 cạnh (45.4\%) mang nhãn \textit{competence}, \textit{procedure} hoặc \textit{exception}. Với câu hỏi về người vi phạm, các cạnh này không được đi theo. Thêm 69 cạnh \textit{owner} chỉ được đi theo khi câu hỏi nói về chủ xe. Ở 12 văn bản còn lại, chỉ có hai nhãn xuất hiện: 99 cạnh \textit{exception} và 960 cạnh \textit{other}.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Số cạnh dẫn chiếu theo nhãn}
+  \label{tab:pt-canh-nhan}
+  \small
+  \begin{tabular}{@{}lrr@{}}
+    \toprule
+    Nhãn & Nghị định 168 & 12 văn bản còn lại \\
+    \midrule
+    \textit{consequence} & 476 & 0 \\
+    \textit{preventive} & 83 & 0 \\
+    \textit{aggravation} & 73 & 0 \\
+    \textit{other} & 16 & 960 \\
+    \textit{competence} & 299 & 0 \\
+    \textit{owner} & 69 & 0 \\
+    \textit{procedure} & 111 & 0 \\
+    \textit{exception} & 186 & 99 \\
+    \midrule
+    Tổng & 1313 & 1059 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\textbf{Chi phí tránh được nhờ bộ lọc.} Nếu đảo chiều mọi cạnh mà không lọc, 440 trên 642 đơn vị hành vi (68.5\%) sẽ nạp thêm tổng cộng 713 nguồn: 378 nguồn \textit{competence}, 207 nguồn \textit{exception}, 90 nguồn \textit{procedure} và 38 nguồn \textit{owner}. Ở các đơn vị này, phần nạp thêm có trung vị 177 từ, 90\% không quá 296 từ, và nhiều nhất 645 từ. Con số này lớn hơn chi phí của chính các nguồn ngược được đi theo (trung vị 110 từ, Bảng~\ref{tab:pt-chi-phi}). Không có bộ lọc, mỗi cụm ``hành vi và hậu quả'' tốn gần gấp đôi ngân sách, và ngữ cảnh 1000 từ chỉ còn chứa khoảng hai đến ba cụm. Các nguồn bị chặn chủ yếu là các điểm phân định thẩm quyền xử phạt ở Điều 41 (374 nguồn), các câu loại trừ, phần lớn nằm ngay trong các Điều xử phạt (207 nguồn), các quy định thủ tục ở Điều 47 (90 nguồn) và trách nhiệm của chủ xe ở Điều 32 (38 nguồn). Với câu hỏi về hậu quả của hành vi đối với người vi phạm, các quy định này thường không giúp trả lời.
+
+\textbf{Giới hạn của phân tích.} Lợi ích nêu trên là về chi phí và độ sạch của ngữ cảnh. Bộ lọc chỉ cải thiện độ phủ khi ngân sách thực sự bị chiếm hết trước khi các quy định cần thiết được nạp; ngân sách càng rộng thì phần tiết kiệm được càng ít quan trọng. Điều đó phụ thuộc vào câu hỏi và thứ hạng truy hồi, nên được đo trực tiếp ở Chương~\ref{chap:thuc-nghiem}. Bộ lọc cũng có rủi ro: khi câu hỏi hỏi đúng về trường hợp được loại trừ, cạnh \textit{exception} lại mang thông tin cần thiết nhưng không được đi theo.
+
+\section{Độ tin cậy của luật gán nhãn cạnh}
+\label{sec:pt-tin-cay}
+
+Luật gán nhãn ở Mục~\ref{sec:mo-rong-nguoc} được viết tay, nên cần được kiểm chứng trên dữ liệu không dùng để viết luật. Tác giả gán nhãn thủ công hai mẫu cạnh dẫn chiếu. Mỗi mẫu được lấy phân tầng theo nhãn dự đoán. Các cạnh chạm tới quy định cần thiết của những câu hỏi đánh giá đã có lúc lấy mẫu bị loại, để mẫu độc lập với bộ câu hỏi. Khi gán nhãn, tác giả không thấy nhãn dự đoán. Có hai thước đo:
+\begin{itemize}
+  \item \emph{đúng nhãn}: tỉ lệ cạnh có nhãn dự đoán trùng nhãn của tác giả;
+  \item \emph{đúng quyết định}: tỉ lệ cạnh mà quyết định đi theo hay không đi theo là đúng, với câu hỏi về người vi phạm, không hỏi thẩm quyền hay chủ xe.
+\end{itemize}
+Thước đo thứ hai quan trọng hơn, vì nhầm giữa hai nhãn cùng được đi theo, chẳng hạn \textit{consequence} và \textit{preventive}, không làm thay đổi ngữ cảnh.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Kiểm chứng luật gán nhãn cạnh trên hai mẫu do tác giả gán nhãn. Mỗi phiên bản luật được chấm trên mẫu chưa được đọc khi viết phiên bản đó.}
+  \label{tab:pt-kiem-chung-nhan}
+  \small
+  \begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.4cm}crrrr@{}}
+    \toprule
+    Mẫu & \shortstack{Phiên bản\\luật} & \shortstack{Đúng\\nhãn} & \shortstack{Đúng\\quyết định} & \shortstack{Đi theo\\nhầm} & \shortstack{Bỏ\\nhầm} \\
+    \midrule
+    Mẫu 1: 104 cạnh & 1 & 0.798 & 0.817 & 1 & 18 \\
+    Mẫu 2: 40 cạnh, 5 cạnh mỗi nhãn, không trùng mẫu 1 & 2 & 0.900 & 0.925 & 2 & 1 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Bảng~\ref{tab:pt-kiem-chung-nhan} cho kết quả. Phiên bản 1 của luật chủ yếu bỏ nhầm (18 cạnh): nhãn \textit{competence} và \textit{procedure} bị gán cho cả các quy định về thẩm quyền và thủ tục hành chính thông thường, như cấp giấy phép, chứ không chỉ thẩm quyền và thủ tục xử phạt. Ngoài ra, các khoản mở đầu bằng ``Tịch thu\ldots'' hoặc ``Tước quyền\ldots'' chưa được nhận là hệ quả. Phiên bản 2 sửa các lỗi này sau khi đọc mẫu 1. Mẫu 2 được lấy mới để chấm phiên bản 2 một cách độc lập, với kết quả 0.900 đúng nhãn và 0.925 đúng quyết định.
+
+Ba lỗi còn lại trên mẫu 2 thuộc hai loại. Hai câu loại trừ phạm vi áp dụng trong Luật Đường bộ, dùng các cụm ``trừ'' và ``không thuộc'', bị gán nhãn \textit{other} và bị đi theo nhầm. Một điểm ``buộc hạ tải'' nằm trong Điều 47 của Nghị định 168/2024/NĐ-CP, vốn có tiêu đề về thủ tục, bị gán nhãn \textit{procedure} và bị bỏ nhầm. Phiên bản 3 sửa cả hai loại lỗi: câu loại trừ được nhận diện ở mọi văn bản, và quy định có cụm ``\ldots{} thì buộc \ldots'' được coi là hệ quả kể cả trong Điều thủ tục. Phiên bản 4, là phiên bản StrucKG dùng, chỉ sửa thứ tự xét luật, làm đổi nhãn 3 cạnh của Nghị định 168/2024/NĐ-CP.
+
+Kết quả của phiên bản 3 và 4 trên hai mẫu này cao hơn, nhưng không phải ước lượng khách quan, vì luật đã được sửa sau khi đọc chính các mẫu đó. Ngoài ra, hai mẫu được lấy trên phiên bản văn bản trước khi kho được cập nhật sang các văn bản hợp nhất hiện hành. Luật gán nhãn chỉ dựa vào văn phong, vốn không đổi giữa hai phiên bản, nhưng mẫu chưa được lấy lại trên kho hiện tại. Vì vậy, ước lượng độc lập gần nhất cho luật gán nhãn là kết quả của phiên bản 2 trên mẫu 2: 0.900 đúng nhãn (KTC 95\%: 0.77--0.96) và 0.925 đúng quyết định (KTC 95\%: 0.80--0.97), với khoảng tin cậy tính theo phương pháp Wilson.
+
+Hai con số này cần được đọc cùng một lưu ý nữa. Mẫu 2 lấy đều 5 cạnh cho mỗi nhãn, trong khi các nhãn không xuất hiện đều nhau: riêng nhãn \textit{other} chiếm 976 trên 2372 cạnh (41\%). Kết quả trên mẫu vì vậy là trung bình theo nhãn, không phải tỉ lệ đúng trên toàn kho. Trong mẫu, \textit{other} cũng là nhãn có nhiều lỗi nhất, với 2 trên 5 cạnh bị gán nhầm, nên tỉ lệ đúng trên toàn kho có thể thấp hơn; phiên bản 3 đã sửa dạng lỗi này nhưng chưa được kiểm chứng trên mẫu mới. Kết quả ở Chương~\ref{chap:thuc-nghiem} được đo với chính luật gán nhãn này, nên đã bao gồm ảnh hưởng của các lỗi gán nhãn.
+
+\section{Độ phức tạp tính toán}
+\label{sec:pt-phuc-tap}
+
+Ký hiệu $N$ là số đơn vị truy hồi ($N = 6643$), $d$ là số chiều vector nhúng ($d = 1024$ với BGE-M3), $k$ là số đơn vị được truy hồi ($k = 30$), $r_{\max}$ là số nguồn ngược lớn nhất của một đơn vị trước khi lọc ($r_{\max} = 16$ trên kho hiện tại), và $T$ là số đích dẫn chiếu khác nhau lớn nhất trong một văn bản ($T = 614$, ở Nghị định 168/2024/NĐ-CP).
+
+\textbf{Giai đoạn ngoại tuyến.} Trích xuất cấu trúc tuyến tính theo độ dài văn bản. Mỗi dẫn chiếu được phân giải và gán nhãn bằng một số biểu thức chính quy trên đoạn văn bản có độ dài giới hạn, nên chi phí tuyến tính theo số dẫn chiếu. Bước này không gọi mô hình ngôn ngữ nào. Chỉ mục ngược được dựng bằng một lượt duyệt qua các cạnh. Bước tốn kém nhất là mã hoá $N$ đơn vị bằng BGE-M3, cũng chỉ làm một lần. Chỉ mục dense có kích thước $N \times d$ số thực, khoảng 27~MB, còn chỉ mục BM25 được dựng trong vài giây.
+
+\textbf{Giai đoạn trực tuyến.} Bảng~\ref{tab:pt-phuc-tap} liệt kê độ phức tạp của từng bước khi xử lý một câu hỏi. Thời gian được đo trên CPU của máy tính cá nhân, trung bình trên 40 câu hỏi của tập phát triển với bước BM25 và 300 đơn vị chọn ngẫu nhiên với bước mở rộng. Bước tìm kiếm dense được đo với vector truy vấn ngẫu nhiên.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Độ phức tạp và thời gian của các bước trực tuyến. Thời gian đo trên CPU, trừ bước mã hoá câu hỏi.}
+  \label{tab:pt-phuc-tap}
+  \small
+  \begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.4cm}
+                  >{\raggedright\arraybackslash}p{5.2cm}r@{}}
+    \toprule
+    Bước & Độ phức tạp & Thời gian \\
+    \midrule
+    Mã hoá câu hỏi bằng BGE-M3 & Một lượt mô hình, không phụ thuộc $N$ & không đo riêng \\
+    Tìm kiếm dense, $2k$ ứng viên & $O(Nd)$, tìm kiếm vét cạn & dưới 5~ms \\
+    BM25, $2k$ ứng viên & $O(N)$ với số từ khoá bị chặn & dưới 15~ms \\
+    Hợp nhất RRF & $O(k \log k)$ & không đáng kể \\
+    Mở rộng ngược $k$ đơn vị & $O(k \cdot r_{\max} \cdot T)$ & dưới 15~ms \\
+    Ghép ngữ cảnh & Tuyến tính theo số câu của các đơn vị và phần mở rộng & không đáng kể \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Cài đặt hiện tại tìm nguồn ngược của một đơn vị bằng cách duyệt các đích dẫn chiếu của văn bản chứa nó, nên mỗi lần tìm tốn $O(T)$. Mỗi đơn vị cần một lần tìm cho chính nó và tối đa một lần cho mỗi nguồn \textit{aggravation} ở bước thứ hai, tức không quá $1 + r_{\max}$ lần; kết quả được lưu lại để không phải tìm lại. Với $k = 30$, số phép so sánh không vượt quá $30 \cdot 17 \cdot 614$, khoảng 0.3 triệu, và đo thực tế mất dưới 15~ms. Chi phí này phụ thuộc số dẫn chiếu trong từng văn bản, không phụ thuộc số văn bản trong kho. Nếu cần xử lý văn bản dài hơn nhiều, có thể lập chỉ mục theo nút tổ tiên để bỏ thừa số $T$, khi đó chi phí còn $O(k \cdot r_{\max}^2)$.
+
+So với Legal KG, StrucKG chỉ thêm hai bước nhẹ: truy hồi BM25 và mở rộng ngược. Cả hai chạy trên CPU trong khoảng vài chục mili giây mỗi câu hỏi. Bước tốn kém nhất của cả hai hệ thống là mã hoá câu hỏi bằng BGE-M3, một mô hình khoảng 568 triệu tham số. Giai đoạn trực tuyến không gọi mô hình ngôn ngữ lớn nào. Khi kho lớn lên, bước tìm kiếm dense vét cạn tăng tuyến tính theo $N$ và có thể được thay bằng chỉ mục lân cận xấp xỉ, còn bước mở rộng ngược chỉ phụ thuộc vào văn bản chứa các đơn vị được truy hồi.
+
+\section*{Kết chương}
+
+Chương này đã phân tích StrucKG trên chính kho văn bản, không dùng bộ câu hỏi kiểm thử. Trong Điều xử phạt, đơn vị cấp điểm nhỏ hơn chunk của StrucChunk khoảng năm đến sáu lần, nên để lại phần lớn ngân sách cho bước mở rộng. Trong Nghị định 168/2024/NĐ-CP, 66.4\% số đơn vị hành vi có ít nhất một nguồn ngược được đi theo, và 59.3\% có quy định hệ quả hoặc tạm giữ phương tiện dẫn chiếu trực tiếp tới chúng. Phần mở rộng của Legal KG chỉ với tới 7.7\% số nguồn ngược này, chủ yếu bằng cách nạp cả Điều. Mở rộng ngược đưa được một hành vi cùng các quy định liên quan của nó vào ngữ cảnh với trung vị 201 từ. Với các đơn vị có nguồn bị chặn, bộ lọc nhãn tiết kiệm trung vị 177 từ quy định thẩm quyền, loại trừ và thủ tục. Luật gán nhãn đúng quyết định ở 37 trên 40 cạnh của mẫu kiểm chứng độc lập, và bước mở rộng tốn dưới 15~ms trên CPU.
+
+Các phân tích này giúp giải thích ba kết quả ở Chương~\ref{chap:thuc-nghiem}. Thứ nhất, lợi ích của StrucKG tập trung ở câu hỏi về xử phạt, nơi có nhiều quy định hệ quả dẫn chiếu ngược. Thứ hai, bước thứ hai hầu như không làm thay đổi kết quả, vì nó chỉ áp dụng cho khoảng 9\% đơn vị hành vi. Thứ ba, mở rộng lên nút cha làm giảm kết quả, vì nó tốn nhiều ngân sách mà hiếm khi đem lại quy định hệ quả.
 
 \end{document}

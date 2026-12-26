@@ -213,3 +213,4 @@ Ngược lại, có 11 câu mới StrucKG đủ bằng chứng còn Legal KG th�
 | `bang_5_theo_nhom.csv` | Bốn hệ thống trên mọi nhóm đã đăng ký |
 | `bang_6_hieu_so_theo_nhom.csv` | Hiệu số StrucKG − từng baseline theo nhóm, kèm P(Δ ≤ 0) |
 | `bang_7_ablation_78.csv` | Ablation trên 78 câu mới và 30 câu xử phạt mới |
+| `bang_8_bo_loc_theo_ngan_sach.csv` | Bỏ bộ lọc nhãn cạnh ở 500, 1000 và 2000 từ (200 câu); phân tích thêm, không đăng ký trước |

@@ -1,34 +1,37 @@
 %\makeglossaries
 \makenoidxglossaries
 
+% Độ rộng cột giải thích
+\AtBeginDocument{\setlength{\glsdescwidth}{0.74\textwidth}}
+
 % Danh mục thuật ngữ và từ viết tắt
-\newglossaryentry{iaas}{
-    type=\acronymtype,
-    name={IaaS},
-    description={Dịch vụ hạ tầng},
-    first={Dịch vụ hạ tầng (Infrastructure  as  a  Service - IaaS)}
-}
-\newglossaryentry{API}{
-    type=\acronymtype,
-    name={API},
-    description={Giao diện lập trình ứng dụng (Application Programming Interface)},
-    first={API}
-}
-\newglossaryentry{EUD}{
-    type=\acronymtype,
-    name={EUD},
-    description={Phát triển ứng dụng người dùng cuối(End-User Development)},
-    first={End-User Development}
-}
-\newglossaryentry{GWT}{
-    type=\acronymtype,
-    name={GWT},
-    description={Công cụ lập trình Javascript bằng Java của Google (Google Web Toolkit)},
-    first={Công cụ lập trình Javascript bằng Java của Google (Google Web Toolkit}
-}
-\newglossaryentry{HTML}{
-    type=\acronymtype,
-    name={HTML},
-    description={Ngôn ngữ đánh dấu siêu văn bản (HyperText Markup Language)},
-    first={Dịch vụ hạ tầng (Infrastructure  as  a  Service - IaaS)}
-}
+% Cú pháp: \thuatngu{khoá, cũng dùng để sắp thứ tự}{thuật ngữ}{ý nghĩa}
+\newcommand{\thuatngu}[3]{%
+  \newglossaryentry{#1}{type=\acronymtype, name={#2}, description={#3}, sort={#1}}}
+
+\thuatngu{ablation}{Ablation}{Thí nghiệm loại bỏ hoặc thay đổi từng thành phần của phương pháp để đo đóng góp của thành phần đó}
+\thuatngu{bca}{BCA}{Bộ Công an (trong số hiệu văn bản)}
+\thuatngu{bge-m3}{BGE-M3}{Mô hình nhúng đa ngôn ngữ dùng để biểu diễn câu hỏi và văn bản thành vector}
+\thuatngu{bgtvt}{BGTVT}{Bộ Giao thông vận tải (trong số hiệu văn bản)}
+\thuatngu{bm25}{BM25}{Hàm xếp hạng văn bản theo mức trùng từ với câu hỏi (Best Matching 25)}
+\thuatngu{bootstrap}{Bootstrap}{Phương pháp ước lượng khoảng tin cậy bằng cách lấy mẫu lại nhiều lần từ dữ liệu}
+\thuatngu{breadcrumb}{Breadcrumb}{Đường dẫn cấu trúc, cho biết vị trí của một đơn vị trong văn bản (văn bản, chương, điều, khoản, điểm)}
+\thuatngu{bxd}{BXD}{Bộ Xây dựng (trong số hiệu văn bản)}
+\thuatngu{cau dan}{Câu dẫn}{Câu đầu của một khoản, đứng trước các điểm; trong Điều xử phạt, câu dẫn thường ghi mức phạt và đối tượng bị phạt}
+\thuatngu{chunk}{Chunk}{Đoạn văn bản được chia ra để làm đơn vị truy hồi}
+\thuatngu{complete}{Complete}{Tỉ lệ câu đủ bằng chứng: tỉ lệ câu hỏi mà mọi quy định cần thiết đều có trong ngữ cảnh}
+\thuatngu{coverage}{Coverage}{Độ phủ bằng chứng: tỉ lệ nội dung của các quy định cần thiết có mặt trong ngữ cảnh}
+\thuatngu{dan chieu nguoc}{Dẫn chiếu ngược}{Dẫn chiếu xét theo chiều từ quy định được nhắc tới (đích) về quy định nhắc tới nó (nguồn)}
+\thuatngu{dan chieu xuoi}{Dẫn chiếu xuôi}{Dẫn chiếu xét theo chiều từ quy định nguồn tới quy định đích}
+\thuatngu{dense}{Dense}{Truy hồi dày: tìm văn bản theo độ gần nghĩa giữa các vector}
+\thuatngu{ktc}{KTC}{Khoảng tin cậy}
+\thuatngu{legal kg}{Legal KG}{Phương pháp truy hồi dựa trên đồ thị tri thức pháp luật (Legal Knowledge Graph), dùng làm hệ thống so sánh}
+\thuatngu{llm}{LLM}{Mô hình ngôn ngữ lớn (Large Language Model)}
+\thuatngu{nd-cp}{NĐ-CP}{Nghị định của Chính phủ (trong số hiệu văn bản)}
+\thuatngu{ngan sach}{Ngân sách từ}{Số từ tối đa của ngữ cảnh mà mỗi hệ thống được phép trả về cho một câu hỏi}
+\thuatngu{qh}{QH}{Quốc hội; số đi kèm là khoá Quốc hội, ví dụ QH15 (trong số hiệu văn bản)}
+\thuatngu{rag}{RAG}{Sinh tăng cường truy hồi (Retrieval-Augmented Generation)}
+\thuatngu{rrf}{RRF}{Phương pháp hợp nhất nhiều danh sách kết quả theo thứ hạng (Reciprocal Rank Fusion)}
+\thuatngu{strucchunk}{StrucChunk}{Phương pháp chia đoạn theo cấu trúc văn bản pháp luật, dùng làm hệ thống so sánh}
+\thuatngu{struckg}{StrucKG}{Phương pháp truy hồi do đồ án đề xuất, có mở rộng theo dẫn chiếu ngược}
+\thuatngu{tt}{TT}{Thông tư (trong số hiệu văn bản)}

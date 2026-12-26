@@ -1,36 +1,46 @@
-% Sơ đồ 4: StrucKG, phương pháp đề xuất (struckg|point|full). Cần kieu_so_do.tex.
-\begin{tikzpicture}[sodo]
-  % Ngoại tuyến
-  \node[dulieu] (doc) at (1.25,3.9) {\textbf{document.json}\\cây cấu trúc + dẫn chiếu đã phân giải};
-  \node[buoc=2.5cm, right=0.6cm of doc] (kg)
-    {\textbf{Đồ thị Legal KG}\\dùng lại corpus điểm, khoản};
-  \node[dulieu=3.0cm, rieng=sdStrucKG, right=0.6cm of kg] (hy)
-    {\textbf{Chỉ mục hybrid}\\BM25: văn bản đơn vị\\dense BGE-M3: breadcrumb + văn bản đơn vị};
-  \node[dulieu=2.6cm, rieng=sdStrucKG, right=0.8cm of hy] (ng)
-    {\textbf{Chỉ mục ngược}\\đích $\rightarrow$ nguồn dẫn chiếu, mỗi cạnh 1 trong 8 nhãn};
-  \draw[mui] (doc) -- (kg);
-  \draw[mui] (kg) -- (hy);
-  \draw[mui] (kg.north) -- ++(0,1.15) -| (ng.north);
+% Sơ đồ 4: StrucKG, phương pháp đề xuất (struckg|point|full). Cần kieu_so_do.tex (kiểu bb).
+% Lưới năm cột cách nhau 2,9 cm; mỗi chỉ mục nằm ngay trên bước trực tuyến dùng nó.
+% Số trong vòng tròn khớp danh sách bước ở Mục "Tổng quan giải pháp".
+\begin{tikzpicture}[bb, buoctt/.style={bbkhoi, minimum height=1.8cm}]
+  % ---------------- vùng nền
+  \path[bbvung] (-1.55,1.6) rectangle (13.15,6.95);
+  \path[bbvung] (-1.55,-1.15) rectangle (13.15,1.42);
+  \node[bbtenvung] at (-1.38,6.8) {Ngoại tuyến};
+  \node[bbtenvung] at (-1.38,1.27) {Trực tuyến};
 
-  % Trực tuyến
-  \node[vaora, minimum height=2.9cm] (q) at (1.25,0) {\textbf{Câu hỏi}\\tình huống, tiếng Việt};
-  \node[buoc, rieng=sdStrucKG, minimum height=2.9cm] (th) at (4.1,0)
-    {\textbf{Truy hồi hybrid}\\BM25 và dense, mỗi bên $2\times$ top-$k$; hợp nhất RRF ($k=60$); lấy 30 đơn vị};
-  \node[buoc, rieng=sdStrucKG, minimum height=2.9cm] (mr) at (6.95,0)
-    {\textbf{Mở rộng hai chiều}\\ngược, lọc theo nhãn cạnh; bước 2 từ \textit{aggravation}; xuôi theo \texttt{cites\_*}};
-  \node[buoc, minimum height=2.9cm] (gh) at (9.8,0) {\textbf{Ghép ngữ cảnh}\\theo thứ hạng tới hết 1000 từ; phần mở rộng vào sau đơn vị gốc};
-  \node[vaora, minimum height=2.9cm] (ra) at (12.65,0) {\textbf{Ngữ cảnh}\\đưa vào LLM sinh câu trả lời};
-  \draw[mui] (q) -- (th);
-  \draw[mui] (th) -- (mr);
-  \draw[mui] (mr) -- (gh);
-  \draw[mui] (gh) -- (ra);
-  \draw[mui] (hy.south) |- (4.1,2.2) -- (th.north);
-  \draw[muirieng=sdStrucKG] (ng.south) |- (6.95,1.85) -- (mr.north);
+  % ---------------- ngoại tuyến: dữ liệu và chỉ mục
+  \node[bbkho] (doc) at (0,5.3) {\bbTen{document.json}{cây cấu trúc, dẫn chiếu}};
+  \node[bbkho, bbchung] (kg) at (4.35,5.3) {\bbTen{Đồ thị Legal KG}{đơn vị cấp điểm, khoản}};
+  \node[bbkho, bbmoi] (hy) at (2.9,2.55) {\bbTen{Chỉ mục lai}{BM25; BGE-M3\\kèm breadcrumb}};
+  \node[bbkho, bbmoi] (ng) at (5.8,2.55) {\bbTen{Chỉ mục ngược}{đích $\rightarrow$\\(nguồn, nhãn)}};
 
-  \begin{scope}[on background layer]
-    \node[pha, fit={(doc) (kg) (hy) (ng) (-0.1,3.9) (13.9,5.95)}] (p1) {};
-    \node[pha, fit={(q) (th) (mr) (gh) (ra) (-0.1,0) (13.9,0)}] (p2) {};
-  \end{scope}
-  \node[tenpha] at (p1.west) {Ngoại tuyến};
-  \node[tenpha] at (p2.west) {Trực tuyến};
+  \draw[bbmui] (doc) -- (kg);
+  \draw[bbmui] (kg.south) -- ++(0,-0.3) -| node[bbnhan, pos=0.72, left] {lập chỉ mục} (hy.north);
+  \draw[bbmuimoi] (kg.south) ++(0,-0.3) -| node[bbnhan, pos=0.72, right] {gán nhãn cạnh} (ng.north);
+
+  % chú giải
+  \node[rectangle, rounded corners=1pt, bbmoi, minimum width=4.5mm, minimum height=3mm,
+        inner sep=0pt] (lg1) at (8.75,2.85) {};
+  \node[anchor=west, font=\fontsize{8}{9.5}\selectfont] at (lg1.east) {thành phần mới so với Legal KG};
+  \node[rectangle, rounded corners=1pt, draw=sdVien, bbchung, line width=0.6pt,
+        minimum width=4.5mm, minimum height=3mm, inner sep=0pt] (lg2) at (8.75,2.3) {};
+  \node[anchor=west, font=\fontsize{8}{9.5}\selectfont] at (lg2.east) {dùng lại hoặc dùng chung};
+
+  % ---------------- trực tuyến
+  \node[bbvao, minimum height=1.8cm] (q) at (0,0) {\bbTen{Câu hỏi $q$}{tình huống, tiếng Việt}};
+  \node[buoctt, bbmoi] (th) at (2.9,0) {\bbTen{Truy hồi lai}{BM25 + dense, hợp nhất RRF, giữ $k{=}30$}};
+  \node[buoctt, bbmoi] (mr) at (5.8,0) {\bbTen{Mở rộng hai chiều}{ngược theo nhãn cạnh và xuôi}};
+  \node[buoctt, bbchung] (gh) at (8.7,0) {\bbTen{Ghép ngữ cảnh}{theo thứ hạng, trong ngân sách $B$ từ}};
+  \node[bbvao, minimum height=1.8cm] (ra) at (11.6,0) {\bbTen{Ngữ cảnh}{tối đa $B$ từ, đưa vào LLM}};
+
+  \draw[bbmui] (q) -- (th);
+  \draw[bbmui] (th) -- (mr);
+  \draw[bbmui] (mr) -- (gh);
+  \draw[bbmui] (gh) -- (ra);
+  \draw[bbmui] (hy.south) -- (th.north);
+  \draw[bbmuimoi] (ng.south) -- (mr.north);
+
+  \node[bbso] at (th.north west) {1};
+  \node[bbso] at (mr.north west) {2};
+  \node[bbso] at (gh.north west) {3};
 \end{tikzpicture}

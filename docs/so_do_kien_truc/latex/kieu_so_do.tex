@@ -5,6 +5,7 @@
 % `python -m scripts.sync_thesis_assets`; chỉ sửa bản trong docs/.
 % Màu bốn hệ thống trùng với màu trong các biểu đồ kết quả. Cỡ chữ trong hình cố định (9 pt),
 % không phụ thuộc cỡ chữ thân bài, để bố cục khối không đổi khi đổi lớp tài liệu.
+% Mọi sơ đồ dùng kiểu "bài báo" (tiền tố bb) ở dưới.
 \usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit,backgrounds,calc,babel}
 
 \definecolor{sdNaive}{HTML}{F2A600}
@@ -15,29 +16,56 @@
 \definecolor{sdNen}{HTML}{F2F2F2}
 \definecolor{sdKhung}{HTML}{AAAAAA}
 
+% ---------------------------------------------------------------------------------------------
+% Kiểu "bài báo" (tiền tố bb): khối gọn, tên in đậm và một dòng chi tiết cỡ nhỏ, bố cục theo
+% lưới năm cột cách nhau 2,9 cm, vùng nền nhạt cho từng giai đoạn. Sơ đồ 4, 5 dùng xanh dương
+% (bbmoi) cho thành phần mới; sơ đồ 1-3 dùng màu của từng hệ thống (bbrieng=<màu>).
+\definecolor{sdChu}{HTML}{4A4A4A}
+\definecolor{sdVung}{HTML}{F6F7F9}
+\definecolor{sdVienVung}{HTML}{D5D9E0}
+% một mục chú giải: \bbChuGiai{kiểu ô mẫu}{toạ độ}{nội dung}
+\newcommand{\bbChuGiai}[3]{%
+  \node[rectangle, rounded corners=1pt, draw=sdVien, fill=white, line width=0.6pt,
+        minimum width=4.5mm, minimum height=3mm, inner sep=0pt, #1] (bbcg) at (#2) {};
+  \node[anchor=west, font=\fontsize{8}{9.5}\selectfont] at (bbcg.east) {#3};}
+% tên khối + dòng chi tiết
+\newcommand{\bbTen}[2]{\textbf{#1}\\[1pt]{\fontsize{7.5}{9}\selectfont\color{sdChu}#2}}
 \tikzset{
-  % áp cho cả hình
-  sodo/.style={font=\fontsize{9}{11}\selectfont, >={Stealth[length=2mm,width=1.5mm]}},
+  bb/.style={font=\fontsize{9}{10.5}\selectfont, line join=round,
+             >={Latex[length=1.9mm,width=1.5mm]}},
   % bước xử lý
-  buoc/.style={rectangle, rounded corners=1.5pt, draw=sdVien, fill=sdNen, line width=0.5pt,
-               align=center, text width=#1, inner xsep=3pt, inner ysep=4pt, minimum height=1.5cm},
-  buoc/.default=2.3cm,
-  % đầu vào / đầu ra
-  vaora/.style={buoc=#1, fill=white, rounded corners=7pt},
-  vaora/.default=2.3cm,
-  % dữ liệu, chỉ mục
-  dulieu/.style={cylinder, shape border rotate=90, aspect=0.15, draw=sdVien, fill=white,
-                 line width=0.5pt, align=center, text width=#1, inner sep=3pt},
-  dulieu/.default=2.3cm,
-  % bước đặc trưng của một hệ thống: viền màu, dày hơn (in đen trắng vẫn phân biệt được)
-  rieng/.style={draw=#1, fill=#1!10, line width=1pt},
+  bbkhoi/.style={rectangle, rounded corners=2pt, draw=sdVien, fill=white, line width=0.6pt,
+                 align=center, text width=#1, inner xsep=2pt, inner ysep=3.5pt,
+                 minimum height=1.2cm},
+  bbkhoi/.default=2.4cm,
+  % thành phần dùng lại hoặc dùng chung
+  bbchung/.style={fill=sdNen},
+  % thành phần mới của StrucKG
+  bbmoi/.style={draw=sdStrucKG, fill=sdStrucKG!8, line width=0.9pt},
+  % bước đặc trưng của một hệ thống, theo màu của hệ thống đó (sơ đồ 1-3)
+  bbrieng/.style={draw=#1, fill=#1!10, line width=0.9pt},
   % bước không có
-  khongco/.style={dashed, fill=white},
-  ghichu/.style={draw=sdKhung, dashed, align=left, text width=#1, inner sep=4pt, font=\fontsize{8}{10}\selectfont},
-  ghichu/.default=3cm,
-  mui/.style={->, draw=sdVien, line width=0.6pt},
-  muirieng/.style={->, draw=#1, line width=1pt},
-  % khung giai đoạn (ngoại tuyến / trực tuyến) và nhãn dọc bên trái
-  pha/.style={draw=sdKhung, dash pattern=on 2pt off 2pt, rounded corners=3pt, inner sep=6pt},
-  tenpha/.style={rotate=90, anchor=south, font=\fontsize{8}{10}\selectfont\itshape, text=sdVien},
+  bbkhong/.style={draw=sdVien!60, fill=white, dash pattern=on 3pt off 1.5pt, text=sdVien},
+  % đầu vào, đầu ra
+  bbvao/.style={bbkhoi=#1, rounded corners=0.6cm},
+  bbvao/.default=2.4cm,
+  % dữ liệu, chỉ mục
+  bbkho/.style={cylinder, shape border rotate=90, aspect=0.18, draw=sdVien, fill=white,
+                line width=0.6pt, align=center, text width=#1, inner xsep=1pt, inner ysep=2pt,
+                minimum height=1.2cm},
+  bbkho/.default=2.3cm,
+  % mũi tên
+  bbmui/.style={->, draw=sdVien, line width=0.6pt},
+  bbmuimoi/.style={->, draw=sdStrucKG, line width=0.9pt},
+  bbmuirieng/.style={->, draw=#1, line width=0.9pt},
+  % nhãn trên mũi tên
+  bbnhan/.style={font=\fontsize{7.5}{9}\selectfont\itshape, text=sdChu, inner sep=2pt},
+  % vùng giai đoạn và tiêu đề vùng
+  bbvung/.style={rectangle, rounded corners=4pt, fill=sdVung, draw=sdVienVung, line width=0.5pt,
+                 inner sep=0pt},
+  bbtenvung/.style={anchor=north west, font=\fontsize{8.5}{10}\selectfont\bfseries, text=sdVien,
+                    inner sep=0pt},
+  % số thứ tự bước, khớp danh sách bước trong thân bài
+  bbso/.style={circle, fill=sdVien!85!black, text=white, font=\fontsize{7}{7}\selectfont\bfseries,
+               inner sep=0pt, minimum size=3.6mm},
 }

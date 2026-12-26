@@ -1,63 +1,80 @@
 \documentclass[../DoAn.tex]{subfiles}
 \begin{document}
 
-Lưu ý: Mẫu ĐATN này được thiết kế phù hợp với đồ án tốt nghiệp theo hướng nghiên cứu. Mẫu đề tài này là gợi ý tham khảo. Tuỳ từng đề tài, cấu trúc có thể thay đổi ít nhiều. Sinh viên cần tham khảo ý kiến của giáo viên hướng dẫn để đưa ra cấu trúc hợp lý nhất cho đề tài của mình. 
-
-Trước khi viết ĐATN, sinh viên cần đọc kỹ hướng dẫn và quy định chi tiết về cách viết ĐATN trong Phụ lục A. 
-
-Khi đóng quyển ĐATN, sinh viên cần lưu ý tuân thủ hướng dẫn ở phụ lục A.9
-
-SV cần đặc biệt lưu ý cách hành văn. Mỗi đoạn văn không được quá dài và cần có ý tứ rõ ràng, bao gồm duy nhất một ý chính và các ý phân tích bổ trợ để làm rõ hơn ý chính. Các câu văn trong đoạn phải đầy đủ chủ ngữ vị ngữ, cùng hướng đến chủ đề chung. Câu sau phải liên kết với câu trước, đoạn sau liên kết với đoạn trước. Trong văn phong khoa học, sinh viên không được dùng từ trong văn nói, không dùng các từ phóng đại, thái quá, các từ thiếu khách quan, thiên về cảm xúc, về quan điểm cá nhân như “tuyệt vời”, “cực hay”, “cực kỳ hữu ích”, v.v. Các câu văn cần được tối ưu hóa, đảm bảo rất khó để thể thêm hoặc bớt đi được dù chỉ một từ. Cách diễn đạt cần ngắn gọn, súc tích, không dài dòng.
-
-Chương 1 có độ dài từ 3 đến 6 trang với các nội dung sau đây
-
+Chương này giới thiệu bài toán truy hồi văn bản pháp luật giao thông đường bộ cho hệ thống hỏi đáp. Mục~\ref{sec:dvd} mô tả bài toán và lý do cần giải quyết nó. Mục~\ref{sec:giaiphap} phân tích các giải pháp hiện có và hạn chế của chúng. Mục~\ref{sec:muc-tieu} nêu mục tiêu, phạm vi và định hướng giải pháp. Mục~\ref{sec:dong-gop} liệt kê các đóng góp của đồ án, và Mục~\ref{sec:bo-cuc} trình bày bố cục của các chương còn lại.
 
 \section{Đặt vấn đề}
 \label{sec:dvd}
-Phần này sinh viên mô tả bài toán cần giải quyết, lý do tại sao lại chọn bài toán đó, ý nghĩa/tầm quan trọng của bài toán.
 
-Tiêu đề của chương này có thể để là ``đặt vấn đề'', hoặc lấy chính tên của bài toán mà sinh viên định giải quyết, ví dụ có thể đặt tiêu đề là ``Bài toán dự đoán …” 
+Giao thông đường bộ gắn với sinh hoạt hằng ngày của hầu hết người dân, nên pháp luật về giao thông đường bộ là lĩnh vực pháp luật được nhiều người quan tâm. Lĩnh vực này không do một văn bản duy nhất điều chỉnh mà do cả một hệ thống văn bản: các luật do Quốc hội ban hành đặt ra nguyên tắc chung, còn các nghị định và thông tư quy định chi tiết từng vấn đề. Mỗi văn bản thường dài, gồm hàng chục điều, và các điều, khoản trong văn bản thường xuyên dẫn chiếu lẫn nhau để tránh nhắc lại nội dung. Vì vậy, để trả lời đầy đủ một câu hỏi cụ thể, người đọc thường phải lần theo các dẫn chiếu và đối chiếu nhiều điều, khoản nằm rải rác trong văn bản. Việc này khó với người dân, và tốn công ngay cả với người có chuyên môn.
 
+Trong hệ thống đó, những văn bản áp dụng trực tiếp cho mọi người điều khiển phương tiện có phạm vi tác động rộng nhất. Tiêu biểu là Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15, quy định quy tắc giao thông và cơ chế điểm giấy phép lái xe, và Nghị định 168/2024/NĐ-CP, quy định mức xử phạt vi phạm hành chính và mức trừ điểm giấy phép lái xe cho từng hành vi. Cả hai có hiệu lực từ ngày 01/01/2025, với nhiều mức phạt tăng đáng kể so với trước. Câu hỏi về hậu quả của một hành vi vi phạm, chẳng hạn bị phạt bao nhiêu, bị trừ bao nhiêu điểm hay có bị tạm giữ xe không, vì vậy được rất nhiều người quan tâm. Nhu cầu về một hệ thống hỏi đáp tự động về pháp luật giao thông, đặc biệt cho loại câu hỏi này, là có thật.
+
+Mô hình ngôn ngữ lớn có thể trả lời câu hỏi bằng ngôn ngữ tự nhiên, nhưng khi chỉ dựa vào tri thức đã học, câu trả lời có thể dựa trên quy định đã hết hiệu lực hoặc không có căn cứ. Phương pháp sinh tăng cường truy hồi (Retrieval-Augmented Generation, RAG)~\cite{lewis2020rag} khắc phục điều này: hệ thống truy hồi các quy định liên quan, đưa chúng vào ngữ cảnh, rồi mô hình sinh câu trả lời dựa trên ngữ cảnh đó. Chất lượng câu trả lời vì vậy bị giới hạn bởi bước truy hồi. Nếu một quy định cần thiết không có trong ngữ cảnh, mô hình sinh không thể dùng nó, dù mô hình tốt đến đâu. Ngữ cảnh lại có độ dài giới hạn, do chi phí tính toán và do mô hình khó khai thác ngữ cảnh quá dài. Bộ truy hồi phải đưa \emph{đủ} các quy định cần thiết vào một ngân sách từ cố định.
+
+Với câu hỏi về xử phạt, yêu cầu ``đủ'' khó đạt hơn vẻ ngoài của nó. Xét câu hỏi ``Người lái xe ô tô không chấp hành hiệu lệnh của đèn tín hiệu giao thông thì bị xử phạt thế nào?''. Theo Nghị định 168/2024/NĐ-CP, mức phạt tiền từ 18 đến 20 triệu đồng nằm ở điểm b khoản 9 Điều 6. Mức trừ điểm giấy phép lái xe lại nằm ở điểm b khoản 16 cùng Điều, với nội dung ``Thực hiện hành vi quy định tại điểm h khoản 5; khoản 6; điểm b khoản 7; điểm b, điểm c, điểm d khoản 9 Điều này bị trừ điểm giấy phép lái xe 04 điểm''. Quy định này không nhắc lại hành vi vi phạm mà chỉ dẫn chiếu tới điểm mô tả hành vi. Nó gần như không có từ nào chung với câu hỏi, nên một bộ truy hồi dựa trên độ tương đồng dễ tìm thấy khoản 9 nhưng bỏ sót khoản 16. Khi đó, câu trả lời sinh ra thiếu mức trừ điểm. Câu trả lời như vậy không sai về từng chi tiết, nhưng sai lệch về tổng thể hậu quả pháp lý. Các hình thức xử phạt bổ sung, biện pháp khắc phục hậu quả và quy định tạm giữ phương tiện cũng được viết theo cùng kiểu dẫn chiếu này.
+
+Bài toán của đồ án được phát biểu như sau. Đầu vào là một câu hỏi tình huống bằng tiếng Việt về giao thông đường bộ và một kho văn bản pháp luật. Đầu ra là một đoạn ngữ cảnh dài không quá 1000 từ, cần chứa đủ các quy định để trả lời trọn vẹn câu hỏi. Giải quyết bài toán này là điều kiện cần để một hệ thống hỏi đáp pháp luật đưa ra câu trả lời đầy đủ và có căn cứ.
 
 \section{Các giải pháp hiện tại và hạn chế}
 \label{sec:giaiphap}
-Sinh viên trước tiên cần trình bày tổng quan các kết quả của các nghiên cứu hiện nay cho bài toán giới thiệu ở phần \ref{sec:dvd}. Sau đấy, sinh viên đưa ra các hạn chế của các giải pháp hiện tại. 
+
+\subsection{Các giải pháp đang được sử dụng}
+
+Cách làm truyền thống là tra cứu trực tiếp văn bản trên các cổng thông tin pháp luật, như Cơ sở dữ liệu quốc gia về văn bản pháp luật, hoặc các trang tra cứu văn bản. Người dùng tìm văn bản theo từ khoá hoặc số hiệu, rồi tự đọc để tìm quy định cần thiết. Cách này cho kết quả chính xác vì người đọc làm việc với văn bản gốc, nhưng đòi hỏi người đọc biết cần tìm văn bản nào, đọc các Điều dài hàng chục khoản, và tự lần theo các dẫn chiếu. Với câu hỏi ở Mục~\ref{sec:dvd}, người đọc tìm thấy khoản 9 Điều 6 thì vẫn phải tự phát hiện rằng khoản 16 cùng Điều quy định mức trừ điểm cho hành vi đó.
+
+Cách thứ hai là đọc các bài viết, bảng tổng hợp mức phạt trên báo điện tử và trang tư vấn pháp luật. Các bài viết này dễ đọc và thường gom sẵn mức phạt, mức trừ điểm của từng hành vi. Tuy nhiên, chúng được biên soạn thủ công, nên chỉ bao quát các hành vi phổ biến, có thể không được cập nhật khi văn bản thay đổi, và không phải bài nào cũng ghi đủ căn cứ pháp lý.
+
+Cách thứ ba là hỏi các trợ lý trí tuệ nhân tạo dùng mô hình ngôn ngữ lớn đa dụng. Người dùng có thể đặt câu hỏi bằng ngôn ngữ tự nhiên và nhận câu trả lời ngay. Khi chỉ dựa vào tri thức đã học, mô hình có thể trả lời theo quy định đã hết hiệu lực hoặc đưa ra nội dung không có căn cứ. Nhiều trợ lý hiện nay có thêm khả năng tìm kiếm trên web và dẫn nguồn, nhưng nguồn tìm được thường là chính các bài viết tổng hợp nêu ở trên, có thể lẫn văn bản cũ và mới, và người dùng vẫn phải tự đối chiếu với văn bản gốc. Các công cụ tra cứu pháp luật chuyên dụng giải quyết vấn đề này bằng cách truy hồi trên kho văn bản được kiểm soát trước khi sinh câu trả lời. Dù vậy, một đánh giá độc lập trên các công cụ thương mại hàng đầu cho pháp luật Hoa Kỳ cho thấy chúng vẫn đưa ra câu trả lời sai hoặc không có căn cứ trong khoảng 17\% đến 33\% số câu hỏi~\cite{magesh2024hallucination}. Một nguyên nhân quan trọng là bước truy hồi không đưa được đúng và đủ các quy định cần thiết vào ngữ cảnh.
+
+\subsection{Các hướng nghiên cứu về truy hồi văn bản pháp luật}
+
+Trong các hệ thống RAG, cách làm đơn giản nhất là cắt văn bản thành các đoạn có độ dài cố định, chẳng hạn khoảng 100 từ, rồi truy hồi các đoạn gần câu hỏi nhất. Cách này không dùng đến cấu trúc của văn bản pháp luật: ranh giới đoạn có thể tách câu dẫn ghi mức phạt khỏi các điểm mô tả hành vi, và hệ thống không biết đoạn nào dẫn chiếu tới đoạn nào.
+
+Hai nghiên cứu gần đây, StrucChunk và Legal KG, đã đưa cấu trúc và dẫn chiếu vào bước truy hồi. Cả hai được đề xuất và đánh giá trên văn bản pháp luật nước ngoài. Đồ án chọn hai kiến trúc này vì văn bản pháp luật Việt Nam cũng có cấu trúc phân cấp và dẫn chiếu rõ ràng; các hạn chế nêu dưới đây là khi áp dụng chúng vào quy định xử phạt của Việt Nam.
+
+StrucChunk~\cite{strucchunk} đưa cấu trúc văn bản vào chính đơn vị truy hồi. Mỗi chunk là một Điều, có đường dẫn cấu trúc (breadcrumb) ở đầu và các trích đoạn ngắn từ những quy định mà Điều đó dẫn chiếu tới ở cuối. Cách này giữ được ngữ cảnh cấu trúc, nhưng chunk cấp Điều tiêu tốn nhanh ngân sách vì các Điều xử phạt rất dài, và trích đoạn dẫn chiếu chỉ đi theo chiều xuôi, từ Điều nguồn tới quy định đích.
+
+Legal KG~\cite{siddig2026legalkg} biểu diễn văn bản thành đồ thị với các nút điều, khoản, điểm, câu và các cạnh dẫn chiếu. Hệ thống truy hồi các đơn vị nhỏ để tiết kiệm ngân sách, rồi mở rộng một bước tới nút cha và tới đích của các dẫn chiếu. Tuy nhiên, mở rộng chỉ đi theo chiều xuôi. Trong ví dụ ở Mục~\ref{sec:dvd}, cạnh dẫn chiếu đi từ điểm b khoản 16 tới điểm b khoản 9; khi truy hồi được khoản 9, Legal KG không đi ngược lại để tới khoản 16.
+
+Đảo chiều toàn bộ các cạnh cũng không giải quyết được vấn đề. Một điểm mô tả hành vi có thể được nhiều quy định dẫn chiếu tới, với các vai trò khác nhau. Chẳng hạn, điểm b khoản 9 Điều 6 còn được điểm a khoản 1 cùng Điều dẫn chiếu tới trong một câu loại trừ (``trừ các hành vi vi phạm quy định tại \ldots''). Quy định loại trừ như vậy, hay các quy định về thủ tục xử phạt, không giúp trả lời câu hỏi mà chỉ chiếm chỗ trong ngân sách.
+
+Tóm lại, các giải pháp đang được sử dụng cho thấy bước truy hồi quyết định độ đầy đủ và độ tin cậy của câu trả lời. Về phía nghiên cứu, khi áp dụng vào quy định xử phạt của Việt Nam, các phương pháp được xem xét ở trên còn những hạn chế sau, tuỳ từng phương pháp: (i) không khai thác chiều ngược của dẫn chiếu, nơi các quy định hệ quả trỏ về hành vi; (ii) đơn vị truy hồi cấp Điều tiêu tốn nhiều ngân sách, còn đơn vị nhỏ thì mất thông tin về vị trí trong văn bản; (iii) bước mở rộng không phân biệt vai trò của từng dẫn chiếu.
 
 \section{Mục tiêu và định hướng giải pháp}
-Trong chương này, sinh viên trước hết trình bày mục tiêu của đồ án là gì, sau đấy sinh viên đề xuất định hướng giải pháp của mình. Tốt nhất là với trình bày từng giải pháp đối với mỗi vấn đề nêu ra trong chương \ref{sec:giaiphap}. 
+\label{sec:muc-tieu}
+
+Mục tiêu của đồ án là xây dựng một phương pháp truy hồi đưa đủ các quy định cần thiết cho câu hỏi tình huống về giao thông đường bộ vào ngữ cảnh 1000 từ, và đánh giá phương pháp đó một cách khách quan so với các giải pháp hiện có. Đồ án chỉ giải quyết bước truy hồi; bước sinh câu trả lời bằng mô hình ngôn ngữ lớn nằm ngoài phạm vi đánh giá. Kho văn bản gồm 13 văn bản về giao thông đường bộ đang có hiệu lực tại thời điểm đồ án này được thực hiện. Đồ án không xác định hiệu lực theo thời gian của từng quy định và chỉ khai thác dẫn chiếu bên trong cùng một văn bản.
+
+Định hướng giải pháp tương ứng với ba hạn chế nêu trên. Với hạn chế (i), phương pháp đề xuất, gọi là StrucKG, bổ sung bước \emph{mở rộng dẫn chiếu ngược}: sau khi truy hồi được điểm mô tả hành vi, hệ thống nạp thêm các quy định dẫn chiếu tới điểm đó. Với hạn chế (ii), đơn vị truy hồi là điểm hoặc khoản để tiết kiệm ngân sách; văn bản đem nhúng được ghép thêm đường dẫn cấu trúc, và truy hồi kết hợp BM25 với mô hình nhúng dày để giữ cả tín hiệu từ vựng lẫn ngữ nghĩa. Với hạn chế (iii), mỗi cạnh dẫn chiếu được gán một nhãn theo vai trò của quy định nguồn, như hệ quả xử phạt, tình tiết tăng nặng, loại trừ hay thủ tục. Nhãn được gán bằng luật dựa trên văn phong của văn bản quy phạm, và bước mở rộng ngược bỏ qua các cạnh có vai trò ít liên quan tới câu hỏi.
+
+Để đánh giá khách quan, đồ án xây dựng một bộ câu hỏi tình huống, mỗi câu gắn với danh sách quy định cần thiết để trả lời. Bốn hệ thống, gồm chia đoạn 100 từ, StrucChunk, Legal KG và StrucKG, được so sánh với cùng mô hình nhúng, cùng kết quả trích xuất văn bản và cùng ngân sách ngữ cảnh. Nhờ đó, chênh lệch kết quả chỉ đến từ cách chia đơn vị, cách truy hồi và cách mở rộng.
 
 \section{Đóng góp của đồ án}
-Trong phần này sinh viên liệt kê cụ thể, ngắn gọn các đóng góp của đồ án. Ví dụ: 
+\label{sec:dong-gop}
 
-Đồ án này có 3 đóng góp chính như sau:
+Đồ án có bốn đóng góp chính như sau.
 
 \begin{enumerate}
-\item Đồ án đề xuất một phương pháp tiền xử lý dữ liệu nhằm loại bỏ nhiễu và dữ liệu ngoại lai trước khi đưa vào huấn luyện mô hình.
-\item \ldots
-\item \ldots 
+  \item Đồ án đề xuất StrucKG, phương pháp truy hồi văn bản pháp luật kết hợp truy hồi lai cấp điểm có đường dẫn cấu trúc với mở rộng dẫn chiếu ngược được lọc theo nhãn cạnh.
+  \item Đồ án xây dựng quy trình xử lý văn bản pháp luật giao thông từ tệp DOCX: trích xuất cây Phần, Chương, Mục, Điều, Khoản, Điểm, phân giải dẫn chiếu nội bộ thành cạnh có hướng, và gán nhãn vai trò cho từng cạnh bằng luật.
+  \item Đồ án xây dựng bộ đánh giá gồm 200 câu hỏi tình huống trên 13 văn bản, mỗi câu gắn danh sách quy định cần thiết được tác giả rà soát, cùng quy trình so sánh bốn hệ thống trong cùng điều kiện.
+  \item Thực nghiệm cho thấy StrucKG đạt độ phủ 0.904 trên bộ 200 câu, cao hơn Legal KG (0.784), StrucChunk (0.688) và chia đoạn 100 từ (0.684); mức chênh với Legal KG là 0.120 (khoảng tin cậy 95\%: 0.080--0.162). Tỉ lệ câu hỏi nhận đủ mọi quy định cần thiết tăng từ 0.665 lên 0.855. Thí nghiệm loại bỏ từng thành phần cho thấy mở rộng dẫn chiếu ngược là thành phần quyết định: bỏ nó làm độ phủ giảm 0.095.
 \end{enumerate}
 
 \section{Bố cục đồ án}
-Phần còn lại của báo cáo đồ án tốt nghiệp này được tổ chức như sau. 
+\label{sec:bo-cuc}
 
-Chương 2 trình bày về v.v. 
+Phần còn lại của báo cáo đồ án được tổ chức như sau.
 
-Trong Chương 3, em/tôi giới thiệu về v.v.
+Chương~\ref{chap:nen-tang} trình bày nền tảng lý thuyết của đồ án. Chương này mô tả đặc điểm cấu trúc và cách dẫn chiếu trong văn bản pháp luật giao thông đường bộ, phương pháp sinh tăng cường truy hồi, các kỹ thuật truy hồi thưa và dày cùng cách hợp nhất kết quả của chúng. Chương này cũng điểm qua các nghiên cứu về truy hồi pháp luật tiếng Việt và phân tích hai phương pháp mà đồ án kế thừa là StrucChunk và Legal KG.
 
-Chú ý: Sinh viên cần viết mô tả thành đoạn văn đầy đủ về nội dung chương. Tuyệt đối không viết ý hay gạch đầu dòng. Chương 1 không cần mô tả trong phần này. 
+Chương~\ref{chap:de-xuat} trình bày phương pháp đề xuất StrucKG. Chương này mô tả cách trích xuất cấu trúc và phân giải dẫn chiếu, đơn vị truy hồi và chỉ mục, rồi trình bày chi tiết thành phần chính là mở rộng dẫn chiếu ngược theo nhãn cạnh, gồm tập nhãn, luật gán nhãn và thuật toán mở rộng. Cuối chương là cách ghép ngữ cảnh theo ngân sách và một ví dụ minh hoạ toàn bộ phương pháp.
 
-Ví dụ tham khảo mô tả chương trong phần bố cục đồ án tốt nghiệp: Chương *** trình bày đóng góp chính của đồ án, đó là một nền tảng ABC cho phép khai phá và tích hợp nhiều nguồn dữ liệu, trong đó mỗi nguồn dữ liệu lại có định dạng đặc thù riêng. Nền tảng ABC được phát triển dựa trên khái niệm DEF, là các module ngữ nghĩa trợ giúp người dùng tìm kiếm, tích hợp và hiển thị trực quan dữ liệu theo mô hình cộng tác và mô hình phân tán.  
+Chương~\ref{chap:phan-tich} phân tích phương pháp đề xuất trên chính kho văn bản, tách khỏi phần đánh giá bằng bộ câu hỏi. Chương này so sánh chi phí ngân sách của các loại đơn vị truy hồi, xác định phần quy định hệ quả mà mở rộng xuôi và mở rộng ngược với tới được, phân tích tác dụng của bộ lọc nhãn cạnh, kiểm chứng độ tin cậy của luật gán nhãn và phân tích độ phức tạp tính toán.
 
-Chú ý: Trong phần nội dung chính, mỗi chương của đồ án nên có phần Tổng quan và Kết chương. Hai phần này đều có định dạng văn bản “Normal”, sinh viên không cần tạo định dạng riêng, ví dụ như không in đậm/in nghiêng, không đóng khung, v.v... 
+Chương~\ref{chap:thuc-nghiem} trình bày đánh giá thực nghiệm. Chương này mô tả quy trình xây dựng bộ 200 câu hỏi, các thước đo đánh giá, các hệ thống so sánh, rồi phân tích kết quả theo từng nhóm câu hỏi, kết quả loại bỏ từng thành phần và các trường hợp lỗi.
 
-Trong phần Tổng quan của chương N, sinh viên nên có sự liên kết với chương N-1 rồi trình bày sơ qua lý do có mặt của chương N và sự cần thiết của chương này trong đồ án. Sau đó giới thiệu những vấn đề sẽ trình bày trong chương này là gì, trong các đề mục lớn nào.
-
-Ví dụ về phần Tổng quan: Chương 3 đã thảo luận về nguồn gốc ra đời, cơ sở lý thuyết và các nhiệm vụ chính của bài toán tích hợp dữ liệu. Chương 4 này sẽ trình bày chi tiết các công cụ tích hợp dữ liệu theo hướng tiếp cận “mashup”. Với mục đích và phạm vi của đề tài, sáu nhóm công cụ tích hợp dữ liệu chính được trình bày bao gồm: (i) nhóm công cụ ABC trong phần 4.1, (ii) nhóm công cụ DEF trong phần 4.2, nhóm công cụ GHK trong phần 4.3, v.v...
-
-Trong phần Kết chương, sinh viên đưa ra một số kết luận quan trọng của chương. Những vấn đề mở ra trong Tổng quan cần được tóm tắt lại nội dung và cách giải quyết/thực hiện như thế nào. Sinh viên lưu ý không viết Kết chương giống hệt Tổng quan. Sau khi đọc phần Kết chương, người đọc sẽ nắm được sơ bộ nội dung và giải pháp cho các vấn đề đã trình bày trong chương. Trong Kết chương, Sinh viên nên có thêm câu liên kết tới chương tiếp theo.
-
-Ví dụ về phần Kết chương: Chương này đã phân tích chi tiết sáu nhóm công cụ tích hợp dữ liệu. Nhóm công cụ ABC và DEF thích hợp với những bài toán tích hợp dữ liệu phạm vi nhỏ. Trong khi đó, nhóm công cụ GHK lại chứng tỏ thế mạnh của mình với những bài toán cần độ chính xác cao, v.v. Từ kết quả nghiên cứu và phân tích về sáu nhóm công cụ tích hợp dữ liệu này, tôi đã thực hiện phát triển phần mềm tự động bóc tách và tích hợp dữ liệu sử dụng nhóm công cụ GHK. Phần này được trình bày trong chương tiếp theo – Chương 5.
-
-
+Chương~\ref{chap:ket-luan} tổng kết các kết quả đạt được, nêu những hạn chế còn tồn tại và đề xuất hướng phát triển của đồ án.
 
 \end{document}

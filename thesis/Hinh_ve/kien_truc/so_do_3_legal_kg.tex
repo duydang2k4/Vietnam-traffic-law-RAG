@@ -1,31 +1,42 @@
-% Sơ đồ 3: Legal KG (legal_kg|point|dense|combined). Cần kieu_so_do.tex.
-\begin{tikzpicture}[sodo]
-  % Ngoại tuyến
-  \node[dulieu] (doc) at (1.25,3.7) {\textbf{document.json}\\cây cấu trúc + dẫn chiếu đã phân giải};
-  \node[buoc=4.4cm, rieng=sdLegalKG, right=0.8cm of doc] (kg)
-    {\textbf{Dựng đồ thị Legal KG}\\nút điều, khoản, điểm, câu; cạnh \texttt{has\_*} và \texttt{cites\_*}; đơn vị truy hồi: điểm (hoặc khoản không có điểm) + câu dẫn};
-  \node[dulieu, right=0.8cm of kg] (cm) {\textbf{Chỉ mục dense}\\BGE-M3 + FAISS trên văn bản đơn vị};
-  \draw[mui] (doc) -- (kg);
-  \draw[mui] (kg) -- (cm);
+% Sơ đồ 3: Legal KG (legal_kg|point|dense|combined). Cần kieu_so_do.tex (kiểu bb).
+% Cùng lưới và cùng bố cục với sơ đồ 4 (StrucKG); đồ thị nằm ngay trên bước mở rộng dùng nó.
+\begin{tikzpicture}[bb, buoctt/.style={bbkhoi, minimum height=1.8cm}]
+  % ---------------- vùng nền
+  \path[bbvung] (-1.55,1.6) rectangle (13.15,6.95);
+  \path[bbvung] (-1.55,-1.15) rectangle (13.15,1.42);
+  \node[bbtenvung] at (-1.38,6.8) {Ngoại tuyến};
+  \node[bbtenvung] at (-1.38,1.27) {Trực tuyến};
 
-  % Trực tuyến
-  \node[vaora, minimum height=2.1cm] (q) at (1.25,0) {\textbf{Câu hỏi}\\tình huống, tiếng Việt};
-  \node[buoc, minimum height=2.1cm] (th) at (4.1,0)
-    {\textbf{Truy hồi dense}\\so khớp vector câu hỏi với đơn vị; lấy 30 đơn vị};
-  \node[buoc, rieng=sdLegalKG, minimum height=2.1cm] (mr) at (6.95,0)
-    {\textbf{Mở rộng một bước}\\nút cha (khoản, điều chứa đơn vị) + đích của \texttt{cites\_*}};
-  \node[buoc, minimum height=2.1cm] (gh) at (9.8,0) {\textbf{Ghép ngữ cảnh}\\theo thứ hạng tới hết 1000 từ; phần mở rộng vào sau đơn vị gốc};
-  \node[vaora, minimum height=2.1cm] (ra) at (12.65,0) {\textbf{Ngữ cảnh}\\đưa vào LLM sinh câu trả lời};
-  \draw[mui] (q) -- (th);
-  \draw[mui] (th) -- (mr);
-  \draw[mui] (mr) -- (gh);
-  \draw[mui] (gh) -- (ra);
-  \draw[mui] (cm.south) |- (4.1,1.85) -- (th.north);
+  % ---------------- ngoại tuyến
+  \node[bbkho] (doc) at (0,5.3) {\bbTen{document.json}{cây cấu trúc,\\dẫn chiếu}};
+  \node[bbkhoi, bbrieng=sdLegalKG, minimum height=1.45cm] (dung) at (2.9,5.3)
+    {\bbTen{Dựng đồ thị}{đơn vị cấp điểm kèm câu dẫn của khoản}};
+  \node[bbkho, bbrieng=sdLegalKG] (kg) at (5.8,5.3)
+    {\bbTen{Đồ thị Legal KG}{cạnh \texttt{has\_*}, \texttt{cites\_*}}};
+  \node[bbkho, bbchung] (cm) at (2.9,2.55) {\bbTen{Chỉ mục dense}{BGE-M3 + FAISS}};
+  \draw[bbmui] (doc) -- (dung);
+  \draw[bbmui] (dung) -- (kg);
+  \draw[bbmui] (dung) -- (cm);
 
-  \begin{scope}[on background layer]
-    \node[pha, fit={(doc) (kg) (cm) (-0.1,3.7) (13.9,3.7)}] (p1) {};
-    \node[pha, fit={(q) (th) (mr) (gh) (ra) (-0.1,0) (13.9,0)}] (p2) {};
-  \end{scope}
-  \node[tenpha] at (p1.west) {Ngoại tuyến};
-  \node[tenpha] at (p2.west) {Trực tuyến};
+  % chú giải
+  \bbChuGiai{bbrieng=sdLegalKG}{8.75,3.1}{thành phần đặc trưng của hệ thống}
+  \bbChuGiai{bbchung}{8.75,2.6}{dùng chung với hệ thống khác}
+
+  % ---------------- trực tuyến
+  \node[bbvao, minimum height=1.8cm] (q) at (0,0) {\bbTen{Câu hỏi $q$}{tình huống, tiếng Việt}};
+  \node[buoctt, bbchung] (th) at (2.9,0) {\bbTen{Truy hồi dense}{so khớp vector, giữ $k{=}30$ đơn vị}};
+  \node[buoctt, bbrieng=sdLegalKG] (mr) at (5.8,0) {\bbTen{Mở rộng một bước}{xuôi: nút cha, đích \texttt{cites\_*}}};
+  \node[buoctt, bbchung] (gh) at (8.7,0) {\bbTen{Ghép ngữ cảnh}{theo thứ hạng, trong ngân sách $B$ từ}};
+  \node[bbvao, minimum height=1.8cm] (ra) at (11.6,0) {\bbTen{Ngữ cảnh}{tối đa $B$ từ, đưa vào LLM}};
+
+  \draw[bbmui] (q) -- (th);
+  \draw[bbmui] (th) -- (mr);
+  \draw[bbmui] (mr) -- (gh);
+  \draw[bbmui] (gh) -- (ra);
+  \draw[bbmui] (cm.south) -- (th.north);
+  \draw[bbmuirieng=sdLegalKG] (kg.south) -- (mr.north);
+
+  \node[bbso] at (th.north west) {1};
+  \node[bbso] at (mr.north west) {2};
+  \node[bbso] at (gh.north west) {3};
 \end{tikzpicture}

@@ -48,6 +48,14 @@ Chú thích mẫu cho từng hình nằm trong `xem_truoc.tex`. Hình rộng kho
 
 Vì viền dày khác viền mảnh và nét đứt khác nét liền, in đen trắng vẫn đọc được.
 
+Mọi sơ đồ vẽ theo kiểu bài báo, với các kiểu tiền tố `bb` trong `kieu_so_do.tex`:
+- khối gọn, gồm tên in đậm và một dòng chi tiết cỡ nhỏ, còn phần giải thích nằm ở chú thích và thân bài;
+- bố cục theo lưới năm cột, chỉ mục đặt ngay trên bước dùng nó;
+- vùng nền nhạt có tiêu đề cho từng giai đoạn hoặc từng nhóm nhãn;
+- mỗi hình có chú giải màu.
+
+Sơ đồ 1–4 có cùng khung (ngoại tuyến ở trên; trực tuyến ở dưới với ba bước đánh số 1–3 là truy hồi, mở rộng, ghép ngữ cảnh), nên có thể đặt cạnh nhau để so sánh. Sơ đồ 1–3 tô màu của từng hệ thống cho thành phần đặc trưng, còn sơ đồ 4, 5 dùng xanh dương cho thành phần mới.
+
 ## Bản xem nhanh (PNG/SVG/PDF)
 
 Các ảnh PNG/SVG/PDF bên dưới được vẽ bằng matplotlib, chỉ để xem nhanh trên GitHub hoặc VS Code. Nội dung giống bản TikZ, nhưng font không khớp luận văn. Cách vẽ lại:

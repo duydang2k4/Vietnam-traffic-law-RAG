@@ -488,11 +488,11 @@ L 590.4 221.554312
     <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="562.252861" y="57.234155" transform="rotate(-0 562.252861 57.234155)">0.855</text>
    </g>
    <g id="text_25">
-    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="362.127273" y="15.970312" transform="rotate(-0 362.127273 15.970312)">Đủ mọi đích (complete@1000w)</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="362.127273" y="15.970312" transform="rotate(-0 362.127273 15.970312)">Tỉ lệ câu đủ bằng chứng (complete@1000w)</text>
    </g>
   </g>
   <g id="text_26">
-   <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="7.2" y="260.434312" transform="rotate(-0 7.2 260.434312)">Bộ test n = 200 câu; ngân sách 1000 từ; thanh lỗi: khoảng tin cậy 95% (bootstrap 2000 lần).</text>
+   <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="7.2" y="260.434312" transform="rotate(-0 7.2 260.434312)">Bộ kiểm thử, n = 200 câu; ngân sách 1000 từ; thanh lỗi: khoảng tin cậy 95% (bootstrap 2000 lần).</text>
   </g>
  </g>
  <defs>

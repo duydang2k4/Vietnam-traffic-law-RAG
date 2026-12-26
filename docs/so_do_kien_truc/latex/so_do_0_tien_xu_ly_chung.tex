@@ -1,31 +1,39 @@
-% Sơ đồ 0: tiền xử lý ngoại tuyến dùng chung cho bốn hệ thống. Cần kieu_so_do.tex.
-\begin{tikzpicture}[sodo]
-  % Hàng trên: trích xuất một lần
-  \node[vaora=3.0cm] (docx) at (1.6,3.6)
-    {\textbf{Văn bản luật (.docx)}\\Luật 35, 36/2024; NĐ 151, 168/2024; NĐ 94/2026; TT 38/2024, TT 65/2024 (kèm phụ lục)};
-  \node[buoc=3.0cm] (ext) at (5.15,3.6)
-    {\textbf{legal\_extractor}\\đọc cây Phần, Chương, Mục, Điều, Khoản, Điểm; phân giải dẫn chiếu bằng luật, Gemini cho ca mơ hồ};
-  \node[dulieu=3.0cm] (doc) at (8.7,3.6)
-    {\textbf{document.json}\\khối văn bản + cây cấu trúc + dẫn chiếu nguồn $\rightarrow$ đích};
-  \node[ghichu=3.0cm] (enc) at (12.25,3.6)
-    {\textbf{Mã hoá dùng chung}\\dense: \mbox{BGE-M3} (revision 5617a9f6) + FAISS\\BM25: bm25s};
-  \draw[mui] (docx) -- (ext);
-  \draw[mui] (ext) -- (doc);
+% Sơ đồ 0: tiền xử lý ngoại tuyến dùng chung cho bốn hệ thống. Cần kieu_so_do.tex (kiểu bb).
+% Hàng trên: trích xuất một lần. Hàng giữa: mỗi hệ thống tạo đơn vị riêng (đầu khối mang tên hệ
+% thống, màu theo quy ước chung). Hàng dưới: cùng bộ mã hoá; chỉ mục ngược chỉ có ở StrucKG.
+\begin{tikzpicture}[bb,
+    he/.style={rectangle, sharp corners, draw=#1, fill=#1!10, line width=0.9pt, align=center,
+               text width=2.9cm, inner xsep=2pt, inner ysep=3pt, minimum height=1.75cm, anchor=north},
+    tenhe/.style={rectangle, sharp corners, draw=#1, fill=#1!28, line width=0.9pt, align=center,
+                  text width=2.9cm, inner xsep=2pt, inner ysep=2pt, anchor=south,
+                  font=\fontsize{8}{9.5}\selectfont\bfseries, text=#1!45!black}]
+  % ---------------- trích xuất một lần
+  \node[bbvao=2.9cm, minimum height=1.75cm] (docx) at (1.8,4.0)
+    {\bbTen{Văn bản luật}{13 tệp .docx: 2 luật,\\5 nghị định, 6 thông tư}};
+  \node[bbkhoi=2.9cm, bbchung, minimum height=1.75cm] (ext) at (5.4,4.0)
+    {\bbTen{Trích xuất cấu trúc}{dựng cây Phần, Chương, Điều, Khoản, Điểm; phân giải dẫn chiếu}};
+  \node[bbkho=3.0cm] (doc) at (9.0,4.0)
+    {\bbTen{document.json}{cây cấu trúc,\\dẫn chiếu nguồn $\rightarrow$ đích}};
+  \draw[bbmui] (docx) -- (ext);
+  \draw[bbmui] (ext) -- (doc);
 
-  % Hàng dưới: mỗi hệ thống tạo đơn vị riêng
-  \node[buoc=3.0cm, rieng=sdNaive, minimum height=1.9cm] (b1) at (1.6,0)
-    {\textbf{Cắt chunk 100 từ}\\cửa sổ $\sim$100 từ liên tiếp, cắt giữa các câu};
-  \node[buoc=3.0cm, rieng=sdStrucChunk, minimum height=1.9cm] (b2) at (5.15,0)
-    {\textbf{Cắt chunk theo Điều}\\breadcrumb + tối đa 3 trích đoạn đích dẫn chiếu};
-  \node[buoc=3.0cm, rieng=sdLegalKG, minimum height=1.9cm] (b3) at (8.7,0)
-    {\textbf{Dựng đồ thị Legal KG}\\nút điều, khoản, điểm, câu; cạnh \texttt{has\_*}, \texttt{cites\_*}};
-  \node[buoc=3.0cm, rieng=sdStrucKG, minimum height=1.9cm] (b4) at (12.25,0)
-    {\textbf{Phân loại cạnh dẫn chiếu}\\8 nhãn theo luật; chỉ mục ngược đích $\rightarrow$ nguồn};
-  \foreach \nut in {b1,b2,b3,b4}
-    \draw[mui] (doc.south) |- (8.7,1.75) -| (\nut.north);
+  % ---------------- mỗi hệ thống tạo đơn vị riêng
+  \foreach \x/\ma/\mau/\ten/\noidung in {
+      0/n1/sdNaive/{Naive 100 từ}/{\bbTen{Cửa sổ 100 từ}{liên tiếp, cắt ở ranh giới câu}},
+      3.6/n2/sdStrucChunk/{StrucChunk}/{\bbTen{Chunk theo Điều}{breadcrumb + trích đoạn đích dẫn chiếu}},
+      7.2/n3/sdLegalKG/{Legal KG, StrucKG}/{\bbTen{Đồ thị tri thức}{nút điều, khoản, điểm, câu; cạnh \texttt{has\_*}, \texttt{cites\_*}}},
+      10.8/n4/sdStrucKG/{StrucKG}/{\bbTen{Gán nhãn cạnh}{mỗi dẫn chiếu một trong 8 nhãn, theo luật}}} {
+    \node[he=\mau] (\ma) at (\x,1.75) {\noidung};
+    \node[tenhe=\mau] (\ma t) at (\ma.north) {\ten};
+    \draw[bbmui] (doc.south) |- (9.0,2.75) -| (\ma t.north);
+  }
 
-  \node[below=3pt of b1] {\textbf{Naive 100 từ}};
-  \node[below=3pt of b2] {\textbf{StrucChunk}};
-  \node[below=3pt of b3] {\textbf{Legal KG, StrucKG}};
-  \node[below=3pt of b4] {\textbf{StrucKG}};
+  % ---------------- mã hoá dùng chung, chỉ mục ngược
+  \node[bbkhoi=10.1cm, bbchung, minimum height=0.8cm, anchor=north] (enc) at (3.6,-0.55)
+    {\bbTen{Mã hoá dùng chung}{dense: BGE-M3 (revision 5617a9f6) + FAISS\hspace{1em}$\cdot$\hspace{1em}BM25: bm25s}};
+  \node[bbkho=2.7cm, draw=sdStrucKG, fill=sdStrucKG!8, line width=0.9pt, anchor=north] (ng) at (10.8,-0.55)
+    {\bbTen{Chỉ mục ngược}{đích $\rightarrow$ (nguồn, nhãn)}};
+  \foreach \ma in {n1, n2, n3}
+    \draw[bbmui] (\ma.south) -- (\ma.south |- enc.north);
+  \draw[bbmuimoi] (n4.south) -- (ng.north);
 \end{tikzpicture}

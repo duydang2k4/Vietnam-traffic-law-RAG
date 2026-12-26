@@ -4,6 +4,7 @@
 * Bảng 5, hình 7: kết quả theo các nhóm đã đăng ký: 78 câu mới (kết quả chính để kiểm chứng), từng tầng của
   78 câu, 6 văn bản mới (30 câu), 122 câu (hậu kiểm), 200 câu và từng tầng của 200 câu.
 * Bảng 6: hiệu số ghép cặp StrucKG − từng baseline theo nhóm. Bảng 7: ablation trên 78 câu mới.
+* Bảng 8: bỏ bộ lọc nhãn cạnh ở ba mức ngân sách (200 câu). Phân tích thêm sau khi có kết quả, không đăng ký trước.
 
 Chỉ đọc kết quả từng câu đã ghi (``comparison_200.json``, ``comparison_dev_40.json``); không chạy lại truy hồi.
 
@@ -112,6 +113,27 @@ def tables(G: Groups, out: Path) -> None:
                                              "78 câu xử phạt cov@1000w", "complete@1000w", "Δ cov", "KTC 95%"], body)
 
 
+def filter_by_budget(G: Groups, out: Path) -> None:
+    """Biến thể không lọc nhãn cạnh so với cấu hình đầy đủ ở 500, 1000 và 2000 từ (hiệu số = không lọc − đầy đủ)."""
+    import numpy as np
+    full = G.get("200 câu", mf.CONFIG["struckg"])
+    other = {r["id"]: r for r in G.get("200 câu", "struckg|point|no_filter")}
+    indices = mf.bootstrap_indices(len(full), mf.RESAMPLES, seed=mf.SEED)
+    body = []
+    for budget in (500, 1000, 2000):
+        row = [budget]
+        for metric in (f"coverage@{budget}w", f"complete@{budget}w"):
+            a = np.array([float(r[metric]) for r in full])
+            b = np.array([float(other[r["id"]][metric]) for r in full])
+            d = b - a
+            row += [f"{a.mean():.3f}", f"{b.mean():.3f}", f"{d.mean():+.3f}",
+                    ci(np.percentile(d[indices].mean(axis=1), [2.5, 97.5])), int((d < 0).sum()), int((d > 0).sum())]
+        body.append(row)
+    columns = ["có lọc", "không lọc", "Δ", "KTC 95%", "số câu kém hơn khi bỏ lọc", "số câu tốt hơn khi bỏ lọc"]
+    mf.write_csv(out, "bang_8_bo_loc_theo_ngan_sach",
+                 ["Ngân sách", *(f"cov {c}" for c in columns), *(f"complete {c}" for c in columns)], body)
+
+
 def fig_groups(G: Groups, out: Path) -> None:
     """Hiệu số StrucKG − Legal KG theo nhóm, hai thước đo."""
     fig, axes = plt.subplots(1, 2, figsize=(9.6, 4.6), sharey=True)
@@ -148,11 +170,12 @@ def main(argv=None) -> int:
     parser.add_argument("--output", type=Path, default=OUTPUT)
     args = parser.parse_args(argv)
     mf.main(["--questions", str(QUESTIONS), "--results", str(RESULTS), "--dev", str(DEV),
-             "--dev-label", "Tập dev 40 câu (kho mới)", "--output", str(args.output)])
-    G = Groups(mf.Data(QUESTIONS, [RESULTS], DEV, "Tập dev 40 câu (kho mới)"), load(QUESTIONS)["questions"])
+             "--dev-label", "Tập phát triển (n = 40)", "--output", str(args.output)])
+    G = Groups(mf.Data(QUESTIONS, [RESULTS], DEV, "Tập phát triển (n = 40)"), load(QUESTIONS)["questions"])
     tables(G, args.output)
+    filter_by_budget(G, args.output)
     fig_groups(G, args.output)
-    print(f"Đã ghi bảng 5–7 và hình 7 vào {args.output}")
+    print(f"Đã ghi bảng 5–8 và hình 7 vào {args.output}")
     return 0
 
 

@@ -1,21 +1,152 @@
 \documentclass[../DoAn.tex]{subfiles}
 \begin{document}
-Chương này có độ dài không quá 10 trang. Chương này sinh viên trình bày về phân tích rõ ngữ cảnh bài toán cũng như các kết quả nghiên cứu tương tự. Đồng thời, sinh viên có thể trình bày thêm về các kiến thức nền tảng. Mỗi chương nên có đoạn mở đầu chươnggiới thiệu những nội dung sẽ trình bày trong chương.
+
+Chương~\ref{chap:gioi-thieu} đã nêu bài toán truy hồi đủ các quy định cần thiết cho câu hỏi tình huống về giao thông đường bộ, và chỉ ra rằng các quy định hệ quả thường bị bỏ sót vì chúng chỉ dẫn chiếu ngược tới điểm mô tả hành vi. Chương này trình bày các kiến thức cần thiết để hiểu bài toán và phương pháp đề xuất. Mục~\ref{sec:ngu-canh} mô tả kho văn bản, cấu trúc của văn bản quy phạm pháp luật và đặc điểm dẫn chiếu trong văn bản xử phạt. Mục~\ref{sec:rag} trình bày phương pháp sinh tăng cường truy hồi. Mục~\ref{sec:truy-hoi} trình bày truy hồi thưa, truy hồi dày và cách hợp nhất kết quả của chúng. Mục~\ref{sec:lien-quan} phân tích các nghiên cứu liên quan, gồm các nghiên cứu về truy hồi pháp luật tiếng Việt và hai phương pháp StrucChunk, Legal KG.
 
 \section{Ngữ cảnh của bài toán}
-\ldots
+\label{sec:ngu-canh}
 
-\section{Các kết quả nghiên cứu tương tự}
-Trong phần này sinh viên trình bày các nghiên cứu liên quan (related work), chú ý phân tích rõ những ưu nhược điểm của chúng. Từ đó, nêu bật lên động lực để thực hiện nghiên cứu của đồ án này.
+\subsection{Hệ thống văn bản pháp luật giao thông đường bộ}
 
+Pháp luật về giao thông đường bộ được quy định trong nhiều văn bản ở các cấp khác nhau. Ở cấp luật, Luật Đường bộ số 35/2024/QH15 quy định về kết cấu hạ tầng và hoạt động vận tải đường bộ, còn Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15 quy định quy tắc giao thông, phương tiện, người lái xe và cơ chế điểm giấy phép lái xe. Các nghị định của Chính phủ hướng dẫn thi hành luật, trong đó Nghị định 168/2024/NĐ-CP quy định mức xử phạt từng hành vi vi phạm và mức trừ điểm giấy phép lái xe. Các thông tư của bộ, ngành quy định chi tiết hơn về từng lĩnh vực như tốc độ, đăng ký xe, đào tạo và sát hạch lái xe.
 
-\section{Tên của kiến thức nền tảng số 1}
-Tiêu đề và nội dung của chương này sẽ thay đổi tuỳ thuộc vào từng đồ án. Chú ý trình bày những kiến thức có liên quan mật thiết nhất đối với đồ án của mình, Tránh trình bày lan man những kiến thức phổ thông không cần thiết. 
+Bảng~\ref{tab:kho-van-ban} liệt kê 13 văn bản đang có hiệu lực tại thời điểm đồ án này được thực hiện, được dùng làm kho văn bản của đồ án. Với các văn bản đã được sửa đổi, đồ án dùng văn bản hợp nhất để nội dung phản ánh quy định hiện hành; riêng Nghị định 151/2024/NĐ-CP và Nghị định 168/2024/NĐ-CP do tác giả tự hợp nhất với các văn bản sửa đổi. Kho văn bản có 636 Điều, 2731 khoản và 3844 điểm. Nghị định 168/2024/NĐ-CP chiếm gần một phần tư số điểm của cả kho, vì mỗi điểm trong các Điều xử phạt mô tả một hành vi vi phạm riêng.
 
-\section{Tên của kiến thức nền tảng số 2}
-Tiêu đề và nội dung của chương này sẽ thay đổi tuỳ thuộc vào từng đồ án. Chú ý trình bày những kiến thức có liên quan mật thiết nhất đối với đồ án của mình, Tránh trình bày lan man những kiến thức phổ thông không cần thiết.
+\begin{table}[htbp]
+  \centering
+  \caption{Kho văn bản của đồ án: 13 văn bản về giao thông đường bộ}
+  \label{tab:kho-van-ban}
+  \small
+  \begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.2cm}
+                  >{\raggedright\arraybackslash}p{6.0cm}rrr@{}}
+    \toprule
+    Văn bản & Nội dung chính & Điều & Khoản & Điểm \\
+    \midrule
+    Luật 35/2024/QH15 & Luật Đường bộ & 86 & 385 & 382 \\
+    Luật 36/2024/QH15 & Luật Trật tự, an toàn giao thông đường bộ & 89 & 444 & 443 \\
+    \addlinespace
+    NĐ 151/2024/NĐ-CP & Hướng dẫn Luật Trật tự, an toàn giao thông đường bộ & 41 & 143 & 186 \\
+    NĐ 158/2024/NĐ-CP & Hoạt động vận tải đường bộ & 78 & 363 & 502 \\
+    NĐ 165/2024/NĐ-CP & Hướng dẫn Luật Đường bộ & 71 & 306 & 486 \\
+    NĐ 168/2024/NĐ-CP & Xử phạt vi phạm hành chính, trừ điểm, phục hồi điểm giấy phép lái xe & 55 & 337 & 919 \\
+    NĐ 94/2026/NĐ-CP & Đào tạo và sát hạch lái xe & 43 & 129 & 159 \\
+    \addlinespace
+    TT 38/2024/TT-BGTVT & Tốc độ và khoảng cách an toàn & 12 & 32 & 10 \\
+    TT 65/2024/TT-BCA & Kiểm tra kiến thức pháp luật về trật tự, an toàn giao thông đường bộ & 11 & 31 & 27 \\
+    TT 79/2024/TT-BCA & Cấp, thu hồi chứng nhận đăng ký xe, biển số xe & 40 & 172 & 188 \\
+    TT 12/2025/TT-BXD & Tải trọng, khổ giới hạn đường bộ; xe quá khổ, quá tải & 33 & 120 & 82 \\
+    TT 14/2025/TT-BXD & Đào tạo lái xe, bồi dưỡng kiến thức pháp luật & 34 & 98 & 209 \\
+    TT 108/2026/TT-BCA & Sát hạch, cấp giấy phép lái xe & 43 & 171 & 251 \\
+    \midrule
+    Tổng & & 636 & 2731 & 3844 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
 
+\subsection{Cấu trúc của văn bản quy phạm pháp luật}
 
-\textbf{Lưu ý}: Mỗi chương nên có đoạn kết thúc chương,  tổng kết lại các nội dung đã trình bày.
+Văn bản quy phạm pháp luật của Việt Nam có bố cục phân cấp thống nhất. Một văn bản có thể chia thành Phần, Chương, Mục; đơn vị cơ bản là Điều, có số thứ tự và tiêu đề. Điều được chia thành các khoản đánh số 1, 2, 3, và khoản được chia thành các điểm ký hiệu bằng chữ cái a, b, c, d, đ. Cấu trúc cây này là thông tin có sẵn, ổn định và có thể trích xuất tự động từ văn bản.
+
+Một đặc điểm quan trọng là nội dung của điểm thường không đầy đủ nếu đứng một mình. Trong các Điều xử phạt, câu đầu của khoản, gọi là câu dẫn, ghi mức phạt và đối tượng bị phạt, chẳng hạn ``Phạt tiền từ 18.000.000 đồng đến 20.000.000 đồng đối với người điều khiển xe thực hiện một trong các hành vi vi phạm sau đây:''. Các điểm bên dưới chỉ mô tả hành vi, như ``b) Không chấp hành hiệu lệnh của đèn tín hiệu giao thông;''. Muốn biết mức phạt của một hành vi, cần đọc điểm cùng với câu dẫn của khoản chứa nó. Tương tự, tiêu đề Điều cho biết loại phương tiện mà Điều đó áp dụng. Vì vậy, một đơn vị truy hồi cấp điểm cần được bổ sung thông tin từ các nút tổ tiên trong cây.
+
+\subsection{Dẫn chiếu trong văn bản xử phạt}
+
+Văn bản pháp luật dùng dẫn chiếu để tránh nhắc lại nội dung. Dẫn chiếu nội bộ trỏ tới một đơn vị trong cùng văn bản, như ``quy định tại điểm b khoản 9 Điều này''; dẫn chiếu ngoài trỏ tới văn bản khác, như ``theo quy định của Luật Xử lý vi phạm hành chính''. Một dẫn chiếu có thể được xem là cạnh có hướng từ đơn vị chứa nó, gọi là nguồn, tới đơn vị được nhắc tới, gọi là đích.
+
+Trong Nghị định 168/2024/NĐ-CP, 35 trên 55 Điều là Điều xử phạt, và các Điều này có bố cục gần như cố định. Lấy Điều 6, về xử phạt người điều khiển xe ô tô, làm ví dụ. Khoản 1a quy định phạt cảnh cáo. Khoản 1 đến khoản 13 quy định các mức phạt tiền tăng dần, mỗi khoản liệt kê các hành vi bị phạt ở mức đó. Khoản 14 quy định tịch thu phương tiện với hành vi tái phạm. Khoản 15 quy định hình thức xử phạt bổ sung và khoản 16 quy định mức trừ điểm giấy phép lái xe. Ở một số Điều khác còn có khoản quy định biện pháp khắc phục hậu quả. Phần lớn các khoản cuối này được viết theo cùng một mẫu: chúng không mô tả lại hành vi mà liệt kê các điểm ở những khoản phía trên, như ``Thực hiện hành vi quy định tại \ldots{} điểm b, điểm c, điểm d khoản 9 Điều này bị trừ điểm giấy phép lái xe 04 điểm''.
+
+Do bố cục này, phần lớn dẫn chiếu trong văn bản xử phạt có hướng đi \emph{ngược}, từ khoản đứng sau về khoản đứng trước. Trong Nghị định 168/2024/NĐ-CP, xét các cặp nguồn--đích của các dẫn chiếu nội bộ đã phân giải được, mà nguồn và đích nằm ở hai khoản khác nhau của cùng một Điều, có 506 trên 648 cặp (78\%) trỏ về khoản đứng trước. Hệ quả là thông tin về hậu quả pháp lý của một hành vi nằm ở các đơn vị \emph{trỏ tới} hành vi đó, chứ không nằm ở các đơn vị mà hành vi đó trỏ tới.
+
+Không phải mọi dẫn chiếu tới một hành vi đều mang hậu quả pháp lý của hành vi đó. Một điểm có thể được nhắc tới trong câu loại trừ, như ``trừ các hành vi vi phạm quy định tại \ldots{} điểm b, điểm d khoản 9 Điều này'' ở điểm a khoản 1 Điều 6, nghĩa là hành vi ở khoản 9 \emph{không} bị phạt theo khoản 1. Điểm đó cũng có thể được nhắc tới trong quy định về thủ tục, thẩm quyền xử phạt, hoặc làm căn cứ cho một hành vi nặng hơn, như vi phạm ``mà gây tai nạn giao thông''. Vai trò của dẫn chiếu thể hiện qua văn phong của quy định nguồn: câu dẫn ``Ngoài việc bị phạt tiền \ldots{} còn bị áp dụng các hình thức xử phạt bổ sung'', cụm ``bị trừ điểm giấy phép lái xe'', hay từ ``trừ'' đứng trước danh sách dẫn chiếu. Đây là cơ sở để phân loại dẫn chiếu theo vai trò ở Chương~\ref{chap:de-xuat}.
+
+\section{Sinh tăng cường truy hồi}
+\label{sec:rag}
+
+Mô hình ngôn ngữ lớn lưu tri thức trong tham số của mô hình. Tri thức này cố định tại thời điểm huấn luyện, không thể chỉ ra nguồn, và mô hình có thể sinh ra nội dung nghe hợp lý nhưng không có căn cứ. Với lĩnh vực pháp luật, nơi quy định thay đổi theo thời gian và câu trả lời cần dẫn được điều khoản, các hạn chế này đặc biệt nghiêm trọng.
+
+Sinh tăng cường truy hồi (Retrieval-Augmented Generation, RAG)~\cite{lewis2020rag} kết hợp mô hình sinh với một bộ truy hồi trên kho văn bản bên ngoài. Một hệ thống RAG gồm hai giai đoạn. Ở giai đoạn ngoại tuyến, văn bản được chia thành các đơn vị, thường gọi là chunk, và mỗi chunk được lập chỉ mục. Ở giai đoạn trực tuyến, bộ truy hồi tìm các chunk liên quan nhất tới câu hỏi, ghép chúng thành ngữ cảnh, rồi mô hình sinh câu trả lời dựa trên ngữ cảnh đó. Kho văn bản có thể được cập nhật mà không cần huấn luyện lại mô hình, và câu trả lời có thể dẫn nguồn tới các chunk được dùng.
+
+Chất lượng câu trả lời của hệ thống RAG phụ thuộc trực tiếp vào bước truy hồi. Nếu một quy định cần thiết không có trong ngữ cảnh, mô hình sinh không thể dùng nó. Ngược lại, ngữ cảnh không thể dài tuỳ ý: chi phí tính toán tăng theo độ dài ngữ cảnh, và mô hình ngôn ngữ khai thác kém thông tin nằm giữa một ngữ cảnh dài~\cite{liu2024lost}. Vì vậy, bộ truy hồi cần đưa vào ngữ cảnh đủ các quy định cần thiết trong một ngân sách độ dài cố định. Đây là cách đặt bài toán của đồ án, với ngân sách 1000 từ.
+
+Cách chia chunk ảnh hưởng tới cả hai yêu cầu trên. Chunk lớn, như cả một Điều, giữ được ngữ cảnh nhưng tốn ngân sách và chứa nhiều nội dung không liên quan. Chunk nhỏ, như một điểm, tiết kiệm ngân sách nhưng mất ngữ cảnh, như câu dẫn ghi mức phạt. Chunk có độ dài cố định không theo ranh giới cấu trúc nên có thể gặp cả hai vấn đề. Lựa chọn đơn vị truy hồi phù hợp với cấu trúc văn bản là một trong những vấn đề chính của RAG trên văn bản pháp luật.
+
+\section{Truy hồi thưa, truy hồi dày và hợp nhất kết quả}
+\label{sec:truy-hoi}
+
+\subsection{Truy hồi thưa với BM25}
+
+Truy hồi thưa biểu diễn câu hỏi và văn bản bằng vector có số chiều bằng kích thước bộ từ vựng, trong đó phần lớn thành phần bằng 0. BM25~\cite{robertson2009bm25} là hàm xếp hạng thưa phổ biến nhất. Với câu hỏi $q$ và văn bản $d$, điểm BM25 được tính như sau:
+\begin{equation}
+  \mathrm{BM25}(q, d) = \sum_{t \in q} \mathrm{IDF}(t) \cdot
+  \frac{f(t, d)\,(k_1 + 1)}{f(t, d) + k_1 \left(1 - b + b \dfrac{|d|}{\mathrm{avgdl}}\right)},
+  \label{eq:bm25}
+\end{equation}
+trong đó $f(t, d)$ là số lần từ $t$ xuất hiện trong $d$, $|d|$ là độ dài của $d$, $\mathrm{avgdl}$ là độ dài trung bình của các văn bản trong kho, và $\mathrm{IDF}(t)$ là trọng số nghịch đảo tần suất văn bản của $t$. Tham số $k_1$ điều chỉnh mức bão hoà của tần suất từ, còn $b$ điều chỉnh mức chuẩn hoá theo độ dài; các giá trị thường dùng là $k_1 \in [1.2, 2]$ và $b = 0.75$.
+
+BM25 tìm chính xác các từ khoá hiếm, như số hiệu điều khoản, tên giấy tờ hay thuật ngữ pháp lý. Tuy nhiên, BM25 chỉ so khớp từ vựng: nó không nhận ra hai cách diễn đạt khác nhau của cùng một ý, như ``vượt đèn đỏ'' và ``không chấp hành hiệu lệnh của đèn tín hiệu giao thông''.
+
+\subsection{Truy hồi dày với mô hình nhúng}
+
+Truy hồi dày dùng một mạng nơ-ron, gọi là bộ mã hoá, để ánh xạ câu hỏi và văn bản thành các vector dày có số chiều cố định, sao cho các văn bản có nghĩa gần nhau thì có vector gần nhau. Kiến trúc phổ biến là bộ mã hoá kép (bi-encoder), được Dense Passage Retrieval~\cite{karpukhin2020dpr} chứng minh hiệu quả cho bài toán hỏi đáp: câu hỏi và văn bản được mã hoá độc lập, rồi độ liên quan được tính từ hai vector. Đồ án đo độ liên quan bằng độ tương đồng cosine
+\begin{equation}
+  s(q, d) = \frac{E(q) \cdot E(d)}{\lVert E(q) \rVert \, \lVert E(d) \rVert},
+  \label{eq:cosine}
+\end{equation}
+với $E$ là bộ mã hoá. Vì văn bản được mã hoá độc lập với câu hỏi, các vector văn bản có thể tính trước ở giai đoạn ngoại tuyến. Khi truy vấn, hệ thống chỉ cần mã hoá câu hỏi rồi tìm các vector gần nhất, bằng thư viện tìm kiếm tương đồng như FAISS~\cite{johnson2021faiss}.
+
+Đồ án dùng BGE-M3~\cite{chen2024bgem3} làm bộ mã hoá dày cho mọi hệ thống. BGE-M3 dựa trên XLM-RoBERTa~\cite{conneau2020xlmr}, hỗ trợ hơn 100 ngôn ngữ trong đó có tiếng Việt, và nhận đầu vào dài tới 8192 token. Mô hình có thể sinh ba loại biểu diễn: vector dày, trọng số từ vựng thưa và biểu diễn đa vector; đồ án chỉ dùng vector dày. Kích thước của mô hình cho phép chạy trên GPU 4~GB, phù hợp với điều kiện phần cứng của đồ án.
+
+Truy hồi dày bổ sung cho điểm yếu của BM25: nó nhận ra các cách diễn đạt khác nhau của cùng một ý. Ngược lại, nó có thể bỏ qua các từ khoá hiếm mà BM25 bắt được chính xác. Cả hai cách đều dựa trên sự tương đồng giữa câu hỏi và văn bản, nên đều khó tìm ra các quy định hệ quả đã mô tả ở Mục~\ref{sec:ngu-canh}, vì các quy định này gần như không có nội dung chung với câu hỏi.
+
+\subsection{Truy hồi lai và Reciprocal Rank Fusion}
+
+Truy hồi lai chạy song song truy hồi thưa và truy hồi dày, rồi hợp nhất hai danh sách kết quả. Điểm BM25 và điểm cosine có thang đo khác nhau, nên không thể cộng trực tiếp. Reciprocal Rank Fusion (RRF)~\cite{cormack2009rrf} giải quyết vấn đề này bằng cách chỉ dùng thứ hạng. Điểm của văn bản $d$ là
+\begin{equation}
+  \mathrm{RRF}(d) = \sum_{r \in \{\text{BM25},\, \text{dense}\}} \frac{1}{c + \mathrm{rank}_r(d)},
+  \label{eq:rrf}
+\end{equation}
+trong đó $\mathrm{rank}_r(d)$ là thứ hạng của $d$ trong danh sách $r$; danh sách không chứa $d$ thì không đóng góp vào tổng. Hằng số $c$ được cộng vào thứ hạng trước khi lấy nghịch đảo, để giảm chênh lệch điểm giữa các vị trí đầu; đồ án dùng $c = 60$. Văn bản xếp hạng cao ở cả hai danh sách được ưu tiên, còn văn bản chỉ xuất hiện ở một danh sách vẫn được giữ lại. RRF không cần huấn luyện và không cần chuẩn hoá điểm.
+
+\section{Các nghiên cứu liên quan}
+\label{sec:lien-quan}
+
+\subsection{RAG trong lĩnh vực pháp luật}
+
+Các nghiên cứu gần đây cho thấy RAG chưa giải quyết triệt để vấn đề độ tin cậy trong lĩnh vực pháp luật. Magesh và cộng sự~\cite{magesh2024hallucination} đánh giá các công cụ tra cứu pháp luật thương mại dùng RAG và cho thấy chúng vẫn sinh ra nội dung sai hoặc không có căn cứ trong khoảng 17\% đến 33\% số câu hỏi. Một nguyên nhân là bước truy hồi không đưa được đúng văn bản cần thiết. LegalBench-RAG~\cite{pipitone2024legalbenchrag} xây dựng bộ đánh giá riêng cho bước truy hồi trong lĩnh vực pháp luật, với yêu cầu truy hồi chính xác các đoạn văn bản nhỏ thay vì cả tài liệu, nhằm giảm độ dài ngữ cảnh và giữ khả năng dẫn nguồn. Các kết quả này ủng hộ cách tiếp cận của đồ án: đánh giá riêng bước truy hồi, theo đơn vị nhỏ và trong ngân sách giới hạn.
+
+\subsection{Truy hồi dựa trên đồ thị}
+
+Một hướng khác là tổ chức kho văn bản thành đồ thị để truy hồi có thể đi theo quan hệ giữa các đơn vị. GraphRAG~\cite{edge2024graphrag} dùng mô hình ngôn ngữ lớn trích xuất thực thể và quan hệ từ văn bản, gom các thực thể thành cộng đồng và tóm tắt từng cộng đồng, nhằm trả lời các câu hỏi mang tính tổng quát về cả kho. Cách làm này tốn chi phí gọi mô hình ở giai đoạn xây dựng, và các quan hệ được trích xuất không phải lúc nào cũng kiểm chứng được. Với văn bản pháp luật, cấu trúc phân cấp và dẫn chiếu đã có sẵn trong văn bản, nên có thể dựng đồ thị trực tiếp từ chúng mà không cần mô hình trích xuất.
+
+\subsection{Truy hồi văn bản pháp luật tiếng Việt}
+\label{sec:truy-hoi-tieng-viet}
+
+Với tiếng Việt, một hướng nghiên cứu là huấn luyện mô hình để so khớp câu hỏi với điều luật. Chẳng hạn, Kien và cộng sự~\cite{kien2020answering} dùng mạng nơ-ron có cơ chế chú ý và đánh giá trên 5922 câu hỏi pháp luật. Nghiên cứu này truy hồi từng Điều riêng lẻ, không dùng dẫn chiếu giữa các quy định.
+
+Một hướng khác dùng đồ thị. SBV-LawGraph~\cite{phan2026sbvlawgraph} nối các văn bản của Ngân hàng Nhà nước theo quan hệ sửa đổi, bãi bỏ, thay thế và hướng dẫn. ViHERMES~\cite{nguyen2026vihermes} dựng đồ thị cho các văn bản y tế, lần theo chuỗi sửa đổi để tìm quy định còn hiệu lực, và đi một bước theo chiều xuôi của dẫn chiếu.
+
+Gần đây, sau khi đồ án đã hoàn tất phần thực nghiệm, Le và Thai công bố ViMELD~\cite{le2026vimeld}. Phương pháp này có chung nhận định với đồ án: một số quy định cần thiết ít trùng từ với câu hỏi, và có thể tìm được chúng nhờ dẫn chiếu. Tuy nhiên, ViMELD truy hồi ở cấp Điều và học cách dùng đồ thị dẫn chiếu từ dữ liệu có nhãn, còn đồ án truy hồi ở cấp điểm và không cần huấn luyện. Do thời điểm công bố, đồ án chưa so sánh thực nghiệm với phương pháp này.
+
+Các nghiên cứu trên có bài toán gần với đồ án nhưng khác về đối tượng. SBV-LawGraph và ViHERMES chủ yếu khai thác quan hệ giữa các văn bản, như sửa đổi, thay thế. ViMELD dùng dẫn chiếu nhưng ở cấp Điều. Đồ án tập trung vào dẫn chiếu giữa các điều, khoản, điểm bên trong cùng một văn bản, và đi ngược các dẫn chiếu này để tìm quy định về hậu quả pháp lý của một hành vi.
+
+\subsection{StrucChunk}
+
+StrucChunk~\cite{strucchunk} đưa cấu trúc văn bản pháp luật vào bước chia chunk. Mỗi chunk tương ứng với một Điều; Điều quá dài được tách theo độ dài, có phần chồng lấn. Đầu mỗi chunk có đường dẫn cấu trúc (breadcrumb) gồm tên văn bản, chương và tiêu đề Điều, giúp chunk mang thông tin về vị trí của nó trong văn bản. Cuối chunk có các trích đoạn ngắn từ những quy định mà Điều đó dẫn chiếu tới. Truy hồi là lai, hợp nhất BM25 và truy hồi dày bằng RRF. Bài báo gốc đánh giá phương pháp trên hai bộ luật tố tụng của Ấn Độ, quy định bảo vệ dữ liệu GDPR của Liên minh châu Âu, các hợp đồng tiếng Anh và luật tài chính của Thái Lan.
+
+Ưu điểm của StrucChunk là giữ được ngữ cảnh cấu trúc mà không cần đồ thị. Hạn chế của nó với văn bản xử phạt có hai mặt. Thứ nhất, các Điều xử phạt rất dài; Điều 6 của Nghị định 168/2024/NĐ-CP có 17 khoản (gồm cả khoản 1a) với 77 điểm. Chunk cấp Điều vì vậy tiêu tốn nhiều ngân sách, còn khi bị tách theo độ dài thì khoản trừ điểm và khoản ghi hành vi có thể rơi vào hai chunk khác nhau. Thứ hai, trích đoạn dẫn chiếu đi theo chiều xuôi, mỗi trích đoạn chỉ dài 200 ký tự và mỗi chunk có tối đa ba trích đoạn, nên không mang được nội dung của các quy định hệ quả trỏ ngược về hành vi.
+
+\subsection{Legal KG}
+
+Legal KG~\cite{siddig2026legalkg} biểu diễn văn bản pháp luật thành đồ thị tri thức dựng hoàn toàn từ cấu trúc văn bản. Các nút là điều, khoản, điểm và câu; cạnh \texttt{contains\_*} (bản cài đặt của đồ án đặt tên là \texttt{has\_*}) nối nút cha với nút con, còn cạnh \texttt{cites\_*} nối nguồn dẫn chiếu với đích. Hệ thống truy hồi các đơn vị nhỏ bằng mô hình nhúng, rồi mở rộng một bước trên đồ thị: tới nút cha để lấy ngữ cảnh, tới đích của các dẫn chiếu để lấy quy định được viện dẫn, hoặc cả hai. Vì đồ thị được dựng từ chính văn bản, mọi đơn vị trong ngữ cảnh đều có vị trí xác định, nên câu trả lời có thể kiểm chứng được. Bài báo gốc xây dựng đồ thị từ 58 bộ luật liên bang của Đức và chỉ đánh giá bước truy hồi, với câu hỏi lấy từ phần tình tiết của các bản án.
+
+Legal KG giải quyết được vấn đề ngân sách của chunk cấp Điều và tận dụng được dẫn chiếu. Tuy nhiên, bước mở rộng chỉ đi theo chiều xuôi, từ nguồn tới đích. Như đã phân tích ở Mục~\ref{sec:ngu-canh}, phần lớn dẫn chiếu trong văn bản xử phạt đi ngược, từ quy định hệ quả về hành vi. Khi truy hồi được điểm mô tả hành vi, Legal KG mở rộng tới những gì hành vi đó dẫn chiếu, chứ không tới những quy định dẫn chiếu tới nó. Đơn vị nhúng của Legal KG cũng chỉ gồm văn bản của chính đơn vị, không có đường dẫn cấu trúc như StrucChunk.
+
+\subsection{Nhận xét}
+
+StrucChunk và Legal KG đại diện cho hai cách đưa cấu trúc văn bản vào RAG: StrucChunk đưa cấu trúc vào nội dung của chunk, còn Legal KG đưa cấu trúc vào đồ thị dùng để mở rộng. Cả hai không được thiết kế riêng cho pháp luật Việt Nam. Đồ án chọn chúng vì chúng chỉ dựa vào cấu trúc phân cấp và dẫn chiếu, là hai đặc điểm mà văn bản pháp luật Việt Nam cũng có. Cả hai chưa khai thác chiều ngược của dẫn chiếu, vốn là chiều mang thông tin về hậu quả pháp lý trong văn bản xử phạt. Cả hai cũng chưa phân biệt vai trò của từng dẫn chiếu, nên nếu chỉ đơn giản đảo chiều mọi cạnh, ngữ cảnh có thể tốn thêm ngân sách cho các quy định thẩm quyền, loại trừ và thủ tục. Phương pháp đề xuất của đồ án kết hợp ưu điểm của hai hướng, gồm đơn vị nhỏ trên đồ thị của Legal KG và đường dẫn cấu trúc của StrucChunk, đồng thời bổ sung bước mở rộng dẫn chiếu ngược có phân loại vai trò.
+
+\section*{Kết chương}
+
+Chương này đã trình bày bối cảnh và nền tảng kỹ thuật của đồ án. Văn bản pháp luật giao thông có cấu trúc phân cấp rõ ràng, trong đó nội dung của một điểm phụ thuộc vào câu dẫn và tiêu đề của các nút tổ tiên. Trong văn bản xử phạt, 78\% dẫn chiếu giữa các khoản của cùng một Điều trỏ ngược về khoản đứng trước, nên hậu quả pháp lý của một hành vi nằm ở các quy định trỏ tới nó. Truy hồi thưa và truy hồi dày, kể cả khi được hợp nhất bằng RRF, đều dựa trên sự tương đồng với câu hỏi nên khó tìm thấy các quy định này. Hai phương pháp mà đồ án kế thừa, StrucChunk và Legal KG, đã đưa cấu trúc văn bản vào RAG nhưng chưa khai thác chiều ngược của dẫn chiếu. Chương~\ref{chap:de-xuat} trình bày phương pháp StrucKG, được thiết kế để giải quyết các hạn chế này.
 
 \end{document}

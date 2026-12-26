@@ -26,7 +26,7 @@ CMP = EVAL / "chunking_comparison"
 CONFIG = {"naive100w": "legal_kg|naive100w|dense|base", "strucchunk": "strucchunk|article|hybrid|plain",
           "legal_kg": "legal_kg|point|dense|combined", "struckg": "struckg|point|full"}
 BASELINES = ["naive100w", "strucchunk", "legal_kg"]
-STRATA = {"xu_phat": "Câu từ điều xử phạt", "khac": "Câu từ quy định khác"}
+STRATA = {"xu_phat": "Câu từ Điều xử phạt", "khac": "Câu từ quy định khác"}
 TEST = EVAL / "reference_questions_test_122.json"
 RESULTS = ("comparison_v3_test.json", "comparison_v4.json")  # kết quả từng câu của bộ test
 RESAMPLES = 2000
@@ -92,7 +92,7 @@ def bars_with_ci(ax, xs, vals, cis, colors, width):
 def fig_main(D: Data, out: Path) -> None:
     fig, axes = plt.subplots(1, 2, figsize=(9, 3.6), sharey=True)
     for ax, metric, title in zip(axes, ("coverage@1000w", "complete@1000w"),
-                                 ("Độ phủ bằng chứng (coverage@1000w)", "Đủ mọi đích (complete@1000w)")):
+                                 ("Độ phủ bằng chứng (coverage@1000w)", "Tỉ lệ câu đủ bằng chứng (complete@1000w)")):
         st = [D.summary("test", CONFIG[s]) for s in SYSTEMS]
         bars_with_ci(ax, range(4), [x[metric] for x in st], [x[f"ci_{metric}"] for x in st],
                      [COLORS[s] for s in SYSTEMS], 0.62)
@@ -101,7 +101,7 @@ def fig_main(D: Data, out: Path) -> None:
         ax.set_ylim(0, 1.12)
         ax.grid(axis="x", visible=False)
     axes[0].set_ylabel("Trung bình trên câu hỏi")
-    fig.text(0.0, -0.04, f"Bộ test n = {D.n} câu; ngân sách 1000 từ; "
+    fig.text(0.0, -0.04, f"Bộ kiểm thử, n = {D.n} câu; ngân sách 1000 từ; "
              "thanh lỗi: khoảng tin cậy 95% (bootstrap 2000 lần).", fontsize=8, color=TEXT2)
     save(fig, out, "hinh_1_ket_qua_chinh")
 
@@ -126,8 +126,8 @@ def fig_budget(D: Data, out: Path) -> None:
     ax.set_xlim(420, 2400)
     ax.set_ylim(0.4, 1.02)
     ax.set_xlabel("Ngân sách ngữ cảnh (từ)")
-    ax.set_ylabel("coverage")
-    ax.set_title(f"Độ phủ theo ngân sách ngữ cảnh, bộ test (n = {D.n})", fontsize=10, color=TEXT, loc="left")
+    ax.set_ylabel("Độ phủ bằng chứng")
+    ax.set_title(f"Độ phủ theo ngân sách ngữ cảnh, bộ kiểm thử (n = {D.n})", fontsize=10, color=TEXT, loc="left")
     save(fig, out, "hinh_2_theo_ngan_sach")
 
 
@@ -146,13 +146,13 @@ def fig_strata(D: Data, out: Path) -> None:
     ax.set_ylabel("coverage@1000w")
     ax.grid(axis="x", visible=False)
     ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.2), ncol=4, fontsize=8.5, frameon=False)
-    ax.set_title(f"coverage@1000w theo tầng câu hỏi, bộ test (n = {D.n})", fontsize=10, color=TEXT, loc="left")
+    ax.set_title(f"coverage@1000w theo nhóm câu hỏi, bộ kiểm thử (n = {D.n})", fontsize=10, color=TEXT, loc="left")
     save(fig, out, "hinh_3_theo_tang")
 
 
 def fig_diffs(D: Data, out: Path) -> None:
     n = {k: len(D.get(f"test_{k}", CONFIG["struckg"])) for k in STRATA}
-    parts = [("test", f"Cả bộ test ({D.n})"), ("test_xu_phat", f"Điều xử phạt ({n['xu_phat']})"),
+    parts = [("test", f"Cả bộ kiểm thử ({D.n})"), ("test_xu_phat", f"Điều xử phạt ({n['xu_phat']})"),
              ("test_khac", f"Quy định khác ({n['khac']})")]
     fig, ax = plt.subplots(figsize=(8, 4.2))
     y, ticks, labels = 0, [], []
@@ -200,7 +200,7 @@ def fig_ablation(D: Data, out: Path) -> None:
         ax.scatter([dd["diff"]], [y], s=90, facecolor="white", edgecolor=TEXT2, linewidth=1.6, marker="s", zorder=2,
                    label=D.dev_label if y == ys[0] else None)
         ax.scatter([dg["diff"]], [y], s=55, color=COLORS["struckg"], edgecolor="white", linewidth=1.2, zorder=3,
-                   label=f"Bộ test (n = {D.n}), KTC 95%" if y == ys[0] else None)
+                   label=f"Bộ kiểm thử (n = {D.n}), KTC 95%" if y == ys[0] else None)
         ax.text(0.17, y, f"test {dg['diff']:+.3f} [{lo:+.3f}; {hi:+.3f}] · dev {dd['diff']:+.3f}",
                 va="center", fontsize=7.8, color=TEXT)
     ax.axvline(0, color=TEXT2, linewidth=1)
@@ -209,7 +209,7 @@ def fig_ablation(D: Data, out: Path) -> None:
     ax.set_xlabel("Chênh lệch coverage@1000w so với cấu hình đầy đủ")
     ax.grid(axis="y", visible=False)
     ax.legend(loc="upper center", bbox_to_anchor=(0.45, -0.16), ncol=2, fontsize=8.5, frameon=False)
-    ax.set_title("Ablation StrucKG: bộ test và tập dev", fontsize=10, color=TEXT, loc="left")
+    ax.set_title("Ablation StrucKG: bộ kiểm thử và tập phát triển", fontsize=10, color=TEXT, loc="left")
     save(fig, out, "hinh_5_ablation")
 
 
@@ -227,20 +227,16 @@ def fig_questions(D: Data, out: Path) -> None:
         ax.axhline(0, color=TEXT2, linewidth=1)
         ax.set_xticks([])
         ax.set_xlim(-1, len(vals))
-        ax.set_ylim(-1.4, 1.4)
+        ax.set_ylim(-1.1, 1.1)
         ax.set_yticks([-1, -0.5, 0, 0.5, 1])
         ax.grid(axis="x", visible=False)
         ax.set_title(f"{name} (n = {len(vals)}): StrucKG hơn {win} câu, Legal KG hơn {lose} câu, "
                      f"bằng nhau {len(vals) - win - lose} câu", fontsize=9, color=TEXT, loc="left")
-        for i, (d, qid) in enumerate(diffs):
-            if abs(d) >= 0.5:
-                ax.text(i, d + (0.04 if d > 0 else -0.04), qid,
-                        ha="center", va="bottom" if d > 0 else "top", fontsize=5.5, color=TEXT2, rotation=90)
-    axes[0].set_ylabel("Δ coverage@1000w")
-    axes[1].set_ylabel("Δ coverage@1000w")
+    axes[0].set_ylabel("Hiệu số độ phủ")
+    axes[1].set_ylabel("Hiệu số độ phủ")
     fig.text(0.0, -0.02, "Mỗi cột là một câu, xếp giảm dần. Cột xanh: StrucKG phủ nhiều hơn; cột cam: Legal KG phủ "
-             "nhiều hơn. Nhãn: mã câu với |Δ| ≥ 0.5.", fontsize=7.5, color=TEXT2)
-    fig.suptitle(f"Hiệu số từng câu StrucKG − Legal KG, bộ test (n = {D.n})", x=0.0, ha="left", fontsize=10, color=TEXT)
+             "nhiều hơn.", fontsize=7.5, color=TEXT2)
+    fig.suptitle(f"Hiệu số từng câu StrucKG − Legal KG, bộ kiểm thử (n = {D.n})", x=0.0, ha="left", fontsize=10, color=TEXT)
     fig.tight_layout()
     save(fig, out, "hinh_6_tung_cau")
 

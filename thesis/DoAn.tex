@@ -25,7 +25,7 @@
 \usepackage{chngcntr} % Dùng để thiết lập lại cách đánh số caption,..
 \usepackage{pdflscape} % Đưa các bảng có kích thước đặt theo chiều ngang giấy
 \usepackage{afterpage}
-\usepackage[ruled,vlined]{algorithm2e}  % Hỗ trợ viết các giải thuật
+\usepackage[ruled,vlined,algochapter]{algorithm2e}  % Hỗ trợ viết các giải thuật
 \usepackage{capt-of} % Cho phép sử dụng caption lớn đối với landscape page
 \usepackage{multirow} % Merge cells
 \usepackage{fancyhdr} % Cho phép tùy biến header và footer
@@ -43,8 +43,8 @@
 \input{Hinh_ve/kien_truc/kieu_so_do}
 
 \usepackage[nonumberlist, nopostdot, nogroupskip, acronym]{glossaries}
-\usepackage{glossary-superragged}
-\setglossarystyle{superraggedheaderborder}
+\usepackage{glossary-longragged}
+\setglossarystyle{longraggedheaderborder}
 \usepackage{setspace}
 \usepackage{parskip}
 
@@ -60,6 +60,7 @@
 \usepackage[backend=bibtex,style=ieee]{biblatex}  % biber không chạy được vì đường dẫn có dấu (Đồ_án)
 % babel không khai báo ngôn ngữ nên tên ngôn ngữ là 'nil'; biblatex không có nil.lbx -> dùng chữ tiếng Anh cho danh mục TLTK
 \DeclareLanguageMapping{nil}{english}
+\DeclareFieldFormat{url}{[Online]\adddot\addspace Available\addcolon\space\url{#1}\nopunct} % ánh xạ nil->english dùng chuỗi "address" của english.lbx thay cho "[Online]. Available" của chuẩn IEEE
 
 \addbibresource{Danh_sach_tai_lieu_tham_khao.bib} % chèn file chứa danh mục tài liệu tham khảo vào 
 
@@ -78,8 +79,8 @@
 
 \setlength{\headheight}{10pt}
 
-\def \TITLE{ĐỒ ÁN TỐT NGHIỆP}
-\def \AUTHOR{Trần Văn A}
+\def \TITLE{Truy hồi văn bản pháp luật giao thông đường bộ theo cấu trúc và dẫn chiếu hai chiều}
+\def \AUTHOR{Đặng Quang Duy}
 
 % ===================================================
 \titleformat{\chapter}[hang]{\centering\bfseries}{CHƯƠNG \thechapter.\ }{0pt}{}[]
@@ -226,6 +227,7 @@
 \cleardoublepage
 
 \pagenumbering{roman}
+\pagestyle{plain}
 %Tạo danh mục hình vẽ.
 \renewcommand{\listfigurename}{DANH MỤC HÌNH VẼ}
 {\let\oldnumberline\numberline
@@ -268,65 +270,38 @@
 %\fancyhead[LE]{\rightmark}
 \fancyfoot[RE, LO]{\thepage}
 
-\chapter{GIỚI THIỆU ĐỀ TÀI}
+\chapter{GIỚI THIỆU ĐỀ TÀI}\label{chap:gioi-thieu}
 \subfile{Chuong/1_Gioi_thieu} % Phần mở đầu
 
 \newpage
 %\pagestyle{fancy} % Áp dụng header và footer
-\chapter{NỀN TẢNG LÝ THUYẾT}
+\chapter{NỀN TẢNG LÝ THUYẾT}\label{chap:nen-tang}
 \subfile{Chuong/2_Co_so_ly_thuyet}
 
 
 \newpage
 %\pagestyle{fancy} % Áp dụng header và footer
-\chapter{PHƯƠNG PHÁP ĐỀ XUẤT}
+\chapter{PHƯƠNG PHÁP ĐỀ XUẤT}\label{chap:de-xuat}
 \subfile{Chuong/3_De_xuat}
 
 \newpage
 %\pagestyle{fancy} % Áp dụng header và footer
-\chapter{PHÂN TÍCH LÝ THUYẾT}
-\subfile{Chuong/4_Phan_tich_ly_thuyet}
+\chapter{PHÂN TÍCH PHƯƠNG PHÁP ĐỀ XUẤT}\label{chap:phan-tich}
+\subfile{Chuong/4_Phan_tich_phuong_phap}
 
 \newpage
 %\pagestyle{fancy} % Áp dụng header và footer
-\chapter{ĐÁNH GIÁ THỰC NGHIỆM}
+\chapter{ĐÁNH GIÁ THỰC NGHIỆM}\label{chap:thuc-nghiem}
 \subfile{Chuong/5_Thuc_nghiem}
 
 \newpage
-\chapter{KẾT LUẬN}
+\chapter{KẾT LUẬN}\label{chap:ket-luan}
 \subfile{Chuong/6_Ket_luan}
-
-\newpage
-%\pagestyle{fancy} % Áp dụng header và footer
-\chapter*{MỘT SỐ LƯU Ý VỀ TÀI LIỆU THAM KHẢO} %Kết luận và hướng phát triển}
-\label{chapter:reference}
-\subfile{Chuong/7_Tai_lieu_tham_khao}
 
 % ===================================================
 \newpage
 \renewcommand\bibname{TÀI LIỆU THAM KHẢO}
 \printbibliography
 \phantomsection\addcontentsline{toc}{chapter}{TÀI LIỆU THAM KHẢO}
-
-\appendixpage
-\appendix
-\addappheadtotoc
-
-\titleformat{\chapter}[hang]{\centering\bfseries}{ \thechapter.\ }{0pt}{}[]
-\titlespacing*{\chapter}{0pt}{-20pt}{20pt}
-
-\titlecontents{chapter}
-    [0.0cm]             % left margin
-    {\bfseries\vspace{0.3cm}}                  % above code
-    {{\bfseries{\scshape} \thecontentslabel.\ }} % numbered format
-    {}         % unnumbered format
-    {\titlerule*[0.3pc]{.}\contentspage} 
-    
-\chapter{HƯỚNG DẪN VIẾT ĐATN}
-\subfile{Chuong/Phu_luc_A}
-
-\newpage
-\chapter{ĐẶC TẢ USE CASE}
-\subfile{Chuong/Phu_luc_B}
 
 \end{document}

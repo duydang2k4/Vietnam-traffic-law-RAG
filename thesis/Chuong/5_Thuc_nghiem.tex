@@ -1,21 +1,104 @@
 \documentclass[../DoAn.tex]{subfiles}
 \begin{document}
 
-\textcolor{red}{Chú ý: Chương này là không bắt buộc. Nếu nghiên cứu chỉ có phân tích lý thuyết mà không có thực nghiệm thì sinh viên không cần trình bày chương này }
+Chương này đánh giá StrucKG bằng thực nghiệm. Mục~\ref{sec:tn-bo-cau-hoi} mô tả bộ 200 câu hỏi đánh giá và cách xây dựng nó. Mục~\ref{sec:tn-thuoc-do} định nghĩa các thước đo. Mục~\ref{sec:tn-thiet-lap} trình bày các hệ thống so sánh và quy trình thí nghiệm. Các mục còn lại trình bày kết quả chính, kết quả theo nhóm câu hỏi, đóng góp của từng thành phần, phân tích lỗi và các hạn chế của thực nghiệm.
 
-\section{Các tham số đánh giá}
+\section{Bộ câu hỏi đánh giá}
+\label{sec:tn-bo-cau-hoi}
 
-Sinh viên trình bày cụ thể về các tham số dùng trong đánh giá 
+Chưa có bộ dữ liệu công khai nào về truy hồi văn bản pháp luật giao thông đường bộ Việt Nam đang có hiệu lực. Vì vậy, đồ án tự xây dựng một bộ câu hỏi tình huống. Mỗi câu gắn với tập \emph{quy định nhãn}, gồm mọi khoản hoặc điểm cần thiết để trả lời câu hỏi đầy đủ và đúng phạm vi.
 
-\section{Phương pháp thí nghiệm}
+\subsection{Quy tắc soạn câu hỏi và gán nhãn}
 
-% Hướng dẫn của mẫu (giữ lại để viết các phần còn lại):
-% Sinh viên trình bày chi tiết cách thức tiến hành thí nghiệm, ví dụ: các baseline chọn để so sánh là gì? tại sao lại chọn các baseline đấy? Tiến hành bao nhiêu thí nghiệm? mỗi thí nghiệm được thực hiện bao nhiêu lần? Các tham số của thuật toán được chọn như thế nào? Kịch bản thí nghiệm được tạo ra sao? Dữ liệu xử lý thế nào? … Có thể chia  chương này thành các chương nhỏ hơn để tiện trình bày.
+Mỗi câu hỏi xuất phát từ một \emph{quy định gốc} trong kho 13 văn bản. Câu hỏi được viết như câu hỏi của người dân, theo các quy tắc sau:
+\begin{itemize}
+  \item câu hỏi không nêu số hiệu điều, khoản, điểm, và không chép quá 7 đến 8 từ liên tiếp của quy định gốc, để bộ truy hồi không thể chỉ dựa vào việc khớp nguyên văn;
+  \item phần lớn câu hỏi về xử phạt theo một khuôn cố định: ``\ldots{} bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?''. Khuôn này được dùng như nhau dù hành vi có hay không có quy định hệ quả ở nơi khác.
+\end{itemize}
+Quy định nhãn được xác định bằng cách đọc văn bản. Nhãn gồm quy định gốc và mọi quy định khác cần để trả lời đủ câu hỏi, như mức trừ điểm, hình thức xử phạt bổ sung, biện pháp khắc phục hậu quả, tạm giữ phương tiện, định nghĩa hay ngoại lệ liên quan. Với một điểm, câu dẫn của khoản chứa nó được tính là một phần của bằng chứng. Bộ chấm điểm chỉ xét các quy định trong cùng văn bản với quy định gốc, phù hợp với phạm vi dẫn chiếu nội bộ của đồ án.
+
+Bảng~\ref{tab:tn-cau-mau} cho một câu hỏi trong bộ kiểm thử và các quy định nhãn của nó. Quy định gốc chỉ nêu hành vi và mức phạt tiền. Mức trừ điểm nằm ở một khoản khác của cùng Điều, còn biện pháp khắc phục nằm ở một Điều khác. Cả hai đều dẫn chiếu ngược về quy định gốc. Hệ thống chỉ được tính là đủ bằng chứng cho câu này khi đưa được cả ba quy định vào ngữ cảnh.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Một câu hỏi mẫu và các quy định nhãn, đều thuộc Nghị định 168/2024/NĐ-CP. Nội dung quy định được rút gọn.}
+  \label{tab:tn-cau-mau}
+  \small
+  \begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.3cm}
+                  >{\raggedright\arraybackslash}p{3.1cm}
+                  >{\raggedright\arraybackslash}p{7.2cm}@{}}
+    \toprule
+    \multicolumn{3}{@{}p{14cm}@{}}{\textbf{Câu hỏi:} Một tài xế xe tải chở loại hàng bắt buộc phải chằng buộc nhưng cứ để hàng nằm tự do trên thùng xe, không buộc gì cả. Tài xế này bị xử lý thế nào: phạt bao nhiêu tiền và còn bị áp dụng hình thức hay biện pháp nào khác không?} \\
+    \midrule
+    Quy định nhãn & Vai trò & Nội dung \\
+    \midrule
+    Điểm đ khoản 8 Điều 21 & Quy định gốc: hành vi và mức phạt & Phạt tiền từ 8.000.000 đồng đến 12.000.000 đồng với hành vi vận chuyển hàng trên xe không chằng buộc \\
+    \addlinespace
+    Điểm b khoản 13 Điều 21 & Trừ điểm giấy phép lái xe & Thực hiện hành vi quy định tại \ldots{} điểm đ khoản 8 \ldots{} bị trừ 04 điểm \\
+    \addlinespace
+    Điểm h khoản 5 Điều 47 & Biện pháp khắc phục & Thực hiện hành vi quy định tại \ldots{} điểm đ khoản 8 \ldots{} Điều 21 thì buộc chằng buộc hàng hoá theo quy định \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\subsection{Quy trình xây dựng}
+
+Bộ câu hỏi gồm tập phát triển 40 câu và bộ kiểm thử 200 câu. Bộ kiểm thử phủ đủ 13 văn bản. Quy định gốc của khoảng hai phần ba số câu kiểm thử được lấy mẫu ngẫu nhiên theo nhóm quy định, không dựa vào đồ thị dẫn chiếu. Các câu còn lại được soạn từ những ứng viên mà bộ phân giải dẫn chiếu đề xuất. Tập phát triển không dùng chung Điều gốc với bộ kiểm thử và chỉ được dùng để chọn cấu hình.
+
+Câu hỏi và nhãn nháp được soạn với sự hỗ trợ của công cụ AI. Để kiểm tra chất lượng nhãn, tác giả tự gán nhãn mù 30 câu, tức là gán nhãn trước khi xem nhãn nháp. Có 19 trên 30 câu trùng khớp hoàn toàn; tính theo từng quy định, độ trùng khớp theo hệ số Dice là 0.885. Sau đó, tác giả duyệt toàn bộ câu hỏi, sửa lại lời một số câu cho rõ và quyết định nhãn cuối cùng. Câu hỏi và nhãn được chốt trước lần chạy đánh giá cuối cùng.
+
+\subsection{Đặc điểm của bộ câu hỏi}
+
+Bộ 200 câu được chia thành hai nhóm theo quy định gốc (Bảng~\ref{tab:tn-bo-cau-hoi}):
+\begin{itemize}
+  \item \textbf{Điều xử phạt} (93 câu): quy định gốc nằm trong một Điều ``Xử phạt\ldots'' của Nghị định 168/2024/NĐ-CP. Đây là các câu hỏi ``bị xử lý thế nào'', nơi câu trả lời đầy đủ thường cần cả các quy định hệ quả;
+  \item \textbf{Quy định khác} (107 câu): thủ tục, thẩm quyền, điều kiện, quy tắc giao thông, định nghĩa và các quy định khác trong cả 13 văn bản.
+\end{itemize}
+
+\begin{table}[htbp]
+  \centering
+  \caption{Đặc điểm của bộ 200 câu hỏi đánh giá}
+  \label{tab:tn-bo-cau-hoi}
+  \small
+  \begin{tabular}{@{}lrrrrr@{}}
+    \toprule
+    Nhóm & Số câu & \shortstack{Số\\văn bản} & \shortstack{Số quy\\định nhãn} & \shortstack{Trung bình\\mỗi câu} & \shortstack{Câu cần\\$\ge 2$ quy định} \\
+    \midrule
+    Điều xử phạt & 93 & 1 & 186 & 2.00 & 68 (73\%) \\
+    Quy định khác & 107 & 13 & 163 & 1.52 & 27 (25\%) \\
+    \midrule
+    Tổng & 200 & 13 & 349 & 1.75 & 95 (48\%) \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Câu hỏi về xử phạt cần nhiều quy định hơn: gần ba phần tư số câu cần ít nhất hai quy định, so với một phần tư ở nhóm còn lại. Vì kết quả tổng hợp phụ thuộc vào tỉ lệ giữa hai nhóm, mọi kết quả chính đều được báo cáo riêng cho từng nhóm.
+
+\section{Thước đo đánh giá}
+\label{sec:tn-thuoc-do}
+
+Đồ án chỉ đánh giá bước truy hồi. Với mỗi câu hỏi, mỗi hệ thống trả về một ngữ cảnh không quá $B$ từ, ghép theo thứ hạng như mô tả ở Mục~\ref{sec:ghep-ngu-canh}. Số từ được tính trên văn bản nguồn; breadcrumb không được tính, còn trích đoạn dẫn chiếu của StrucChunk được tính. Ngân sách chính là $B = 1000$ từ, và các mức 500 và 2000 từ được dùng để xem độ nhạy theo ngân sách.
+
+\textbf{Độ phủ bằng chứng (coverage@$B$w).} Với câu hỏi $q$ có tập quy định nhãn $G_q$ và ngữ cảnh $C_q$, độ phủ là trung bình, trên các quy định nhãn, của tỉ lệ số từ của quy định đó có mặt trong ngữ cảnh:
+\begin{equation}
+  \mathrm{coverage}(q) = \frac{1}{|G_q|} \sum_{g \in G_q} \frac{|\mathrm{words}(g) \cap C_q|}{|\mathrm{words}(g)|}.
+  \label{eq:coverage}
+\end{equation}
+Thước đo được lấy trung bình trên các câu hỏi. Đây là thước đo chính, vì nó ghi nhận cả trường hợp một quy định chỉ được đưa vào một phần.
+
+\textbf{Tỉ lệ câu đủ bằng chứng (complete@$B$w).} Một câu hỏi được tính là đủ nếu \emph{mọi} quy định nhãn đều có ít nhất 99\% số từ trong ngữ cảnh. Đây là thước đo chặt và sát với nhu cầu thực tế: câu trả lời pháp lý thiếu một quy định, chẳng hạn thiếu mức trừ điểm, là câu trả lời sai lệch.
+
+\textbf{Khoảng tin cậy và so sánh.} Khoảng tin cậy 95\% (KTC) được ước lượng bằng bootstrap~\cite{efron1993bootstrap} với 2000 lần lấy mẫu lại các câu hỏi. Hiệu số giữa hai hệ thống luôn là StrucKG trừ hệ thống kia, tính bằng bootstrap ghép cặp trên cùng các câu hỏi. Khi KTC của hiệu số không chứa 0, khác biệt được coi là có ý nghĩa ở mức 5\%.
+
+\section{Thiết lập thí nghiệm}
+\label{sec:tn-thiet-lap}
 
 \subsection{Các hệ thống so sánh}
 \label{subsec:he-thong-so-sanh}
 
-StrucKG được so sánh với ba hệ thống. Cả bốn hệ thống dùng chung kết quả trích xuất (Hình~\ref{fig:kt-tien-xu-ly}), chung mô hình mã hoá dense BGE-M3 với phiên bản cố định, và chung quy tắc ghép ngữ cảnh theo ngân sách (Mục~\ref{sec:tong-quan-struckg}). Vì vậy, chênh lệch kết quả giữa các hệ thống chỉ đến từ cách chia đơn vị, cách truy hồi và cách mở rộng. Bảng~\ref{tab:kt-so-sanh} tóm tắt các khác biệt này.
+StrucKG được so sánh với ba hệ thống. Cả bốn hệ thống dùng chung kết quả trích xuất (Hình~\ref{fig:kt-tien-xu-ly}), chung mô hình mã hoá dense BGE-M3 với phiên bản cố định, và chung quy tắc ghép ngữ cảnh theo ngân sách (Mục~\ref{sec:ghep-ngu-canh}). Vì vậy, chênh lệch kết quả giữa các hệ thống chỉ đến từ cách chia đơn vị, cách truy hồi và cách mở rộng. Bảng~\ref{tab:kt-so-sanh} tóm tắt các khác biệt này.
+
+StrucChunk và Legal KG vốn được đánh giá trên văn bản pháp luật nước ngoài. Đồ án cài đặt lại hai phương pháp này cho văn bản pháp luật giao thông tiếng Việt, theo mô tả trong bài báo gốc. Kết quả trong chương này vì vậy chỉ cho biết mức độ phù hợp của chúng với bài toán của đồ án, không phản ánh chất lượng của chúng trên dữ liệu gốc.
 
 \textbf{Naive 100 từ} (Hình~\ref{fig:kt-naive}). Văn bản được cắt thành các cửa sổ liên tiếp khoảng 100 từ. Ranh giới cắt luôn nằm giữa hai câu, nhưng không theo ranh giới Điều, Khoản. Câu hỏi được truy hồi bằng chỉ mục dense và không có bước mở rộng. Hệ thống này cho biết mức sàn mà một hệ thống RAG không dùng cấu trúc văn bản đạt được.
 
@@ -56,10 +139,237 @@ StrucKG được so sánh với ba hệ thống. Cả bốn hệ thống dùng c
   \input{Hinh_ve/kien_truc/bang_so_sanh_bon_kien_truc}
 \end{table}
 
-\section{Tên của kết quả thí nghiệm 1}
+\textbf{StrucKG} dùng cấu hình chính mô tả ở Chương~\ref{chap:de-xuat}: truy hồi lai cấp điểm với vector nhúng kèm breadcrumb, mở rộng ngược có lọc theo nhãn cạnh kèm bước thứ hai, và mở rộng xuôi, không mở rộng lên nút cha.
 
-Các chương tiếp theo sinh viên trình bày các kết quả thí nghiệm thu được. Mỗi kết quả nên cho vào một chương. Đối với mỗi kết quả thí nghiệm, cần trình bày các bảng biểu, đồ thị minh hoạ cho kết quả thí nghiệm. Sinh viên cần nêu nhận xét chi tiết về kết quả thí nghiệm, so sánh các phương pháp với nhau, giải thích tại sao kết quả lại như vậy. 
+\subsection{Chọn cấu hình và quy trình chạy}
+\label{subsec:chon-cau-hinh}
 
-\section{Tên của kết quả thí nghiệm 2}
+Mọi lựa chọn cấu hình chỉ dựa trên tập phát triển. Cấu hình chính của StrucKG và cấu hình của Legal KG được chọn trên các câu của tập này. Trước khi chạy bộ kiểm thử, ba ứng viên thay đổi cấu hình của StrucKG được thử thêm trên cả 40 câu: bỏ mở rộng xuôi, không đi theo cạnh ngược nhãn \textit{other}, và mở rộng mẫu nhận diện câu hỏi về thẩm quyền. Quy tắc chọn được ghi lại trước khi chạy: một ứng viên chỉ được chọn nếu nó tăng coverage@1000w trên tập phát triển ít nhất 0.010 và cận dưới KTC của mức tăng lớn hơn 0. Không ứng viên nào đạt: bỏ mở rộng xuôi làm giảm 0.016, còn hai ứng viên kia không thay đổi kết quả. Cấu hình chính vì vậy được giữ nguyên. Các ứng viên này vẫn được chạy trên bộ kiểm thử như các biến thể ablation (Mục~\ref{sec:tn-ablation}).
+
+Sau khi chọn cấu hình, mã nguồn được cố định rồi chạy trên bộ kiểm thử. Kết quả trên bộ kiểm thử không được dùng để chỉnh bất kỳ tham số nào. Với mỗi câu hỏi, mỗi hệ thống lấy 30 đơn vị có thứ hạng cao nhất, rồi ghép ngữ cảnh theo ngân sách. BM25 dùng thư viện \texttt{bm25s}~\cite{lu2024bm25s} với tham số mặc định ($k_1 = 1.5$, $b = 0.75$) và cùng bộ tách từ cho StrucChunk và StrucKG. Mô hình BGE-M3 được cố định phiên bản và chạy trên GPU NVIDIA GTX 1650 4~GB.
+
+\section{Kết quả chính}
+\label{sec:tn-ket-qua-chinh}
+
+Hình~\ref{fig:tn-ket-qua-chinh} và Bảng~\ref{tab:tn-ket-qua-chinh} trình bày kết quả của bốn hệ thống trên bộ 200 câu. Cả bốn hệ thống đều dùng gần hết ngân sách, với trung bình từ 947 đến 989 từ mỗi câu ở ngân sách 1000 từ. Vì vậy, chênh lệch kết quả không đến từ việc một hệ thống dùng nhiều ngữ cảnh hơn.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{Hinh_ve/ket_qua/hinh_1_ket_qua_chinh.pdf}
+  \caption{Kết quả của bốn hệ thống trên bộ 200 câu, ngân sách 1000 từ. Trái: độ phủ bằng chứng;
+    phải: tỉ lệ câu đủ bằng chứng. Thanh lỗi là KTC 95\%.}
+  \label{fig:tn-ket-qua-chinh}
+\end{figure}
+
+\begin{table}[htbp]
+  \centering
+  \caption{Kết quả chính trên bộ 200 câu. Độ phủ ở ba mức ngân sách; tỉ lệ và số câu đủ bằng chứng ở
+    ngân sách 1000 từ. Chữ đậm là kết quả tốt nhất.}
+  \label{tab:tn-ket-qua-chinh}
+  \small
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{@{}lrrcrrcr@{}}
+    \toprule
+    & \multicolumn{4}{c}{Độ phủ bằng chứng} & \multicolumn{3}{c}{Câu đủ bằng chứng (1000 từ)} \\
+    \cmidrule(lr){2-5} \cmidrule(l){6-8}
+    Hệ thống & 500 từ & 1000 từ & KTC 95\% & 2000 từ & Tỉ lệ & KTC 95\% & Số câu \\
+    \midrule
+    Naive 100 từ & 0.555 & 0.684 & [0.632; 0.734] & 0.753 & 0.500 & [0.430; 0.565] & 100 \\
+    StrucChunk & 0.504 & 0.688 & [0.637; 0.741] & 0.793 & 0.550 & [0.485; 0.615] & 110 \\
+    Legal KG & 0.740 & 0.784 & [0.740; 0.830] & 0.822 & 0.665 & [0.600; 0.730] & 133 \\
+    StrucKG & \textbf{0.819} & \textbf{0.904} & [0.866; 0.938] & \textbf{0.943} & \textbf{0.855} & [0.805; 0.900] & \textbf{171} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\textbf{StrucKG tốt nhất ở cả hai thước đo.} Với ngân sách 1000 từ, StrucKG đưa được 90.4\% bằng chứng cần thiết vào ngữ cảnh, so với 78.4\% của Legal KG, 68.8\% của StrucChunk và 68.4\% của Naive 100 từ. Chênh lệch rõ hơn ở tỉ lệ câu đủ bằng chứng: StrucKG đủ bằng chứng cho 171 trên 200 câu (85.5\%), còn Legal KG đủ cho 133 câu (66.5\%). Bảng~\ref{tab:tn-hieu-so} cho hiệu số ghép cặp. StrucKG hơn Legal KG 0.120 về độ phủ (KTC: 0.080 đến 0.162) và 0.190 về tỉ lệ câu đủ (KTC: 0.125 đến 0.255). StrucKG hơn StrucChunk và Naive khoảng 0.22 về độ phủ và 0.31 đến 0.36 về tỉ lệ câu đủ. Mọi hiệu số trên cả bộ kiểm thử đều có KTC không chứa 0.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Hiệu số ghép cặp StrucKG trừ từng hệ thống so sánh, ngân sách 1000 từ}
+  \label{tab:tn-hieu-so}
+  \footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{@{}llrcrc@{}}
+    \toprule
+    So với & Nhóm câu hỏi & $\Delta$ độ phủ & KTC 95\% & $\Delta$ câu đủ & KTC 95\% \\
+    \midrule
+    Naive 100 từ & Cả bộ (200) & +0.220 & [0.169; 0.275] & +0.355 & [0.285; 0.430] \\
+                 & Điều xử phạt (93) & +0.354 & [0.265; 0.440] & +0.581 & [0.473; 0.677] \\
+                 & Quy định khác (107) & +0.104 & [0.041; 0.165] & +0.159 & [0.075; 0.252] \\
+    \addlinespace
+    StrucChunk & Cả bộ (200) & +0.216 & [0.164; 0.268] & +0.305 & [0.240; 0.370] \\
+               & Điều xử phạt (93) & +0.290 & [0.214; 0.370] & +0.462 & [0.355; 0.570] \\
+               & Quy định khác (107) & +0.151 & [0.087; 0.219] & +0.168 & [0.084; 0.252] \\
+    \addlinespace
+    Legal KG & Cả bộ (200) & +0.120 & [0.080; 0.162] & +0.190 & [0.125; 0.255] \\
+             & Điều xử phạt (93) & +0.219 & [0.152; 0.288] & +0.387 & [0.290; 0.495] \\
+             & Quy định khác (107) & +0.033 & [$-$0.009; 0.079] & +0.019 & [$-$0.047; 0.084] \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\textbf{StrucKG dẫn đầu ở mọi mức ngân sách.} Hình~\ref{fig:tn-ngan-sach} cho độ phủ ở ba mức ngân sách. Ở 500 từ, StrucKG đạt 0.819, cao hơn mọi hệ thống khác ở 1000 từ và gần bằng Legal KG ở 2000 từ (0.822). Nói cách khác, với cùng độ phủ, StrucKG cần khoảng một phần tư ngân sách của Legal KG. StrucChunk kém nhất ở 500 từ (0.504), vì chunk dài trung vị 335 từ (Mục~\ref{sec:pt-ngan-sach}) nên ngân sách nhỏ chỉ chứa được một đến hai chunk. Ở 1000 từ, StrucChunk ngang Naive 100 từ, và ở 2000 từ thì cao hơn (0.793 so với 0.753).
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.85\textwidth]{Hinh_ve/ket_qua/hinh_2_theo_ngan_sach.pdf}
+  \caption{Độ phủ bằng chứng theo ngân sách ngữ cảnh 500, 1000 và 2000 từ.}
+  \label{fig:tn-ngan-sach}
+\end{figure}
+
+\section{Kết quả theo nhóm câu hỏi}
+\label{sec:tn-theo-nhom}
+
+\textbf{Theo nhóm quy định gốc.} Bảng~\ref{tab:tn-theo-tang} tách kết quả theo hai nhóm câu hỏi. Ở nhóm Điều xử phạt, StrucKG đạt độ phủ 0.859 và đủ bằng chứng cho 81.7\% số câu, gần gấp đôi Legal KG (43.0\%). Hiệu số với Legal KG là 0.219 về độ phủ (KTC: 0.152 đến 0.288) và 0.387 về tỉ lệ câu đủ. Ở nhóm quy định khác, StrucKG và Legal KG gần như ngang nhau: hiệu số 0.033 về độ phủ có KTC từ $-0.009$ đến 0.079, tức là chứa 0. StrucKG vẫn hơn StrucChunk và Naive có ý nghĩa ở nhóm này, nhờ phần truy hồi cấp điểm dùng chung với Legal KG.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Kết quả theo nhóm câu hỏi, ngân sách 1000 từ}
+  \label{tab:tn-theo-tang}
+  \small
+  \begin{tabular}{@{}lrrrrrr@{}}
+    \toprule
+    & \multicolumn{2}{c}{Cả bộ (200)} & \multicolumn{2}{c}{Điều xử phạt (93)} & \multicolumn{2}{c}{Quy định khác (107)} \\
+    \cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(l){6-7}
+    Hệ thống & Độ phủ & Câu đủ & Độ phủ & Câu đủ & Độ phủ & Câu đủ \\
+    \midrule
+    Naive 100 từ & 0.684 & 0.500 & 0.505 & 0.237 & 0.839 & 0.729 \\
+    StrucChunk & 0.688 & 0.550 & 0.569 & 0.355 & 0.792 & 0.720 \\
+    Legal KG & 0.784 & 0.665 & 0.640 & 0.430 & 0.910 & 0.869 \\
+    StrucKG & \textbf{0.904} & \textbf{0.855} & \textbf{0.859} & \textbf{0.817} & \textbf{0.943} & \textbf{0.888} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Kết quả này khớp với phân tích ở Chương~\ref{chap:phan-tich}. Ở Điều xử phạt, phần lớn đơn vị hành vi có quy định hệ quả dẫn chiếu ngược về chúng, và mở rộng xuôi gần như không với tới các quy định này. Ở các văn bản khác, luật gán nhãn chỉ cho nhãn \textit{other}, và câu hỏi ít khi cần quy định thứ hai, nên mở rộng ngược không có nhiều tác dụng.
+
+\textbf{Theo số quy định nhãn.} Bảng~\ref{tab:tn-theo-so-nhan} chia câu hỏi theo số quy định cần thiết. Với 105 câu chỉ cần một quy định, Legal KG và StrucKG gần như ngang nhau (99 và 101 câu đủ). Khác biệt xuất hiện khi câu hỏi cần từ hai quy định trở lên. Với 65 câu cần hai quy định, StrucKG đủ bằng chứng cho 56 câu, gấp đôi Legal KG (28 câu). Với 30 câu cần từ ba quy định trở lên, mọi hệ thống đều gặp khó, nhưng StrucKG vẫn đủ cho 14 câu so với 6 câu của Legal KG. Như vậy, lợi thế của StrucKG nằm ở việc gom đủ \emph{nhiều} quy định liên quan, chứ không ở việc tìm quy định đầu tiên.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Kết quả theo số quy định nhãn của câu hỏi, ngân sách 1000 từ. Mỗi ô ghi độ phủ và số câu
+    đủ bằng chứng.}
+  \label{tab:tn-theo-so-nhan}
+  \small
+  \begin{tabular}{@{}lrrrrr@{}}
+    \toprule
+    Số quy định nhãn & Số câu & Naive 100 từ & StrucChunk & Legal KG & StrucKG \\
+    \midrule
+    1 & 105 & 0.816 / 80 & 0.816 / 83 & 0.943 / 99 & 0.962 / 101 \\
+    2 & 65 & 0.570 / 16 & 0.612 / 24 & 0.638 / 28 & 0.896 / 56 \\
+    3 trở lên & 30 & 0.466 / 4 & 0.408 / 3 & 0.547 / 6 & 0.719 / 14 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\textbf{Theo từng câu.} Hình~\ref{fig:tn-tung-cau} cho hiệu số độ phủ giữa StrucKG và Legal KG trên từng câu. Ở nhóm Điều xử phạt, StrucKG phủ nhiều hơn ở 41 câu, kém hơn ở 5 câu và bằng nhau ở 47 câu. Tính theo tỉ lệ câu đủ, StrucKG thắng 37 câu và chỉ thua 1 câu. Trong 37 câu thắng đó, biến thể bỏ mở rộng ngược không đủ bằng chứng ở 32 câu, nên mở rộng ngược là nguyên nhân trực tiếp của phần lớn mức cải thiện. Ở nhóm quy định khác, hai hệ thống bằng nhau ở 92 trên 107 câu; StrucKG hơn ở 9 câu và kém ở 6 câu.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{Hinh_ve/ket_qua/hinh_6_tung_cau.pdf}
+  \caption{Hiệu số độ phủ StrucKG $-$ Legal KG trên từng câu hỏi, xếp giảm dần. Cột xanh: StrucKG phủ
+    nhiều hơn; cột cam: Legal KG phủ nhiều hơn.}
+  \label{fig:tn-tung-cau}
+\end{figure}
+
+\section{Đóng góp của từng thành phần}
+\label{sec:tn-ablation}
+
+Để đo đóng góp của từng thành phần, mỗi biến thể thay đổi đúng một yếu tố so với cấu hình đầy đủ. Bảng~\ref{tab:tn-ablation} cho kết quả trên tập phát triển và bộ kiểm thử, kèm hiệu số so với cấu hình đầy đủ trên bộ kiểm thử.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Kết quả loại bỏ hoặc thay đổi từng thành phần của StrucKG, ngân sách 1000 từ. Hiệu số và
+    KTC so với cấu hình đầy đủ, tính trên bộ kiểm thử.}
+  \label{tab:tn-ablation}
+  \footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{@{}lrrrrc@{}}
+    \toprule
+    & Phát triển & \multicolumn{4}{c}{Kiểm thử (200 câu)} \\
+    \cmidrule(lr){2-2} \cmidrule(l){3-6}
+    Biến thể & Độ phủ & Độ phủ & Câu đủ & $\Delta$ độ phủ & KTC 95\% \\
+    \midrule
+    Cấu hình đầy đủ & 0.943 & 0.904 & 0.855 & & \\
+    \addlinespace
+    Bỏ mở rộng ngược & 0.733 & 0.809 & 0.670 & $-$0.095 & [$-$0.126; $-$0.063] \\
+    Không lọc nhãn cạnh & 0.915 & 0.901 & 0.865 & $-$0.003 & [$-$0.019; 0.013] \\
+    Bỏ bước thứ hai & 0.943 & 0.905 & 0.855 & +0.001 & [0.000; 0.004] \\
+    Bỏ mở rộng xuôi & 0.927 & 0.907 & 0.855 & +0.003 & [$-$0.013; 0.022] \\
+    Thêm mở rộng nút cha & 0.898 & 0.880 & 0.820 & $-$0.024 & [$-$0.048; $-$0.002] \\
+    Chỉ dense, bỏ BM25 & 0.930 & 0.897 & 0.840 & $-$0.007 & [$-$0.034; 0.020] \\
+    Nhúng không kèm breadcrumb & 0.912 & 0.902 & 0.845 & $-$0.002 & [$-$0.018; 0.014] \\
+    Không đi cạnh ngược \textit{other} & 0.943 & 0.901 & 0.845 & $-$0.003 & [$-$0.015; 0.011] \\
+    Mở rộng mẫu thẩm quyền & 0.943 & 0.904 & 0.855 & 0.000 & [0.000; 0.000] \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\textbf{Mở rộng dẫn chiếu ngược là thành phần quyết định.} Bỏ thành phần này làm độ phủ giảm 0.095 (KTC: $-0.126$ đến $-0.063$) và tỉ lệ câu đủ giảm từ 0.855 xuống 0.670. Đây là thay đổi lớn nhất trong các biến thể. Không có mở rộng ngược, StrucKG đạt 0.809, chỉ cao hơn Legal KG khoảng 0.025.
+
+\textbf{Mở rộng lên nút cha gây hại.} Thêm bước mở rộng này làm độ phủ giảm 0.024, và KTC không chứa 0. Kết quả này khớp với Mục~\ref{sec:pt-pham-vi}: nút cha tốn nhiều ngân sách mà hầu như không mang quy định hệ quả.
+
+\textbf{Các thành phần còn lại không có tác dụng đo được trên bộ kiểm thử.} Bộ lọc nhãn cạnh, bước thứ hai, mở rộng xuôi, BM25 trong truy hồi lai và breadcrumb khi nhúng đều cho hiệu số nhỏ hơn 0.01, với KTC chứa 0. Trên tập phát triển, một số thành phần có tác dụng rõ hơn: bỏ bộ lọc giảm 0.028, bỏ breadcrumb giảm 0.030. Nhưng tập phát triển nhỏ và đã được dùng để chọn cấu hình, nên các con số này lạc quan. Bước thứ hai chỉ áp dụng cho khoảng 9\% số đơn vị hành vi (Mục~\ref{sec:pt-pham-vi}), nên tác dụng gần bằng 0 là hợp lý. Với bộ lọc, Mục~\ref{sec:pt-bo-loc} cho thấy lợi ích chủ yếu là tiết kiệm ngân sách. Kết quả ở đây cho thấy, với ngân sách 1000 từ, phần tiết kiệm đó hiếm khi quyết định một quy định nhãn có vào được ngữ cảnh hay không. Ngoài ra, bộ lọc có cả lợi và hại trên từng câu, như phân tích ở Mục~\ref{sec:tn-loi}.
+
+\textbf{Tác dụng của bộ lọc phụ thuộc vào ngân sách.} Nếu bộ lọc chủ yếu giúp tiết kiệm ngân sách, tác dụng của nó phải rõ hơn khi ngân sách chật và giảm đi khi ngân sách rộng. Bảng~\ref{tab:tn-bo-loc-ngan-sach} kiểm tra điều này bằng cách so sánh cấu hình đầy đủ với biến thể không lọc ở ba mức ngân sách. Đây là phân tích thêm trên kết quả đã có, không được dùng để chọn cấu hình.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Tác dụng của bộ lọc nhãn cạnh theo ngân sách, trên bộ 200 câu. $\Delta$ là hiệu số không lọc trừ có lọc, tính trước khi làm tròn; $\Delta$ âm nghĩa là bộ lọc có lợi.}
+  \label{tab:tn-bo-loc-ngan-sach}
+  \small
+  \begin{tabular}{@{}llrrrc@{}}
+    \toprule
+    Thước đo & Ngân sách & Có lọc & Không lọc & $\Delta$ & KTC 95\% \\
+    \midrule
+    Độ phủ & 500 từ & 0.819 & 0.801 & $-$0.019 & [$-$0.041; 0.001] \\
+           & 1000 từ & 0.904 & 0.901 & $-$0.003 & [$-$0.019; 0.013] \\
+           & 2000 từ & 0.943 & 0.953 & +0.010 & [0.001; 0.020] \\
+    \addlinespace
+    Câu đủ & 500 từ & 0.720 & 0.705 & $-$0.015 & [$-$0.045; 0.010] \\
+           & 1000 từ & 0.855 & 0.865 & +0.010 & [$-$0.015; 0.040] \\
+           & 2000 từ & 0.900 & 0.920 & +0.020 & [0.005; 0.040] \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Kết quả đi đúng chiều dự kiến. Ở 500 từ, bỏ bộ lọc làm độ phủ giảm 0.019: 11 câu kém đi và 5 câu tốt lên. Tuy nhiên, KTC vẫn chứa 0, nên đây mới là xu hướng, chưa đủ để kết luận bộ lọc có lợi. Ở 1000 từ, hai biến thể gần như ngang nhau. Ở 2000 từ, bỏ bộ lọc lại tốt hơn một chút, với mức tăng 0.010 về độ phủ và 0.020 về tỉ lệ câu đủ, và KTC không chứa 0. Một cách giải thích là khi đó ngân sách đủ chỗ cho cả các quy định bị chặn, trong khi bộ lọc vẫn có thể bỏ mất một số quy định thủ tục hoặc loại trừ mà câu hỏi cần. Như vậy, bộ lọc chỉ nên được xem là cách tiết kiệm ngân sách khi ngữ cảnh ngắn, không phải nguồn cải thiện chính của StrucKG. Với ngân sách từ 2000 từ trở lên, tắt bộ lọc hoặc nới chính sách cho hai nhãn \textit{exception} và \textit{procedure} là hướng đáng thử, nhưng cần được kiểm chứng trên bộ câu hỏi mới.
+
+\section{Phân tích lỗi}
+\label{sec:tn-loi}
+
+StrucKG không đủ bằng chứng cho 29 trên 200 câu. Các câu này khó với mọi hệ thống: ở 22 câu, không hệ thống nào đủ bằng chứng. Các câu lỗi cần trung bình 2.97 quy định nhãn, so với 1.75 của cả bộ, và 16 câu cần từ ba quy định trở lên. Ở 11 câu, StrucKG không đưa được phần nào của bằng chứng vào ngữ cảnh. Ở 9 câu, StrucKG sẽ đủ bằng chứng nếu ngân sách là 2000 từ. Đối chiếu với các biến thể ablation trên từng câu cho thấy năm nhóm nguyên nhân chính.
+
+\textbf{Bước truy hồi ban đầu không tìm thấy quy định hành vi.} Mở rộng chỉ có tác dụng khi đơn vị hành vi đã được truy hồi. Câu hỏi thường dùng từ ngữ đời thường, khác với từ ngữ của văn bản. Ví dụ, với câu hỏi ``Một tài xế ô tô vượt đèn đỏ tại ngã tư\ldots'', điểm b khoản 9 Điều 6 Nghị định 168/2024/NĐ-CP (``Không chấp hành hiệu lệnh của đèn tín hiệu giao thông'') không nằm trong 30 đơn vị đầu của StrucKG. Do đó, quy định trừ điểm ở điểm b khoản 16 cũng không được nạp, dù cạnh ngược tới nó có sẵn. Đây chính là tình huống được nêu ở Mục~\ref{sec:dvd}: mở rộng ngược giải quyết được vấn đề, nhưng chỉ khi bước truy hồi đầu tiên đúng. Tương tự, câu hỏi về tài xế taxi ``quên mang bằng lái'' không tìm được điểm quy định người điều khiển xe ô tô kinh doanh vận tải ``không mang theo giấy phép lái xe''. Ở một số câu khác, đơn vị hành vi được truy hồi nhưng xếp hạng quá thấp, chẳng hạn hạng 15 hoặc hạng 19, nên ngân sách đã hết trước khi tới nó. Tính chung, ở 14 trên 29 câu lỗi, quy định gốc không vào được ngữ cảnh dù không bị bộ lọc chặn. Con số này gồm cả một số câu thuộc hai nhóm nguyên nhân về BM25 và về ngân sách dưới đây.
+
+\textbf{BM25 kéo quy định sai lên đầu.} Ở 10 câu lỗi, biến thể chỉ dùng dense đạt độ phủ cao hơn, và ở 5 câu nó đủ bằng chứng. Ví dụ, với câu hỏi về xe mang biển số nước ngoài đi ngoài phạm vi được phép, StrucKG không phủ được bằng chứng nào, còn cả ba hệ thống so sánh và biến thể chỉ dense đều phủ đủ. Tuy vậy, trên cả bộ kiểm thử, bỏ BM25 làm độ phủ giảm ở 12 câu và tăng ở 10 câu, nên lợi và hại của BM25 gần như bù nhau.
+
+\textbf{Bộ lọc chặn cạnh cần thiết.} Ở 6 câu lỗi, biến thể không lọc nhãn cạnh tốt hơn. Đây là các câu hỏi đúng về trường hợp mà quy định loại trừ hoặc quy định thủ tục đề cập. Chẳng hạn, một câu hỏi về việc tước giấy phép lái xe khi giấy phép sắp hết hạn cần cả khoản 5 và khoản 6 Điều 5 Nghị định 168/2024/NĐ-CP, nhưng cạnh dẫn chiếu nối hai khoản này mang nhãn \textit{exception}. Một câu hỏi khác hỏi chủ xe tự lái xe của mình thì bị phạt theo quy định dành cho chủ xe hay cho người lái, nên cần khoản 3 Điều 47. Khoản này nằm trong Điều về thủ tục xử phạt nên mang nhãn \textit{procedure} và không được đi theo. Đây là rủi ro đã nêu ở Mục~\ref{sec:pt-bo-loc}.
+
+\textbf{Mở rộng ngược chiếm ngân sách.} Ở 2 câu lỗi, biến thể bỏ mở rộng ngược hoặc không đi theo cạnh \textit{other} lại đủ bằng chứng. Ví dụ, ở câu hỏi về nhiệm vụ của Phòng Cảnh sát giao thông khi cấp giấy phép lái xe quốc tế, các phần mở rộng \textit{other} của những đơn vị xếp trên đã dùng hết ngân sách trước khi tới quy định cần thiết. Đây là cái giá của việc luôn đi theo nhãn \textit{other} ở các văn bản ngoài xử phạt.
+
+\textbf{Câu hỏi cần rất nhiều quy định.} Một số câu cần 6 đến 12 quy định, chẳng hạn câu hỏi về các nguồn thu thập thông tin xử lý vi phạm trong cơ sở dữ liệu, với 12 quy định nhãn rải trên bốn khoản của một Điều. Với ngân sách 1000 từ, các hệ thống chỉ phủ được một phần.
+
+\textbf{So với Legal KG.} StrucKG thua Legal KG về tỉ lệ câu đủ ở 6 câu, 5 trong đó thuộc nhóm quy định khác. Ở ba câu, biến thể chỉ dense đủ bằng chứng, tức là BM25 đã kéo quy định sai lên đầu. Ở một câu, bỏ mở rộng ngược thì đủ bằng chứng. Ở một câu khác, Legal KG đủ bằng chứng nhờ bước mở rộng lên nút cha, đúng là bước mà StrucKG bỏ đi. Ở câu còn lại, không biến thể nào của StrucKG đủ bằng chứng. Các trường hợp này cho thấy một thành phần có lợi hoặc không có tác dụng đo được trên tổng thể vẫn có thể gây hại trên từng câu cụ thể.
+
+\section{Thảo luận và hạn chế}
+\label{sec:tn-han-che}
+
+Thực nghiệm cho thấy StrucKG đưa được nhiều bằng chứng hơn các hệ thống so sánh trong cùng ngân sách ngữ cảnh, và mức cải thiện đến chủ yếu từ mở rộng dẫn chiếu ngược ở câu hỏi về xử phạt. Kết quả cần được đọc cùng các hạn chế sau.
+
+\begin{itemize}
+  \item \textbf{Thiên lệch khi chọn câu hỏi.} Khoảng một phần ba số câu kiểm thử được soạn từ các ứng viên lấy từ chính các cạnh dẫn chiếu mà bộ phân giải của đồ án tạo ra, nên có xu hướng rơi đúng vào những trường hợp mà mở rộng ngược xử lý được. Các câu còn lại có quy định gốc được lấy mẫu ngẫu nhiên, không dựa vào đồ thị. Nếu chỉ tính các câu lấy ngẫu nhiên này, mức hơn của StrucKG so với Legal KG nhỏ hơn, nhưng vẫn có ý nghĩa ở cả hai thước đo.
+  \item \textbf{Mức cải thiện tổng thể phụ thuộc vào tỉ lệ câu xử phạt.} Bộ kiểm thử có 46.5\% câu từ Điều xử phạt. Tỉ lệ này không phản ánh phân bố câu hỏi thực tế của người dùng, vốn chưa được khảo sát. Vì vậy, đồ án báo cáo riêng từng nhóm: StrucKG hơn rõ ở nhóm xử phạt và ngang Legal KG ở nhóm còn lại, nên kết luận về chiều của khác biệt không phụ thuộc vào tỉ lệ này.
+  \item \textbf{Câu hỏi đã được dùng trước đó.} Hơn một nửa số câu kiểm thử đã được dùng để đánh giá hệ thống trong quá trình phát triển, trước lần chạy cuối cùng. Cấu hình không được chọn theo các kết quả đó, nhưng người xây dựng hệ thống đã biết các câu hỏi này. Ý tưởng cho hai ứng viên cấu hình ở Mục~\ref{subsec:chon-cau-hinh} (bỏ mở rộng xuôi và không đi theo cạnh ngược \textit{other}) cũng có một phần đến từ các câu này; cả hai đều không được chọn.
+  \item \textbf{Nhãn.} Mỗi câu chỉ do một người duyệt nhãn, và gán nhãn mù chỉ thực hiện trên 30 câu. Bộ chấm điểm chỉ xét quy định trong cùng văn bản với quy định gốc; ở một số câu, văn bản khác trong kho cũng có quy định trả lời được câu hỏi nhưng không được tính.
+  \item \textbf{Văn bản.} Hai nghị định 151/2024/NĐ-CP và 168/2024/NĐ-CP được tác giả tự hợp nhất với các văn bản sửa đổi, chưa được đối chiếu với văn bản hợp nhất chính thức.
+  \item \textbf{Mô hình nhúng.} Do giới hạn phần cứng, mọi hệ thống dùng BGE-M3 thay vì mô hình nhúng của bài báo Legal KG. Kết quả của Legal KG ở đây vì vậy không phải là tái lập số liệu của bài báo.
+  \item \textbf{Phạm vi đánh giá.} Đồ án chỉ đánh giá bước truy hồi. Chất lượng câu trả lời do mô hình ngôn ngữ lớn sinh ra từ ngữ cảnh chưa được đánh giá.
+\end{itemize}
+
+\section*{Kết chương}
+
+Chương này đã đánh giá StrucKG trên bộ 200 câu hỏi tình huống phủ 13 văn bản. Với ngân sách 1000 từ, StrucKG đạt độ phủ bằng chứng 0.904 và đủ bằng chứng cho 85.5\% số câu, hơn Legal KG lần lượt 0.120 và 0.190, với KTC không chứa 0. Mức cải thiện tập trung ở câu hỏi về xử phạt và ở các câu cần từ hai quy định trở lên; ở các quy định khác, StrucKG ngang Legal KG. Thí nghiệm loại bỏ từng thành phần xác nhận mở rộng dẫn chiếu ngược là thành phần quyết định, còn mở rộng lên nút cha gây hại. Khoảng một nửa số câu lỗi có quy định gốc không được truy hồi hoặc xếp hạng quá thấp, thường do từ ngữ của câu hỏi khác từ ngữ của văn bản pháp luật. Đây là hướng cải thiện chính được đề xuất ở Chương~\ref{chap:ket-luan}.
 
 \end{document}

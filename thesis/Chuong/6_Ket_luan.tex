@@ -1,12 +1,49 @@
 \documentclass[../DoAn.tex]{subfiles}
 \begin{document}
 
-\section{Kết luận}
+Chương này tổng kết đồ án. Mục~\ref{sec:kl-ket-luan} nhắc lại bài toán, các kết quả đạt được và những vấn đề còn tồn tại. Mục~\ref{sec:kl-huong-phat-trien} đề xuất các hướng phát triển tiếp theo.
 
-Sinh viên nhắc lại các vấn đề mà đồ án đã giải quyết được, cũng như những vấn đề còn tồn đọng của đồ án.  
+\section{Kết luận}
+\label{sec:kl-ket-luan}
+
+Đồ án giải quyết bài toán truy hồi văn bản pháp luật giao thông đường bộ cho hệ thống hỏi đáp: với một câu hỏi tình huống, hệ thống cần đưa đủ các quy định để trả lời câu hỏi vào một ngữ cảnh không quá 1000 từ. Bài toán khó nhất ở câu hỏi về xử phạt. Mức phạt tiền nằm ở khoản mô tả hành vi, còn mức trừ điểm giấy phép lái xe, hình thức xử phạt bổ sung và biện pháp khắc phục hậu quả nằm ở các khoản khác, chỉ dẫn chiếu ngược về hành vi đó và gần như không có từ nào chung với câu hỏi. Các phương pháp được so sánh trong đồ án hoặc không dùng đến dẫn chiếu, hoặc chỉ dùng dẫn chiếu theo chiều xuôi, nên không lấy được các quy định này một cách có hệ thống.
+
+Đồ án đã đạt được các kết quả sau.
+
+\begin{itemize}
+  \item \textbf{Quy trình xử lý văn bản.} Đồ án xây dựng quy trình trích xuất 13 văn bản từ tệp DOCX thành cây Phần, Chương, Mục, Điều, Khoản, Điểm, phân giải các dẫn chiếu nội bộ thành cạnh có hướng và gán cho mỗi cạnh một trong tám nhãn vai trò bằng luật dựa trên văn phong của văn bản quy phạm. Trên một mẫu kiểm chứng độc lập gồm 40 cạnh, phiên bản luật tại thời điểm kiểm chứng gán đúng nhãn ở 36 cạnh (90.0\%) và đúng quyết định có đi theo cạnh hay không ở 37 cạnh (92.5\%; KTC 95\%: 80\%--97\%). StrucKG dùng phiên bản đã được sửa thêm sau đó, chưa được kiểm chứng trên mẫu mới.
+  \item \textbf{Phương pháp StrucKG.} StrucKG truy hồi lai BM25 và BGE-M3 trên đơn vị cấp điểm có kèm đường dẫn cấu trúc, rồi mở rộng theo dẫn chiếu ngược, đồng thời chặn các cạnh có vai trò ít liên quan tới câu hỏi. Phân tích trên kho văn bản ở Chương~\ref{chap:phan-tich} cho thấy 59.3\% đơn vị hành vi trong Nghị định 168/2024/NĐ-CP có quy định hệ quả hoặc tạm giữ phương tiện dẫn chiếu ngược về chúng. Mở rộng ngược nạp được các quy định này với chi phí trung vị 110 từ, trong khi phần mở rộng của Legal KG chỉ với tới 59 trên 763 nguồn ngược, chủ yếu bằng cách nạp cả Điều. Với câu hỏi về người vi phạm, bộ lọc nhãn loại 45.4\% số cạnh của Nghị định 168/2024/NĐ-CP khỏi bước mở rộng, gồm các cạnh thẩm quyền, thủ tục và loại trừ. Bộ lọc giúp tiết kiệm ngân sách, nhưng thực nghiệm chưa cho thấy nó làm tăng độ phủ. Phương pháp không cần huấn luyện, và bước mở rộng cho 30 đơn vị chạy dưới 15~ms trên CPU.
+  \item \textbf{Bộ đánh giá.} Đồ án xây dựng bộ 200 câu hỏi tình huống phủ 13 văn bản với 349 quy định nhãn được tác giả rà soát, cùng tập phát triển 40 câu. Tập phát triển và bộ kiểm thử không dùng chung Điều gốc, câu hỏi và nhãn được chốt trước lần chạy đánh giá cuối cùng, và cấu hình của StrucKG được chọn trên tập phát triển. Bốn hệ thống được so sánh với cùng kết quả trích xuất, cùng mô hình nhúng và cùng ngân sách ngữ cảnh.
+  \item \textbf{Kết quả thực nghiệm.} Với ngân sách 1000 từ, StrucKG đạt độ phủ bằng chứng 0.904 và đủ bằng chứng cho 85.5\% số câu, so với 0.784 và 66.5\% của Legal KG, 0.688 và 55.0\% của StrucChunk, 0.684 và 50.0\% của chia đoạn 100 từ. Mức chênh độ phủ với Legal KG là +0.120 (KTC 95\%: 0.080--0.162). Ở ngân sách 500 từ, StrucKG đạt 0.819, gần bằng Legal KG ở 2000 từ (0.822). Thí nghiệm loại bỏ từng thành phần cho thấy mở rộng dẫn chiếu ngược là thành phần quyết định: bỏ nó làm độ phủ giảm 0.095. Thêm mở rộng lên nút cha làm độ phủ giảm 0.024, còn các thành phần khác không tạo khác biệt đo được.
+\end{itemize}
+
+Kết quả trên cho thấy điều đồ án đặt ra từ đầu: trong nghị định xử phạt, hậu quả pháp lý của một hành vi được gắn với hành vi qua dẫn chiếu ngược, và khai thác đúng chiều dẫn chiếu này là nguồn cải thiện chính của StrucKG so với Legal KG ở câu hỏi về xử phạt. Mức cải thiện tập trung đúng ở nơi bài toán khó. Ở 93 câu về Điều xử phạt, độ phủ của StrucKG là 0.859, so với 0.640 của Legal KG, và tỉ lệ câu đủ bằng chứng tăng từ 43.0\% lên 81.7\%. Ở 65 câu cần đúng hai quy định, số câu đủ bằng chứng tăng từ 28 lên 56. Ngược lại, ở các câu chỉ cần một quy định, hai hệ thống gần như ngang nhau.
+
+Đồ án vẫn còn các vấn đề sau.
+
+\begin{itemize}
+  \item \textbf{Bước truy hồi ban đầu.} StrucKG chưa đủ bằng chứng cho 29 câu. Nhiều lỗi xảy ra trước bước mở rộng: câu hỏi dùng từ ngữ đời thường như ``vượt đèn đỏ'' hay ``bằng lái'', khác với từ ngữ của văn bản, nên quy định hành vi không nằm trong 30 đơn vị đầu hoặc xếp hạng quá thấp. Khi đó, mở rộng ngược không có điểm xuất phát.
+  \item \textbf{Chính sách mở rộng cố định.} Bộ lọc nhãn luôn chặn các cạnh \textit{exception} và \textit{procedure}, dù câu hỏi hỏi về điều gì. Ở 6 câu lỗi, câu hỏi đúng về trường hợp loại trừ hoặc thủ tục, nên cạnh bị chặn lại là cạnh cần thiết. Với ngân sách 2000 từ, tắt bộ lọc còn cho độ phủ cao hơn một chút (0.953 so với 0.943). Ngược lại, cạnh nhãn \textit{other} luôn được đi theo và có thể chiếm hết ngân sách.
+  \item \textbf{Nhóm quy định ngoài xử phạt.} Ở 107 câu về các quy định khác, StrucKG chỉ hơn Legal KG 0.033 về độ phủ, với KTC chứa 0. Phương pháp chưa mang lại cải thiện rõ ràng cho loại câu hỏi này.
+  \item \textbf{Luật gán nhãn.} Luật được viết riêng cho văn phong của các văn bản trong kho. Mẫu kiểm chứng được lấy trên phiên bản kho văn bản trước, và các sửa đổi sau đó của luật chưa được kiểm chứng trên một mẫu độc lập mới.
+  \item \textbf{Phạm vi.} Đồ án chỉ khai thác dẫn chiếu trong cùng một văn bản, không xác định hiệu lực theo thời gian của từng quy định, và chỉ đánh giá bước truy hồi, chưa đánh giá câu trả lời do mô hình ngôn ngữ lớn sinh ra. Bộ đánh giá do một người duyệt nhãn, và tỉ lệ câu xử phạt trong bộ chưa phản ánh phân bố câu hỏi thực tế. Khoảng một phần ba số câu kiểm thử được soạn từ các cạnh dẫn chiếu, nên có xu hướng có lợi cho StrucKG, và hơn một nửa số câu đã được dùng để đánh giá trong quá trình phát triển. Các hạn chế về đánh giá được trình bày chi tiết ở Mục~\ref{sec:tn-han-che}.
+\end{itemize}
 
 \section{Hướng phát triển trong tương lai}
+\label{sec:kl-huong-phat-trien}
 
-Sinh viên đề xuất hướng phát triển trong tương lai (nếu có) .  
+Các hướng phát triển dưới đây được sắp theo mức độ ưu tiên, dựa trên các vấn đề còn tồn tại nêu ở trên.
+
+\textbf{Cải thiện bước truy hồi ban đầu.} Đây là hướng được ưu tiên nhất, vì khoảng một nửa số câu lỗi có quy định gốc không được truy hồi hoặc xếp hạng quá thấp, và mọi lợi ích của mở rộng ngược đều phụ thuộc vào nó. Có thể viết lại câu hỏi trước khi truy hồi, chuyển các cách nói đời thường sang thuật ngữ pháp lý, chẳng hạn ``vượt đèn đỏ'' thành ``không chấp hành hiệu lệnh của đèn tín hiệu giao thông''. Việc viết lại có thể dùng một từ điển cách nói thông dụng, hoặc dùng mô hình ngôn ngữ lớn để sinh truy vấn theo văn phong pháp lý. Một hướng khác là thêm bộ xếp hạng lại (reranker) dạng cross-encoder, hoặc tinh chỉnh mô hình nhúng trên các cặp câu hỏi và quy định trong lĩnh vực giao thông. Dữ liệu dùng để huấn luyện cần được tách hẳn khỏi bộ kiểm thử.
+
+\textbf{Mở rộng theo ngữ cảnh câu hỏi.} StrucKG đã có chính sách có điều kiện cho nhãn \textit{competence} và \textit{owner}: chỉ đi theo khi câu hỏi nhắc tới thẩm quyền hoặc chủ phương tiện. Chính sách này có thể mở rộng cho nhãn \textit{exception} và \textit{procedure}, để đi theo các cạnh này khi câu hỏi đề cập đúng trường hợp loại trừ hay thủ tục tương ứng. Xa hơn, quyết định đi theo một cạnh có thể được học từ cặp câu hỏi và cạnh, thay vì cố định theo nhãn.
+
+\textbf{Phân bổ ngân sách.} Thay vì nạp phần mở rộng ngay sau mỗi đơn vị theo thứ hạng, hệ thống có thể giới hạn tổng số từ dành cho phần mở rộng của mỗi đơn vị, ưu tiên các nhãn mang hậu quả pháp lý trực tiếp trước nhãn \textit{other}, và điều chỉnh ngân sách theo số quy định mà câu hỏi có thể cần. Hướng này nhắm tới các câu hỏi cần nhiều quy định và các câu mà phần mở rộng của đơn vị xếp trên chiếm hết ngân sách.
+
+\textbf{Dẫn chiếu giữa các văn bản và hiệu lực theo thời gian.} Nhiều quy định trong kho dẫn chiếu tới văn bản khác, và một số văn bản đã được sửa đổi bởi văn bản ban hành sau. Bộ phân giải dẫn chiếu có thể được mở rộng sang dẫn chiếu giữa các văn bản. Việc hợp nhất văn bản sửa đổi, hiện do tác giả thực hiện thủ công với hai Nghị định 151/2024/NĐ-CP và 168/2024/NĐ-CP, có thể được tự động hoá và kèm thông tin ngày có hiệu lực của từng quy định, để hệ thống trả lời đúng theo thời điểm được hỏi. Bộ đánh giá khi đó cũng cần chấm cả bằng chứng nằm ở văn bản khác.
+
+\textbf{Đánh giá đầu cuối.} Bước tiếp theo là ghép StrucKG với mô hình ngôn ngữ lớn để sinh câu trả lời, rồi đánh giá độ đúng, độ đầy đủ và độ chính xác của căn cứ được trích dẫn. Đánh giá này cho biết độ phủ bằng chứng cao hơn có dẫn tới câu trả lời tốt hơn hay không, và nên có sự tham gia của người có chuyên môn pháp luật. Từ đó có thể xây dựng một ứng dụng hỏi đáp pháp luật giao thông cho người dân.
+
+\textbf{Mở rộng bộ đánh giá và lĩnh vực áp dụng.} Bộ câu hỏi cần thêm người gán nhãn độc lập để đo độ đồng thuận, và cần câu hỏi thực tế của người dùng, chẳng hạn từ các trang tư vấn pháp luật, để ước lượng phân bố loại câu hỏi. Đồ án cũng cần được so sánh thực nghiệm với các phương pháp có huấn luyện mới công bố, như ViMELD~\cite{le2026vimeld}, trên cùng bộ câu hỏi và cùng ngân sách ngữ cảnh. Ngoài giao thông đường bộ, các nghị định xử phạt vi phạm hành chính ở lĩnh vực khác có thể có cách soạn tương tự, trong đó hình thức xử phạt bổ sung và biện pháp khắc phục hậu quả dẫn chiếu ngược tới điểm mô tả hành vi. Điều này cần được khảo sát thêm. Nếu đúng, phương pháp của đồ án có thể được thử trên các văn bản đó, với luật gán nhãn được điều chỉnh cho văn phong của từng văn bản.
 
 \end{document}

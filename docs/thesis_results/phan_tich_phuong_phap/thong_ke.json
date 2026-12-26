@@ -1,0 +1,840 @@
+{
+ "documents": 13,
+ "graph": {
+  "nodes": {
+   "root": 1,
+   "document": 13,
+   "chapter": 76,
+   "article": 636,
+   "clause": 2731,
+   "point": 3844,
+   "sentence": 8089,
+   "section": 47
+  },
+  "relations": {
+   "has_document": 13,
+   "has_chapter": 76,
+   "has_article": 636,
+   "has_clause": 2731,
+   "has_point": 3844,
+   "has_sentence": 8089,
+   "cites_point": 1523,
+   "cites_clause": 859,
+   "cites_article": 359,
+   "cites_chapter": 8,
+   "has_section": 47,
+   "cites_section": 1
+  },
+  "stats": {
+   "excluded_references": 543,
+   "unrepresented_references": 253,
+   "citation_edges": 2750
+  },
+  "point_units": 6643,
+  "corpus_words": 307641,
+  "per_document": {
+   "nghi_dinh_151_2024_nd_cp_tu_hop_nhat.docx": {
+    "document": 1,
+    "chapter": 7,
+    "article": 41,
+    "clause": 143,
+    "point": 186,
+    "sentence": 368,
+    "point_units": 334
+   },
+   "nghi_dinh_168_2024_nd_cp_tu_hop_nhat.docx": {
+    "document": 1,
+    "chapter": 4,
+    "article": 55,
+    "clause": 337,
+    "point": 919,
+    "section": 8,
+    "sentence": 1300,
+    "point_units": 1258
+   },
+   "nghi_dinh_94_2026_nd_cp.docx": {
+    "document": 1,
+    "chapter": 5,
+    "article": 43,
+    "clause": 129,
+    "point": 159,
+    "section": 5,
+    "sentence": 342,
+    "point_units": 292
+   },
+   "thong_tu_108_2026_tt_bca.docx": {
+    "document": 1,
+    "chapter": 7,
+    "article": 43,
+    "clause": 171,
+    "point": 251,
+    "sentence": 493,
+    "point_units": 427
+   },
+   "thong_tu_65_2024_tt_bca.docx": {
+    "document": 1,
+    "chapter": 3,
+    "article": 11,
+    "clause": 31,
+    "point": 27,
+    "sentence": 101,
+    "point_units": 63
+   },
+   "vbhn_26_vbhn_bxd.docx": {
+    "document": 1,
+    "chapter": 8,
+    "article": 33,
+    "clause": 120,
+    "point": 82,
+    "sentence": 225,
+    "point_units": 208
+   },
+   "vbhn_27_vbhn_bxd.docx": {
+    "document": 1,
+    "chapter": 6,
+    "article": 34,
+    "clause": 98,
+    "point": 209,
+    "sentence": 941,
+    "point_units": 312
+   },
+   "vbhn_41_vbhn_bca.docx": {
+    "document": 1,
+    "chapter": 4,
+    "article": 40,
+    "clause": 172,
+    "point": 188,
+    "section": 8,
+    "sentence": 434,
+    "point_units": 364
+   },
+   "vbhn_49_vbhn_vpqh.docx": {
+    "document": 1,
+    "chapter": 6,
+    "article": 86,
+    "clause": 385,
+    "point": 382,
+    "section": 4,
+    "sentence": 842,
+    "point_units": 774
+   },
+   "vbhn_55_vbhn_vpqh.docx": {
+    "document": 1,
+    "chapter": 9,
+    "article": 89,
+    "clause": 444,
+    "point": 443,
+    "sentence": 944,
+    "point_units": 891
+   },
+   "vbhn_58_vbhn_bxd.docx": {
+    "document": 1,
+    "chapter": 5,
+    "article": 78,
+    "clause": 363,
+    "section": 12,
+    "point": 502,
+    "sentence": 1111,
+    "point_units": 870
+   },
+   "vbhn_65_2026_vbhn_nd_bxd.docx": {
+    "document": 1,
+    "chapter": 9,
+    "article": 71,
+    "clause": 306,
+    "point": 486,
+    "section": 10,
+    "sentence": 901,
+    "point_units": 804
+   },
+   "vbhn_74_2026_vbhn_tt_bxd.docx": {
+    "document": 1,
+    "chapter": 3,
+    "article": 12,
+    "clause": 32,
+    "point": 10,
+    "sentence": 87,
+    "point_units": 46
+   }
+  },
+  "unit_kinds": {
+   "article_opening": 31,
+   "clause_whole": 1727,
+   "article_whole": 37,
+   "clause_lead_in": 1004,
+   "point": 3844
+  }
+ },
+ "unit_words": {
+  "article": {
+   "n": 636,
+   "mean": 483.7,
+   "median": 340,
+   "p90": 983,
+   "max": 6838,
+   "sum": 307641
+  },
+  "article_nd168_sanction": {
+   "n": 35,
+   "mean": 1159.6,
+   "median": 472,
+   "p90": 2774,
+   "max": 6838,
+   "sum": 40585
+  },
+  "point_unit": {
+   "n": 6643,
+   "mean": 60.9,
+   "median": 51,
+   "p90": 113,
+   "max": 435,
+   "sum": 404376
+  },
+  "point_unit_nd168_sanction": {
+   "n": 939,
+   "mean": 66.5,
+   "median": 59,
+   "p90": 113,
+   "max": 249,
+   "sum": 62435
+  },
+  "strucchunk": {
+   "n": 1218,
+   "mean": 314.8,
+   "median": 335,
+   "p90": 433,
+   "max": 679,
+   "sum": 383378
+  },
+  "strucchunk_nd168_sanction": {
+   "n": 185,
+   "mean": 307.1,
+   "median": 326,
+   "p90": 372,
+   "max": 505,
+   "sum": 56821
+  },
+  "naive100w": {
+   "n": 2442,
+   "mean": 126.0,
+   "median": 119,
+   "p90": 164,
+   "max": 308,
+   "sum": 307641
+  }
+ },
+ "edges": {
+  "by_label": {
+   "nd168": {
+    "competence": 299,
+    "procedure": 111,
+    "preventive": 83,
+    "consequence": 476,
+    "exception": 186,
+    "aggravation": 73,
+    "owner": 69,
+    "other": 16
+   },
+   "other_documents": {
+    "competence": 0,
+    "procedure": 0,
+    "preventive": 0,
+    "consequence": 0,
+    "exception": 99,
+    "aggravation": 0,
+    "owner": 0,
+    "other": 960
+   }
+  },
+  "total": {
+   "nd168": 1313,
+   "other_documents": 1059
+  },
+  "skipped_targets": 621,
+  "distinct_targets_per_document": {
+   "nghi_dinh_151_2024_nd_cp_tu_hop_nhat.docx": 51,
+   "nghi_dinh_168_2024_nd_cp_tu_hop_nhat.docx": 614,
+   "nghi_dinh_94_2026_nd_cp.docx": 55,
+   "thong_tu_108_2026_tt_bca.docx": 50,
+   "thong_tu_65_2024_tt_bca.docx": 9,
+   "vbhn_26_vbhn_bxd.docx": 33,
+   "vbhn_27_vbhn_bxd.docx": 44,
+   "vbhn_41_vbhn_bca.docx": 49,
+   "vbhn_49_vbhn_vpqh.docx": 96,
+   "vbhn_55_vbhn_vpqh.docx": 99,
+   "vbhn_58_vbhn_bxd.docx": 115,
+   "vbhn_65_2026_vbhn_nd_bxd.docx": 150,
+   "vbhn_74_2026_vbhn_tt_bxd.docx": 4
+  }
+ },
+ "expansion": {
+  "nd168_behaviour": {
+   "units": 642,
+   "with_reverse": 426,
+   "with_consequence": 350,
+   "with_preventive": 82,
+   "with_consequence_or_preventive": 381,
+   "max_reverse_before_filter": 7,
+   "with_aggravation": 75,
+   "with_second_hop": 60,
+   "reverse_source_labels": {
+    "aggravation": 75,
+    "consequence@2": 60,
+    "consequence": 534,
+    "preventive": 82,
+    "other": 12
+   },
+   "reverse_sources": {
+    "n": 426,
+    "mean": 1.8,
+    "median": 1,
+    "p90": 3,
+    "max": 6,
+    "sum": 763
+   },
+   "unit_words": {
+    "n": 642,
+    "mean": 73.0,
+    "median": 64,
+    "p90": 119,
+    "max": 249,
+    "sum": 46851
+   },
+   "reverse_words": {
+    "n": 426,
+    "mean": 167.7,
+    "median": 110,
+    "p90": 314,
+    "max": 783,
+    "sum": 71420
+   },
+   "unit_plus_reverse_words": {
+    "n": 426,
+    "mean": 243.7,
+    "median": 201,
+    "p90": 390,
+    "max": 1029,
+    "sum": 103801
+   },
+   "legal_kg_words": {
+    "n": 642,
+    "mean": 415.3,
+    "median": 229,
+    "p90": 687,
+    "max": 6879,
+    "sum": 266604
+   },
+   "forward_words": {
+    "n": 642,
+    "mean": 39.3,
+    "median": 0,
+    "p90": 68,
+    "max": 4166,
+    "sum": 25201
+   },
+   "reverse_sources_total": 763,
+   "reverse_sources_reached_by_forward": 59,
+   "reverse_sources_reached_by_cited": 2,
+   "units_reached_by_forward": 39,
+   "units_reached_only_via_article_parent": 37,
+   "article_parent_words_when_reached": {
+    "n": 37,
+    "mean": 1781.4,
+    "median": 718,
+    "p90": 4247,
+    "max": 6764,
+    "sum": 65910
+   },
+   "article_parent_fits_budget_1000": 19,
+   "blocked_labels": {
+    "competence": 378,
+    "exception": 207,
+    "procedure": 90,
+    "owner": 38
+   },
+   "parent_kind": {
+    "clause": 573,
+    "article": 69
+   },
+   "reverse_sentences_total": 1399,
+   "reverse_sentences_in_forward": 96,
+   "units_with_blocked": 440,
+   "blocked_sources_total": 713,
+   "blocked_words": {
+    "n": 440,
+    "mean": 191.0,
+    "median": 177,
+    "p90": 296,
+    "max": 645,
+    "sum": 84055
+   }
+  },
+  "nd168_lead_in": {
+   "units": 119,
+   "with_reverse": 100,
+   "with_consequence": 83,
+   "with_preventive": 38,
+   "with_consequence_or_preventive": 91,
+   "max_reverse_before_filter": 16,
+   "with_aggravation": 26,
+   "with_second_hop": 18,
+   "reverse_source_labels": {
+    "aggravation": 26,
+    "consequence@2": 18,
+    "consequence": 220,
+    "preventive": 38,
+    "other": 7
+   },
+   "reverse_sources": {
+    "n": 100,
+    "mean": 3.1,
+    "median": 3,
+    "p90": 6,
+    "max": 11,
+    "sum": 309
+   },
+   "unit_words": {
+    "n": 119,
+    "mean": 31.5,
+    "median": 26,
+    "p90": 57,
+    "max": 79,
+    "sum": 3748
+   },
+   "reverse_words": {
+    "n": 100,
+    "mean": 273.5,
+    "median": 188,
+    "p90": 588,
+    "max": 1132,
+    "sum": 27346
+   },
+   "unit_plus_reverse_words": {
+    "n": 100,
+    "mean": 304.8,
+    "median": 221,
+    "p90": 608,
+    "max": 1202,
+    "sum": 30481
+   },
+   "legal_kg_words": {
+    "n": 119,
+    "mean": 2351.6,
+    "median": 1959,
+    "p90": 4255,
+    "max": 6786,
+    "sum": 279842
+   },
+   "forward_words": {
+    "n": 119,
+    "mean": 0.0,
+    "median": 0,
+    "p90": 0,
+    "max": 0,
+    "sum": 0
+   },
+   "reverse_sources_total": 309,
+   "reverse_sources_reached_by_forward": 244,
+   "reverse_sources_reached_by_cited": 0,
+   "units_reached_by_forward": 91,
+   "units_reached_only_via_article_parent": 91,
+   "article_parent_words_when_reached": {
+    "n": 91,
+    "mean": 2725.6,
+    "median": 2095,
+    "p90": 6762,
+    "max": 6786,
+    "sum": 248030
+   },
+   "article_parent_fits_budget_1000": 14,
+   "blocked_labels": {
+    "competence": 94,
+    "exception": 99,
+    "procedure": 64,
+    "owner": 22
+   },
+   "parent_kind": {
+    "article": 119
+   },
+   "reverse_sentences_total": 503,
+   "reverse_sentences_in_forward": 379,
+   "units_with_blocked": 98,
+   "blocked_sources_total": 279,
+   "blocked_words": {
+    "n": 98,
+    "mean": 328.3,
+    "median": 294,
+    "p90": 593,
+    "max": 833,
+    "sum": 32176
+   }
+  },
+  "nd168_sanction_other": {
+   "units": 178,
+   "with_reverse": 28,
+   "with_consequence": 18,
+   "with_preventive": 21,
+   "with_consequence_or_preventive": 28,
+   "max_reverse_before_filter": 5,
+   "with_aggravation": 0,
+   "with_second_hop": 0,
+   "reverse_source_labels": {
+    "preventive": 21,
+    "consequence": 19,
+    "other": 2
+   },
+   "reverse_sources": {
+    "n": 28,
+    "mean": 1.5,
+    "median": 1,
+    "p90": 2,
+    "max": 3,
+    "sum": 42
+   },
+   "unit_words": {
+    "n": 178,
+    "mean": 66.5,
+    "median": 59,
+    "p90": 109,
+    "max": 237,
+    "sum": 11836
+   },
+   "reverse_words": {
+    "n": 28,
+    "mean": 146.4,
+    "median": 118,
+    "p90": 298,
+    "max": 390,
+    "sum": 4099
+   },
+   "unit_plus_reverse_words": {
+    "n": 28,
+    "mean": 202.6,
+    "median": 197,
+    "p90": 368,
+    "max": 455,
+    "sum": 5672
+   },
+   "legal_kg_words": {
+    "n": 178,
+    "mean": 1007.7,
+    "median": 407,
+    "p90": 2103,
+    "max": 6809,
+    "sum": 179369
+   },
+   "forward_words": {
+    "n": 178,
+    "mean": 216.4,
+    "median": 98,
+    "p90": 496,
+    "max": 4281,
+    "sum": 38526
+   },
+   "reverse_sources_total": 42,
+   "reverse_sources_reached_by_forward": 6,
+   "reverse_sources_reached_by_cited": 0,
+   "units_reached_by_forward": 6,
+   "units_reached_only_via_article_parent": 6,
+   "article_parent_words_when_reached": {
+    "n": 6,
+    "mean": 2717.7,
+    "median": 1799,
+    "p90": 4252,
+    "max": 6792,
+    "sum": 16306
+   },
+   "article_parent_fits_budget_1000": 2,
+   "blocked_labels": {
+    "competence": 11,
+    "procedure": 7,
+    "owner": 1,
+    "exception": 2
+   },
+   "parent_kind": {
+    "article": 69,
+    "clause": 109
+   },
+   "reverse_sentences_total": 76,
+   "reverse_sentences_in_forward": 10,
+   "units_with_blocked": 17,
+   "blocked_sources_total": 21,
+   "blocked_words": {
+    "n": 17,
+    "mean": 190.5,
+    "median": 177,
+    "p90": 349,
+    "max": 349,
+    "sum": 3238
+   }
+  },
+  "nd168_other": {
+   "units": 319,
+   "with_reverse": 35,
+   "with_consequence": 0,
+   "with_preventive": 21,
+   "with_consequence_or_preventive": 21,
+   "max_reverse_before_filter": 12,
+   "with_aggravation": 0,
+   "with_second_hop": 0,
+   "reverse_source_labels": {
+    "other": 15,
+    "preventive": 21
+   },
+   "reverse_sources": {
+    "n": 35,
+    "mean": 1.0,
+    "median": 1,
+    "p90": 1,
+    "max": 2,
+    "sum": 36
+   },
+   "unit_words": {
+    "n": 319,
+    "mean": 79.1,
+    "median": 63,
+    "p90": 176,
+    "max": 314,
+    "sum": 25240
+   },
+   "reverse_words": {
+    "n": 35,
+    "mean": 160.8,
+    "median": 211,
+    "p90": 211,
+    "max": 228,
+    "sum": 5629
+   },
+   "unit_plus_reverse_words": {
+    "n": 35,
+    "mean": 269.7,
+    "median": 293,
+    "p90": 419,
+    "max": 440,
+    "sum": 9439
+   },
+   "legal_kg_words": {
+    "n": 319,
+    "mean": 3844.5,
+    "median": 462,
+    "p90": 4488,
+    "max": 44914,
+    "sum": 1226409
+   },
+   "forward_words": {
+    "n": 319,
+    "mean": 3275.2,
+    "median": 0,
+    "p90": 2685,
+    "max": 40585,
+    "sum": 1044780
+   },
+   "reverse_sources_total": 36,
+   "reverse_sources_reached_by_forward": 12,
+   "reverse_sources_reached_by_cited": 2,
+   "units_reached_by_forward": 12,
+   "units_reached_only_via_article_parent": 8,
+   "article_parent_words_when_reached": {
+    "n": 8,
+    "mean": 914.0,
+    "median": 1113,
+    "p90": 1224,
+    "max": 1248,
+    "sum": 7312
+   },
+   "article_parent_fits_budget_1000": 4,
+   "blocked_labels": {
+    "competence": 220,
+    "exception": 8,
+    "procedure": 15
+   },
+   "parent_kind": {
+    "article": 80,
+    "clause": 237,
+    "null": 2
+   },
+   "reverse_sentences_total": 98,
+   "reverse_sentences_in_forward": 32,
+   "units_with_blocked": 34,
+   "blocked_sources_total": 243,
+   "blocked_words": {
+    "n": 34,
+    "mean": 408.6,
+    "median": 614,
+    "p90": 614,
+    "max": 653,
+    "sum": 13893
+   }
+  },
+  "other_documents": {
+   "units": 5385,
+   "with_reverse": 1445,
+   "with_consequence": 0,
+   "with_preventive": 0,
+   "with_consequence_or_preventive": 0,
+   "max_reverse_before_filter": 8,
+   "with_aggravation": 0,
+   "with_second_hop": 0,
+   "reverse_source_labels": {
+    "other": 2204
+   },
+   "reverse_sources": {
+    "n": 1445,
+    "mean": 1.5,
+    "median": 1,
+    "p90": 3,
+    "max": 8,
+    "sum": 2204
+   },
+   "unit_words": {
+    "n": 5385,
+    "mean": 58.8,
+    "median": 49,
+    "p90": 109,
+    "max": 435,
+    "sum": 316701
+   },
+   "reverse_words": {
+    "n": 1445,
+    "mean": 133.3,
+    "median": 93,
+    "p90": 273,
+    "max": 969,
+    "sum": 192686
+   },
+   "unit_plus_reverse_words": {
+    "n": 1445,
+    "mean": 198.1,
+    "median": 161,
+    "p90": 356,
+    "max": 1095,
+    "sum": 286268
+   },
+   "legal_kg_words": {
+    "n": 5385,
+    "mean": 389.2,
+    "median": 227,
+    "p90": 881,
+    "max": 16944,
+    "sum": 2095725
+   },
+   "forward_words": {
+    "n": 5385,
+    "mean": 63.7,
+    "median": 0,
+    "p90": 138,
+    "max": 16944,
+    "sum": 343142
+   },
+   "reverse_sources_total": 2204,
+   "reverse_sources_reached_by_forward": 525,
+   "reverse_sources_reached_by_cited": 20,
+   "units_reached_by_forward": 390,
+   "units_reached_only_via_article_parent": 276,
+   "article_parent_words_when_reached": {
+    "n": 276,
+    "mean": 796.3,
+    "median": 715,
+    "p90": 1507,
+    "max": 2650,
+    "sum": 219769
+   },
+   "article_parent_fits_budget_1000": 192,
+   "blocked_labels": {
+    "exception": 189
+   },
+   "parent_kind": {
+    "null": 66,
+    "article": 2399,
+    "clause": 2920
+   },
+   "reverse_sentences_total": 4417,
+   "reverse_sentences_in_forward": 1023,
+   "units_with_blocked": 171,
+   "blocked_sources_total": 189,
+   "blocked_words": {
+    "n": 171,
+    "mean": 72.5,
+    "median": 56,
+    "p90": 133,
+    "max": 252,
+    "sum": 12399
+   }
+  }
+ },
+ "blocked_by_source_article": {
+  "competence article:41": 374,
+  "procedure article:47": 90,
+  "exception article:6": 50,
+  "exception article:8": 38,
+  "owner article:32": 38,
+  "exception article:7": 27,
+  "exception article:39": 23,
+  "exception article:12": 17,
+  "exception article:21": 10,
+  "exception article:32": 7,
+  "exception article:37": 6,
+  "exception article:20": 5,
+  "competence article:45": 4,
+  "exception article:22": 4,
+  "exception article:34": 4,
+  "exception article:13": 3,
+  "exception article:18": 3,
+  "exception article:9": 2,
+  "exception article:53": 2,
+  "exception article:26": 2,
+  "exception article:28": 1,
+  "exception article:10": 1,
+  "exception article:11": 1,
+  "exception article:23": 1
+ },
+ "example": {
+  "unit": "nghi_dinh_168_2024_nd_cp_tu_hop_nhat.docx::article:6/clause:9/point:b",
+  "unit_words": 38,
+  "filtered": [
+   [
+    "article:6/clause:10/point:b",
+    "aggravation",
+    115
+   ],
+   [
+    "article:6/clause:16/point:d",
+    "consequence@2",
+    59
+   ],
+   [
+    "article:6/clause:16/point:b",
+    "consequence",
+    67
+   ]
+  ],
+  "blocked": [
+   [
+    "article:41/clause:3/point:a",
+    "competence"
+   ],
+   [
+    "article:6/clause:1/point:a",
+    "exception"
+   ]
+  ],
+  "legal_kg": [
+   [
+    "parent",
+    "article:6/clause:9",
+    145
+   ]
+  ]
+ },
+ "timing": {
+  "expansion_ms_per_unit_uncached": 0.25,
+  "expansion_ms_per_query_30_units": 7.6,
+  "bm25_build_s": 1.23,
+  "bm25_ms_per_query": 5.08,
+  "faiss_flat_ms_per_query": 1.55,
+  "faiss_vectors": 6643,
+  "faiss_dimensions": 1024,
+  "faiss_threads": 8,
+  "dev_questions": 40
+ }
+}
